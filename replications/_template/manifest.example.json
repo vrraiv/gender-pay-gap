@@ -1,0 +1,22 @@
+{
+  "study_id": "example_author_2022_qje",
+  "title": "Example Study on the Gender Wage Gap",
+  "authors": ["Jane Doe", "John Smith"],
+  "year": 2022,
+  "venue": "Quarterly Journal of Economics",
+  "doi": "10.1093/qje/example",
+  "archive_source": "Harvard Dataverse",
+  "archive_url": "https://doi.org/10.7910/DVN/EXAMPLE",
+  "archive_doi": "10.7910/DVN/EXAMPLE",
+  "license": "CC0-1.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": ["stata", "r"],
+  "entrypoint_scripts": ["code/00_master.do"],
+  "required_datasets": ["included_extract"],
+  "retrieved_at": "2026-12-31T22:55:00Z",
+  "archive_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "total_files": 0,
+  "total_bytes": 0,
+  "notes": "Template manifest showing the required provenance fields."
+}

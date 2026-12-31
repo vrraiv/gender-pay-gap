@@ -1,0 +1,55 @@
+# Raw microdata, third-party replication archives, and paywalled PDFs never go in git.
+# Upstream packages live locally under replications/*/upstream/ (and optionally R2),
+# while manifest.json, inventory.json, NOTES.md, and harness/ stay tracked in git.
+data/raw/
+data/interim/
+data/external/
+data/cache/
+literature/pdfs/
+replications/*/upstream/
+replications/*/outputs/
+inbox/*
+!inbox/README.md
+!inbox/.gitkeep
+
+# Temporary shard scratch files (merged catalogs in catalog/*.jsonl and *.csv ARE tracked)
+catalog/shards/*.tmp
+*.duckdb
+*.duckdb.wal
+*.parquet
+*.dta
+*.sav
+*.sas7bdat
+*.rds
+*.rda
+*.RData
+!tests/fixtures/**/*
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python / R / Stata artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+.Rhistory
+.Rproj.user/
+*.log
+*.smcl
+
+# Notebooks & OS
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
