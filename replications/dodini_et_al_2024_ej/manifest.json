@@ -1,0 +1,67 @@
+{
+  "study_id": "dodini_et_al_2024_ej",
+  "title": "Monopsony, Job Tasks and Labour Market Concentration",
+  "authors": [
+    "Samuel Dodini",
+    "Michael F. Lovenheim",
+    "Kjell G. Salvanes",
+    "Alexander Will\u00e9n"
+  ],
+  "year": 2024,
+  "venue": "Economic Journal",
+  "doi": "10.1093/ej/ueae002",
+  "archive_source": "Zenodo",
+  "archive_url": "https://zenodo.org/records/10496584",
+  "archive_doi": "10.5281/zenodo.10496584",
+  "license": "cc-by-4.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier3_code_audit_restricted_data",
+  "languages": [
+    "r",
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "3-Replication-Package/Programs/Main Analysis File November 2023.do",
+    "3-Replication-Package/Programs/Main Construction File November 2023.do",
+    "3-Replication-Package/Programs/MasterDoFile November 2023.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "estout",
+      "esttab",
+      "ftools",
+      "matmap",
+      "outreg2",
+      "reghdfe"
+    ],
+    "r": [
+      "NbClust",
+      "ape",
+      "clValid",
+      "cluster",
+      "corrplot",
+      "factoextra",
+      "foreach",
+      "foreign",
+      "fpc",
+      "ggplot2",
+      "ggthemes",
+      "haven",
+      "kableExtra",
+      "scales"
+    ]
+  },
+  "required_datasets": [
+    "norway_ssb_registers"
+  ],
+  "retrieved_at": "2026-12-31T23:18:30Z",
+  "archive_filenames": [
+    "3-replication-package.zip"
+  ],
+  "archive_sha256": {
+    "3-replication-package.zip": "05e117c2667e12c997c4a75b13b5e4fa97354a62d0c750343910ac32ebc141d8"
+  },
+  "total_files": 156,
+  "total_bytes": 370214054,
+  "notes": "Official Economic Journal Zenodo replication package (156 files, Stata and R) constructing O*NET hierarchical job-task clusters and estimating task-based employer HHI concentration and monopsony gender concentration gaps on restricted Statistics Norway matched registers."
+}

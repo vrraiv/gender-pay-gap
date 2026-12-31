@@ -1,0 +1,47 @@
+{
+  "study_id": "schmitt_auspurg_2022_esr",
+  "title": "A Stall Only on the Surface? Working Hours and the Persistence of the Gender Wage Gap in Western Germany 1985-2014",
+  "authors": [
+    "Laila Schmitt",
+    "Katrin Auspurg"
+  ],
+  "year": 2022,
+  "venue": "European Sociological Review",
+  "doi": "10.1093/esr/jcac001",
+  "archive_source": "OSF",
+  "archive_url": "https://files.osf.io/v1/resources/wy2xs/providers/osfstorage/?zip=",
+  "archive_doi": null,
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier3_code_audit_restricted_data",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "PT-GWG-0-ESR.do",
+    "PT-GWG-1-ESR.do",
+    "PT-GWG-2-ESR.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "coefplot",
+      "estout",
+      "esttab",
+      "jmpierce2",
+      "oaxaca"
+    ]
+  },
+  "required_datasets": [
+    "german_soep"
+  ],
+  "retrieved_at": "2026-12-31T23:20:32Z",
+  "archive_filenames": [
+    "schmitt_auspurg_2022_osf.zip"
+  ],
+  "archive_sha256": {
+    "schmitt_auspurg_2022_osf.zip": "a0db75a4ccdab07dbe889854d1f0e8f720a3f5941cc6213355b768f22ef5f721"
+  },
+  "total_files": 4,
+  "total_bytes": 147233,
+  "notes": "OSF replication archive (osf.io/wy2xs) with 3 comprehensive Stata .do scripts (PT-GWG-0-ESR.do through PT-GWG-2-ESR.do) using oaxaca and heckman selection models on German SOEP waves 1985-2014."
+}

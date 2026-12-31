@@ -1,0 +1,359 @@
+[
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "82625ff1cd98ee223137ceb7edbc41744dfd60abcf6b2ab5979e948d77d2f4a7",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Coding Fields/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Coding Fields/certificate201.xlsm",
+    "size_bytes": 21917,
+    "sha256": "f58b1c2c6289b7bafcceec2ea410e092c26c5a9c304a939a64f27a4693a1b48a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Coding Fields/certificate202.xlsm",
+    "size_bytes": 18049,
+    "sha256": "a3fe0146279c5ec6f8175e3794cf736a15dc55c73ec05c277b9d47cb6d84094f",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Coding Fields/certificate203.xlsm",
+    "size_bytes": 15802,
+    "sha256": "7d183964a4749e352301f183b334bad854f25f4edfcfa10171ce01dddc894a2f",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Coding Fields/certificate204.xlsm",
+    "size_bytes": 14642,
+    "sha256": "51978550ccbbcfb716815e90587c0d66c22f2423ef167501ffc9996b44fa2b01",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Coding Fields/certificate301.xlsm",
+    "size_bytes": 27234,
+    "sha256": "03edaedbf254493976f8431ef6a7bfe10033ecb4013639d11b44f5097968c5b9",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Coding Fields/certificate302.xlsm",
+    "size_bytes": 21357,
+    "sha256": "f6088bed3b99a7359e78d1f3f87a6206b1ae0c15d27010892457985db113bcad",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Coding Fields/certificate303.xlsm",
+    "size_bytes": 16256,
+    "sha256": "6d282d4833831158ddd0c1fd7a1a13efa21569ed6569d794e1f4774a02f98434",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Coding Fields/certificate304.xlsm",
+    "size_bytes": 14368,
+    "sha256": "6d265eb270f5743bc7c5077275b36cecfc179dc8954edc0b6366eb274b35322d",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Coding Fields/certificate_BMS_neu.xlsx",
+    "size_bytes": 10002,
+    "sha256": "9ffb34f1521d9a543ec9351c07f88049ae596a9001602e2af94fddc73fe1c764",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Coding Fields/Einteilung Abschlu\u2560\u00easse Berufsfelder.pdf",
+    "size_bytes": 179411,
+    "sha256": "24ef03942d1184d1f6ad3f385065fb0b66017d2a80a66fb5d99caeeef154f9d0",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Do-Files/0-Master.do",
+    "size_bytes": 3620,
+    "sha256": "dfe0fbe51179ac97ffe96684b6817cbd9408e348d242e3dd184cf71b6eb86033",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Do-Files/1-1-0-0-Preparation_Dataset.do",
+    "size_bytes": 20678,
+    "sha256": "dac88e3f56be55fabfc87e1cc7751038a2f721ea99dcff7f88b72df8cc6fab20",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Do-Files/1-1-1-0-Preparation_Variables_wide.do",
+    "size_bytes": 4955,
+    "sha256": "2a4094ddc069187aeb9e6209751d8761ebf1d580b1ac32596fcea4d459728c75",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Do-Files/1-1-1-1-Preparation_Variables_GeneralInformation.do",
+    "size_bytes": 3952,
+    "sha256": "3282b591459b8da3bc9243c5015eddf78c4a8b36906a1acf823fe70399d140f1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Do-Files/1-1-1-2-Preparation_Variables_AbilityMeasures.do",
+    "size_bytes": 1219,
+    "sha256": "6bd274ae5ce1c6c68d8e5ce0f97d3ce1c0906d9ebaa2c537a1a4f53843931bba",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Do-Files/1-1-1-3-Preparation_Variables_SocioEconomicBackground.do",
+    "size_bytes": 3125,
+    "sha256": "a0fc702cb643a83b30ea20aa8f448c0c39ddca18741ce5130ff17b3cd75cd210",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Do-Files/1-1-1-4-Preparation_Variables_FamilySituation.do",
+    "size_bytes": 12863,
+    "sha256": "ff249f2085228ee098d4e5a480ca798b2f8fa6a24c5659b57e26c232d082080e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Do-Files/1-1-1-5-Preparation_Variables_PersonalityMeasures.do",
+    "size_bytes": 3541,
+    "sha256": "0b7431eff1d779862bd3470745fb389ec7b4ae019d9af171a52b2bca60b5e53f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Do-Files/1-1-1-6-0-Preparation_Variables_JobSituation.do",
+    "size_bytes": 15214,
+    "sha256": "ab3577dcd54197d33e2dbcee43537b8ffcbe603c4bef0bbf0e0a9fd4406ca0b9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Do-Files/1-1-1-6-1-Preparation_Variables_JobSituation_salary.do",
+    "size_bytes": 27375,
+    "sha256": "f63f75a03b87d150ed8240da4db923fea0e96394b7970aa3eeb03d4d1cc5cb4e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Do-Files/1-1-1-7-0-Preparation_Variables_Education.do",
+    "size_bytes": 62419,
+    "sha256": "cf2641264390fa67e331db3bbc198d8dc9578b0dd245f2a8bfc1ec4641e9f045",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Do-Files/1-1-1-7-1-Preparation_CertificatesFieldPreparation.do",
+    "size_bytes": 1943,
+    "sha256": "6527f97b619e51e484ad28bb75d8731e5aa39b4f6ae334d58920612a99e0949b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Do-Files/1-1-1-8-Preparation_Variables_Experience.do",
+    "size_bytes": 32977,
+    "sha256": "88e35d8ded11dbf124157d976a8badb73e5e439bb836ffe217221871f72a4aa2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Do-Files/1-2-Preparation_Variables_long.do",
+    "size_bytes": 15822,
+    "sha256": "dd6aa8cb9df2d395bca071c0941e4e8053b3e13881bf1bc8a94e2b0e8fc08bbc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Do-Files/1-3-Preparation_Matching.do",
+    "size_bytes": 8009,
+    "sha256": "498fa189bb88243152418adfd7ed001a33f1b4cbf58b7fd83620b872c61479f5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Do-Files/2-0-Analyses.do",
+    "size_bytes": 31150,
+    "sha256": "49067926cc7d2ac49f41ccb99094d0c39ef237b24ad21e5327890daf57cad318",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Do-Files/2-1-Analyses_DescripTable.do",
+    "size_bytes": 27999,
+    "sha256": "8dc9ea417ee767bdca0c6561fc0cf796522b3b772e17976d54e398e0fc89f194",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Do-Files/2-2-Analyses_boot.do",
+    "size_bytes": 3305,
+    "sha256": "e11d93c42614bb7add40ecbef8169c96674a4ecbdaaebf9e00b65979c332eb3a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Do-Files/2-3-Analyses_Absolventen.do",
+    "size_bytes": 23705,
+    "sha256": "9b4f60d97ebad479bf3324a38dc658be6227838c4fc1706c2db6e7cf08d53998",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Log-Files/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Log-Files/0-Log_EarlyWageGap_All.pdf",
+    "size_bytes": 4922097,
+    "sha256": "4932da97876616b89f5bbfc26853650b52a1afac7cf11b70f01b09cdbfc737a0",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Log-Files/1-1-0-0-Log_EarlyWageGap_Preparation.pdf",
+    "size_bytes": 47179,
+    "sha256": "af6083e4e67e4447e040e3b9660570f21ed45a2303ce7cfa2dcd964124bad908",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Log-Files/1-1-1-0-Log_EarlyWageGap_Wide.pdf",
+    "size_bytes": 40051,
+    "sha256": "7a4031a8f305a75c9a79c71447d3d9f24377632fa51516084ee142972a21482f",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Log-Files/1-1-1-1-Log_EarlyWageGap_GenInfo.pdf",
+    "size_bytes": 46111,
+    "sha256": "b6185148e0e58531d422fd82c6ec5ce6672e949df58b96255cbaa26e709591f7",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Log-Files/1-1-1-2-Log_EarlyWageGap_Ability.pdf",
+    "size_bytes": 29194,
+    "sha256": "29a493194415929a6ea617185912768bb98e992bf568a7294301467c889636f3",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Log-Files/1-1-1-3-Log_EarlyWageGap_SocEcoBack.pdf",
+    "size_bytes": 47004,
+    "sha256": "1885448c9aecc95dff0c16557ac8a8ced190c94dd92e22db668b67fadf878d28",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Log-Files/1-1-1-4-Log_EarlyWageGap_Family.pdf",
+    "size_bytes": 290332,
+    "sha256": "ff9b95d2557d2dfb3a7fc5845668c43c049c5f8d609b4c42104bbeb6be463e2c",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Log-Files/1-1-1-5-Log_EarlyWageGap_Personality.pdf",
+    "size_bytes": 852261,
+    "sha256": "2b78d6763cfb07387961fd44b847ff2b6af76c6575ef7c7f7a32406d318b966a",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Log-Files/1-1-1-6-Log_EarlyWageGap_Jobsituation.pdf",
+    "size_bytes": 1378088,
+    "sha256": "ce69a07a6c6e95783f90e29965630085f8013aad733317ee211909333e9471df",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Log-Files/1-1-1-7-Log_EarlyWageGap_Education.pdf",
+    "size_bytes": 672402,
+    "sha256": "e9b738082fe933d0b23cc3544d0ebb386d92348a25480c9d4e9760334e81199f",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Log-Files/1-1-1-8-Log_EarlyWageGap_Experience.pdf",
+    "size_bytes": 580497,
+    "sha256": "6e4456bbc644331069ff0599eef7a5e1bfcf0fd2f11e8fe64e2ca3cdfe2528ac",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Log-Files/1-2-Log_EarlyWageGap_Long.pdf",
+    "size_bytes": 329060,
+    "sha256": "b633e718cd5b4374029e7682a19340fae933c02e05795e38539939eba0a98ed6",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Log-Files/1-3-Log_EarlyWageGap_Matching.pdf",
+    "size_bytes": 196035,
+    "sha256": "a762a4c89634779f31ca4727059795a1c04661e283285bbc3c8f794a8bf67b3a",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Log-Files/2-0-Log_EarlyWageGap_Analyses.pdf",
+    "size_bytes": 565884,
+    "sha256": "4849d6471bef95e0989b17dbfe1c34a0337712635437fc9184b956b0ca0b1a21",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Log-Files/2-1-Log_EarlyWageGap_Analyses_TREE.pdf",
+    "size_bytes": 332771,
+    "sha256": "89efbb9cce69e4087bb759766af02b375cdae65804a00404a57ad7b7136c4ee2",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Log-Files/2-2-Log_EarlyWageGap_Analyses_boot.pdf",
+    "size_bytes": 36074,
+    "sha256": "95eaa0a8184f30d614165837205e95f11cf32dd15ae9f268c0d55f8d0059f588",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Log-Files/2-3-Log_EarlyWageGap_Analyses_Absolv.pdf",
+    "size_bytes": 254720,
+    "sha256": "ce6a4fe8571a15acfa101f98be5a26609910eb7b7de6f0fb006736b6de6e0fc6",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "CombetOesch2019_AddFiles.zip",
+    "size_bytes": 8086755,
+    "sha256": "3b2da7300134de9c5b909bbd60211f90975452e16bfb05006d96825046515cc4",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "OSM_finalFeb19.pdf",
+    "size_bytes": 113328,
+    "sha256": "6bc2cad2294579c67a4aa50fba1926e729b14d8ed8bfe76665a1f5e723f45052",
+    "role": "documentation",
+    "language": null
+  }
+]

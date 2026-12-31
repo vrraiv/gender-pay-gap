@@ -1,0 +1,107 @@
+[
+  {
+    "relative_path": "men8385.dta",
+    "size_bytes": 22428599,
+    "sha256": "3d78a7a61b27714ab815e2c99d314d0a1e2dc6470dde88a6c98d9f78cf16282c",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "men8385.txt",
+    "size_bytes": 17393544,
+    "sha256": "10331720b8f9736415ef1ec3c9aaaedda71517447acbf60e1f5e1a0005be5635",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "readme.bg.txt",
+    "size_bytes": 4331,
+    "sha256": "2d2afa39164060e56cd5accca3fd498f362e3266910951091f574dcb67e037bd",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Year1973_Female.dta",
+    "size_bytes": 1014435,
+    "sha256": "f5655c67b18f480bdbdd425646d6331d10b4c4a1745fcfd354c8cdf8df81af6b",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "Year1973_Female.txt",
+    "size_bytes": 1655213,
+    "sha256": "64bc8de4ee4b4be226b8c940cb9d066302e476df81ab870c4e758e98e9587834",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Year1973_Male.dta",
+    "size_bytes": 1468935,
+    "sha256": "ee6a2f5013169f7a4cfed2b1946a133ee16ffca4d2b5c60479d2093e0f238367",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "Year1973_Male.txt",
+    "size_bytes": 2411262,
+    "sha256": "d8fe4ab5c62c04bef357ddb3e0f106940aec5271e6f6b0632b0084572c4883bc",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Year1989_Female.dta",
+    "size_bytes": 4627635,
+    "sha256": "da0d047742cd742220eb31b077833fc9f1e4952eedb0ba11773fbe05aaa13d65",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "Year1989_Female.txt",
+    "size_bytes": 7656798,
+    "sha256": "495a4955f5cc4fa2227c4d542bf62c66482030e193a69208b385cc58675b2037",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Year1989_Male.dta",
+    "size_bytes": 4995960,
+    "sha256": "5c8b602b79e95c0177e4c0c7f8a99c3b5ea054b09532470bd91cd9405af3a9ce",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "Year1989_Male.txt",
+    "size_bytes": 8293653,
+    "sha256": "d6cbd2b4090ff75c3f8dbdbfe0cf781a467665d07c61f24a90029c47c567f9e0",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Year2005_Female.dta",
+    "size_bytes": 3866160,
+    "sha256": "42da3be7955127984caa62be9d87fca4cfaad97af29afc45a8d4079bdb90e716",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "Year2005_Female.txt",
+    "size_bytes": 6461468,
+    "sha256": "c15b6349c9cf79a22692374995f208b96b275e11fb57dbf0488164d5112e9763",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Year2005_Male.dta",
+    "size_bytes": 3965160,
+    "sha256": "0c66dbb11e40e898c5e54d71c0a317f188057cfa589bdbbb9d342557948a9ec1",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "Year2005_Male.txt",
+    "size_bytes": 6645677,
+    "sha256": "15057454e618932d5b92a52e630e5c71171f4efb1c0e6c006de36d51288e3318",
+    "role": "documentation",
+    "language": null
+  }
+]

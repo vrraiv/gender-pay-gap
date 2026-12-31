@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
 import shutil
 import tarfile
@@ -329,7 +330,7 @@ def ingest_files_into_study(
         archive_hashes[dest_arc.name] = sha256_file(dest_arc)
 
         lower_name = dest_arc.name.lower()
-        if zipfile.is_zipfile(dest_arc):
+        if lower_name.endswith(".zip") and zipfile.is_zipfile(dest_arc):
             _safe_extract_zip(dest_arc, extracted_dir)
         elif lower_name.endswith((".tar.gz", ".tgz", ".tar", ".tar.bz2", ".tar.xz")):
             _safe_extract_tar(dest_arc, extracted_dir)
@@ -527,6 +528,9 @@ def fetch_dataverse_package(
     base = server_url.rstrip("/")
     meta_url = f"{base}/api/datasets/:persistentId/?persistentId={quote(pid, safe=':/')}"
     headers = {"User-Agent": "gender-pay-gap-meta-analysis/0.1 (academic research)"}
+    dv_token = os.environ.get("DATAVERSE_API_TOKEN", "").strip()
+    if dv_token and "dataverse.harvard.edu" in base:
+        headers["X-Dataverse-key"] = dv_token
 
     with httpx.Client(headers=headers, timeout=90.0, follow_redirects=True) as client:
         resp = client.get(meta_url)

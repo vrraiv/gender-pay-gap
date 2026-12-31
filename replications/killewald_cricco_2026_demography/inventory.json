@@ -1,0 +1,163 @@
+[
+  {
+    "relative_path": "lifecourse_gendergap-main/gendergap_apc_interactive.html",
+    "size_bytes": 229576,
+    "sha256": "87c068129dfef62e8922928da4fb510cca1f2afc724f834951123123cf3d21ff",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "lifecourse_gendergap-main/jobs/0-helperfunctions.R",
+    "size_bytes": 3864,
+    "sha256": "58093f244a663acb61435ca01d3b5429a882d1fc1a3c2786da57b8cf6eab9fef",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "lifecourse_gendergap-main/jobs/0-libraries.r",
+    "size_bytes": 423,
+    "sha256": "fe77652d94f340d576f7ad5151761ae8c07e5433f53d4fdc583ade9e55d4c504",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "lifecourse_gendergap-main/jobs/1-producedata-asec.R",
+    "size_bytes": 3101,
+    "sha256": "f7152cd7c8837fc4578ce0cf2d5efd4aa270e12a3e179c2a1aac2c0506bdc144",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "lifecourse_gendergap-main/jobs/1-producedata-org.R",
+    "size_bytes": 24589,
+    "sha256": "35ab4f0bf76ee7eddf231d8b759d4f333debe4a7ca0b5578f97e21666623c1c8",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "lifecourse_gendergap-main/jobs/2-data-prep-functions.R",
+    "size_bytes": 11617,
+    "sha256": "cff95b7a015fca0782410e67ee8a44a89d5fc8a83ba53cb103742bec72d767c3",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "lifecourse_gendergap-main/jobs/2-producedata-org-selectionweights.R",
+    "size_bytes": 8105,
+    "sha256": "2f030e9c4ef62f06a8e2e44b1c5f94ed420f9bbbd86918a247b09c1cc57e3a23",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "lifecourse_gendergap-main/jobs/3-figures-functions.R",
+    "size_bytes": 19627,
+    "sha256": "ffff411532eb604ef1d51faeb5778f981e4356394e2382dfabaf99b6dd16e6f2",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "lifecourse_gendergap-main/jobs/4-estimate-bootstrap-appendix.R",
+    "size_bytes": 4210,
+    "sha256": "83c61d548e3a3029f261db5dcf82b6b2167bf8cf30f1bac62144ffb6e8df93f9",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "lifecourse_gendergap-main/jobs/4-estimate-bootstrap-asec-appendix.R",
+    "size_bytes": 2109,
+    "sha256": "0235b1691e9958941083d539b61b5b28e8e4b6b9be459ffb2bb58e2ec171f0c6",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "lifecourse_gendergap-main/jobs/4-estimate-bootstrap-main.R",
+    "size_bytes": 1904,
+    "sha256": "6d076e20a224097e8ef15a52417666801d88afa47ca8999cdd1dec0f5b017e28",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "lifecourse_gendergap-main/jobs/5-combine-bootstrap.R",
+    "size_bytes": 1969,
+    "sha256": "1fb3aebbf7f8d7760d50da741fb0d6ed5f158246d795312603e14916b23c3fa8",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "lifecourse_gendergap-main/jobs/5-output-figures.R",
+    "size_bytes": 16833,
+    "sha256": "09ea987cd8f97e0368e2e8e2d3c2ddf3738a6dafa52153887cbbb091245de9fd",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "lifecourse_gendergap-main/jobs/gender_gap_viz_observed_buttons.py",
+    "size_bytes": 21136,
+    "sha256": "7820129d380ed823ea65faf1abdcb4716eb5c23c33ad4b68971507ab5ebf612e",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "lifecourse_gendergap-main/jobs/gender_gap_viz_simulated.py",
+    "size_bytes": 34697,
+    "sha256": "ad9e07b124ac398a72c81a2d9423ca630a091303dbc1a636ae5289fdc8c8c570",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "lifecourse_gendergap-main/jobs/requirements.txt",
+    "size_bytes": 60,
+    "sha256": "800ff46ce69ca247ebdacebbdff7b7eaabac709f6cda1a139556d3cef7b78588",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "lifecourse_gendergap-main/jobs/viz-holdingagedistconstant.R",
+    "size_bytes": 3792,
+    "sha256": "3c9c2c9f31318d008223eb917a763484692daeba41e5199234f59916112f7284",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "lifecourse_gendergap-main/jobs/viz_apctrends.R",
+    "size_bytes": 5580,
+    "sha256": "548102d958cf8344698b9ccd490509ca91d94c464233029121174658318b4ecd",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "lifecourse_gendergap-main/jobs/viz_cohortrankheatmap.R",
+    "size_bytes": 13346,
+    "sha256": "af24498f055262a627dd2eca6a76698c97db82f9747028f63f3f26e79690fd31",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "lifecourse_gendergap-main/README.md",
+    "size_bytes": 2403,
+    "sha256": "8161241750b760e4b989e9ffacad456b4ddc61ff80b134e2ffc35d5e8c8838cc",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "lifecourse_gendergap-main/run_appendix_bootstrap_array.sbatch",
+    "size_bytes": 993,
+    "sha256": "6924a36511432c9f016eb6c597b3bb52c454cd33ce463702c2f68c711a5b1b97",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "lifecourse_gendergap-main/run_asec_appendix_bootstrap_array.sbatch",
+    "size_bytes": 939,
+    "sha256": "163710f2bf4c5a1cb748b36088e98f88e6a9f961637c01379793a308b97c4753",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "lifecourse_gendergap-main/run_main_bootstrap_array.sbatch",
+    "size_bytes": 954,
+    "sha256": "c01d85f90efdff587757266c999afc3e6286a41d8717d6f9a551a4a0c663ae4e",
+    "role": "other",
+    "language": null
+  }
+]

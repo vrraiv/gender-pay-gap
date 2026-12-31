@@ -1,0 +1,1073 @@
+[
+  {
+    "relative_path": "ado/programs/ado/ado/plus/_/_eststo.ado",
+    "size_bytes": 841,
+    "sha256": "7b86cc151206d19afb94c963cc7b8bb4c70cf74712094bf49a10e6928bcfd72a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/_/_eststo.hlp",
+    "size_bytes": 11,
+    "sha256": "0b29b22f8b501afd1edf6b9a7dbfc95fe3867fcb8ae3b8bf06d4c1713f58f3d9",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/backup.trk",
+    "size_bytes": 7570,
+    "sha256": "5b26a1f43d358176f0a79a1b9c89d9bac3a88cfce7d7405f42827d1c83e9dfc6",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/e/estadd.ado",
+    "size_bytes": 80656,
+    "sha256": "95248496573a22af468f12379d1edf5411fd937c392206587e41168d610669b2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/e/estadd.hlp",
+    "size_bytes": 36878,
+    "sha256": "09ce9ae1491b0d265c29f0b92cc6dadfa27963659bbd4c137307232719059c88",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/e/estfe.ado",
+    "size_bytes": 4974,
+    "sha256": "7d3db176bc146773af7b8401b0dc6ae9c1873f14fea00b15eea6f1c8cfadd9de",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/e/estout.ado",
+    "size_bytes": 179348,
+    "sha256": "5d75620953127cb9ca4b475ae38c89a5f87aee946241a5a66f1484776d91c626",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/e/estout.hlp",
+    "size_bytes": 109521,
+    "sha256": "6804fd3c9667baf55103b5bb3a10f05fbbda373dbc07bb07b28d14338a85bbdf",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/e/estpost.ado",
+    "size_bytes": 69927,
+    "sha256": "381ffb4b169f57011f75cd83d33f21937a5a75a897bcba1a1e9f86dd7ed49f5f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/e/estpost.hlp",
+    "size_bytes": 69662,
+    "sha256": "3ee756b3b3d19bc9dc515a2509b1e08a72025b0a9f068d23704f6eb00a49a5ec",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/e/eststo.ado",
+    "size_bytes": 10223,
+    "sha256": "bb840b34354d6989cac64c83d78e50c31e261f695cdca2cea305092a1b365168",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/e/eststo.hlp",
+    "size_bytes": 11617,
+    "sha256": "5256d91b770ef7774d199280ba1ca2f890fd289a64e80dc77e436492a1cddd69",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/e/esttab.ado",
+    "size_bytes": 53405,
+    "sha256": "2adfdb1d5a943c8fc678c70a2aeca16cc11ae4a8e5a619054aa12dddfb1be4c3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/e/esttab.hlp",
+    "size_bytes": 39677,
+    "sha256": "699aef1499b6ecd8ebbe4c27deb569298c252596b4b0775b39e2ecd761b9a0a0",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/f/fcollapse.ado",
+    "size_bytes": 7506,
+    "sha256": "287b9df2ca95e84d3b880b8d6b3315bc0158905c5592bf5f323dab97891fe21f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/f/fcollapse.sthlp",
+    "size_bytes": 8135,
+    "sha256": "b2f0985e21cfdd9c452c725adb70deacec097509de751c10026dc0f8bd3d7a1d",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/f/fcollapse_functions.mata",
+    "size_bytes": 8736,
+    "sha256": "9c08a3db3c096d1a911b7cedad904ea2724f090c8549ac13ade32d422c4ee829",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/f/fcollapse_main.mata",
+    "size_bytes": 8700,
+    "sha256": "cd927740a4943084fa812cb7cfb3efe66b4be673f2510765fdfb1dc81a94f22c",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/f/fegen.ado",
+    "size_bytes": 1935,
+    "sha256": "91924b4e3645f69b3e5413f7bb2485a8f129a247b3c7197bb231015f44d9b89d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/f/fegen.sthlp",
+    "size_bytes": 2469,
+    "sha256": "182aff345ea074e57a504df7de096ab5021b43d3ffef2e3a88935ad18839d96b",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/f/fegen_group.ado",
+    "size_bytes": 3304,
+    "sha256": "d0bd6fcc844763b1801c7d094f0930cdeac90ad449e3a63ba56a620406314f90",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/f/fisid.ado",
+    "size_bytes": 1171,
+    "sha256": "711a8e5f583944f346f0717c0486deb621c3d942a98bd427850a2c72c0af7ad4",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/f/fisid.sthlp",
+    "size_bytes": 1055,
+    "sha256": "b614630ff48965b5feb89d4b84563837a5a4fbecd34b8435fd8a21c5b4689d95",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/f/flevelsof.ado",
+    "size_bytes": 3264,
+    "sha256": "2d35016fb353db4c8f1f73dee60591df13c17312dae3e3d82ea1ad9afdd7572c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/f/flevelsof.sthlp",
+    "size_bytes": 4920,
+    "sha256": "550b97123fa5bba678cf676e608714f8f08cb623c17f810275a2fd729037e6e6",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/f/fmerge.ado",
+    "size_bytes": 2478,
+    "sha256": "81209ba91049c80bf676eb0e8b03c77ee1af7bdf3318a279a1219a48155133be",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/f/fmerge.sthlp",
+    "size_bytes": 2940,
+    "sha256": "79888bd6e186b1718a9917113cb9e0bc06e7f4a1706d4ae58a869f4ab04e30c0",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/f/freshape.ado",
+    "size_bytes": 1510,
+    "sha256": "c29b6af51605cb0d675ead495bdc7054be9bb87d74fc801aaf1f3d59d11abc3c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/f/fsort.ado",
+    "size_bytes": 1549,
+    "sha256": "993fa04fa45f030e13b58b3646df29379e30d90cf87db96e189bfa484def7624",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/f/fsort.sthlp",
+    "size_bytes": 1698,
+    "sha256": "8abdb39b5d4977709fd61d4aa142a6940c2c7b1a39b0bae189dfdf6a0230affc",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/f/ftab.ado",
+    "size_bytes": 5060,
+    "sha256": "4857e34f02f55e0b687f3e86365a37d32856f22695413a3abc884a44e8a61bf0",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/f/ftools.ado",
+    "size_bytes": 1472,
+    "sha256": "459666a26fdcc67b798b0a38eab3dcefa6714c4e679745f99eca945f41b3cd88",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/f/ftools.mata",
+    "size_bytes": 2045,
+    "sha256": "36e86495e6974e7f56e6a1293fd4e9c22b178a27d54f21589cb67d2fde8b09d7",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/f/ftools.sthlp",
+    "size_bytes": 21813,
+    "sha256": "5e85a3df332382887ceafb75c29d8a5565e441003c275f5bcb7f4077956bb501",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/f/ftools_common.mata",
+    "size_bytes": 5489,
+    "sha256": "121cbff8d082b428adbb1a6e8e01a594c21eada656cb56a09768dd140d98b6f0",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/f/ftools_experimental.mata",
+    "size_bytes": 1132,
+    "sha256": "b415358cf08116d42a09c4fa592ee9d6d18d29ef7ab145671e29891dcea653af",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/f/ftools_hash1.mata",
+    "size_bytes": 3443,
+    "sha256": "c98d958022050de983800c65a669fc021c206920a2b46ec0b1a4bea716db4e21",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/f/ftools_main.mata",
+    "size_bytes": 27707,
+    "sha256": "ff3ffdf1f2954c109cf9a9cf5c940b40771c631c28bddc1efcbf3ac1e1b67557",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/f/ftools_plugin.mata",
+    "size_bytes": 2110,
+    "sha256": "f286330ea23c49a9b9f4f55f21df787899063ea3b6b4df39d463d5270fcfcbd0",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/f/ftools_type_aliases.mata",
+    "size_bytes": 2284,
+    "sha256": "112ebae5335c453b5a218517e9bf37b84e3edb9c714f10276a11cf278d06eef3",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/i/ivreg2.ado",
+    "size_bytes": 228650,
+    "sha256": "218a4066a075f4a33d2b476c96dad87b554d9b02319181b0f8f3faf1ca6629df",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/i/ivreg2.sthlp",
+    "size_bytes": 93667,
+    "sha256": "c387f5d743111ed76578d19b6f130adb71cdca9cfe1d5f4432ceeed1b6c06848",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/i/ivreg210.ado",
+    "size_bytes": 269367,
+    "sha256": "2ac0d12c88783c437e0d9d4ace219dc66f86dd5534ebd1e1a0242754ea40028d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/i/ivreg210.sthlp",
+    "size_bytes": 88269,
+    "sha256": "811bf4313c8cbdcc693e5b52d5c32852138303ec2985fcd0dc3686e359e013a2",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/i/ivreg210_p.ado",
+    "size_bytes": 3276,
+    "sha256": "7587a3d7f1d6a78fcd9ea6cb64293be2a345717385974e7c8a3de1f123feab7a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/i/ivreg28.ado",
+    "size_bytes": 174509,
+    "sha256": "2782596cf8e4c95eb5b3cb0e147db92c0269aa2d1ea4188c23703d0917b3970a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/i/ivreg28.hlp",
+    "size_bytes": 62378,
+    "sha256": "d5642985a030a00bfd92c396c20ac6fb52591bb921de43e9bda20fde86e8749b",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/i/ivreg28_cue.ado",
+    "size_bytes": 750,
+    "sha256": "7dad1a4feb3d065f4237595c02da29468100a44d4e8c2ddceb17a52fc21c1099",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/i/ivreg28_p.ado",
+    "size_bytes": 2495,
+    "sha256": "b0f61fe020773e7b1bf9a9e5394b7026f3e034486f1a50ae27145a1f2032d3e1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/i/ivreg29.ado",
+    "size_bytes": 242763,
+    "sha256": "899781e7a6e7f861ee54e42d1553ee2e5e2281e3b18358687e17729f20ed43f2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/i/ivreg29.hlp",
+    "size_bytes": 78164,
+    "sha256": "fb07204018104318b03cb5cca33eb6e2a55b253c0b79b2e5f8ffc3feaaca41ce",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/i/ivreg29_cue.ado",
+    "size_bytes": 891,
+    "sha256": "5f5e07171741edccf55ac9923f8d28461cbe63dee7890e3822b35aa1abfd6c7e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/i/ivreg29_p.ado",
+    "size_bytes": 2797,
+    "sha256": "29f0bc6c62435592902c2f55e0fa011f16eec1a9b7cc70c41eb81e68ed0d4466",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/i/ivreg2_p.ado",
+    "size_bytes": 4314,
+    "sha256": "73cb136d0dc5c908fd0e2f4d3ece112f71277c417fda6df89b90a25f3a3bbb11",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/j/join.ado",
+    "size_bytes": 19120,
+    "sha256": "9fbe1711c2dfef150af6b85b6afa9786efeee6128e5bd18c3b83fddd4dca8b40",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/j/join.sthlp",
+    "size_bytes": 9648,
+    "sha256": "c8063609313fe1b9ee2fc974e6ac9e0fb6d7131ebcff755058379b91ecd3082a",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/l/livreg2.mlib",
+    "size_bytes": 262968,
+    "sha256": "a2e917496f21c00c428b43ff77f6036f9e5b9889c867bcff33fbf2a494d84161",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/l/local_inlist.ado",
+    "size_bytes": 1744,
+    "sha256": "eced38ed8499011099869cfc5c1522d4c85213346c94d94c8a52f71e418f4f96",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/l/local_inlist.sthlp",
+    "size_bytes": 1212,
+    "sha256": "0c73f74d2d2b45d5ef0ebb54376dfba64b01e0e873f300112f6ca6dc9ae0b614",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/m/ms_add_comma.ado",
+    "size_bytes": 723,
+    "sha256": "862c2525d6646b67165aae02076302864576e91195a72e1945be517987097061",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/m/ms_compile_mata.ado",
+    "size_bytes": 7040,
+    "sha256": "eb7c9a3f1f032d75ae2f7c51c848d3957c5eb2bbcccf55cbde7c650ce4d2a38a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/m/ms_expand_varlist.ado",
+    "size_bytes": 1682,
+    "sha256": "d18d7740fe08be3b9b1d0685946349e5b74d05891890b69c0101bf21fc6e0110",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/m/ms_fvstrip.ado",
+    "size_bytes": 5390,
+    "sha256": "d99b59eb5f0452822cae513c056018e5f1d3dc655ae707f3f729391293718297",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/m/ms_fvstrip.sthlp",
+    "size_bytes": 3477,
+    "sha256": "8fc299265833cd4e0f11c39b77b27c5dfb0944fb95f722f385955e0bdc0376b2",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/m/ms_fvunab.ado",
+    "size_bytes": 1180,
+    "sha256": "4b8a9b7bd8dc4629884cc1ea6c0647a016cb2e5ad0a5df0a15292562e3aecd54",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/m/ms_get_version.ado",
+    "size_bytes": 1941,
+    "sha256": "7fcc87202af015095bc0c69571056a03932688fca39bc0ec6fccdb46e47ef537",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/m/ms_parse_absvars.ado",
+    "size_bytes": 9691,
+    "sha256": "f8d0bed6b12d2e7560f4a79bf4190c82a0e66f69e0dc1706d2689b8ffd73a411",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/m/ms_parse_depvar.ado",
+    "size_bytes": 453,
+    "sha256": "1463e6edd5114c15111582e58345ebcc43535d65c497795ea3d35de6a17833f5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/m/ms_parse_varlist.ado",
+    "size_bytes": 755,
+    "sha256": "86eed812e95f8a841810f64ac9246803cd4f5f541c0f2a8a2f34a2a2f2669b09",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/m/ms_parse_vce.ado",
+    "size_bytes": 3067,
+    "sha256": "b2faab38f1bb44113b1954147d7fc0086ec05a7cca1847208dbca0db5a179b76",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/p/parallel_map.ado",
+    "size_bytes": 14159,
+    "sha256": "39d7c1d67acffe2a001075cdeb2c40d5ce321ec8c732874b033ebad266ce8267",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/p/parallel_map.sthlp",
+    "size_bytes": 3065,
+    "sha256": "a11a85006f465cdf998ab05fa4bcc1065fe9108a470c753bdc30d9d88b501c28",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/p/parallel_map_template.do.ado",
+    "size_bytes": 2470,
+    "sha256": "4c89df6edd0dba71de9fcc2f93b0b8d6109f62b19d74d151d6a9e7b212a11340",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/r/reghdfe.ado",
+    "size_bytes": 31860,
+    "sha256": "f9462bb7364055b138b223a495d4b0fd4b3c5e3bedc1fc886b75bf1546f9d66a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/r/reghdfe.mata",
+    "size_bytes": 205955,
+    "sha256": "0c142d581cee6556e3542fa8bb36cd33d6efdcbc6e3e1b4abff58f371ac13b9c",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/r/reghdfe.sthlp",
+    "size_bytes": 49272,
+    "sha256": "6cbd6128f1b2feece3efa4ca43d92e72b4769d3e4bb8138df5e8c64fc8f1800a",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/r/reghdfe3.ado",
+    "size_bytes": 175861,
+    "sha256": "a1bf203caff1d4fe7fb1082e48e40c4e8f79c13b91a3d31a55bd735d70f6e259",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/r/reghdfe3.sthlp",
+    "size_bytes": 48196,
+    "sha256": "a5e30b2f59633966a70005fd40747aedc2285e326b45cd73e031add0914414a2",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/r/reghdfe3_estat.ado",
+    "size_bytes": 794,
+    "sha256": "1102974639c6ef8da1da2ac2fa71dac55b03a884aa50f2a0c4c357b3c96e22f7",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/r/reghdfe3_footnote.ado",
+    "size_bytes": 3715,
+    "sha256": "09e4b9d99350ea52de8b9ec5c43891a74e20597e8c4a35a73eb5d28d68a1019d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/r/reghdfe3_p.ado",
+    "size_bytes": 2826,
+    "sha256": "dd76e854d59dde1be1669b99809387b5013559edd2a1b839b809825f3d2ef9a4",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/r/reghdfe5.ado",
+    "size_bytes": 15464,
+    "sha256": "fab6a4af5a10fcfeddf78f442843bd0444a74b843430e9f17fd9e32f82ebdcc1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/r/reghdfe5.mata",
+    "size_bytes": 131762,
+    "sha256": "cd11248ed61604b99d04ce95108c1ac48fb67401adcb773e87472539b0c18fc7",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/r/reghdfe5.sthlp",
+    "size_bytes": 43015,
+    "sha256": "32c5c874d38d597c257fd3a6970db9104d8c1f6684c4aa386400165fe8464742",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/r/reghdfe5_estat.ado",
+    "size_bytes": 921,
+    "sha256": "9ac8c78d17dd6506e402167adcf5ad6d4f3fcf1c6c638b9b32fb18e0f3a03c9a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/r/reghdfe5_footnote.ado",
+    "size_bytes": 1786,
+    "sha256": "75fd247953ee50a7b6b6245c6fad5c59116cdc57518cf789c5b1cfc7a53e623a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/r/reghdfe5_header.ado",
+    "size_bytes": 5156,
+    "sha256": "d08d8984b4419621a7cbd759581c147c6a15166927b181f4c55cb13388af97be",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/r/reghdfe5_p.ado",
+    "size_bytes": 2431,
+    "sha256": "d08ea85da163496b2c253877579844cce32be22a0bfec8e07c6e8454c96b80cc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/r/reghdfe5_parse.ado",
+    "size_bytes": 4657,
+    "sha256": "189bef1b20d392e0485605ebadef202e414bc86d61a74eeff3b057fd4f7f411d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/r/reghdfe_estat.ado",
+    "size_bytes": 920,
+    "sha256": "e0b3902c9ee1397fe2fbe0c2238106629f61d8c369b2afa541fa527ad8ac7ac6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/r/reghdfe_footnote.ado",
+    "size_bytes": 1785,
+    "sha256": "2f8500b26c7a74ec92d8b4f3d91017421f5167d4dc0824a69ae80e0b21260b4f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/r/reghdfe_header.ado",
+    "size_bytes": 5324,
+    "sha256": "d492be06599cefdd749df0947dd9f4e14ad1df736f4f843d2daaa6366b2814e8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/r/reghdfe_p.ado",
+    "size_bytes": 2430,
+    "sha256": "39351fce610f4c479e622d9b4e887a6b1c1894fac00b80d8958bc1ab6fbc7a29",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/r/reghdfe_programming.sthlp",
+    "size_bytes": 15923,
+    "sha256": "2a269db3f3aebe107bbc2ccec8f5d04b835c40b96845b6dcc8fd2b395873fe40",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/s/ssaggregate.ado",
+    "size_bytes": 5377,
+    "sha256": "8ae505e9cd70b5d21264bd3761cfe81e90237e44d5473d79018e3b3dbaffa5cf",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/s/ssaggregate.sthlp",
+    "size_bytes": 12396,
+    "sha256": "55df2d61f8d07632b3be76fecd16aa889d7e21a2d0f174cf6cf5c1d9ec4381c6",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/programs/ado/ado/plus/stata.trk",
+    "size_bytes": 8432,
+    "sha256": "7bf60144392b5f83100b1e8f91abadf8f2b4e08fba64a870422898a424ffa350",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "age_weight.do",
+    "size_bytes": 1410,
+    "sha256": "4ce392da6a845c387ebdc3db56ccef5cbab75c82ac8262d30fd343219af45579",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "balance_test_exp.do",
+    "size_bytes": 2657,
+    "sha256": "29622a389750a2e87055cbb91b7bad67388d38a668c1d3105182d3f6aa2a26ee",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "cleaning_census_data_1982.do",
+    "size_bytes": 5432,
+    "sha256": "0518690d1bee417e613d9549814da286bc8be201932e1c4924448df93d0e786c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "cleaning_census_data_1990.do",
+    "size_bytes": 4530,
+    "sha256": "ea73ba4a783ee0df0cbd23905db5dea60e8c9df2ec728b5c59578d81053d8aa4",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "cleaning_census_data_2000.do",
+    "size_bytes": 3787,
+    "sha256": "80449d10232ddec608b0792d6e49b68d8887e9eb06a04358240f42e5827710b7",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "cleaning_concordance_tables.do",
+    "size_bytes": 4753,
+    "sha256": "d9f5cf4773273ba3c0029598f01244d1195955d75934b10d64fc2b654718e3a8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "cleaning_CUHS.do",
+    "size_bytes": 32803,
+    "sha256": "a0effd26ec31fe59f83cf121b33afb4a4faf898dc3d6b3bb93f28216d2f19b59",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "cleaning_CUHS_summary.do",
+    "size_bytes": 7338,
+    "sha256": "e8be42e7a8d6e51857506d93749faf7dc6a1f3b92aaac81cd27dda3125424bbd",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "constructing_alternative_export_shocks_for_all_years.do",
+    "size_bytes": 5001,
+    "sha256": "aee55e8d70bb674985743e36e515b3ef6a872b3e3d2e68f5059d96942d28c5e3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "constructing_export_shocks_for_all_years.do",
+    "size_bytes": 10183,
+    "sha256": "bb8320e405bf40dc25d2c64a1743b017b04d82c3075795acee6244b123d26859",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "constructing_export_shocks_for_all_years_IOTable.do",
+    "size_bytes": 3869,
+    "sha256": "367866aa262a3fe7fea3a0db5e9159fe307f19260e7878ad512c0bf052617b5d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "constructing_export_shocks_for_all_years_placebo.do",
+    "size_bytes": 7453,
+    "sha256": "d589c9fa9223e7a214d8a8e7fa53a76d10136667176ca012e21546756804d036",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "constructing_import_shocks_for_all_years.do",
+    "size_bytes": 4805,
+    "sha256": "db5192813b7ef58b902853130341a829b690db9d57b531a99327aaf313455d09",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "constructing_local_level_expshare.do",
+    "size_bytes": 1919,
+    "sha256": "1b3933139d80cd9ec31b5b1e8ebcadd9ca103ffed451f12398e518d297cf9572",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "constructing_x_and_z_wang_exp.do",
+    "size_bytes": 3675,
+    "sha256": "728d86239bc2f08464be355727e93663201624e83040f48a28b42f9a93fec789",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "control_weight.do",
+    "size_bytes": 1930,
+    "sha256": "7d5029540fb2ca25b37a85ae102676412ed1b2889b3ac39f9355e3ed638a8df1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "convert_format.do",
+    "size_bytes": 2394,
+    "sha256": "0521d0958518e95f880ef68b25823ad4e4857ee9244ce2df129a094649f2a151",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CUHS_region.dta",
+    "size_bytes": 91527,
+    "sha256": "b3b38a2276e9d94eac4bb04bcf6e8193c8edf516299220eebe52ed71f12b9c1b",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "expshare.dta",
+    "size_bytes": 6343994,
+    "sha256": "6e790a6efb188778524776fab572a85c874b42c85e6817ff53e1f5d4cdabde12",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "expshare_IO.dta",
+    "size_bytes": 86425,
+    "sha256": "bc231d2bdad4cc9a8e16aa44762296a78d55eab48a6e255e1d29c3b002cd7989",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "expshare_placebo.dta",
+    "size_bytes": 75203,
+    "sha256": "8007750483c398a3ad3786de9639c05986ce453aa45289b69489ab3f52559566",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "expshare_price.dta",
+    "size_bytes": 93666,
+    "sha256": "3048467dffcbca78c5c3821aad0f9198ce8eb619193e7a0cbe70d9b88078ba3d",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "FLFP.dta",
+    "size_bytes": 97209,
+    "sha256": "4824bb4ca0b14df25d4ee13ec205b1c85d4e49753c479e0b49914d7cf523f28e",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "graph.do",
+    "size_bytes": 3766,
+    "sha256": "bfc4dab057076988f00cb552805c116f9c06e3477377416b7598ac584c2d4592",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "graph.dta",
+    "size_bytes": 2799,
+    "sha256": "390533d3f9fe25275dc6a25bd944797da94821b9c65767a7e2902a48c953666c",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "income.do",
+    "size_bytes": 30692,
+    "sha256": "8cbec931820d4a16acd50956bd0cf4820ea25375a8ffc80be53198bc3c410fe8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "income.dta",
+    "size_bytes": 45039,
+    "sha256": "b7a773dbe271ccd9fb0129f35bf3cdba3d11dbb7346f98ff9b104aaceb1dbe92",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "industry_level.dta",
+    "size_bytes": 46460,
+    "sha256": "cd0900ba308859855b4b38a914503d726ce5a384010b66882a138a9e43d8a170",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "industry_level_ext.dta",
+    "size_bytes": 46460,
+    "sha256": "caba3a5fc9182434a231da895e26a8db407842bd732bf8b31129979f8affd468",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "industry_level_ext_YP.dta",
+    "size_bytes": 46460,
+    "sha256": "02e72c9fcacd970d183cd723f1055a938a1f45cd6a59885704d1c517dc9b79f7",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "install_packages.do",
+    "size_bytes": 3288,
+    "sha256": "6273a1344f5db1f7a6213e20996a75e3b9d1c431799ced741f4e41de12638fd2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "IOtable-China--1990.xls",
+    "size_bytes": 79872,
+    "sha256": "bbf610d1787ecc80c780564e84f51f58fb3271739f5dd6202950229d675a716e",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "make_directories.do",
+    "size_bytes": 509,
+    "sha256": "5c5470f3248418587d7cde0fee1886ba405081a58a4b82b6976d71cb4c3b6b6f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "masm.do",
+    "size_bytes": 2464,
+    "sha256": "43052cd7fa600978d935492d05890c98789f9cb391d9617e1cc6f5795b203c3f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "pop_structure.do",
+    "size_bytes": 4734,
+    "sha256": "c6b745ea3c89df93cf03fbf838147e0d2d27827f5298ff5e44bc1514b672876b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "read1982census.do",
+    "size_bytes": 163784,
+    "sha256": "e7339d67a9f77455fd106f2123109c5d7d458d8835ada761ad4685fabee53dc8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "read1990census.do",
+    "size_bytes": 163972,
+    "sha256": "bf6560e432d453b6a31d755fa9499fd117e0b77e7d7ff80f65ac282f4dd2b715",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "read2000census.do",
+    "size_bytes": 185922,
+    "sha256": "70c31156c4a64e2e6d4ca7d409a722af1347488400a90936a4b26a6aeb846682",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "reading_import_tariff_and_trade_data.do",
+    "size_bytes": 5537,
+    "sha256": "f9b9be8aaa05169585bd215cc394a844481b1293c718a89c451308743881d3cc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "reading_tariff_and_trade_data.do",
+    "size_bytes": 6262,
+    "sha256": "ccd1963e1d8ed2c8c8c690630530e74606aea3db86df1b7c2be680a10470a00c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "reading_tariff_and_trade_data_IOTable.do",
+    "size_bytes": 5147,
+    "sha256": "248d42ef5486a02f45b1691527abee3a84999dee6b9adc279d155461ee19bd03",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "reading_tariff_and_trade_placebo.do",
+    "size_bytes": 6621,
+    "sha256": "8a06b53d1a9f97fa41c791c1eefea3ecb1ac35cd8032b9611349190af4f60cd8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "README.pdf",
+    "size_bytes": 330123,
+    "sha256": "e792cf560b425d76357b572c5725b4992f4444fd545995547c44a1390fe1e3be",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "reg_exp_share.do",
+    "size_bytes": 11569,
+    "sha256": "4ed12d766bf109cf337f32f1522ae8dccd8eac28b0e55868ed9ffbe28cb5ae19",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "reg_exp_share_IOTable.do",
+    "size_bytes": 3084,
+    "sha256": "1fad3e22412f2420030a3aa92b59bfe972f2106a9c8e86ac2e356314f99a5c71",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "reg_exp_share_placebo.do",
+    "size_bytes": 3115,
+    "sha256": "057188366df2f857c19bd3ed295f82bf76bddfb686784f2f363a2969530f43e0",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "reg_exp_share_pricecontrol.do",
+    "size_bytes": 3608,
+    "sha256": "23c3f2c741291402aa048e4b3c9710dd8fb93839138d22a3f10b2fdecf396ff1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "reg_FLFP.do",
+    "size_bytes": 2441,
+    "sha256": "351201013c68cd5a0778333ff8b6f89eb557799cb0808854dafb05b7dbf32115",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "shocks_exp_balance.dta",
+    "size_bytes": 51096,
+    "sha256": "f25fb2cb63375e662b136703315fb704b044ea39dfdee4bcd34baf7c153a696f",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "TableA1.dta",
+    "size_bytes": 50735,
+    "sha256": "0fb2f038717855a12903047f2da672cdb061ed6ede8dc3f0cf432c2fff3c0018",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "TableA2.dta",
+    "size_bytes": 1130550,
+    "sha256": "69176e8383287e358f670a18136670bab0534e45ca902e63ad83e898358fa052",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "translate_code.do",
+    "size_bytes": 1790,
+    "sha256": "68e18f64ba10caf3112118e45641cfbff434dfa5e76e3d82daaf088a2e5bfb89",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "wang_reduced_form_exp.do",
+    "size_bytes": 2621,
+    "sha256": "925ff05300520c6ae9ebd7ef8f873621f111e0b633e35b672d4309f30503df58",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "wang_reduced_form_exp_Controls.do",
+    "size_bytes": 2564,
+    "sha256": "26d14796bc12133394eb3c88ddf6029c68db630bb41590a9a8470e549cf0684b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "wang_reduced_form_exp_YP.do",
+    "size_bytes": 2123,
+    "sha256": "71a82509c58043d10adcb78dc5c1f115b21b1b4c5007626f8e124a1afd7cd6ec",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "weight_1990_expshare.do",
+    "size_bytes": 757,
+    "sha256": "80dcb82e8f4f7922a219f888fe3729cb6694ce7a32ffd6a596a3a443c1b858a7",
+    "role": "code_stata",
+    "language": "stata"
+  }
+]

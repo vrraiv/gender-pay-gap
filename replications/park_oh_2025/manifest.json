@@ -1,0 +1,66 @@
+{
+  "study_id": "park_oh_2025",
+  "title": "Getting a Foot in the Door: A Meta-Analysis of U.S. Audit Studies of Gender Bias in Hiring",
+  "authors": [
+    "So Yun Park",
+    "Eunsil Oh"
+  ],
+  "year": 2025,
+  "venue": "Sociological Science",
+  "doi": "10.15195/v12.a2",
+  "archive_source": "OSF",
+  "archive_url": "https://osf.io/kp5df/",
+  "archive_doi": null,
+  "license": "CC-BY-4.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [
+    "r"
+  ],
+  "entrypoint_scripts": [
+    "occupationlevel.Rmd",
+    "occupationlevel_race.Rmd",
+    "occupationlevel_race_robust.Rmd",
+    "occupationlevel_robust.Rmd",
+    "studylevel.Rmd"
+  ],
+  "detected_dependencies": {
+    "r": [
+      "dplyr",
+      "ggplot2",
+      "jtools",
+      "meta",
+      "metafor",
+      "openxlsx"
+    ]
+  },
+  "required_datasets": [],
+  "retrieved_at": "2026-12-31T23:13:08Z",
+  "archive_filenames": [
+    "occupationlevel_black.xlsx",
+    "occupationlevel.xlsx",
+    "occupationlevel_white.xlsx",
+    "studylevel.xlsx",
+    "occupationlevel_robust.Rmd",
+    "occupationlevel_race_robust.Rmd",
+    "occupationlevel.Rmd",
+    "occupationlevel_race.Rmd",
+    "studylevel.Rmd",
+    "Readme.txt"
+  ],
+  "archive_sha256": {
+    "occupationlevel_black.xlsx": "8ca9e43100f5fd9db414ad4fad4243e7a97bb423b8b381f7459431b98bad5a5b",
+    "occupationlevel.xlsx": "bf640dc96a2cb873fc5922c6c85d08e07e2adbc84d70f6ac987a6e08b0beddb5",
+    "occupationlevel_white.xlsx": "7256ff9a34231967f821c9e5cc0b6c348f37fa16edb3586bc825a7733df21808",
+    "studylevel.xlsx": "02969ab582e70d165cd82a20b9924b83320ec517e6e07684f2c9d90d6726901f",
+    "occupationlevel_robust.Rmd": "aa2eb135b2765c9be212a8b93cced26c989afbe8bbe41f8d0f6f105c4bd95a33",
+    "occupationlevel_race_robust.Rmd": "940f8946e2741f67eb1ade3c0d4dcad7758b536e2772132174ec6c4cdc57f0f9",
+    "occupationlevel.Rmd": "957f21a42b3982326b3248e08e6b7a30879fd20f3cd552ccfa6e4fe33a3ed8a9",
+    "occupationlevel_race.Rmd": "7609417edde5bc1113b7c837ca3af2930306138d953cb170f5fd9bae7d3cae34",
+    "studylevel.Rmd": "98e48780e95a86c62f774a42ce058da4a23032c1ea3bf0f4868aed29ba92f8aa",
+    "Readme.txt": "3accac9bd995b6d2a2417ec7c7a312b789bcc644982efc29f3910f86dc7fce87"
+  },
+  "total_files": 10,
+  "total_bytes": 99486,
+  "notes": "Meta-analysis dataset and replication code covering U.S. gender hiring audit and correspondence experiments across occupational gender composition and intersectional subgroups from OSF."
+}

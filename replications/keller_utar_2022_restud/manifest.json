@@ -1,0 +1,44 @@
+{
+  "study_id": "keller_utar_2022_restud",
+  "title": "Globalization, Gender, and the Family",
+  "authors": [
+    "Wolfgang Keller",
+    "Hale Utar"
+  ],
+  "year": 2022,
+  "venue": "Review of Economic Studies",
+  "doi": "10.1093/restud/rdac012",
+  "archive_source": "Zenodo",
+  "archive_url": "https://zenodo.org/records/5915389",
+  "archive_doi": "10.5281/zenodo.5915389",
+  "license": "cc-by-4.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier3_code_audit_restricted_data",
+  "languages": [
+    "matlab",
+    "stata"
+  ],
+  "entrypoint_scripts": [],
+  "detected_dependencies": {
+    "stata": [
+      "coefplot",
+      "estout",
+      "ivreghdfe",
+      "outreg2",
+      "reghdfe"
+    ]
+  },
+  "required_datasets": [
+    "danish_ida_registers"
+  ],
+  "retrieved_at": "2026-12-31T23:20:00Z",
+  "archive_filenames": [
+    "GlobalizationGenderAndTheFamily_ReplicationPackage.zip"
+  ],
+  "archive_sha256": {
+    "GlobalizationGenderAndTheFamily_ReplicationPackage.zip": "c404c5496318a50f6fd278b334243aa3eb9e65e7ee9aa904bfbc216a986f227b"
+  },
+  "total_files": 47,
+  "total_bytes": 1459373,
+  "notes": "Official REStud Zenodo package (record 5915389) with Stata econometric scripts, 14 Matlab structural/plotting scripts, and exported figure .mat/.xlsx matrices; Danish IDA employer-employee microdata are confidential."
+}

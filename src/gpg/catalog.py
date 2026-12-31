@@ -1,8 +1,9 @@
-"""Catalog shard merging, deduplication, validation, and CSV/Markdown export."""
+"""Catalog shard merging, canonical deduplication, validation, and CSV/Markdown export."""
 
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 import pandas as pd
@@ -16,6 +17,80 @@ from gpg.schema import (
     ReplicationPackageRecord,
     StudyRecord,
 )
+
+STRAND_ALIASES: dict[str, str] = {
+    "firms_sorting_monopsony": "firms_akm_monopsony",
+    "firms_monopsony_sorting": "firms_akm_monopsony",
+    "child_penalty_parenthood": "child_penalty_hours_family",
+    "hours_flexibility_occupational_structure": "child_penalty_hours_family",
+    "pay_transparency_policies": "policy_transparency_institutions",
+    "pay_transparency_policy": "policy_transparency_institutions",
+    "us_trends_decomposition": "surveys_meta_us_trends",
+    "education_majors_skills": "surveys_meta_us_trends",
+    "bargaining_search_discrimination": "discrimination_experiments_traits",
+}
+
+DATASET_ALIASES: dict[str, str] = {
+    "cps_morg_epi_nber": "cps_morg",
+    "cps_asec_march": "ipums_cps_asec",
+    "ipums_cps": "ipums_cps_asec",
+    "ipums_usa_acs": "ipums_usa_acs_census",
+    "ipums_usa_census_acs": "ipums_usa_acs_census",
+    "nls_yw": "nls_young_women_men",
+    "us_lehd": "us_census_lehd",
+    "canada_ceedd": "statscan_ceedd_lad",
+    "statcan_lad": "statscan_ceedd_lad",
+    "statscan_lad_ceedd": "statscan_ceedd_lad",
+    "danish_ida_registers": "danish_ida",
+    "norway_ssb_registers": "norwegian_fd_trygd",
+    "norwegian_ssb_registers": "norwegian_fd_trygd",
+    "german_iab_liab": "german_iab_siab_liab",
+    "german_iab_siab": "german_iab_siab_liab",
+    "uk_gpg_employer_reports": "uk_gpg_reporting_service",
+    "uk_gpg_reporting": "uk_gpg_reporting_service",
+    "lis_microdata": "lis_luxembourg_income_study",
+    "hired_com_recruitment_platform": "hired_com_platform",
+    "brazil_rais_censo": "brazil_rais",
+}
+
+
+def _norm_title_key(title: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "", title.lower())
+
+
+def _canonical_archive_key(url: str | None, doi: str | None) -> str | None:
+    blob = f"{url or ''} {doi or ''}".lower()
+    m_icpsr = re.search(r"(?:openicpsr/project/|10\.3886/e)(\d{5,7})", blob)
+    if m_icpsr:
+        return f"openicpsr:{m_icpsr.group(1)}"
+    m_dv = re.search(r"(10\.7910/dvn/[a-z0-9]+|10\.5683/sp[0-9]/[a-z0-9]+)", blob)
+    if m_dv:
+        return f"dataverse:{m_dv.group(1)}"
+    m_zen = re.search(r"zenodo(?:\.org/records/|/)(\d+)", blob)
+    if m_zen:
+        return f"zenodo:{m_zen.group(1)}"
+    if url:
+        clean = re.sub(r"^https?://", "", url.strip().lower()).rstrip("/")
+        if clean:
+            return f"url:{clean}"
+    return None
+
+
+def _normalize_archive_source(source: str) -> str:
+    low = source.strip().lower()
+    if "openicpsr" in low or "icpsr" in low:
+        return "openICPSR"
+    if "borealis" in low:
+        return "Borealis Dataverse"
+    if "harvard" in low and "dataverse" in low:
+        return "Harvard Dataverse"
+    if "zenodo" in low:
+        return "Zenodo"
+    if low == "osf" or "open science framework" in low:
+        return "OSF"
+    if "github" in low:
+        return "GitHub"
+    return source.strip()
 
 
 def read_jsonl[T: BaseModel](path: Path, model_cls: type[T]) -> list[T]:
@@ -58,6 +133,14 @@ def write_jsonl_and_csv[T: BaseModel](records: list[T], base_path: Path) -> None
 
 def _merge_study(existing: StudyRecord, incoming: StudyRecord) -> StudyRecord:
     """Merge non-empty fields from incoming study record into existing record."""
+    # Prefer published journal DOI/year over NBER working-paper DOI when merging title matches
+    if (
+        (existing.doi or "").startswith("10.3386/")
+        and incoming.doi
+        and not incoming.doi.startswith("10.3386/")
+    ):
+        existing, incoming = incoming, existing
+
     data = existing.model_dump()
     inc = incoming.model_dump()
     for field, val in inc.items():
@@ -73,12 +156,11 @@ def _merge_study(existing: StudyRecord, incoming: StudyRecord) -> StudyRecord:
         ):
             data[field] = val
         elif isinstance(cur, list) and isinstance(val, list) and val:
-            merged = list(dict.fromkeys([*cur, *val]))
-            data[field] = merged
+            data[field] = list(dict.fromkeys([*cur, *val]))
         elif field == "notes" and val and val not in (cur or ""):
             data[field] = f"{cur}; {val}".strip("; ")
-    if incoming.replication_status == "downloaded":
-        data["replication_status"] = "downloaded"
+    if incoming.replication_status in ("downloaded", "code_downloaded_restricted_data"):
+        data["replication_status"] = incoming.replication_status
     return StudyRecord.model_validate(data)
 
 
@@ -96,13 +178,21 @@ def load_local_manifests() -> dict[str, PackageManifest]:
 
 
 def build_master_catalog() -> dict[str, int]:
-    """Merge all catalog/shards/*.jsonl and sync local replications/*/manifest.json."""
+    """Merge all catalog/shards/*.jsonl, deduplicate aliases, and sync replications/*/manifest.json."""
     ensure_dirs()
     manifests = load_local_manifests()
+    downloaded_arc_keys = {
+        k
+        for man in manifests.values()
+        if (k := _canonical_archive_key(man.archive_url, man.archive_doi)) is not None
+    }
 
-    # 1. Studies
+    # 1. Studies (deduplicate by study_id, DOI, and normalized title)
     studies_by_id: dict[str, StudyRecord] = {}
     doi_to_sid: dict[str, str] = {}
+    title_to_sid: dict[str, str] = {}
+    sid_aliases: dict[str, str] = {}
+
     existing_master_studies = CATALOG_DIR / "studies.jsonl"
     shard_study_files = sorted(SHARDS_DIR.glob("*_studies.jsonl"))
     sources = (
@@ -113,47 +203,69 @@ def build_master_catalog() -> dict[str, int]:
 
     for spath in sources:
         for rec in read_jsonl(spath, StudyRecord):
-            target_id = rec.study_id
+            rec.strand = STRAND_ALIASES.get(rec.strand, rec.strand)
+            rec.primary_datasets = list(
+                dict.fromkeys(DATASET_ALIASES.get(d, d) for d in rec.primary_datasets)
+            )
+            orig_id = rec.study_id
+            tkey = _norm_title_key(rec.title)
+
+            target_id = orig_id
             if rec.doi and rec.doi.lower() in doi_to_sid:
                 target_id = doi_to_sid[rec.doi.lower()]
+            elif len(tkey) >= 24 and tkey in title_to_sid:
+                target_id = title_to_sid[tkey]
+
+            sid_aliases[orig_id] = target_id
             if target_id in studies_by_id:
-                studies_by_id[target_id] = _merge_study(studies_by_id[target_id], rec)
+                merged = _merge_study(studies_by_id[target_id], rec)
+                merged.study_id = target_id
+                studies_by_id[target_id] = merged
             else:
+                rec.study_id = target_id
                 studies_by_id[target_id] = rec
+
+            cur = studies_by_id[target_id]
+            if cur.doi:
+                doi_to_sid[cur.doi.lower()] = target_id
             if rec.doi:
                 doi_to_sid[rec.doi.lower()] = target_id
+            if len(tkey) >= 24:
+                title_to_sid[tkey] = target_id
 
-    # Ensure every downloaded manifest has a corresponding study entry and synced status
+    # Sync local manifests into studies
     for sid, man in manifests.items():
-        if sid in studies_by_id:
-            st = studies_by_id[sid]
-            st.replication_status = (
-                "code_downloaded_restricted_data"
-                if man.replication_tier == "tier3_code_audit_restricted_data"
-                else "downloaded"
-            )
+        canon_sid = sid_aliases.get(sid, sid)
+        if man.doi and man.doi.lower() in doi_to_sid:
+            canon_sid = doi_to_sid[man.doi.lower()]
+            sid_aliases[sid] = canon_sid
+        status_val = (
+            "code_downloaded_restricted_data"
+            if man.replication_tier == "tier3_code_audit_restricted_data"
+            else "downloaded"
+        )
+        if canon_sid in studies_by_id:
+            st = studies_by_id[canon_sid]
+            st.replication_status = status_val
             st.replication_tier = man.replication_tier
             st.package_url = st.package_url or man.archive_url
         else:
-            studies_by_id[sid] = StudyRecord(
-                study_id=sid,
+            studies_by_id[canon_sid] = StudyRecord(
+                study_id=canon_sid,
                 title=man.title,
                 authors=man.authors,
                 year=man.year or 0,
                 venue=man.venue,
                 doi=man.doi,
-                replication_status=(
-                    "code_downloaded_restricted_data"
-                    if man.replication_tier == "tier3_code_audit_restricted_data"
-                    else "downloaded"
-                ),
+                replication_status=status_val,
                 replication_tier=man.replication_tier,
                 package_url=man.archive_url,
                 notes=man.notes,
             )
 
-    # 2. Replication packages
+    # 2. Replication packages (deduplicate by package_id and canonical archive key)
     packages_by_id: dict[str, ReplicationPackageRecord] = {}
+    arc_key_to_pid: dict[str, str] = {}
     shard_pkg_files = sorted(SHARDS_DIR.glob("*_packages.jsonl"))
     pkg_sources = (
         shard_pkg_files
@@ -166,28 +278,55 @@ def build_master_catalog() -> dict[str, int]:
     )
     for ppath in pkg_sources:
         for pkg in read_jsonl(ppath, ReplicationPackageRecord):
-            packages_by_id[pkg.package_id] = pkg
+            pkg.study_id = sid_aliases.get(pkg.study_id, pkg.study_id)
+            pkg.archive_source = _normalize_archive_source(pkg.archive_source)
+            akey = _canonical_archive_key(pkg.archive_url, pkg.archive_doi)
+            target_pid = arc_key_to_pid.get(akey, pkg.package_id) if akey else pkg.package_id
+            pkg.package_id = target_pid
+            if target_pid in packages_by_id:
+                existing_pkg = packages_by_id[target_pid]
+                if (
+                    existing_pkg.retrieval_status != "downloaded"
+                    and pkg.retrieval_status == "downloaded"
+                ):
+                    packages_by_id[target_pid] = pkg
+            else:
+                packages_by_id[target_pid] = pkg
+            if akey:
+                arc_key_to_pid[akey] = target_pid
 
     for sid, man in manifests.items():
+        canon_sid = sid_aliases.get(sid, sid)
+        akey = _canonical_archive_key(man.archive_url, man.archive_doi)
+        target_pid = arc_key_to_pid.get(akey, sid) if akey else sid
         has_data = man.replication_tier == "tier1_pushbutton"
-        packages_by_id[sid] = ReplicationPackageRecord(
-            package_id=sid,
-            study_id=sid,
+        prev = packages_by_id.get(target_pid)
+        packages_by_id[target_pid] = ReplicationPackageRecord(
+            package_id=target_pid,
+            study_id=canon_sid,
             title=man.title,
-            archive_source=man.archive_source,
+            archive_source=_normalize_archive_source(man.archive_source),
             archive_url=man.archive_url,
-            archive_doi=man.archive_doi,
-            license=man.license,
+            archive_doi=man.archive_doi or (prev.archive_doi if prev else None),
+            license=man.license or (prev.license if prev else None),
             languages=man.languages,
-            data_included="yes_full" if has_data else "no_external_or_restricted",
+            data_included="yes_full"
+            if has_data
+            else (
+                prev.data_included
+                if prev and prev.data_included != "unknown"
+                else "no_external_or_restricted"
+            ),
             retrieval_status="downloaded",
             local_dir=f"replications/{sid}",
             total_files=man.total_files,
             total_bytes=man.total_bytes,
-            notes=man.notes,
+            notes=man.notes or (prev.notes if prev else ""),
         )
+        if akey:
+            arc_key_to_pid[akey] = target_pid
 
-    # 3. Datasets
+    # 3. Datasets (canonicalize aliases and merge example_studies)
     datasets_by_id: dict[str, DatasetRecord] = {}
     shard_ds_files = sorted(SHARDS_DIR.glob("*_datasets.jsonl"))
     ds_sources = (
@@ -197,18 +336,26 @@ def build_master_catalog() -> dict[str, int]:
     )
     for dpath in ds_sources:
         for drec in read_jsonl(dpath, DatasetRecord):
-            if drec.dataset_id in datasets_by_id:
-                cur = datasets_by_id[drec.dataset_id]
+            cid = DATASET_ALIASES.get(drec.dataset_id, drec.dataset_id)
+            drec.dataset_id = cid
+            drec.example_studies = [sid_aliases.get(s, s) for s in drec.example_studies]
+            if cid in datasets_by_id:
+                cur = datasets_by_id[cid]
                 cur.example_studies = list(
                     dict.fromkeys([*cur.example_studies, *drec.example_studies])
                 )
-                if not cur.notes and drec.notes:
+                cur.pay_measures = list(dict.fromkeys([*cur.pay_measures, *drec.pay_measures]))
+                if len(drec.notes) > len(cur.notes):
                     cur.notes = drec.notes
+                if not cur.url and drec.url:
+                    cur.url = drec.url
+                if drec.automated_download:
+                    cur.automated_download = True
             else:
-                datasets_by_id[drec.dataset_id] = drec
+                datasets_by_id[cid] = drec
 
-    # 4. Manual retrieval queue (exclude items already downloaded locally!)
-    manual_by_id: dict[str, ManualRetrievalItem] = {}
+    # 4. Manual retrieval queue (deduplicate by archive key / dataset_id and drop already-downloaded packages)
+    manual_by_key: dict[str, ManualRetrievalItem] = {}
     shard_man_files = sorted(SHARDS_DIR.glob("*_manual.jsonl"))
     man_sources = (
         shard_man_files
@@ -221,16 +368,45 @@ def build_master_catalog() -> dict[str, int]:
     )
     for mpath in man_sources:
         for item in read_jsonl(mpath, ManualRetrievalItem):
-            if item.kind == "replication_package" and item.study_id and item.study_id in manifests:
-                continue
-            manual_by_id[item.item_id] = item
+            if item.study_id:
+                item.study_id = sid_aliases.get(item.study_id, item.study_id)
+            if item.dataset_id:
+                item.dataset_id = DATASET_ALIASES.get(item.dataset_id, item.dataset_id)
+            item.source_portal = _normalize_archive_source(item.source_portal)
+
+            akey = _canonical_archive_key(item.url, item.doi)
+            is_deferred_large = any(
+                tok in item.blocker_reason.lower()
+                for tok in ("150 mb", "exceed", "4.85 gb", "large", "cap")
+            )
+            if item.kind == "replication_package" and not is_deferred_large:
+                if item.study_id and item.study_id in manifests:
+                    continue
+                if akey and akey in downloaded_arc_keys:
+                    continue
+
+            if item.kind == "dataset" and item.dataset_id:
+                dedup_key = f"dataset:{item.dataset_id}"
+            elif akey:
+                dedup_key = f"{item.kind}:{akey}"
+            else:
+                dedup_key = f"{item.kind}:{item.item_id}"
+
+            if dedup_key in manual_by_key:
+                cur_m = manual_by_key[dedup_key]
+                if cur_m.priority != "high" and item.priority == "high":
+                    cur_m.priority = "high"
+                if len(item.instructions) > len(cur_m.instructions):
+                    cur_m.instructions = item.instructions
+            else:
+                manual_by_key[dedup_key] = item
 
     studies_sorted = sorted(studies_by_id.values(), key=lambda s: (-s.year, s.study_id))
     packages_sorted = sorted(packages_by_id.values(), key=lambda p: p.package_id)
     datasets_sorted = sorted(datasets_by_id.values(), key=lambda d: d.dataset_id)
     prio_rank = {"high": 0, "medium": 1, "low": 2}
     manual_sorted = sorted(
-        manual_by_id.values(), key=lambda m: (prio_rank.get(m.priority, 9), m.kind, m.item_id)
+        manual_by_key.values(), key=lambda m: (prio_rank.get(m.priority, 9), m.kind, m.item_id)
     )
 
     write_jsonl_and_csv(studies_sorted, CATALOG_DIR / "studies")
@@ -252,7 +428,21 @@ def build_master_catalog() -> dict[str, int]:
 def render_manual_retrieval_markdown(items: list[ManualRetrievalItem]) -> None:
     """Write MANUAL_RETRIEVAL.md from validated ManualRetrievalItem entries."""
     out_path = REPO_ROOT / "MANUAL_RETRIEVAL.md"
-    pkg_items = [i for i in items if i.kind in ("replication_package", "journal_supplement")]
+
+    dv_rate_limited = [
+        i
+        for i in items
+        if i.kind in ("replication_package", "journal_supplement")
+        and "harvard dataverse" in i.source_portal.lower()
+        and ("429" in i.blocker_reason.lower() or "rate" in i.blocker_reason.lower())
+    ]
+    dv_ids = {i.item_id for i in dv_rate_limited}
+
+    pkg_items = [
+        i
+        for i in items
+        if i.kind in ("replication_package", "journal_supplement") and i.item_id not in dv_ids
+    ]
     ds_items = [i for i in items if i.kind == "dataset"]
     pdf_items = [i for i in items if i.kind == "paper_pdf"]
 
@@ -261,7 +451,7 @@ def render_manual_retrieval_markdown(items: list[ManualRetrievalItem]) -> None:
         "",
         "Several major archives in economics require an interactive researcher login, an anti-bot verification step, or a public-use data extract agreement before files can be downloaded. Rather than attempting to bypass access controls or verification gates, the pipeline records every gated package and dataset in `catalog/manual_retrieval.jsonl` and summarizes them below for owner retrieval.",
         "",
-        "Once you download an archive from this list, place it in `inbox/` using the suggested file name and run `uv run gpg ingest --study <study_id> --archive inbox/<filename>` so that its scripts and checksums are added to `replications/<study_id>/`.",
+        "Once an archive from this list has been downloaded, place it in `inbox/` using the suggested file name and run `uv run gpg ingest --study <study_id> --archive inbox/<filename>` so that its scripts and checksums are added to `replications/<study_id>/`.",
         "",
     ]
 
@@ -294,12 +484,17 @@ def render_manual_retrieval_markdown(items: list[ManualRetrievalItem]) -> None:
 
     _emit_table(
         "Gated replication packages and journal supplements",
-        "The table below lists replication deposits – primarily on openICPSR (American Economic Association journals, Review of Economics and Statistics pre-Dataverse deposits, and Journal of Labor Economics) and publisher portals – that require a signed-in browser session to download.",
+        "The table below lists replication deposits on openICPSR (primarily American Economic Association journals and Journal of Labor Economics) and publisher portals that require a signed-in browser session, along with open archives whose raw data bundles exceed the 150 MB Wave 1 automated cap.",
         pkg_items,
     )
     _emit_table(
+        "Open Harvard Dataverse packages deferred by rate limiting",
+        "These replication packages on Harvard Dataverse are publicly accessible without login, but encountered temporary HTTP 429 rate limiting during concurrent collection. Setting `DATAVERSE_API_TOKEN` in `.env` or running `uv run gpg fetch-queued-dataverse` after the cooldown window pulls them automatically.",
+        dv_rate_limited,
+    )
+    _emit_table(
         "Public-use and scientific-use microdata extracts",
-        "The datasets below require accepting statistical agency terms of use or submitting an extract selection through a free researcher account before microdata files can be staged in `data/raw/`.",
+        "The datasets below require accepting statistical agency terms of use or submitting an extract selection through a researcher account before microdata files can be staged in `data/raw/`.",
         ds_items,
     )
     if pdf_items:

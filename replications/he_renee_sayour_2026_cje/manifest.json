@@ -1,0 +1,100 @@
+{
+  "study_id": "he_renee_sayour_2026_cje",
+  "title": "The Impact of After-School Care on Maternal Income: Evidence from Canadian Administrative Data",
+  "authors": [
+    "Ailin He",
+    "La\u00ebtitia Ren\u00e9e",
+    "Nagham Sayour"
+  ],
+  "year": 2026,
+  "venue": "Canadian Journal of Economics",
+  "doi": "10.1111/caje.70076",
+  "archive_source": "Borealis Dataverse",
+  "archive_url": "https://doi.org/10.5683/SP3/VJ6IIZ",
+  "archive_doi": "10.5683/SP3/VJ6IIZ",
+  "license": "CC BY-NC 4.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier3_code_audit_restricted_data",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "main_treatment_effects.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "ivreghdfe",
+      "julia",
+      "outreg2",
+      "reghdfe",
+      "sqreg"
+    ]
+  },
+  "required_datasets": [
+    "statscan_ceedd_lad"
+  ],
+  "retrieved_at": "2026-12-31T23:18:23Z",
+  "archive_filenames": [
+    "1_data_prep.do",
+    "2_sample_selection.do",
+    "README.pdf",
+    "_master.do",
+    "alternative_specifications.do",
+    "artest.ado",
+    "boottest.ado",
+    "boottest.mata",
+    "boottest.sthlp",
+    "boottest_1.ado",
+    "childcare_reform.do",
+    "descriptive_statistics_categorical.do",
+    "descriptive_statistics_continuous.do",
+    "distribution_expenses.do",
+    "hetero.do",
+    "lboottest.mlib",
+    "main_treatment_effects.do",
+    "outreg2.ado",
+    "outreg2.hlp",
+    "outreg2_prf.ado",
+    "pvalues_bootstrapped.do",
+    "pvalues_permutations.do",
+    "scoretest.ado",
+    "seeout.ado",
+    "seeout.hlp",
+    "shellout.ado",
+    "shellout.hlp",
+    "waldtest.ado"
+  ],
+  "archive_sha256": {
+    "1_data_prep.do": "89ff1463e1b23a5dc520671a76238ecaf2b7cce53c9498ad3ddf41a0f2d4546f",
+    "2_sample_selection.do": "1638494ed32f6461d418df63a74231d9001c0e23ca919a20863d0625ff3c5e67",
+    "README.pdf": "7827ed776bbe780968ad76804aa0327f0918a2076e6471da868fa8cd2044876e",
+    "_master.do": "9112fc0ace72bd38d6d7f3e3a3d2b9a45a9840f866f17e5d699ddddb191cc5af",
+    "alternative_specifications.do": "8d50fa2162dc7b38e9d0bbad4313382607cb527a425164cf1dde6f04db472eb0",
+    "artest.ado": "ad2c828dece5adca0fedb2f33829d529e275b75b3fa19aa4aae6a15165dceda9",
+    "boottest.ado": "1945df7ed9f38f6ccacf30abd2341b069d07d61fc7f0b040cac827b4a293e6a1",
+    "boottest.mata": "486addfb518e934bad6ae993fc402b56d4bdef1fc7fcc2531d6c37bccadd5efc",
+    "boottest.sthlp": "de72d838b56e62e54dd5621b3c3dac753d2a4de4d99504f8b1aaaa2b0a96be27",
+    "boottest_1.ado": "a12de4b6db1800c77aadcbb973a6d809fdaa99f1ac408d7e7c9c4af4b207e5c2",
+    "childcare_reform.do": "ffc149d8269adcfec4c5a12d06a63bbbdfbc3c1e106851dbedce7564ce29743c",
+    "descriptive_statistics_categorical.do": "c3db4b38d3e958dfe872e414a8c76a2ac8c8855fbad1a6e7b419be4f9d0b4989",
+    "descriptive_statistics_continuous.do": "11c6825ed19d5384feebc96bb7d2b7f477d1d3c57bc69c0e32effe769b0f4b53",
+    "distribution_expenses.do": "125a62b05e2fa90fcdf651e554cc70b8396ed0392d8ad3186e669340af5aefab",
+    "hetero.do": "6155156d3e4d938bce4375d6241e8024d23c836bb64f33229acbd590c3f924ff",
+    "lboottest.mlib": "20930a6f662f2df6fde0125011ede65e0791cb39bb7267cb82de25b1e645a95e",
+    "main_treatment_effects.do": "2d75c2e0574278b728241f4e01f74b9beed82ea86df42b8d43ce38916cae8585",
+    "outreg2.ado": "d366daa9d0621fe1011204879f696c75939202776802991ae96d170ae9d44e3f",
+    "outreg2.hlp": "a583dd287315d0a32aaf7df94d4cfbb1184b9356d5f0d5f812ff8a663228793c",
+    "outreg2_prf.ado": "37984439b2159ca82bb6f8cc85deb4101994404bc90faab26f724b16a346895f",
+    "pvalues_bootstrapped.do": "833676744eb0d38953dff40860d00bff3a6d6105f204ee31e05ec7ec22c03c28",
+    "pvalues_permutations.do": "6c61dd0399152bd1d0db6871ac9ce3879d6e07132ae1d6839ba4eb454578c1d1",
+    "scoretest.ado": "99a6d93e29c4ddc511edef97f00feb232455d49c3306eb420675c4ababd83868",
+    "seeout.ado": "69c8700c387ee29399b407766d9be8f8e46a29b7246fe457b245cff25eeadb7d",
+    "seeout.hlp": "ad470113294a6d21a0b5695e3d5fb05070dd7486bb50e9dc6144b2514d444c84",
+    "shellout.ado": "13289488a6da8f0272732b8e266967f9ecf5e944655b7a3cd946e2da974a2e63",
+    "shellout.hlp": "14f9bd234a19cf0a2d9da79c443c48a013b33735459d067d79cc0f4bf1a3ed1c",
+    "waldtest.ado": "4e0ba9a51c90a624d45f0a1b6cbaf9142891bacf2f9f8f15f778110bbc8acf9c"
+  },
+  "total_files": 28,
+  "total_bytes": 1214776,
+  "notes": "Borealis CJE replication package with 21 Stata .do scripts auditing variable construction and DiD event-study specifications on confidential Statistics Canada T1FF/LAD administrative files."
+}

@@ -1,0 +1,86 @@
+{
+  "study_id": "kleven_etal_2025_restud",
+  "title": "The Child Penalty Atlas",
+  "authors": [
+    "Henrik Kleven",
+    "Camille Landais",
+    "Gabriel Leite-Mariante"
+  ],
+  "year": 2025,
+  "venue": "Review of Economic Studies",
+  "doi": "10.1093/restud/rdae104",
+  "archive_source": "Zenodo + Child Penalty Atlas Portal",
+  "archive_url": "https://zenodo.org/records/13742225",
+  "archive_doi": "10.5281/zenodo.13742225",
+  "license": "CC-BY-4.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [
+    "r",
+    "stata"
+  ],
+  "entrypoint_scripts": [],
+  "detected_dependencies": {
+    "stata": [
+      "filelist"
+    ],
+    "r": [
+      "Hmisc",
+      "MASS",
+      "MatchIt",
+      "Matching",
+      "RColorBrewer",
+      "boot",
+      "broom",
+      "car",
+      "data.table",
+      "dplyr",
+      "expss",
+      "fixest",
+      "fs",
+      "ggplot2",
+      "ggpubr",
+      "ggrepel",
+      "ggspatial",
+      "glmnet",
+      "gtools",
+      "haven",
+      "latex2exp",
+      "lubridate",
+      "multcomp",
+      "plyr",
+      "quantreg",
+      "readr",
+      "rnaturalearth",
+      "rnaturalearthdata",
+      "rnaturalearthhires",
+      "sf",
+      "sp",
+      "spatstat",
+      "stargazer",
+      "stringr",
+      "tidyr",
+      "tidyverse",
+      "wesanderson",
+      "xfun"
+    ]
+  },
+  "required_datasets": [
+    "child_penalty_atlas",
+    "ipums_international",
+    "lis_microdata",
+    "dhs_microdata"
+  ],
+  "retrieved_at": "2026-12-31T23:18:06Z",
+  "archive_filenames": [
+    "The Child Penalty Atlas - Replication.zip",
+    "childpenaltyatlas_export.zip"
+  ],
+  "archive_sha256": {
+    "The Child Penalty Atlas - Replication.zip": "8bcb73f28d32ab8b45abe5567e426d737a70826e9f9717d4f50de7865ab29275",
+    "childpenaltyatlas_export.zip": "8a1755b78f9ff14e3de3fb16e43035ac46f30286bfedb20678552f7a95e47963"
+  },
+  "total_files": 221,
+  "total_bytes": 3264054,
+  "notes": "Official Review of Economic Studies replication package from Zenodo (10.5281/zenodo.13742225) combined with the open 134-country estimates export (estimates_.csv) from https://childpenaltyatlas.org/api/export/csv."
+}

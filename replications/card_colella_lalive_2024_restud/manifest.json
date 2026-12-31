@@ -1,0 +1,45 @@
+{
+  "study_id": "card_colella_lalive_2024_restud",
+  "title": "Gender Preferences in Job Vacancies and Workplace Gender Diversity",
+  "authors": [
+    "David Card",
+    "Fabrizio Colella",
+    "Rafael Lalive"
+  ],
+  "year": 2024,
+  "venue": "Review of Economic Studies",
+  "doi": "10.3386/w29350",
+  "archive_source": "Zenodo",
+  "archive_url": "https://zenodo.org/records/11506229",
+  "archive_doi": "10.5281/zenodo.11506229",
+  "license": "cc-by-4.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier3_code_audit_restricted_data",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [],
+  "detected_dependencies": {
+    "stata": [
+      "coefplot",
+      "egenmore",
+      "esttab",
+      "ftools",
+      "reghdfe",
+      "scheme"
+    ]
+  },
+  "required_datasets": [
+    "austrian_assd"
+  ],
+  "retrieved_at": "2026-12-31T23:18:38Z",
+  "archive_filenames": [
+    "CCL_GP_ReStud_replication_files.zip"
+  ],
+  "archive_sha256": {
+    "CCL_GP_ReStud_replication_files.zip": "488182d89c5685aec902f88178290f36015b4c50d5f622a77fb0dd4729394b2b"
+  },
+  "total_files": 33,
+  "total_bytes": 3873318,
+  "notes": "Official REStud Zenodo replication package (record 11506229) with 27 Stata .do files and occupational/aggregate AMS crosswalks; individual AMS vacancy and ASSD social-security records are confidential."
+}

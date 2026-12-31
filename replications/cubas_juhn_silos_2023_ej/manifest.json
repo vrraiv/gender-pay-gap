@@ -1,0 +1,58 @@
+{
+  "study_id": "cubas_juhn_silos_2023_ej",
+  "title": "Coordinated Work Schedules and the Gender Wage Gap",
+  "authors": [
+    "German Cubas",
+    "Chinhui Juhn",
+    "Pedro Silos"
+  ],
+  "year": 2023,
+  "venue": "The Economic Journal",
+  "doi": "10.1093/ej/ueac086",
+  "archive_source": "Zenodo",
+  "archive_url": "https://zenodo.org/records/7336171",
+  "archive_doi": "10.5281/zenodo.7336171",
+  "license": "cc-by-4.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [
+    "r",
+    "shell",
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/table4/main_code_to_2002.do",
+    "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/Quantitative_Analysis/model_files/main_ge.R",
+    "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/Sect_4_Simple_Case_code/two-earner-households/main_code_ge.R"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "esttab"
+    ],
+    "r": [
+      "Hmisc",
+      "batch",
+      "data.table",
+      "doBy",
+      "ggplot2",
+      "latex2exp",
+      "minpack.lm",
+      "nloptr",
+      "pracma"
+    ]
+  },
+  "required_datasets": [
+    "atus",
+    "ipums_cps"
+  ],
+  "retrieved_at": "2026-12-31T23:15:08Z",
+  "archive_filenames": [
+    "3 Replication package.zip"
+  ],
+  "archive_sha256": {
+    "3 Replication package.zip": "e34b5971273c34e2d293ea4d2b59c905385e5e212d404281ca1cec013f941cf0"
+  },
+  "total_files": 240,
+  "total_bytes": 1469288372,
+  "notes": "Official Economic Journal replication package on Zenodo (ATUS/CPS occupation schedule-coordination indices, Stata data construction, and structural model code)."
+}

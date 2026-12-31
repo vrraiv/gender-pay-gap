@@ -1,0 +1,520 @@
+[
+  {
+    "relative_path": "README.md",
+    "size_bytes": 2672,
+    "sha256": "015c57af8dd575b8b551eaa3b9b1c84a17b96ba74189c4ac5086de1a746c91b6",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication_archive/.DS_Store",
+    "size_bytes": 10244,
+    "sha256": "8713f52b2ff3f6e9dd6a01629a73d6a587cfa694c9db59976ed47332227e705d",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication_archive/1_leave_spells/.DS_Store",
+    "size_bytes": 8196,
+    "sha256": "2b63ce42e85fe7cda80b7d2d6ed4bdc723284ed84f2386c8cec8b196a3b19c70",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication_archive/1_leave_spells/lib/header.sas",
+    "size_bytes": 777,
+    "sha256": "39425e236b368e95779a5b3c21f62741d759a75b55a68ebf9c2ef04a561c707e",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/1_leave_spells/lib/macro_listcount.sas",
+    "size_bytes": 252,
+    "sha256": "3a4a84d5aa2ea71a0ac0394570d053ce91073d1be0f776da0dcf73d398fe5e4c",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/1_leave_spells/README.md",
+    "size_bytes": 845,
+    "sha256": "4ecee6a8284a92d3b0174b852f29a9465132704f28c0d3eb2693ec7bef2a1ce0",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication_archive/1_leave_spells/source/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication_archive/1_leave_spells/source/01.make_leave_spells.sas",
+    "size_bytes": 4879,
+    "sha256": "d96354ed2b1c4e3fcf61de644db1659fb83fc67ae48da9ee45117a428c7e16c3",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/1_leave_spells/source/02.merge_to_leave_spells.sas",
+    "size_bytes": 3476,
+    "sha256": "d4b03f9a296dc1c50cac1e8a186f0d4e9155d23bfe9070e7ad11d02056a884d7",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/1_leave_spells/source/03.export_leave_spells_augmented.sas",
+    "size_bytes": 179,
+    "sha256": "9b8d3b247f0d7db62ddce8e850a814433af7d6bc44efb70b8aabd2350d187723",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "31a236632ae386ace3cc071c8b67eb39022035899545210f997df38a8e41cdce",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/lib/header.sas",
+    "size_bytes": 1058,
+    "sha256": "48aed62958c9c69f28b21c28f553447bfc6f0d5d0112fb41f27cd831c79b5b41",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/lib/macro_checkdata.sas",
+    "size_bytes": 282,
+    "sha256": "45092380daf7e4ee174f3b077944cd93a6cc72716f5904a2dd7f3f188af42016",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/lib/macro_listcount.sas",
+    "size_bytes": 252,
+    "sha256": "3a4a84d5aa2ea71a0ac0394570d053ce91073d1be0f776da0dcf73d398fe5e4c",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/README.md",
+    "size_bytes": 1105,
+    "sha256": "4591f4678e8c64161d872af4aeaebaa352199d9d667872a88aaa4d275a2c5fe3",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/source/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "6280c760f5b6a5d92ab4323eafe9bced75b011b088bff7e4b6a5ebd5d097e35a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/source/01.find_valid_plants.sas",
+    "size_bytes": 1162,
+    "sha256": "46b8c5fd917932ef8b8a7f1d11ad9576484bbb3391c458288f9eba934c45f402",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/source/02.make_all_plant_occ_vars.sas",
+    "size_bytes": 878,
+    "sha256": "92d0129be11812289d546cf5522f3d7f839f7be4a224a670a1dfdffec62bf45b",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/source/03.make_plant-occ-month_data.sas",
+    "size_bytes": 2453,
+    "sha256": "3b06d32b939be6763a23dfcc1e44f16a9914a5486cdde60b08627f558da4cea5",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/source/04.add_leave_initiations.sas",
+    "size_bytes": 1984,
+    "sha256": "b28ecf5bfc953b8dae7c7217f9328869fd6ed7358b7cb2a072c37974958385d4",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/source/05.check_data.sas",
+    "size_bytes": 329,
+    "sha256": "f9880144694fcef35535ec0805d1d5462108e17d365172f7671797a82d90c79f",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/source/06.make_plant_month_strip.sas",
+    "size_bytes": 791,
+    "sha256": "87a9372f01f781c2db0c3d4fb8d4a5da9a25ec281b58c3f1def48ca7be83bd77",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/source/logs/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/source/macro_mk_plant_occ_var.sas",
+    "size_bytes": 3081,
+    "sha256": "3f60f4ed140c2a8e4a1e6a246f27ee16893c4f1f1d22185eb2296e9d5b345355",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/source/mk_plant_occ_death.sas",
+    "size_bytes": 1005,
+    "sha256": "5557507daeba40867765ee3b43a963cea7f4a4bcd42f1730e16056b40c4e5f1b",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/source/mk_plant_occ_death_nwr.sas",
+    "size_bytes": 975,
+    "sha256": "91c01e9f366f662762f23cbca08655f6b88bab674ca77b5fcdfab38792f5c851",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/source/mk_plant_occ_emp.sas",
+    "size_bytes": 946,
+    "sha256": "123a0e8309aa9a8344e5addf064712e9407262905db98fdcf75085371f2e9dc3",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/source/mk_plant_occ_emp_fem.sas",
+    "size_bytes": 1188,
+    "sha256": "90a44f2365d89d2ce69240585e33ab8cb99b7e6f1fa0a58d8f9c3c1c35d00c4d",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/source/mk_plant_occ_emp_femcba.sas",
+    "size_bytes": 1244,
+    "sha256": "8c12a0c1a0e71a3655feabb56e9df96443ceb23c86666decf8a3673cb764a406",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/source/mk_plant_occ_emp_temp.sas",
+    "size_bytes": 1217,
+    "sha256": "23498dcc3b3470956d7dd17cab165002db9da9615640d614e080f1ad3336842b",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/source/mk_plant_occ_hire.sas",
+    "size_bytes": 943,
+    "sha256": "d63ec279790bd6ec17118dfa306214a9e70534c56d760012b25bd3a6aa714bb3",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/source/mk_plant_occ_hire_temp.sas",
+    "size_bytes": 1040,
+    "sha256": "3e45544e16e0da0d9715ce0302ea66097c620365a285537c09d314c40be41ba9",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/source/mk_plant_occ_sep.sas",
+    "size_bytes": 938,
+    "sha256": "48e20dade32ff1e775b3bf91f71fa2733926c51c2afccdbec0a24fedcce0a5d3",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/source/mk_plant_occ_sep_temp.sas",
+    "size_bytes": 1093,
+    "sha256": "e904ad95d8d4527f80a51564cc99fa3453d60307ede98dc404f2e539dfe079aa",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/source/runall.sas",
+    "size_bytes": 341,
+    "sha256": "d4ad289a23bd4600fa0c85cf63cb4fe16ad9ca00628cf3c5c2902fc651f893b2",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/source/transf_macros/contract_to_emp.sas",
+    "size_bytes": 254,
+    "sha256": "a8dd9610999aef2ab4f618bc5e613043739f487f6873b705aabf386ad701a127",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/source/transf_macros/death.sas",
+    "size_bytes": 296,
+    "sha256": "9ed9d8d3c3df27822a5c1c5379a96c8b4adeaca9e974521ac2e9f2aa6bb93a6e",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/source/transf_macros/death_nwr.sas",
+    "size_bytes": 254,
+    "sha256": "5ec8110136f92a3ce61aa0f0627e7694dd94f47154b101c1aafbabff362ccd9d",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/source/transf_macros/hires.sas",
+    "size_bytes": 296,
+    "sha256": "307a1cd36d768cbb18f43490a6acaf4de34938ca9fd63381a72a90331f3e7eda",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/2_plant_occ_month/source/transf_macros/seps.sas",
+    "size_bytes": 205,
+    "sha256": "3fddfd2923a46a333b80d0502f242b4e7c9f22b5f616f3a8580c120581c7f319",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/3_geography/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "6464615330d2fa427088043d53ae2c908c3082f0ba423342ad0d4f54f8b5f37f",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication_archive/3_geography/clean/br_geog_2019.sas7bdat",
+    "size_bytes": 983040,
+    "sha256": "f5379262f2a93ec96e2f5cca55353b268bdefc906d1f3332559a1b2bba973f8f",
+    "role": "data_sas",
+    "language": null
+  },
+  {
+    "relative_path": "replication_archive/3_geography/DTB_2019/RELATORIO_DTB_BRASIL_DISTRITO.ods",
+    "size_bytes": 421581,
+    "sha256": "599e959513bf230378a7dc4e7bd07d236854eb4a86b3ae07b36c7cdb52ee49fd",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication_archive/3_geography/DTB_2019/RELATORIO_DTB_BRASIL_DISTRITO.xls",
+    "size_bytes": 2379776,
+    "sha256": "e71fb99550a7084fccf404f2d58b97a3b26d9a0573253ef362785c2c4475e2c9",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication_archive/3_geography/DTB_2019/RELATORIO_DTB_BRASIL_MUNICIPIO.csv",
+    "size_bytes": 457591,
+    "sha256": "4657d6ed0892b5b482000e717ab05dabf8200588035d8cec619a21157083417c",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication_archive/3_geography/DTB_2019/RELATORIO_DTB_BRASIL_MUNICIPIO.ods",
+    "size_bytes": 199770,
+    "sha256": "99a04245b933ef49afe8e9a31e8cc1c1834464a0ffb6403b12a44a67010b5bf1",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication_archive/3_geography/DTB_2019/RELATORIO_DTB_BRASIL_MUNICIPIO.xls",
+    "size_bytes": 1000960,
+    "sha256": "7e0a3a74097e26667fcdc0eb41b7fc488970ad63d4cf87454bf3fcac506bf51a",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication_archive/3_geography/DTB_2019/RELATORIO_DTB_BRASIL_SUBDISTRITO.ods",
+    "size_bytes": 38907,
+    "sha256": "24babf481184341fb1a9fee9281da0c1b82c2460d48259413af70b77deb70b1b",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication_archive/3_geography/DTB_2019/RELATORIO_DTB_BRASIL_SUBDISTRITO.xls",
+    "size_bytes": 192000,
+    "sha256": "1f6f2edcf941869eb8d4c109eab1180d34620b947a52b3509f5a9f30307d4c27",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication_archive/3_geography/read_DTB_data.sas",
+    "size_bytes": 3132,
+    "sha256": "626c0689973151fd5d86171fd7f0cb4ace5ca10e9129d6cbe52b405f9371a5ad",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/3_geography/SRC.md",
+    "size_bytes": 160,
+    "sha256": "9cfe2788a99735de46b0462b07cf3dc5a55e8bbbb4e0dc9517f540d6d8f89677",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication_archive/4_market_thickness/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "8e9eeff03ee3cfdba19cc37b33610dcbe03a5a0157e4b99ee000e2163bc30287",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication_archive/4_market_thickness/lib/br_formats.sas",
+    "size_bytes": 2919,
+    "sha256": "3858478a31628d88ba8ffc759277a4c079a34311c97b2db61bc819d71287b558",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/4_market_thickness/lib/br_id_validation_macros.sas",
+    "size_bytes": 3037,
+    "sha256": "5d339f0454cca2c3edd5e40af67cf1c5ef359026c29425e4eaa7981c8d2944b9",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/4_market_thickness/lib/header.sas",
+    "size_bytes": 869,
+    "sha256": "80841109a35cdc045b66d7571c7d0a9e665b57174d24474adcab877b033b93db",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/4_market_thickness/lib/macro_quantile_format.sas",
+    "size_bytes": 3198,
+    "sha256": "b975071dca1e7ec630dd2ce84b3303283fa2894077b7ccd454f8c29323f1e8bc",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/4_market_thickness/lib/SRC.md",
+    "size_bytes": 230,
+    "sha256": "7f1b05aeaec165d57cdb1eeedf13eb99a870dee19f7df4b02a7f1ec7bfb64efc",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication_archive/4_market_thickness/source/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication_archive/4_market_thickness/source/01.coarsen_geography.sas",
+    "size_bytes": 1697,
+    "sha256": "4f8c8dbfdbf330706434d75c9c575b7148263e28b25ddebb682b45ac518fe894",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/4_market_thickness/source/02.attach_jobs.sas",
+    "size_bytes": 3283,
+    "sha256": "d3da3944fdbd18282b3d9d6f85fea903e13660c469960f1d34c1045576b0f593",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/4_market_thickness/source/03.collapse_thickness.sas",
+    "size_bytes": 4944,
+    "sha256": "2c414b74aeb8640c335d085bfa31241692c3cb56931f7b363e9b7c0fd23949cf",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/5_earnings/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication_archive/5_earnings/lib/header.sas",
+    "size_bytes": 1058,
+    "sha256": "48aed62958c9c69f28b21c28f553447bfc6f0d5d0112fb41f27cd831c79b5b41",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/5_earnings/make_earnings_data_5M.sas",
+    "size_bytes": 12121,
+    "sha256": "f94975c787639f364d4d6cf72f025d5f8eb11329b4075e389ddd5c34541e3e38",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/5_earnings/make_earnings_panel_5M.do",
+    "size_bytes": 6780,
+    "sha256": "e092112df64fc1064a2713eccf3a92ec3b4207cc4d61f0c3bbccbb22cda957f5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication_archive/5_earnings/runjob.sas",
+    "size_bytes": 87,
+    "sha256": "a867d8c9917b9e886523b39cb6960c9be3d58b507307dac56c2c0ac4b88130bf",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/6_build_inspection_data/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication_archive/6_build_inspection_data/01_extract_inspection_data.sas",
+    "size_bytes": 2628,
+    "sha256": "af22cc4a17e2fea4e3c28f4e6c3f307b7b2de853142fbfbf974f5bb5e9a198e2",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/6_build_inspection_data/02_clean_inspection_data.do",
+    "size_bytes": 3593,
+    "sha256": "c77d37c862a60466d3b14f3f77949645607320b0f4248a874ad16ab32535d21b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication_archive/6_build_inspection_data/03.get_rais_plants.sas",
+    "size_bytes": 1735,
+    "sha256": "96cb63b7f728f73ef6dca02cb27552b40957073cbc3277af415a416beeab7fe7",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/6_build_inspection_data/04_classify_plants.do",
+    "size_bytes": 4555,
+    "sha256": "97f2cc63ef7e521ec66c2957fc84c26d47826a746a24c95d971ec2c8caadcb19",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication_archive/6_build_inspection_data/05.spell_matching.sas",
+    "size_bytes": 3058,
+    "sha256": "bad3af6884e0e829b54d92c78e7efa6006798e3dce8e9cf91b9fd5ee672a23b6",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "replication_archive/6_build_inspection_data/05_spell_matching.do",
+    "size_bytes": 889,
+    "sha256": "5a6acd3485109d0a16a656f01e8b74b399a80b57d5b3a31aed294b91ba83cc15",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication_archive/README.md",
+    "size_bytes": 2672,
+    "sha256": "015c57af8dd575b8b551eaa3b9b1c84a17b96ba74189c4ac5086de1a746c91b6",
+    "role": "documentation",
+    "language": null
+  }
+]

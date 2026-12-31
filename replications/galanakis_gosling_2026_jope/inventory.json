@@ -1,0 +1,72 @@
+[
+  {
+    "relative_path": "GalanakisGosling2026-main/LICENSE",
+    "size_bytes": 1073,
+    "sha256": "ae4e580da18f38dec61e304fd57de8bc1217ecc9bd5038ece8251df0f5a91d00",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "GalanakisGosling2026-main/README.md",
+    "size_bytes": 1227,
+    "sha256": "1d44cce11e6b7b93f7a2b68988ad1bb905f3e3af77f03e636b2d912298158aa3",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "GalanakisGosling2026-main/replication_scripts/R/01-set_up_dataframe.R",
+    "size_bytes": 73274,
+    "sha256": "0d4f40f61bd03b1b78084b41ecb91428094e9d7d2cfaa12d12cfc153efbb25d5",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "GalanakisGosling2026-main/replication_scripts/R/02-analysis.R",
+    "size_bytes": 86122,
+    "sha256": "37eda9682c37f10b9cd1640e7a60321c62d3bdd6db4eaf36204e873e36e786bc",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "GalanakisGosling2026-main/replication_scripts/STATA/01-2022--2015.do",
+    "size_bytes": 2714,
+    "sha256": "96ca2d2b8bb33b7b7d59ead301a80388c55a417353b9e2d0c77e5769a4ec2319",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "GalanakisGosling2026-main/replication_scripts/STATA/02-linkpidenbackwards.do",
+    "size_bytes": 2114,
+    "sha256": "52a96cad3c35763213f9e64b6df9d05428458c297850f3a573b3c832589730fc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "GalanakisGosling2026-main/replication_scripts/STATA/03-appendtoformpanel.do",
+    "size_bytes": 2117,
+    "sha256": "5cf7b8529ac42a3d289c1af5f559bfbcd06d03f443c6fabeb5b392687ce162b9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "GalanakisGosling2026-main/replication_scripts/STATA/04-additionalvars.do",
+    "size_bytes": 12517,
+    "sha256": "6f2f999e9be2ecc70ceb76ad7216d61c9a626721078299d0a2777eaa735c6e3b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "GalanakisGosling2026-main/replication_scripts/STATA/05-comparelargefirmsample.do",
+    "size_bytes": 23954,
+    "sha256": "4806d51bd33cbe1400429a090704a79623c45ff8b6d26b94401dc8ff075a85d6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "GalanakisGosling2026-main/replication_scripts/STATA/master.do",
+    "size_bytes": 2220,
+    "sha256": "8ef55f95d443ad95cb04518b720cceece7ccac440c83f9bf9561236257c59e36",
+    "role": "code_stata",
+    "language": "stata"
+  }
+]

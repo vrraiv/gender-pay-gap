@@ -1,0 +1,53 @@
+{
+  "study_id": "cook_etal_2021_restud",
+  "title": "The Gender Earnings Gap in the Gig Economy: Evidence from over a Million Rideshare Drivers",
+  "authors": [
+    "Cody Cook",
+    "Rebecca Diamond",
+    "Jonathan V. Hall",
+    "John A. List",
+    "Paul Oyer"
+  ],
+  "year": 2021,
+  "venue": "Review of Economic Studies",
+  "doi": "10.1093/restud/rdaa081",
+  "archive_source": "Zenodo",
+  "archive_url": "https://zenodo.org/records/4088940",
+  "archive_doi": "10.5281/zenodo.4088940",
+  "license": "CC-BY-4.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier3_code_audit_restricted_data",
+  "languages": [
+    "python",
+    "stata"
+  ],
+  "entrypoint_scripts": [],
+  "detected_dependencies": {
+    "stata": [
+      "esttab"
+    ],
+    "python": [
+      "datetime",
+      "gc",
+      "matplotlib",
+      "numpy",
+      "pandas",
+      "seaborn"
+    ]
+  },
+  "required_datasets": [
+    "uber_proprietary_drivers",
+    "cps_morg",
+    "nhts"
+  ],
+  "retrieved_at": "2026-12-31T23:11:11Z",
+  "archive_filenames": [
+    "UberReplication.zip"
+  ],
+  "archive_sha256": {
+    "UberReplication.zip": "76c7b35cedcaeb0a45378009f2f5b65268a8ffa35148e8ca5334172fabc8d9a6"
+  },
+  "total_files": 128,
+  "total_bytes": 18832976,
+  "notes": "Official Review of Economic Studies replication archive on Zenodo (Python Jupyter notebooks, Stata NHTS script, and pre-aggregated output tables; raw Uber driver-hour microdata are proprietary)."
+}

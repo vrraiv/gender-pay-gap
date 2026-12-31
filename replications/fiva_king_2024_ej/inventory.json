@@ -1,0 +1,282 @@
+[
+  {
+    "relative_path": "3 replication package/do/0a_ImportPers.do",
+    "size_bytes": 847,
+    "sha256": "cf1afdedb331b07dac17c9279baa0b6aac627e760da30f73ec2ad977d0082235",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/0b_ImportRelatives.do",
+    "size_bytes": 1231,
+    "sha256": "75af5ec4ac095ca4484f43ff0da943bc96d6aa83bceece5986fb677e393504fc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/0c_ImportNumchild.do",
+    "size_bytes": 771,
+    "sha256": "6b0402dabd9650d4be9b348f7ac2e37e1104a0a8f44a98ae5fad62057d70961e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/0d_ImportIncome.do",
+    "size_bytes": 1194,
+    "sha256": "f4a2a8ac7342447831ec19c2933d4a308ed008a553b0723d4d5badfe7702c742",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/0e_ImportEduc.do",
+    "size_bytes": 742,
+    "sha256": "8ef38d04e2a91b36f88338715297e3826a60a9113cc812b1726aeb8d93c4a4a1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/0f_ImportGeo.do",
+    "size_bytes": 887,
+    "sha256": "eb7e6be8c66841cb4c8e01f84bd9472bd2c6aa449b5b6ec13855bb1b5bb8e8a5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/0g_ImportPoliticians.do",
+    "size_bytes": 6127,
+    "sha256": "915272a3afddf06b087ff21a2dec3544c11fa4e1814f3e73ec2077ef7e2661da",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/0h_ImportMeetings.do",
+    "size_bytes": 1441,
+    "sha256": "69ee2446acb26756050169cb0cf5cb660c43ed0b118522ad930dfa734f2f9cc8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/1a_SamplePoliticians.do",
+    "size_bytes": 1867,
+    "sha256": "d86e66b6a69e7e60f61301f507a8c22e889a7965b05e24d86cb07d2c87059b5f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/1b_SamplePopulation.do",
+    "size_bytes": 1260,
+    "sha256": "b2650a0f3ff72b3c2e97e1000bc0663fd6284a1f51b6b0c52470f9ee0a0facc1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/1c_SamplePlacebo.do",
+    "size_bytes": 3450,
+    "sha256": "a63cf148b398d73203057ae27150919baa00d730b204241e847fceca4baab4ea",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/1d_Population2019.do",
+    "size_bytes": 588,
+    "sha256": "70fa2692b908963b90b5e976638194804b7ac4204d86139a74d5c52d995a23c2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/1e_LaborIndexParents.do",
+    "size_bytes": 1798,
+    "sha256": "a87573dda6df71560d2dcc72969f5594f5de13ffd59e27f7b5ce1f0221fbaca9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/2a_SummaryByLevels.do",
+    "size_bytes": 6564,
+    "sha256": "3f9062c10c25fa86c220e43a5b7348714ca4f8a1ea879ac423810209dc533bba",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/2b_SummaryByLevels_DiD.do",
+    "size_bytes": 8017,
+    "sha256": "3f6be67c9bfef944e597b1ffd62ae59668670345bdf327d1312fa558ba452c46",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/2c_SummaryBySample.do",
+    "size_bytes": 5519,
+    "sha256": "217f69922af0b509ff15017ea8419e4f03eeea5c6f317384d80b60c1201984bc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/2d_SurveyCompensation.do",
+    "size_bytes": 744,
+    "sha256": "b1f485f148b13746a255d4477f8d70b0b4bfbc7bf68875de3ed3e5f6da88dfb8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/2e_ElectedByGenderAge.do",
+    "size_bytes": 1217,
+    "sha256": "8e384704d75c5275fb3fc60c1b41d509d52e8523480b6a39892ec637dd61a0ec",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/2f_TimingOfChildren.do",
+    "size_bytes": 3259,
+    "sha256": "932cb923323f939097640faaa73acf4e879b63591bdd06e963db04d87806a29c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/2g_EventPolitical.do",
+    "size_bytes": 5350,
+    "sha256": "5fcb386de4c9ef1c65bea2d59c557e3fd3360209e86bc5d8b8959d15e3b151ff",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/2h_EventPolitical_table.do",
+    "size_bytes": 2241,
+    "sha256": "ddb321fa329929ca82fd1a4304b75fbec0522ca928fbe972961147cf25fbe653",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/2i_EventPolitical_cohorts.do",
+    "size_bytes": 2221,
+    "sha256": "07826aef12dfb123f9c78049b95e6d1d770e323363ab4cb0a71dd83b493139c5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/2j_EventPolitical_fe.do",
+    "size_bytes": 5412,
+    "sha256": "6a5bbad22aa461e2ddc8bf83b9a53388e2ff7397bfbddbe2951efeb2ba910537",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/2k_EventPolitical_tmin1.do",
+    "size_bytes": 5559,
+    "sha256": "e10f81d84ed9ab5a9b9e2a9eb17f8e3ae375a1efeba20615cdb9ae0d24d54c6c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/2l_EventPoliticalUpper.do",
+    "size_bytes": 5563,
+    "sha256": "e0dd290f038d6715525d57c8158bd486d94880d355c75cbe1b2367d4c10bf7cd",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/2m_EventLabor.do",
+    "size_bytes": 2873,
+    "sha256": "9250fffeeaf76c38efa87ae78382390b4456cadfeb7b39bd8a9b1a837f03dd1d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/2n_EventPartners.do",
+    "size_bytes": 4842,
+    "sha256": "7cda905ac3938ce14e79a92fe80f5dd7e346f185069c4a030d4343062843d0dc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/2o_EventPoliticalLists.do",
+    "size_bytes": 5403,
+    "sha256": "681eb366fd329deb6c70e4f04fe51c7896727d7670b75959e2fa6f170d153f17",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/2p_EventPoliticalLists_hypo.do",
+    "size_bytes": 2678,
+    "sha256": "d47895300a5579db212cf6e4187f8d5f84b41670f4f1821beda72c41bbddb521",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/2q_EventVoteshare.do",
+    "size_bytes": 3439,
+    "sha256": "775ddcd18f62161c61cff47139562bd860134b6d0cfdf02d7aa35661510545cc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/2r_RegressionsVoteshare.do",
+    "size_bytes": 3840,
+    "sha256": "62e37a59389872411875c8a951464eb1051101cc4aae702ea892afe78f4c4d4c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/2s_LaborIndexParents_hist.do",
+    "size_bytes": 691,
+    "sha256": "f7bcdc733fd0292a759c7883b87a8ab39961e57d3add622331ef4dac47a4fef8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/2t_EventNorms.do",
+    "size_bytes": 6398,
+    "sha256": "c32933e7da5357ecc369cb6b7286ded95370d3232c84d095d2522986dcf24db4",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/3a_PlaceboChildless.do",
+    "size_bytes": 5595,
+    "sha256": "145779288c50e35544f72b3f66a205ce2ca996b03e01f5b33c2a1d6e225c4636",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/3b_PlaceboSim.do",
+    "size_bytes": 6163,
+    "sha256": "d4f84cc9372b53cdbbe915cf83c0118d7abcac7267fb2b450cd5b99f325bd22c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/4_MeetingsOutcomes.do",
+    "size_bytes": 3696,
+    "sha256": "c14b0d01d5024b8a13ee2eac231b534c9842e4daf0dd892e850092dd2d09a522",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/PanelPeriods.do",
+    "size_bytes": 1620,
+    "sha256": "aa216d616baa3560da0cdfeaba3761d8ef1a8bac6e1ab2377567a243fad54848",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/do/PanelYears.do",
+    "size_bytes": 595,
+    "sha256": "b873f8f897e36b9e46ca8e0133c069b8a8b86b30fb35406d596a88fb632942af",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/MASTER.do",
+    "size_bytes": 3338,
+    "sha256": "a150e87b9f62f505529ca5c7a1784cf0e0fd675830397f75e3be760f51fd75e3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 replication package/README.pdf",
+    "size_bytes": 224821,
+    "sha256": "12e1a7c3fe0d55ec5a524730b54f27e2f3619128aef4f9fc5061cc9a2bb25989",
+    "role": "documentation",
+    "language": null
+  }
+]

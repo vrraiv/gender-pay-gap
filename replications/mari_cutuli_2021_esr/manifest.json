@@ -1,0 +1,51 @@
+{
+  "study_id": "mari_cutuli_2021_esr",
+  "title": "Do Parental Leaves Make the Motherhood Wage Penalty Worse?",
+  "authors": [
+    "Gabriele Mari",
+    "Giorgio Cutuli"
+  ],
+  "year": 2021,
+  "venue": "European Sociological Review",
+  "doi": "10.1093/esr/jcaa048",
+  "archive_source": "OSF",
+  "archive_url": "https://files.osf.io/v1/resources/4nugz/providers/osfstorage/?zip=",
+  "archive_doi": null,
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier3_code_audit_restricted_data",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "master.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "avar",
+      "center",
+      "coefplot",
+      "ebalance",
+      "esttab",
+      "ftools",
+      "grc1leg",
+      "grstyle",
+      "moremata",
+      "reghdfe",
+      "unique"
+    ]
+  },
+  "required_datasets": [
+    "german_soep"
+  ],
+  "retrieved_at": "2026-12-31T23:20:41Z",
+  "archive_filenames": [
+    "mari_cutuli_2021_osf.zip"
+  ],
+  "archive_sha256": {
+    "mari_cutuli_2021_osf.zip": "df9ce07199a8b258deafe40d7973a3955b4839cbd88517899579ea1e92dae040"
+  },
+  "total_files": 14,
+  "total_bytes": 61683,
+  "notes": "OSF replication package (osf.io/4nugz) with 13 numbered Stata 16.1 scripts (master.do, 1datagen.do through 7analysis.do, and appendix scripts) designed for German SOEP v31.1."
+}

@@ -1,0 +1,36 @@
+{
+  "study_id": "lippens_2024",
+  "title": "Computer says 'no': Exploring systemic bias in ChatGPT using an audit approach",
+  "authors": [
+    "Louis Lippens"
+  ],
+  "year": 2024,
+  "venue": "Computers in Human Behavior: Artificial Humans",
+  "doi": "10.1016/j.chbah.2024.100054",
+  "archive_source": "GitHub",
+  "archive_url": "https://github.com/llippens/computersaysno",
+  "archive_doi": null,
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [
+    "r"
+  ],
+  "entrypoint_scripts": [],
+  "detected_dependencies": {
+    "r": [
+      "pacman"
+    ]
+  },
+  "required_datasets": [],
+  "retrieved_at": "2026-12-31T23:14:53Z",
+  "archive_filenames": [
+    "llippens_computersaysno_main.zip"
+  ],
+  "archive_sha256": {
+    "llippens_computersaysno_main.zip": "2893f651d1e680a37b85e183b7f6c06e07c62b977b233d9594e524d2469dfe76"
+  },
+  "total_files": 57,
+  "total_bytes": 19756170,
+  "notes": "Algorithmic CV correspondence audit dataset and R replication scripts testing gender and ethnic bias in automated screening from GitHub."
+}

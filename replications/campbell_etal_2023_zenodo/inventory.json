@@ -1,0 +1,289 @@
+[
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/data/final.dta",
+    "size_bytes": 48109129,
+    "sha256": "5decf11c6849a1676bb5f9449ac20a8fa628287fe3c505f533932fef73a9fc6e",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/data.zip",
+    "size_bytes": 22962656,
+    "sha256": "5208d36c15647a0ce1062cdca847481981a73e15e8e7fe10c3f82766dfdf1f00",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/1 - BRFSS.do",
+    "size_bytes": 1650,
+    "sha256": "1244ac0726697839ea3bee4b3f7a57a12ee41e1195f40607d37017c471bfd5f1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/1 - CPS dataset.do",
+    "size_bytes": 4245,
+    "sha256": "e8858e7be0cccd64a939a989fdbf0e9c2de92ee9ecda43b249d8153990218804",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/1 - Map fips.do",
+    "size_bytes": 303,
+    "sha256": "15cafbcb62dd09b2d33a563745db089719fb496e66976debbbb5e0d8632ea981",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/1 - Poverty thresholds.do",
+    "size_bytes": 971,
+    "sha256": "0b8360c15470e324cc1593ce1da64375103146297bb103b34029b4423931d12d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/1 - Region.do",
+    "size_bytes": 521,
+    "sha256": "7915bed0276dd2858148aebfbd669bc7e1a4e5d0bb41a1f145610b24b03444f3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/2 - Expression.do",
+    "size_bytes": 7379,
+    "sha256": "1761ba33f1a53773f5c0c6f1d2a004d2717d72443868e0f94ccc554ec8c22128",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/2 - Gender typical expression.do",
+    "size_bytes": 719,
+    "sha256": "fbb19f9ab6afbcec792c0364887d87a3d1da97cc8f20fa1bf6391315b6a188b3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/2 - GTE estimator evaluation table.do",
+    "size_bytes": 6504,
+    "sha256": "d47b5723a4602d6ecbb01c3762612a7b9f521e41b49620264d7cb8c3d734a737",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/2 - GTE regression estimates.do",
+    "size_bytes": 1044,
+    "sha256": "7b716fa4d9ea762148be39502b098d59a44c850ff392a2935a15d3fa75f50001",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/2 - Neural net estimates 1.do",
+    "size_bytes": 133,
+    "sha256": "072a7446839abf9c8a3f4acbba78ae2aaef136b3495af0d11253a13141aa6b65",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/2 - Neural net estimates 2.do",
+    "size_bytes": 133,
+    "sha256": "1a26be34493d6a6e7b8861ff15d1586419ca62413b0ced6d8e8714539b329048",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/2 - Neural net estimates 3.do",
+    "size_bytes": 133,
+    "sha256": "9af19143bf52004649c5541337c10edf65033c1e2ed6cdfa7d2a0ea8911600b2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/2 - Neural net estimates 4.do",
+    "size_bytes": 133,
+    "sha256": "08789e88e9d1447a29ef545a68173780380c4e7e6fa41328c4d3d7bc160a2073",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/2 - Neural net estimates.do",
+    "size_bytes": 3035,
+    "sha256": "889ac470c4e79582b11f240edb14a2e0d3c2df1122ae69d0ceac50f4dd17b969",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/2 - Neural net program.do",
+    "size_bytes": 21509,
+    "sha256": "4721aa5267b25ab90959f0011e5cb9b86b5292ad137639dc2e8d3cb15c1414e0",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/2 - NN validation table.do",
+    "size_bytes": 5835,
+    "sha256": "0404054e679192421b80f890e6e869da706e0636e4e00f87c71ad2f24a9e0591",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/2 - ROC plot.do",
+    "size_bytes": 4574,
+    "sha256": "183d6bf9badc7b6afd0baf46caa6fca465a94fbe39fdfa8849045e6dc202a169",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/2 - Training and validation data.do",
+    "size_bytes": 10811,
+    "sha256": "b3d66b289b793322d1b3cce465068f831de80b0538a5c4e1cc011095c53c4cd5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/3 - Regression table.do",
+    "size_bytes": 844,
+    "sha256": "f570ab2abf25cf529453162235e7738ec2a60cdafcd0a272b4904c69c240e3f1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/3 - Variable Creation.do",
+    "size_bytes": 4561,
+    "sha256": "44419af12396ac139eae74662a00d2942605f794e79289140a4b92152bc08178",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/4 - Baseline estimates (cellphone).do",
+    "size_bytes": 5353,
+    "sha256": "3e7ddfc0bd921ccd83bbabe142054cf5d4d0c4e7bb0d95a8ce9b1a9e98c59a7b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/4 - Baseline estimates (within).do",
+    "size_bytes": 4813,
+    "sha256": "13fea4d039fa55cd536f865895b650750896100f5009b2879cdf3e5ca3b433b3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/4 - Baseline estimates.do",
+    "size_bytes": 5317,
+    "sha256": "b2bca63aab3bde4fd9f6631db7d106722be11cd3f05b2d78f4b7006b447f9a72",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/4 - Baseline Regression Figure.do",
+    "size_bytes": 2577,
+    "sha256": "cd4100928be2d0358c15ef5365a6dde65f9ed64fddc0b0511ec9d97b9d08f0da",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/4 - Benchmark expression perception.do",
+    "size_bytes": 5778,
+    "sha256": "eef70f98f71d61653155b3382c5bf8beb7f9e3080bf8dc418e444e140f7edd13",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/4 - Benchmark expression.do",
+    "size_bytes": 3986,
+    "sha256": "c8f3849e88557c91e5553b4abbd4bbb16af78653fe471dc1b6b163be2acf4e15",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/4 - Benchmark identity.do",
+    "size_bytes": 2943,
+    "sha256": "7057370c7e0cb6917ddf4c7fcbd78f205e20e77c50480ddb434043280aeb990e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/4 - Benchmark perception.do",
+    "size_bytes": 3789,
+    "sha256": "8445e1bea1cb3e94589bc886e7f98bf9442ee633c498a09e9810c49317c95ac9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/4 - Expression_plot.do",
+    "size_bytes": 395,
+    "sha256": "e25c3a944afac3391a36048efdd41e53ee7809387504f2d323a1dacf9048770d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/4 - Expression_plot_controls.do",
+    "size_bytes": 402,
+    "sha256": "608e6935ee7b2d7c2d1ab10f64864c4723833191bed83300b7ae978463c275a7",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/4 - Lit Review.do",
+    "size_bytes": 13025,
+    "sha256": "1269dd42702409441d31d91a9094fb9ba39b5bb1fe4b71ca6625145210a967eb",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/4 - Map.do",
+    "size_bytes": 687,
+    "sha256": "82c18c459f7c90c74a13265bfd546f7d2b38d27a15ae844360222dec301d419c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/4 - Regression Figures Identity.do",
+    "size_bytes": 2091,
+    "sha256": "06408e00354fb7098fd86ddf78b4c6d8f63ae1604aaf11957391416db9fe22d9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/4 - Results by Gender.do",
+    "size_bytes": 3278,
+    "sha256": "0080055274504d85f7edf146b6a220f5737b0616715ff63eb027ad30282b1006",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/4 - Robust Control Table.do",
+    "size_bytes": 6502,
+    "sha256": "d51945d4d2981396d62521edd52a213effa805c92863ea550222a7d457943638",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/4 - Summary Statistics.do",
+    "size_bytes": 5818,
+    "sha256": "f41f980fb79d2f6b829db98a98a964dd43b94ab27343d2ae0371828c60a78a40",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/Master.do",
+    "size_bytes": 5178,
+    "sha256": "a13396e5018e89937277a886b871d7ee8f62e585460bfef49ffcf8acedba2d2d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/LICENSE",
+    "size_bytes": 1072,
+    "sha256": "ad31ea4a6aff64d95f42eff1dc37760763d92392c296a7db516de46de803685b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/README.md",
+    "size_bytes": 915,
+    "sha256": "915cb56ef3535b6a305093f53a48bbebc2aa48ef7ac48d5d9302ed4462ef72b2",
+    "role": "documentation",
+    "language": null
+  }
+]

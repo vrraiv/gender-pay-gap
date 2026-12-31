@@ -1,0 +1,43 @@
+{
+  "study_id": "ochsenfeld_2017_ss",
+  "title": "The Gender Income Gap and the Roles of Education and Family Formation: A Scientific Replication of Bobbitt-Zeher (2007)",
+  "authors": [
+    "Fabian Ochsenfeld"
+  ],
+  "year": 2017,
+  "venue": "Sociological Science",
+  "doi": "10.15195/v4.a12",
+  "archive_source": "OSF",
+  "archive_url": "https://files.osf.io/v1/resources/k4gn6/providers/osfstorage/?zip=",
+  "archive_doi": null,
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier2_public_microdata_rebuild",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "master.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "esttab",
+      "mcenter",
+      "oaxaca"
+    ]
+  },
+  "required_datasets": [
+    "nlsy79",
+    "nls72_nels88_longitudinal_cohorts"
+  ],
+  "retrieved_at": "2026-12-31T23:23:44Z",
+  "archive_filenames": [
+    "ochsenfeld_2017_osf.zip"
+  ],
+  "archive_sha256": {
+    "ochsenfeld_2017_osf.zip": "4d1e078946d629d86119658383004e83a919064a27810600bc4defa0845e22c6"
+  },
+  "total_files": 6,
+  "total_bytes": 54573,
+  "notes": "OSF open Stata replication suite (osf.io/k4gn6; master.do, variables.do, analysis.do) implementing Oaxaca-Blinder decompositions on public-use U.S. longitudinal cohort data."
+}

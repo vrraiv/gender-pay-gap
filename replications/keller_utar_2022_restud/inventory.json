@@ -1,0 +1,331 @@
+[
+  {
+    "relative_path": "Access to Microdata Guide.pdf",
+    "size_bytes": 541339,
+    "sha256": "0732c04a8620aeb93b103a85d7a65b5bb149555bb6fbd7d2fb48c0229d9d064b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Analysis1.do",
+    "size_bytes": 42720,
+    "sha256": "7ffbc39cfe6fa6bdd58df48047fe9bf381fc4ce9b892fce88b65b80fcee94bb1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Analysis2.do",
+    "size_bytes": 20904,
+    "sha256": "a72aa2cd6990581d9e46affc8379cdb752261af1cd2357bf1923037c439e3d40",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "EWResults.xlsx",
+    "size_bytes": 23019,
+    "sha256": "258f1d86b898604d9644e17ec312313a7e0cc3f039de38b678c2e73b5e98a526",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "Figure1.m",
+    "size_bytes": 1771,
+    "sha256": "9e33504cfbf019e3dd52a222bf19d7fabc6bb47a9b827f6d4d217ecd9cbf9623",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "Figure1.pdf",
+    "size_bytes": 3053,
+    "sha256": "b85a04942b9dc9c4327d33be03f19c7d6f287f79dae9c1a157d5507f4e111ace",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Figure1data.mat",
+    "size_bytes": 4216,
+    "sha256": "445a1f2c27cb3b3ba15931d1a48168611fee17a5edb38ca59ec13aee0db8cec3",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "Figure2.m",
+    "size_bytes": 983,
+    "sha256": "d6b30a63ba03003289c9218559c2b874487b32c02d9bce555a10e59f2d9e939f",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "Figure2.pdf",
+    "size_bytes": 5471,
+    "sha256": "bdcd1ce1703c8921158e4fcf31fa8decfaad88923f89c05a5cacbfde6098ff36",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Figure2data.mat",
+    "size_bytes": 657,
+    "sha256": "660135efc8e6f613cd01102c693c1a7974398ebb1e0c2fabb795798a026623a1",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "Figure3a.m",
+    "size_bytes": 1197,
+    "sha256": "2cfb9a7d338a8d2acf6b2c6bbf075214a3e6d0afc88e0f7358e8d1e885a7920f",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "Figure3a.pdf",
+    "size_bytes": 5647,
+    "sha256": "f1f5fe408011203246d6d6d5229932214d31848385602f5e7329052a62bf4743",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Figure3b.m",
+    "size_bytes": 1088,
+    "sha256": "5c33bf3eb91a552389c9605a97458853cbdf665b43b1c515907ecbb264c690c0",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "Figure3b.pdf",
+    "size_bytes": 5741,
+    "sha256": "fde29905f51f36800eb911405ffab3eb9a13b6c23c9b6cc0c6adb5847c297279",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Figure3data.mat",
+    "size_bytes": 1758,
+    "sha256": "5ef3c56c9042739662c15ffa59b82819a847ec347e87ede72c24de5f414b3651",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "Figure4a.m",
+    "size_bytes": 916,
+    "sha256": "144bc10ab41053f00e6d4a03951849101d7d24d2ad0fbfaeeddf9c1597f404e0",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "Figure4a.pdf",
+    "size_bytes": 5778,
+    "sha256": "921b1d94274e8f140acffdf060d9fc547751d6ce760a426a3a83b729e435d4c2",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Figure4b.m",
+    "size_bytes": 918,
+    "sha256": "2e1815d77eb2b8f2631c84564cef1048b4947a7b26facc07e4e20dddabeb010e",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "Figure4b.pdf",
+    "size_bytes": 5867,
+    "sha256": "0cd8c5182402aa2773fba1d0eb7b19c02316c305f0f3158650c5b084cdb6cbfc",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Figure4data.mat",
+    "size_bytes": 1061,
+    "sha256": "114ad44528e034abfeb3b15bbe255e075c59c7d9555699c7c6f661a392506159",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "Figure5.m",
+    "size_bytes": 931,
+    "sha256": "c179f95f484e02828c1a283b6a6510440481028b9d1fed81bf906ba8e7d41f9f",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "Figure5.pdf",
+    "size_bytes": 5710,
+    "sha256": "b31ed159a77b3c3d5e4e00ae039582c30a4c5f8afd5fbafe517f11cf862a59b1",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Figure5data.mat",
+    "size_bytes": 492,
+    "sha256": "eea039525efa8ba6ae7121a4e6ecfec222b87fa3b776d6cf51f3af8f3dd45706",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "Figure6.m",
+    "size_bytes": 1026,
+    "sha256": "f2fe2d4c545b20de5d1f10ddba81bd4e63792b1280a790c620f4b4ee2f7331f3",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "Figure6.pdf",
+    "size_bytes": 3226,
+    "sha256": "64ca609a1d5063a1b515158510e29c3c26791c839dd73159a4eed3fbaae8a69b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Figure6data.mat",
+    "size_bytes": 662,
+    "sha256": "f412c181fc09a41e2933b0edefbf6a10b549859e931f1b0416ad17ab5865e375",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "FigureA1.m",
+    "size_bytes": 747,
+    "sha256": "62380b4252dcc7ce72dcd91a103ee446a02f3fb0fc14add872542961ceb51d91",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "FigureA1.pdf",
+    "size_bytes": 44936,
+    "sha256": "a38d6010ddb1f1f1303f613495e6a3e2dfaf315719f852e61572b2283ce1ead5",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "FigureA2.m",
+    "size_bytes": 997,
+    "sha256": "8fc06bfc1e56947546771e5e1ad2b9d5a2afa653bd0c3ce02efdd805c238779a",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "FigureA2.pdf",
+    "size_bytes": 2816,
+    "sha256": "a9b682f0982ac7aac57bfcde078508118790bc2bcdca7729be1706823e975aa7",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "FigureA2data.mat",
+    "size_bytes": 216,
+    "sha256": "f8458f758f96b53dd71be12f783762e191e9c44028b74883e2debd6631165d6a",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "FigureA3.m",
+    "size_bytes": 2156,
+    "sha256": "b4f3e27aacfb1dcebbc5fbdbc4c3fa42301a68dd6c42d93d21ea370bc2f3e1ca",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "FigureA3a.pdf",
+    "size_bytes": 5151,
+    "sha256": "0a39e7fdd460aa6296db1320404a8c46b829b951992c56b0438413161f801152",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "FigureA3b.pdf",
+    "size_bytes": 5262,
+    "sha256": "b9a391b799de2dd0aed8e8ade762f1c1395eedb164ebe75bfb4df4b9ad984c92",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "FigureA3data.mat",
+    "size_bytes": 621,
+    "sha256": "876e87f38f8f45bbd7cc19b84059f235e28d5ab9d5a531b7612fa0f5eee3ceec",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "FigureA4.m",
+    "size_bytes": 1035,
+    "sha256": "3db5c0d860dbda8e4f9984168cd29954da44bdf973d8e11491cbcac0c69c0a1a",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "FigureA4.pdf",
+    "size_bytes": 3026,
+    "sha256": "9b4a2fb56ef500644669bf372dc21c8ecdef044b160bd472599264be782b9e76",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "FigureA4data.mat",
+    "size_bytes": 398,
+    "sha256": "8688e2399416a53fe00748c61967e51a39f58921a69228d0e727dd7a5390d871",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "FigureA5.do",
+    "size_bytes": 3533,
+    "sha256": "7b61865ca1320ae7b23a7adfdbef6daab4c915cad2b6720e0b103c5b8456ad19",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "FigureA5.pdf",
+    "size_bytes": 73588,
+    "sha256": "a7e1e59ed286e96b210e301be3b1cc0ef53055a8f55f94340279af1abd97fba4",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "FigureA5data.dta",
+    "size_bytes": 24176,
+    "sha256": "20147d99268cfc4a2ec7ba45968ea8e38092da22fc15d73309a75bd963ee3bfe",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "FigureB1.m",
+    "size_bytes": 934,
+    "sha256": "3b787aa06c78466ba359174f7f4c0abe3008027bbc44d7a301ec0a32a94fc0ce",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "FigureB1.pdf",
+    "size_bytes": 3229,
+    "sha256": "b26fae44e226d752771e4fdd741a1476da85f27d844648036094a7521dce0e6f",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "QNResults.xlsx",
+    "size_bytes": 23857,
+    "sha256": "6858db57fa910ddaf82f3d3da435760113260fe6a16765458a7d79f92ea7ca90",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "QNResultsApp.xlsx",
+    "size_bytes": 113717,
+    "sha256": "222e5b6076719b3d897c01244327d3e9fce67b13abb1be6e92990d0a5f5af9ec",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "ReadMe.pdf",
+    "size_bytes": 455815,
+    "sha256": "cd507862e01d15c8d4fd239497f52d35e5dd487e0a16da052c2e7af3e26b6e2c",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "shadedErrorBar.m",
+    "size_bytes": 7012,
+    "sha256": "d9e2fdb3c945bd771836ac7a117d5f274b467d6048444ab207793800b64d86a7",
+    "role": "code_matlab",
+    "language": "matlab"
+  }
+]

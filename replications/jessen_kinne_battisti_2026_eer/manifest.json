@@ -1,0 +1,44 @@
+{
+  "study_id": "jessen_kinne_battisti_2026_eer",
+  "title": "Child penalties in labour market skills",
+  "authors": [
+    "Jonas Jessen",
+    "Lavinia Kinne",
+    "Michele Battisti"
+  ],
+  "year": 2026,
+  "venue": "European Economic Review",
+  "doi": "10.1016/j.euroecorev.2025.105245",
+  "archive_source": "Zenodo",
+  "archive_url": "https://zenodo.org/records/17979296",
+  "archive_doi": "10.5281/zenodo.17979296",
+  "license": "cc-by-4.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "EEREV-D-24-01087-Replication/0_master.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "estout",
+      "ftools",
+      "reghdfe"
+    ]
+  },
+  "required_datasets": [
+    "oecd_piaac"
+  ],
+  "retrieved_at": "2026-12-31T23:11:29Z",
+  "archive_filenames": [
+    "EEREV-D-24-01087-Replication.zip"
+  ],
+  "archive_sha256": {
+    "EEREV-D-24-01087-Replication.zip": "161b8f8133efad3d159d7b827387249a96ea1805cf814fa35620f08e527170fc"
+  },
+  "total_files": 18,
+  "total_bytes": 67274068,
+  "notes": "Official European Economic Review replication package downloaded from Zenodo (record 17979296, 18 files, 67.3 MB including PIAAC data extracts and Stata programs)."
+}

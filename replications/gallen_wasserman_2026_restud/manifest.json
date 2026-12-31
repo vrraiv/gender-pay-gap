@@ -1,0 +1,53 @@
+{
+  "study_id": "gallen_wasserman_2026_restud",
+  "title": "Informed Choices: Gender Gaps in Career Advice",
+  "authors": [
+    "Yana Gallen",
+    "Melanie Wasserman"
+  ],
+  "year": 2026,
+  "venue": "Review of Economic Studies",
+  "doi": "10.3386/w35750",
+  "archive_source": "Zenodo",
+  "archive_url": "https://zenodo.org/records/23479159",
+  "archive_doi": "10.5281/zenodo.23479159",
+  "license": "cc-by-4.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [
+    "r",
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "informed_choices_replication_package/analysis/master.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "coefplot",
+      "esttab"
+    ],
+    "r": [
+      "data.table",
+      "haven",
+      "kableExtra",
+      "miceadds",
+      "quanteda",
+      "stargazer",
+      "stringr",
+      "tidytext"
+    ]
+  },
+  "required_datasets": [],
+  "retrieved_at": "2026-12-31T23:19:31Z",
+  "archive_filenames": [
+    "README.md",
+    "informed_choices_replication_package.zip"
+  ],
+  "archive_sha256": {
+    "README.md": "868ebaeee495a86c416d43417752e85ae2428cb823d329f785672e72045c6d21",
+    "informed_choices_replication_package.zip": "0974416d0b4e1e50f546e333565f07bb9ebb3081b5bf9241d075c5ba6117f037"
+  },
+  "total_files": 44,
+  "total_bytes": 295417205,
+  "notes": "End-to-end push-button REStud Zenodo package (record 23479159; 44 files, 295.4 MB unpacked) including de-identified experimental microdata, IPEDS files, and Stata/R master pipeline reproducing every table and figure."
+}

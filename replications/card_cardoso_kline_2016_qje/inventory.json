@@ -1,0 +1,142 @@
+[
+  {
+    "relative_path": "README.pdf",
+    "size_bytes": 133064,
+    "sha256": "1dbd0c1cfa92e5c7e1c5793a90595643806ac62c3813c5b3775edf74e123702a",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Step 1 Basic data creation/cck_analysis_sample.do",
+    "size_bytes": 8743,
+    "sha256": "25eb5ff3eb3e7540030a4c4d8318334d9c36773947b68c1fe16f38f17104f99d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Step 2 Estimate AKM/AKM_portugal_table2.log",
+    "size_bytes": 15947,
+    "sha256": "f464441fc5c7330b405991e3a50655afb76f513c5e1a7a5e6e2b86fcd2d70297",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Step 2 Estimate AKM/AKM_portugal_twice.m",
+    "size_bytes": 9052,
+    "sha256": "d3eb884beea02150b2f1e4deaabb3ac993022cd9614096ad2738953c637704c5",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "Step 3 Descriptives/cck_analysis_all_vars.do",
+    "size_bytes": 7333,
+    "sha256": "6294670a560abac2db9a0b651759c00f96c9cbb0478a6a1515b2199f93f9c064",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Step 4 Event study/Apptable_B2_fig1_2_3.xls",
+    "size_bytes": 113664,
+    "sha256": "d4778f4ccc00b1fb8455b3a6cdbebfef90d6aee373c8cbf1e1ade5f58c856c97",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "Step 4 Event study/check_symmetry.do",
+    "size_bytes": 2084,
+    "sha256": "2e65f6a6159f41a2ffbc823dca4faefa540db9645fd4cab0ff913cadead5594c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Step 4 Event study/check_symmetry_bs.do",
+    "size_bytes": 3840,
+    "sha256": "cf83786e5f503e5fb6144d7386734000143b3fa74dd0f0940459999542f02292",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Step 4 Event study/compute_symmetry_test.do",
+    "size_bytes": 1460,
+    "sha256": "97d11fc39dacbe2103e1849fe61702f938bf4564a7daeb37d9c8ff074e1fc87e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Step 4 Event study/eventstudy_x10.sas",
+    "size_bytes": 9068,
+    "sha256": "ab772c51c1ec15e1633b42f880007f12d666c355ce3c1488f2efceceef7ca6db",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "Step 4 Event study/x_ols.ado",
+    "size_bytes": 9904,
+    "sha256": "1b2bd0eb6c07724ed14bed4bbabc13e82ccfd61b0e14787139daa3ce60f357ff",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Step 5 Normalization of firm effects/figure4_5.sas",
+    "size_bytes": 726,
+    "sha256": "40afd8a988bd1c793f0b6d363bfe8a1f7709df447065ff457919ec0d76e9dca3",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "Step 5 Normalization of firm effects/Figure4_5_App_Fig_B7.xls",
+    "size_bytes": 83968,
+    "sha256": "2645d23d00c016017466253ab6fac20462105ae2035447637d657a44f39fcbde",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "Step 5 Normalization of firm effects/getBSse.m",
+    "size_bytes": 1127,
+    "sha256": "8869ec1f1000b0abf574f08fe55778f358708f24d0bf1050e1cb7f98ed7726d5",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "Step 5 Normalization of firm effects/gridsearch.sas",
+    "size_bytes": 1309,
+    "sha256": "ad45785adc887eee5ff810d288712e88ec23e339840adaa8886c7b596ee00415",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "Step 5 Normalization of firm effects/Q_SUR.m",
+    "size_bytes": 584,
+    "sha256": "fa9a282dfa4d94df7bff8b1604c5dd3571ad92ab711a5f98a69af72f3adcdbc6",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "Step 6 Decompositions/decompositions_v2.do",
+    "size_bytes": 4376,
+    "sha256": "e1b28c1a6d44abdca3625345e20cbb86e1bcb99e65d7a1f21d1e05c13bec110e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Step 7 Firm Level/firm_models.do",
+    "size_bytes": 3178,
+    "sha256": "9647355888da80a7590e126421f8e730690d2e71963137b8680ae63235be574f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Step 8 Stayer Models/stayers_models_v2.do",
+    "size_bytes": 7093,
+    "sha256": "95ca285fafae10beaaaac9b96c48b3b123fd7c3f129c4cc70ce9b498d09e66e7",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Step 9 Miscellaneous/hours_models.do",
+    "size_bytes": 1866,
+    "sha256": "a3a84ddd96dc1439861a1661b8e4129cbe6c2350e687caf9b105d082a2ce5698",
+    "role": "code_stata",
+    "language": "stata"
+  }
+]

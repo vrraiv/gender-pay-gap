@@ -1,0 +1,39 @@
+{
+  "study_id": "jann_2008",
+  "title": "The Blinder-Oaxaca Decomposition for Linear Regression Models",
+  "authors": [
+    "Ben Jann"
+  ],
+  "year": 2008,
+  "venue": "The Stata Journal",
+  "doi": "10.1177/1536867x0800800401",
+  "archive_source": "GitHub",
+  "archive_url": "https://github.com/benjann/oaxaca",
+  "archive_doi": null,
+  "license": "MIT",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "oaxaca-main/oaxaca.ado"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "heckman",
+      "oaxaca"
+    ]
+  },
+  "required_datasets": [],
+  "retrieved_at": "2026-12-31T23:10:29Z",
+  "archive_filenames": [
+    "benjann_oaxaca_main.zip"
+  ],
+  "archive_sha256": {
+    "benjann_oaxaca_main.zip": "23a0272eb561ea990904ae16f3a245db73627558235460e83fd9aad0995b6324"
+  },
+  "total_files": 7,
+  "total_bytes": 153597,
+  "notes": "Official GitHub repository (benjann/oaxaca) containing Stata oaxaca.ado, help files, certification test script, and bundled NLSW88/certification example dataset."
+}

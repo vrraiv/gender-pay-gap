@@ -1,0 +1,44 @@
+{
+  "study_id": "schmutte_skira_2025_jhr",
+  "title": "The Response of Firms to Maternity Leave and Sickness Absence",
+  "authors": [
+    "Ian M. Schmutte",
+    "Meghan M. Skira"
+  ],
+  "year": 2025,
+  "venue": "Journal of Human Resources",
+  "doi": "10.3368/jhr.0522-12352R2",
+  "archive_source": "Zenodo",
+  "archive_url": "https://zenodo.org/records/7953145",
+  "archive_doi": "10.5281/zenodo.7953145",
+  "license": "cc-by-4.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier3_code_audit_restricted_data",
+  "languages": [
+    "sas",
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "replication_archive/2_plant_occ_month/source/runall.sas"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "esttab"
+    ]
+  },
+  "required_datasets": [
+    "brazil_rais"
+  ],
+  "retrieved_at": "2026-12-31T23:36:19Z",
+  "archive_filenames": [
+    "build_replication_code.zip",
+    "README.md"
+  ],
+  "archive_sha256": {
+    "build_replication_code.zip": "b73a9b15e4759581bb2a70157a582b1927b5f599c2ca021bdd357718d5754ef9",
+    "README.md": "015c57af8dd575b8b551eaa3b9b1c84a17b96ba74189c4ac5086de1a746c91b6"
+  },
+  "total_files": 74,
+  "total_bytes": 5848732,
+  "notes": "Official Journal of Human Resources Zenodo package (record 7953145) containing 74 SAS and Stata data-construction and event-study estimation scripts plus public Brazilian IBGE municipal geography files; identified Brazilian RAIS and leave-spell administrative microdata require MTE restricted access."
+}

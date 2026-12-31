@@ -1,0 +1,1549 @@
+[
+  {
+    "relative_path": "estimates_.csv",
+    "size_bytes": 173307,
+    "sha256": "1fcb574a98e10a06b56847dc5aebd19e27be05b1fda541772b47af5ced1189b1",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "metadata_.csv",
+    "size_bytes": 38299,
+    "sha256": "044445f94e6129f7cd5148b222f772aebb7f207d0b988ec6f6ca124aab0d3acf",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "penalty_.csv",
+    "size_bytes": 3969,
+    "sha256": "d620519d5add831cfebfec72489b96227a78106d42a1bd8b1a28dfd9aac7384c",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/.DS_Store",
+    "size_bytes": 10244,
+    "sha256": "41197c02572a979dd2277eba44b60410670ef785c515a6279372413aa3ea2c2b",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/.DS_Store",
+    "size_bytes": 18436,
+    "sha256": "2ddc304074c82bee8d8e28ccdbe63b06aaa0fa28eeb50f5b0aca62dd8ec17a24",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/.Rhistory",
+    "size_bytes": 19504,
+    "sha256": "680daeaae043c0d14e94f82f213b1d4892c509f43f10fab7f48e3536d068cb89",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/_master.do",
+    "size_bytes": 2662,
+    "sha256": "549d81cffbdd2bae5647769815dbf4d1016860f44aec0b004d74da4ca019503d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/_master.R",
+    "size_bytes": 6951,
+    "sha256": "48c1b1b26b3113971cae6ec75023c6ae4848b5a17d7609aa8695533c34e919c3",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Cleaning/.DS_Store",
+    "size_bytes": 16388,
+    "sha256": "071ea365c16d9b5dfd2e4fceebf0853cce7a474f4ad979e7aa5f70166608a721",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Cleaning/Angola-Census/.Rhistory",
+    "size_bytes": 22699,
+    "sha256": "84420b21cab332df540967fcd5601a32e1665d7035b098c49af5279b90d193f4",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Cleaning/Angola-Census/Prepare_Angola-Census.R",
+    "size_bytes": 4229,
+    "sha256": "d8da4dbc3d8a87c7b939f623c7550ca303a915f64a050621bdaece4e6ebb5936",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Cleaning/China_mini_census/Prepare_China_mini_census.R",
+    "size_bytes": 3478,
+    "sha256": "b5b017a81b83f8f42ae9d61b94ac14e124457a1b567e06bd423576fc1f54b0c7",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Cleaning/HILDA/Prepare_HILDA.do",
+    "size_bytes": 4941,
+    "sha256": "4c16812d658d15e8a903ff0592f7764329dfeeaf03da69b457ded43f4cdf0e1f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Cleaning/IPUMS - Historical/Prepare_IPUMS_Historical.do",
+    "size_bytes": 3876,
+    "sha256": "1b74628718142e3d26c14927f2c6fbacfd4f6efa054758490993f5720af16fd5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Cleaning/IPUMS - Historical/Prepare_IPUMS_Historical_US.do",
+    "size_bytes": 4983,
+    "sha256": "caf2a65e2272166e324589e6ca1d2f50aba36703061aca57504e3377198fa809",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Cleaning/IPUMS-DHS/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "483da1600005fcb2b6265d9caf356f40e2a154d0fdb2cd199b12bf8b9ae217e3",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Cleaning/IPUMS-DHS/Prepare_DHS.do",
+    "size_bytes": 25924,
+    "sha256": "c548916b6fb32d75ce344ee83d109532dd4efea2fe3b5a32317014f0159b79d6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Cleaning/IPUMS-DHS/Prepare_IDHS.do",
+    "size_bytes": 15993,
+    "sha256": "a03317b5872775f336b4ee5fdade14cdf5a88d111ee16393331e42bd74924642",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Cleaning/IPUMS-DHS/Prepare_IPUMS.do",
+    "size_bytes": 18067,
+    "sha256": "4c1b08d24a0cc2c0a64b6bdaf3b981bd4a71d42f44f2f43051b16f11e8517b4d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Cleaning/JHPS/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Cleaning/JHPS/Prepare_JHPS.do",
+    "size_bytes": 8952,
+    "sha256": "24c448b45e7f4e96437035628024103a7ddad6ae1c9f06f76ae4670a4cd2d774",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Cleaning/KLIPS/Prepare_KLIPS.do",
+    "size_bytes": 12509,
+    "sha256": "66453ede24bb8792ef0b78e1e09adf55fd39bd7da50aa311387919d4f113077c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Cleaning/LFS/Prepare_LFS_Gambia.R",
+    "size_bytes": 1902,
+    "sha256": "df3c78c4bbed1584b125171259c5d8f7a101d5c19b8951031b266ae1a9f8896b",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Cleaning/LFS/Prepare_LFS_Georgia.do",
+    "size_bytes": 5605,
+    "sha256": "4ec44bd2a3582462cbf0bd59cac9c998825a60a6ef67c4ec23cd269fab0af7ad",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Cleaning/LFS/Prepare_LFS_Guyana.R",
+    "size_bytes": 18129,
+    "sha256": "54c57a5536fb293b7ea6e73ac1ba9fe4f5c6ce740620acf7df986490a5903782",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Cleaning/LFS/Prepare_LFS_Pakistan.R",
+    "size_bytes": 26203,
+    "sha256": "a3e83561fe2ed67d7b927930abf659102c5c08232dfe2c31de9ef8a19c674c1f",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Cleaning/MICS/Prepare_MICS_Algeria.do",
+    "size_bytes": 5202,
+    "sha256": "ece8dca369bd8b05148b86eb9392283034c9f4f083bc96174821a733e8cea5c9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Cleaning/RLMS/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Cleaning/RLMS/Prepare_RLMS.do",
+    "size_bytes": 15364,
+    "sha256": "dcd6364126e52fecef240e328d2b67f43846092cc06a2ab7e0dee9b8519790df",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Cleaning/SILC/Prepare_SILC.do",
+    "size_bytes": 12422,
+    "sha256": "66ad5108cae58dafec2e7f371b4374d057c42bba2fdae21b6f9e90bb10a004bf",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Cleaning/Tunisia-Census/Prepare_Tunisia-Census.R",
+    "size_bytes": 3043,
+    "sha256": "46a86fd6448bf93f058bbbb2f4eae23ad5478411229297bad7d0a5e2e6ebf1f0",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Combine/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "eed656064a3cf7ca536b667eb9370635221bdb451dee892285d3baf081ddc598",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Combine/Combine_Estimates_all.R",
+    "size_bytes": 6978,
+    "sha256": "7d0617b02c468ab3a88f68d1c1cb6437d370e6da020e66c1d5ad146cfa6e1112",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Combine/Combine_Estimates_inwork.R",
+    "size_bytes": 20153,
+    "sha256": "1922b3545135e02f36aaa9385453362b062c3e9e466e6e1ab9876ca703aac7f5",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Combine/Combine_Estimates_inwork_annual.R",
+    "size_bytes": 16296,
+    "sha256": "ebafe98385f6aee4718bcba421f192874a69d800d0f58fd75717891eb37681c2",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Combine/Combine_Estimates_inwork_leave.R",
+    "size_bytes": 22968,
+    "sha256": "7ca7e3200ed4d49c76e373cef47be948e35403aa505bfa68ff8da71e76f4a391",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Combine/Combine_Penalty_all.R",
+    "size_bytes": 10058,
+    "sha256": "cd7bdd3d1a9ae548c272a2af29bc3ea8d1953d89aae61217f44a866fd8b55011",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Combine/Combine_Penalty_inwork.R",
+    "size_bytes": 19982,
+    "sha256": "a4c9884a6a7870295664c991f50e6be44501657f0eb70041e7836ae4ef8643ca",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Combine/Combine_Penalty_inwork_annual.R",
+    "size_bytes": 25709,
+    "sha256": "d985fc55ec510fb4669479181497a435dfa7ff3ce936c974387a1cab38cff1b6",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Combine/Combine_Penalty_inwork_leave.R",
+    "size_bytes": 18648,
+    "sha256": "6de84d84de2d96791022c839e07b5954132f336371509afb8feccc53e6588a55",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Combine/Data_Preferences.R",
+    "size_bytes": 7290,
+    "sha256": "81b225597537a0e3739860d6eb30b47c01c571889a255032b4388c477c21d2fc",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Combine/simple_cp_mp_Combine_Penalty_all_Simple_Marriage.R",
+    "size_bytes": 23874,
+    "sha256": "9136d0a06789334eed3d33bc452b5df4fb4ed400d005a9e2a867292a8c19bc44",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Combine/simple_cp_mp_Combine_Penalty_inwork_annual_Simple_Marriage.R",
+    "size_bytes": 10908,
+    "sha256": "b32f197c5af9f6e997824186852e3f4469ed042a0b32bfeb991e5a2b67611f8b",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Combine/simple_cp_mp_Combine_Penalty_inwork_leave_Simple_Marriage.R",
+    "size_bytes": 14115,
+    "sha256": "0d22000431f9f2aea1d0a1e657eee2aa4deb72313416020c490cc8229cfbc407",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Combine/simple_cp_mp_Combine_Penalty_inwork_Simple_Marriage.R",
+    "size_bytes": 15829,
+    "sha256": "3f178c77eda12b2969521d2e29430f62551039eff2752d936ddf4e1656015ff6",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Figures/.DS_Store",
+    "size_bytes": 8196,
+    "sha256": "ce4646b843b5114b221646fe60e8332698c96fb3dca2910e3b5ab44214d3b598",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Figures/.Rhistory",
+    "size_bytes": 26854,
+    "sha256": "05f44881688c8fe730f7a8df1207508c6e7ac957a2c40ba272a8d4b6815d8c96",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Figures/City_Country_Plot.R",
+    "size_bytes": 8924,
+    "sha256": "9da1cf59672bfe698b2a2a6c0f532ff075a287cffd32c6ad80e5d68a7270268d",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Figures/compare_matching_loop.R",
+    "size_bytes": 43792,
+    "sha256": "7c511fca9417cded559403ca4aeac6b30cba00db8a1e1749328eb51563eac4c6",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Figures/Continent_Penalty.R",
+    "size_bytes": 7647,
+    "sha256": "8c9e5f0618b5a7d3de4a99a443c5a318cb359d99ade6e42f03341f2e93457d86",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Figures/gap_distribs.R",
+    "size_bytes": 21713,
+    "sha256": "5e8718d692f1ddb4476e3fcee0e66cfa11d4a1ec19c71afee98bdcd638b147e7",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Figures/Maps.R",
+    "size_bytes": 26361,
+    "sha256": "081ad7ad9bc84f7264ce613c45900f2cce85de633ca1c886e40b1ba85ade7493",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Figures/Matleave_Plotmaker.R",
+    "size_bytes": 11572,
+    "sha256": "c1f5700782b806b16abe110a1cc0943359d3904664ad34f7ebc6ae9b38fdb34f",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Figures/PlotMaker.R",
+    "size_bytes": 14200,
+    "sha256": "2bca8284d47fa5a1318b00311de433ffac5cf2eaf8b8e5293672574e8570a904",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Figures/Plotmaker_CP_MP_Historical Data.R",
+    "size_bytes": 4707,
+    "sha256": "24f56c2ba5bdcbb3d519edc5f4a6dbaead332aeeda78ff37aa6364648c206300",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Figures/Plotmaker_Graphs_US_Historical_Evolution.R",
+    "size_bytes": 2520,
+    "sha256": "37acbf20717ffbc04378151f8b6a898c50237ab4bb93d0b74d9aac83468691c8",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Figures/ScaledvsUnscaled_Penalties_scatter.R",
+    "size_bytes": 4677,
+    "sha256": "7032d2e75ed2e52fd0e8a9621d11e9cb73f276c6779daf432df988415aca35c2",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Figures/Scatter_Penalty_Regions_quadratic.R",
+    "size_bytes": 20480,
+    "sha256": "d5c6964e40a2fd9c8e822a1f3658b04778ef7226650e331b359d55378f5e21a7",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Figures/Scatterplot_Kuznets_Curve.R",
+    "size_bytes": 22589,
+    "sha256": "eebb30ad2b4c4c814b795e13f4a0026deafdef9b42dbf312722992e52b2a5856",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Figures/Simple_Marriage_Penalty_ScatterPlots.R",
+    "size_bytes": 28160,
+    "sha256": "8285568030fbc90c7dbb4662da55907f07324a37774935ae69a9b5e902c2e033",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Figures/Validation_Graphs.R",
+    "size_bytes": 15405,
+    "sha256": "8a54af289d45cc2183c619c448618803ef947e6ca56e697157204b74d394239e",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/LIS/.Rhistory",
+    "size_bytes": 25595,
+    "sha256": "c41fc755b373f6d1f39815c0548a737c94d8eb1cbe43f578a527a7b2d6a0dd49",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/LIS/LIS_cp_inwork_annual.R",
+    "size_bytes": 42624,
+    "sha256": "20d6cc5fd22bbb53f190754b4c9cf44b0ccb50245980e81ce060ed2df5046ccc",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/LIS/LIS_cp_inwork_leave.R",
+    "size_bytes": 46304,
+    "sha256": "48a6d31fa8c9387110e27327c56839c518e3642eaa10dca88a142d1dcbbcaea2",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/LIS/LIS_simple_cp_mp_inwork_annual.R",
+    "size_bytes": 41408,
+    "sha256": "949e1dc752260e469995f24a99c499e63250a8dd993ff4e58cfc43be9d05eb99",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/LIS/LIS_simple_cp_mp_inwork_leave.R",
+    "size_bytes": 41381,
+    "sha256": "3c55ab6340e3ec0e00741f386e9140927bca8c86a132618f48c756e8cd766ec0",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Loop/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "5c21008699b8c4f8b9a57192df7dbc6b95773bd311251d63ca32440db2bee2dc",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Loop/.Rhistory",
+    "size_bytes": 26763,
+    "sha256": "33940e1afc61c4c34efee6b59c6b8954e5617d98c7a73b33c584590f52017c91",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Loop/cp_mp_joint_identification.R",
+    "size_bytes": 99787,
+    "sha256": "351c9e6e62ec1d88748af0f5311f3fd3fe37b042bfe8ee1e765aa250bdd9a827",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Loop/cp_pseudo_loop.R",
+    "size_bytes": 53996,
+    "sha256": "3b9c72b7891ddc3e5352a99723f727b277aa10c3629a1346cc6253bc5d795626",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Loop/cp_pseudo_loop_Historical.R",
+    "size_bytes": 53774,
+    "sha256": "efa580b6666fe07b6f74d15e4aa55910e7ef186213bee47b5c407414c19540c3",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Loop/cp_pseudo_loop_simple_cp_mp.R",
+    "size_bytes": 46912,
+    "sha256": "cf77505fd375bee40463f527698bd48e046fa0ac16fe343dafa7155cc01e5a12",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Loop/cp_pseudo_loop_simple_cp_mp_Historical.R",
+    "size_bytes": 37065,
+    "sha256": "8641f838025187ad43dab3340d0948c0a8ccd39728f2002a1cbe92d294abfb88",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Loop/heterogeneity_loop.R",
+    "size_bytes": 62958,
+    "sha256": "a8f2e584a999d162dcd96e47a42d8fadb45dd10a59ee85261abba9b732ae919a",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Loop/marriage_heterogeneity_loop.R",
+    "size_bytes": 59728,
+    "sha256": "f2e896c7b5a4b7c87e8da71c65fda4350fb385bd117710ea371fa5a5ca43800f",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Loop/marriage_penalty.R",
+    "size_bytes": 56091,
+    "sha256": "ddcb7a9892f6cb36e3b4ca2a8335f0e2f25c2c4b4922c6a525549fca3eccb16f",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Loop/panel_loop.R",
+    "size_bytes": 15878,
+    "sha256": "3acc0e8b37d11eef97d9668700dd6707af5d4f34e26dff41f2207f6f7d7cb406",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Loop/panel_loop_simple_cp_mp.R",
+    "size_bytes": 22481,
+    "sha256": "7084cdb7d40feab4c8eb4f60dc5e448e95802d2404e5fbb04747a0f70f23996c",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Set-up/.Rhistory",
+    "size_bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Set-up/Figures_Organiser.R",
+    "size_bytes": 16380,
+    "sha256": "021212ca61fe290b7cc9a6148a889665686c7684ad71c0132d0245a722f42d86",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Set-up/PrepareFolders.R",
+    "size_bytes": 4553,
+    "sha256": "afd6b7804ed0e91608caac34401d3ac74db3db8694124321c600a27a43664373",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Tables/SourcesTable.R",
+    "size_bytes": 7179,
+    "sha256": "45f4cfd537c9c8cebff28a789106c778a0a53c58a279e71c99e233d56b5dca8b",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Code/Tables/SourcesTable_Historical.R",
+    "size_bytes": 3493,
+    "sha256": "e0265b1cba27203341e21bd740018de07535e3e9cb1d45f290028f7ac8d90b35",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "8bc759c6e0321b9d182f6beb5539b66df8f3e3d4e42b0a9dcb9efe4a17b6c838",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "a8e35b51ff8408961fe1c72dc4e025a5bda58661aed4dfad8f00c2378c8a5f50",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Continent_List.csv",
+    "size_bytes": 6330,
+    "sha256": "a06e325b537f409dbf2184814f3b5f7a624254a7a5edcea2c5aff363be558b0b",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/final_maternity_parental_leave_dataset.csv",
+    "size_bytes": 5377,
+    "sha256": "668330995ecda982897f4a2b029a5fc4af7d2f2843fb4b29e9852ab0cf00f2ed",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/MaxLeaveData.dta",
+    "size_bytes": 7915,
+    "sha256": "0a15ff3d7976e6e04cdaa977557ba1a1ba171fd0e4262b6aaa583cb2b03b310e",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/RelevantWaves.csv",
+    "size_bytes": 10693,
+    "sha256": "b49035487aacb67b350f26ff8cdd9add5d71a289a333a1ee0a02d4d0a3acd862",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Afghanistan_info.csv",
+    "size_bytes": 157,
+    "sha256": "68d6ce56ebe09ea8e5557bf11f85c37d1bbea78f5862f0b9af92f7b6f81d3411",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Albania_info.csv",
+    "size_bytes": 156,
+    "sha256": "6d28356a6c101deee3dcfda147806172a6196307a40ce6590cb9b010c10063d5",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Algeria_info.csv",
+    "size_bytes": 158,
+    "sha256": "27262dd9b27d49069c5a28b972d886f817ba143723147586cb054d79662bc44f",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Angola_info.csv",
+    "size_bytes": 168,
+    "sha256": "dfcc7cbe45b2ef7250af12344d581bf4e4efdf5f52ca863f6193efaab2ac28f2",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Argentina_info.csv",
+    "size_bytes": 161,
+    "sha256": "71d0e009e8cd814282dbb666f3d0fb5813166512dbdee145c3868ddc00294352",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Armenia_info.csv",
+    "size_bytes": 160,
+    "sha256": "4cb78005256cdd0048fdae772c5145e69c9f3ffffc695928ba3a9be363259adc",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Bangladesh_info.csv",
+    "size_bytes": 162,
+    "sha256": "7603a884994b5169b6d16ea479406b9386064a0dd121050e7777e05ab68f5b11",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Belarus_info.csv",
+    "size_bytes": 161,
+    "sha256": "e4cc3bf373eaf014d5784a9641c7a4e432968370c40bee92128a5c6958b57bc0",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Belgium_info.csv",
+    "size_bytes": 157,
+    "sha256": "7775ed6c05e47743652f7031f9dd5d390eb7206bfe7e8c6585be44c0dfeb3ae4",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Benin_info.csv",
+    "size_bytes": 161,
+    "sha256": "585386f57ebbc0301452d511fd049819412169c2e5c789562f5553317d24611f",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Bolivia_info.csv",
+    "size_bytes": 161,
+    "sha256": "85fe1152bed65550cda6a8ca87f5f991c9a90fbf79c1b5cd0eaf91d0f1a56a05",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Botswana_info.csv",
+    "size_bytes": 160,
+    "sha256": "834e7cb8d377a75492647a0dc8ea2f723c88f2dcb0e6676e10dadc55fcfabc5a",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Brazil_info.csv",
+    "size_bytes": 162,
+    "sha256": "d4813bf2362b1c0d516157d074f938e8a0da5b2c688e67149a4d69d483ed3f1b",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Bulgaria_info.csv",
+    "size_bytes": 158,
+    "sha256": "ccb7c92eefba5b675e6f0189374db2ca91467092c554fba1915e4577bc21e054",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Burkina Faso_info.csv",
+    "size_bytes": 161,
+    "sha256": "d1142fc36663d11d3736c77c2e8bb873cd11df6586b82277f43681d4dc7b8eca",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Burundi_info.csv",
+    "size_bytes": 157,
+    "sha256": "b9217e87e3fbe258a8511d3aa43e07c6388404670411263cd48d3df270da1e8d",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Cambodia_info.csv",
+    "size_bytes": 161,
+    "sha256": "287e272252970c7bfe758ae8cb4597e28e0ef7e3b0cdd2811a6bd372d362e079",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Cameroon_info.csv",
+    "size_bytes": 161,
+    "sha256": "fdd7eb75f4b78e580f8da63a9786eea072485c18fc407c951f4847dc35e93510",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Canada_info.csv",
+    "size_bytes": 160,
+    "sha256": "2d4b7d4c4eb4fbd1c3d6aa62ada5a32c5f5e0deeb851dfd9ec592e00bd7b2287",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Chad_info.csv",
+    "size_bytes": 157,
+    "sha256": "9000c87f824acd9c70d4518bccb62d1fd8ceef6d0fc17b4909987d3ac417b19c",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Chile_info.csv",
+    "size_bytes": 158,
+    "sha256": "995f0ae8589f212ac4974707e97b5ed4bea46af814f9917fc424ce68c28fb3c9",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/China_info.csv",
+    "size_bytes": 172,
+    "sha256": "37c42d3fbd10994f2223d74fff32588d474b81c1a1be7a93547cfdf7f68378c5",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Colombia_info.csv",
+    "size_bytes": 161,
+    "sha256": "ddd2fc63d93d6524c301a7b0ae03491610fc1e8a505e61c52d14adde44cc24f5",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Congo, Dem. Rep._info.csv",
+    "size_bytes": 157,
+    "sha256": "015707033643162842d0e08f9cc2aae98988e988b9176bef094a40e51770bb3e",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Congo, Rep._info.csv",
+    "size_bytes": 156,
+    "sha256": "a238b289dc9e388a98ae7cb9880c55c339e82fff35e4a903b446af6df18d02af",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Costa Rica_info.csv",
+    "size_bytes": 160,
+    "sha256": "09ec26be7d5cbc0fadac726e5b6eb1acbe7e87fb334fb35a9b9c30d0f43791c0",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Cote d'Ivoire_info.csv",
+    "size_bytes": 158,
+    "sha256": "9b444305fe55caf6973eb25b593bf39552405a4d5525ff904773662133d7f0d6",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Croatia_info.csv",
+    "size_bytes": 158,
+    "sha256": "1ca264752cbede6ee2b34d9fc1f6ef08ff5741330f5c2101e94bddca274b8861",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Cuba_info.csv",
+    "size_bytes": 161,
+    "sha256": "a060113beb4e135d0ebc442cdfb333a94d4da13196b8b3beb8f0d5210e281f46",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Cyprus_info.csv",
+    "size_bytes": 158,
+    "sha256": "8dbc4df73c2a8cb7fccf5bf6e135c8bf82bcb437a8e9723b85ba90074e18d674",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Czech Republic_info.csv",
+    "size_bytes": 157,
+    "sha256": "db23d857115ef09a7d27125dfa5080107909ef27e46709ee37c48c5ae079f026",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Dominican Republic_info.csv",
+    "size_bytes": 161,
+    "sha256": "ad5a4c05711a20395b7f5cab7a599c3fc21e85c4fbf442853c99c5c0cd53e286",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Ecuador_info.csv",
+    "size_bytes": 161,
+    "sha256": "d7c6f8a3a73d264e76a9d76d55c3c965cf69546795739f8ce02380b79a20eeae",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Egypt_info.csv",
+    "size_bytes": 162,
+    "sha256": "584feb95ae3ca8ba6ed703de25640c167d685c030257be31de0d8cde0094d9dd",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/El Salvador_info.csv",
+    "size_bytes": 161,
+    "sha256": "b0fe62a70506f88f6e51ce7e780c0f43a41252707e8fda6ad69bfd80e0a75e04",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Estonia_info.csv",
+    "size_bytes": 158,
+    "sha256": "433d2c833c58effa7803a6a810d5f2cec40557df8e4236a735066518500f71bc",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Ethiopia_info.csv",
+    "size_bytes": 158,
+    "sha256": "0cec521833f7ccf8f924040034a2e62872f56892b8edf02d90227bd94dc6b83f",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Fiji_info.csv",
+    "size_bytes": 160,
+    "sha256": "41be24864541a0d4cfb606dac2384c22aa14b4a3879a7d615b539e829ae50ebb",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Finland_info.csv",
+    "size_bytes": 158,
+    "sha256": "2141d604814d0012cf0c3e04949dc05fcca0d38215a4206996d5746b85efcbaa",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/France_info.csv",
+    "size_bytes": 158,
+    "sha256": "bac9cd05e491d7e587c306d9624ab64742826fdbf43df911d4c25043f42782a0",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Gabon_info.csv",
+    "size_bytes": 157,
+    "sha256": "f16e498301e4ae6405c4bc3aadb33a9a340f8a7d366f8469ecbfb27d7fccee69",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Gambia_info.csv",
+    "size_bytes": 157,
+    "sha256": "77eb21675045fe5acc9f2d6192a82437582174e53a7a257891d66b051f1de32d",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Georgia_info.csv",
+    "size_bytes": 157,
+    "sha256": "b6e4a23bd6fcf86ba4c5a014133f6f98681ba738a9cf1d85d957313bcd334916",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Germany_info.csv",
+    "size_bytes": 157,
+    "sha256": "aad179240f127f7193df167c9e802fc7bb00e8278aa46a0b5957bec03ff41422",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Ghana_info.csv",
+    "size_bytes": 161,
+    "sha256": "e70b09ba55b93428d7024b67dca4cf978956bc5ddd8e095a5eebc28a69c85332",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Greece_info.csv",
+    "size_bytes": 161,
+    "sha256": "9ae56d61d3321323b35cd6f79e75af07eafba16afc8e55703520c40000aa1ceb",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Guatemala_info.csv",
+    "size_bytes": 161,
+    "sha256": "aa825b7f36ce739be398ac2ab8c730758fa845719946195f2dc9e9e73f121fd6",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Guinea_info.csv",
+    "size_bytes": 161,
+    "sha256": "5a801a6f7a8eae7f2754c53f2f2ae5411c245ac3d70e27faf7017965c55a543d",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Guyana_info.csv",
+    "size_bytes": 156,
+    "sha256": "fdc2d20fb144dfb93492d824dce3d4787e7c34c49b3d44656f2e09a17764340b",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Haiti_info.csv",
+    "size_bytes": 161,
+    "sha256": "d67edc7d7ac25389b069f6e956b131d6272ce773c8fde764e37ac02f5e67eaaa",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Honduras_info.csv",
+    "size_bytes": 161,
+    "sha256": "de71b9b625acf0c23e095ab0a6b34cf1efa21d5883ea65173874c183fb0e024c",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Hungary_info.csv",
+    "size_bytes": 161,
+    "sha256": "131558809bf53140a047b72bbdb308b8fa192e6473e50d62c9c03952c27ed44d",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Iceland_info.csv",
+    "size_bytes": 158,
+    "sha256": "1bb8eb23f99cc6ae4f98843b563201b2a8aa3f9e433a6fb27e318de4362aef7b",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/India_info.csv",
+    "size_bytes": 159,
+    "sha256": "2d993bd5fc3a3550920033297ab8fd4017c6c5f3eb775f97ebcc8610f91f1cbd",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Indonesia_info.csv",
+    "size_bytes": 162,
+    "sha256": "0daca830f30dcfaa7d4192b9b28fba8802758e80956f864695ade679bbd138d1",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Iran_info.csv",
+    "size_bytes": 160,
+    "sha256": "390d5cfb62a5fa70c1b53d0096ddd8d817dde75fc91242b61649ea1b47fe0499",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Iraq_info.csv",
+    "size_bytes": 160,
+    "sha256": "587af8a5050e48954fd0f36cdeba66c24dbc50970ca3c8c4a1726b83a12f4eec",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Ireland_info.csv",
+    "size_bytes": 157,
+    "sha256": "0969b26b180c2dc7c88d7ce32dea1f3e197354b9b7634daf958c0b2913db3ac2",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Israel_info.csv",
+    "size_bytes": 157,
+    "sha256": "45eda1db8e01fbfaa3908663a3737b0530bcd85e2a48f0470687f132e364fff8",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Italy_info.csv",
+    "size_bytes": 157,
+    "sha256": "9b94d27ad0a149a2a048613969ab5e50c9546d8828ed0034262b7314423dba8b",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Jamaica_info.csv",
+    "size_bytes": 160,
+    "sha256": "524c8c7aeea4a85b32bf8c9e040a13cfc6b40d42d8732a0508ec9bca4e37f084",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Japan_info.csv",
+    "size_bytes": 156,
+    "sha256": "131db36deaff1f41b70d7a059255c03d79638ec9d8cdfc72f442c8cc4b9c150f",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Jordan_info.csv",
+    "size_bytes": 160,
+    "sha256": "53df5e1892d7541a5f51d3051d39f4d6799cf12b968877aeb6f0f42eb42e45da",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Kenya_info.csv",
+    "size_bytes": 161,
+    "sha256": "39cf29af52a49bb74b896e83fe5a37eaf1be13db268b27585737db035e2cf8ed",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Korea, Rep._info.csv",
+    "size_bytes": 158,
+    "sha256": "b675e7bb1fb6a96577de8f72945184cae74a2623866a5f8fccf0400e5e77452d",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Kyrgyz Republic_info.csv",
+    "size_bytes": 157,
+    "sha256": "9b9bdc1f38fc3f42d85d7dfff7bbb0161828dbb1a3c6b0f9475d58aee8894463",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Laos_info.csv",
+    "size_bytes": 160,
+    "sha256": "ece939ad8ab746f8dc3d34f4a25fa60cc832ce62e59b6707eb9be464fd886ea0",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Latvia_info.csv",
+    "size_bytes": 158,
+    "sha256": "6a791581114fb8a96a7b6ae81183a814cf88d814832fddea6387aa6452fea414",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Lesotho_info.csv",
+    "size_bytes": 160,
+    "sha256": "0282bf908192f4029661b35d85e9306a6ba7af3e9609ae999965c2e1335e42a1",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Liberia_info.csv",
+    "size_bytes": 159,
+    "sha256": "47a61d7871c3e972392bafe4375bcb81fb10b42fca85394426f12e5f16416d9c",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Lithuania_info.csv",
+    "size_bytes": 156,
+    "sha256": "971d6a80b8347204b5243343a8eadc831096b12eece403b5a3d73ec543a7168e",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Luxembourg_info.csv",
+    "size_bytes": 157,
+    "sha256": "c94953fa8f2402ce2ce41689aad373bb293009906361065f1c4cc0b52f8874bb",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Madagascar_info.csv",
+    "size_bytes": 157,
+    "sha256": "b4664fe07f7ea065228bea7024c634372fc3cde9da2140fb302e9e2443d4dbcb",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Malawi_info.csv",
+    "size_bytes": 161,
+    "sha256": "70ed235a0270ccd65bf6536edc906be37762c1c9c769ac53a5d2e369fae89c96",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Malaysia_info.csv",
+    "size_bytes": 160,
+    "sha256": "14c6bdf928149e56ecceb621c9c1006eaba03f1cf81744495aa8316c8a0e92ee",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Maldives_info.csv",
+    "size_bytes": 156,
+    "sha256": "a6f8121dce12fed1c0dd7fcf64c3e43a041a44e1419fe4fac3eb8ff4a87ddddb",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Mali_info.csv",
+    "size_bytes": 161,
+    "sha256": "da18b81cc728cde17cbbd2be1b88f8ea6ff4698a7dbf0a8ff5deb099a0882afa",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Mauritius_info.csv",
+    "size_bytes": 160,
+    "sha256": "0596981e07183e8bf51f46e71efd79ef4c37426735a5955ecc1a2dba2929bcec",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Mexico_info.csv",
+    "size_bytes": 162,
+    "sha256": "4d9260bc8eb9262ccf47fcd40bb2ae600cb2a08cc268587a3fb4bdb5d7138072",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Moldova_info.csv",
+    "size_bytes": 156,
+    "sha256": "cd5aaa2d52969cf5fd2828e575c7b8ebba73c5b9a6979ab740e1912039560044",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Mongolia_info.csv",
+    "size_bytes": 159,
+    "sha256": "28583f05f702911d5aaaa99ff7ac78e42f90b294b2eef30fc456c14d07345247",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Morocco_info.csv",
+    "size_bytes": 161,
+    "sha256": "bdafcab0fb3bfee17326756894a2826934b785abe17c0b3c1420cafdae09bf9b",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Mozambique_info.csv",
+    "size_bytes": 161,
+    "sha256": "80e607a3d948f7073bfc683a36337db6c643eae699104fc022f638df14104210",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Myanmar_info.csv",
+    "size_bytes": 161,
+    "sha256": "f2ecee9b35e802d6553bc16fad7fcf93522b1d4d6e65ee8433bd772635375161",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Namibia_info.csv",
+    "size_bytes": 157,
+    "sha256": "ac4a1e07f5945bda67b5d3d12187c13d0986b39033c6d2835e3e9342e9225e35",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Nepal_info.csv",
+    "size_bytes": 161,
+    "sha256": "07d4eedb4583847eb1adae319cd2a8a8bbfe5b7bf1abb9f57fc6b7be55fcc1c2",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Netherlands_info.csv",
+    "size_bytes": 157,
+    "sha256": "633847c302e34971706abba2e42b5656fc851730d47c0ea07764dac7e25909ad",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Nicaragua_info.csv",
+    "size_bytes": 161,
+    "sha256": "1e48104257c6d64ac22f7d2c05816165894f681918a6ae5e74fef22fcd7183f9",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Niger_info.csv",
+    "size_bytes": 157,
+    "sha256": "02020063cc33ae1dfa62e9ad43913b05e3794cc8bf4176ecc0aeac7a9288c253",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Nigeria_info.csv",
+    "size_bytes": 158,
+    "sha256": "ca89126ab858002a90d021378e3ae93e534ae9f0bea86cc3acb96ad0a0d873c1",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Pakistan_info.csv",
+    "size_bytes": 157,
+    "sha256": "07aff18292ccf5ac44720fb059140212ec01aa42c400ec332e5853e5def91c45",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Panama_info.csv",
+    "size_bytes": 160,
+    "sha256": "76a8dc6649a9a41138df888ab670c989b5218e58fb71806210da5263775829fb",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Papua New Guinea_info.csv",
+    "size_bytes": 160,
+    "sha256": "a20ecc493a0843a1b5aae6dd305775a94deaa7ee40e030072fa4f1f5ba3e225d",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Paraguay_info.csv",
+    "size_bytes": 160,
+    "sha256": "e8d9404d03807c9970bb018a4f186a51777547b52aebe2309469e3430c9cb30d",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Peru_info.csv",
+    "size_bytes": 161,
+    "sha256": "84d7b59f935fb2272c7851af78503d30b94f9e4e73f095332fa3129670c8e7ea",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Philippines_info.csv",
+    "size_bytes": 161,
+    "sha256": "e0ab4ca6a04d4c99bd831623e1ebf0e50e232d1305b050cad3d3a8e664a6f91d",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Poland_info.csv",
+    "size_bytes": 158,
+    "sha256": "f0ef6bc1ec1eeb4a8bb0097185943ea7aaa0e0d386b32d2dca4fd0c1df0656ae",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Portugal_info.csv",
+    "size_bytes": 161,
+    "sha256": "eeeabe8811a7278b42e2f4087a3615852b5aa63299b1d91569bbcb21d41d9994",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Puerto Rico_info.csv",
+    "size_bytes": 160,
+    "sha256": "adaa1c3ab6ddc12ee219244c7f1726a668bf2cc5d4168d688b1b206e5006506e",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Romania_info.csv",
+    "size_bytes": 161,
+    "sha256": "863bd797dcfcb74ea9e00e6ce5d3d2a5e262122538d1ce451bef839c2914cc26",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Russian Federation_info.csv",
+    "size_bytes": 161,
+    "sha256": "b6a9b9f924c4e15062f6cf9eaf3be9e2ae8fc8a52b000abe82d59752c4cdc10c",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Rwanda_info.csv",
+    "size_bytes": 161,
+    "sha256": "4791799f06712b3a809e86b43dfd3b3c018104355ce39ea095aaaec012bb5e1c",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Senegal_info.csv",
+    "size_bytes": 161,
+    "sha256": "150d5bf1e2d20cc93251dd3e401c963586732583341143154c78fa30a3144aa4",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Serbia_info.csv",
+    "size_bytes": 157,
+    "sha256": "55eca25881616c85e0b7043fd198682be846669a24d05e6e5e36dff8afc81639",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Sierra Leone_info.csv",
+    "size_bytes": 159,
+    "sha256": "d023c4e283e10ee8c23791aeec17f313879f68cfc0752b96d5daaea08b89e003",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Slovak Republic_info.csv",
+    "size_bytes": 157,
+    "sha256": "0075867738e33b675a49268d59dede7e3583627d38dc92474bc468d6222a4261",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Slovenia_info.csv",
+    "size_bytes": 157,
+    "sha256": "3d8fd76814f35b3265d1a89d9cf910a7bd1f011d3bd41016ad588630573117cb",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/South Africa_info.csv",
+    "size_bytes": 161,
+    "sha256": "f0eb3b9787d85c3993a9f7216551f22feaccde896bcfcfce591f61f536e032ac",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/South Sudan_info.csv",
+    "size_bytes": 159,
+    "sha256": "c1292cb189ab6f732089b59efc0b0bc5732e1dc92bb774e1fb7d67a8ec7f62cd",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Spain_info.csv",
+    "size_bytes": 161,
+    "sha256": "203fdff1f0c2ad6f0dfc90d7a299a629c7965d61b08af1f2f79e225c6d9f39ba",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Sudan_info.csv",
+    "size_bytes": 161,
+    "sha256": "7d9ba751668cc9f44b5e8820f96d0cb751e5cc76503f29d106ad2260686f0bde",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Suriname_info.csv",
+    "size_bytes": 159,
+    "sha256": "e24862ded02d5de00cef7a1611053c99971c22dfe6f7a0be24cef91f26a68d84",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Table_DataSources_Summary.csv",
+    "size_bytes": 12304,
+    "sha256": "8879dd017826fca76bbdfa14b7b105e971f03afb75f7216f9734243e07a86c27",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Taiwan_info.csv",
+    "size_bytes": 158,
+    "sha256": "ecd216d28a66aaa4dfd1ca6e36e6e1f89b5c657db0abd71e941a9a68b67b4feb",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Tanzania_info.csv",
+    "size_bytes": 161,
+    "sha256": "cf0499dc3034a4c2b50bc155e129dd209a527010b0f37aaaf008ed4024669fda",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Thailand_info.csv",
+    "size_bytes": 161,
+    "sha256": "81496e3382eb61233efcb8037e95b1d5cb1e3f5e1c460f46aecdc80da206a3c1",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Timor-Leste_info.csv",
+    "size_bytes": 156,
+    "sha256": "f5b37f3f174f95a17e66562535904b97c73dfb68574a00ca601db12cad5edd47",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Togo_info.csv",
+    "size_bytes": 160,
+    "sha256": "9b640f1bc31183bfc0ca6fe3d645990232335cb7c932b01a21cd6b03c30b8404",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Trinidad and Tobago_info.csv",
+    "size_bytes": 160,
+    "sha256": "723e5cd16247eead2bea2e1cfbaaab174834c2bc22930c512b6865586c065d0c",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Tunisia_info.csv",
+    "size_bytes": 169,
+    "sha256": "0ec33b42db2b4488839156bde6a14eab29fa6f0bf0e0ebb160e988e1a8563cc5",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Turkey_info.csv",
+    "size_bytes": 161,
+    "sha256": "f9ceff6db2ac9ca54c65e0e4eb5260fe17fcf47487020ff172e9c49291fff5e8",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Uganda_info.csv",
+    "size_bytes": 161,
+    "sha256": "8dd414d59d2ca15f36e6bff81cfa737bda635ce369839547551e05d85410981c",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/United Kingdom_info.csv",
+    "size_bytes": 140,
+    "sha256": "2ab09b4488665be1b9fdce722edb72b1367949eedeef15f54ae23c2ef06cc865",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Uruguay_info.csv",
+    "size_bytes": 160,
+    "sha256": "9653f0a823e3aef949cf3f9b17e742e46af731b8f74720332bb8c4fb43e4a44a",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Venezuela_info.csv",
+    "size_bytes": 161,
+    "sha256": "2b760c1ef18ab362546bba4b635e411cda8b2a30064f2ec2168140a462989144",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Vietnam_info.csv",
+    "size_bytes": 162,
+    "sha256": "b19c28ac8ba5160d8fb9120b4d621c59fe6b53810a35cd7c50627c98ee1f0cf0",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Zambia_info.csv",
+    "size_bytes": 161,
+    "sha256": "aeab6a7ea07820bb4e81edd20708f454d183d8c484e9a56e9c090e46d66b66cf",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/Summaries/Zimbabwe_info.csv",
+    "size_bytes": 160,
+    "sha256": "6fd3d7d75ef17cb8659851aff791c9f837b4b0dff6c78b351077cdc21a55b3ac",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/WDI_indicators_24Feb23.csv",
+    "size_bytes": 726101,
+    "sha256": "c7e4c875d94cdbb604af14f536f6e26b7493b54eadea9ab3356635e357006995",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Data/Other/WDI_Population_Yearly.csv",
+    "size_bytes": 479627,
+    "sha256": "e8424754f0149379e5ad5b5c2b378406c7d73eaaf58246bed3706d10ce85f51a",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/Output/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "a99bfde2d1de9daf82966a07a9a0b7ba790722f854f707e674435983dcbd2a52",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "The Child Penalty Atlas - Replication/README.pdf",
+    "size_bytes": 198042,
+    "sha256": "414511bff78dc1b62ff2008ee9d747860324deca89f02141992f15fb978cae72",
+    "role": "documentation",
+    "language": null
+  }
+]

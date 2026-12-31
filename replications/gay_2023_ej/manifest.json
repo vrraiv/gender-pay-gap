@@ -1,0 +1,42 @@
+{
+  "study_id": "gay_2023_ej",
+  "title": "The Intergenerational Transmission of World War I on Female Labour",
+  "authors": [
+    "Victor Gay"
+  ],
+  "year": 2023,
+  "venue": "The Economic Journal",
+  "doi": "10.1093/ej/uead029",
+  "archive_source": "Zenodo",
+  "archive_url": "https://zenodo.org/records/7762881",
+  "archive_doi": "10.5281/zenodo.7762881",
+  "license": "cc-by-4.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "3 Replication package/script/gay_2023_analysis.do",
+    "3 Replication package/script/gay_2023_data.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "ftools",
+      "heckman",
+      "ivreghdfe",
+      "reghdfe"
+    ]
+  },
+  "required_datasets": [],
+  "retrieved_at": "2026-12-31T23:23:24Z",
+  "archive_filenames": [
+    "3 Replication package.zip"
+  ],
+  "archive_sha256": {
+    "3 Replication package.zip": "b1c92a9e383bca93aa5424f64a10971c0054c4a4844409bf7a0f8866f822b06a"
+  },
+  "total_files": 140,
+  "total_bytes": 19207736,
+  "notes": "End-to-end push-button Economic Journal Zenodo package (record 7762881; 140 files, 19.2 MB) bundling digitized French historical census datasets (.dta/.xlsx/.csv) and complete Stata replication scripts."
+}

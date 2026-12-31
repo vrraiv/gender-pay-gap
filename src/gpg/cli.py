@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import json
+import re
+import time
 from collections import Counter
 from pathlib import Path
 
@@ -268,6 +270,39 @@ def cmd_fetch_url(
     except GatedArchiveError as exc:
         typer.secho(f"GATED_OR_SKIPPED: {exc}", err=True)
         raise typer.Exit(code=2) from exc
+
+
+@app.command("fetch-queued-dataverse")
+def cmd_fetch_queued_dataverse(
+    delay_seconds: float = typer.Option(4.0, "--delay", help="Pause between Dataverse API calls."),
+    max_mb: int = typer.Option(150, "--max-mb"),
+) -> None:
+    """Retry open Harvard Dataverse packages deferred by HTTP 429 rate limiting."""
+    manual = read_jsonl(CATALOG_DIR / "manual_retrieval.jsonl", ManualRetrievalItem)
+    dv_re = re.compile(r"(10\.7910/DVN/[A-Za-z0-9]+)", re.IGNORECASE)
+    fetched = 0
+    for item in manual:
+        if "harvard dataverse" not in item.source_portal.lower():
+            continue
+        m = dv_re.search(f"{item.url} {item.doi or ''}")
+        if not m or not item.study_id:
+            continue
+        pid = f"doi:{m.group(1).upper()}"
+        try:
+            man = fetch_dataverse_package(
+                study_id=item.study_id,
+                persistent_id=pid,
+                title=item.title,
+                max_mb=max_mb,
+            )
+            typer.echo(f"Fetched {man.study_id} ({pid}): {man.total_files} files")
+            fetched += 1
+        except Exception as exc:
+            typer.secho(f"Skipped {item.study_id} ({pid}): {exc}", err=True)
+        time.sleep(delay_seconds)
+    if fetched:
+        build_master_catalog()
+    typer.echo(f"Completed queued Dataverse pass: {fetched} newly ingested.")
 
 
 if __name__ == "__main__":

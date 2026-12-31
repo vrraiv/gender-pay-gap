@@ -1,0 +1,97 @@
+{
+  "study_id": "andresen_nix_2026_ej",
+  "title": "You Cannot Force Me Into Caregiving: Paternity Leave and the Child Penalty",
+  "authors": [
+    "Martin Eckhoff Andresen",
+    "Emily Nix"
+  ],
+  "year": 2026,
+  "venue": "The Economic Journal",
+  "doi": "10.1093/ej/ueaf057",
+  "archive_source": "Zenodo",
+  "archive_url": "https://zenodo.org/records/15837650",
+  "archive_doi": "10.5281/zenodo.15837650",
+  "license": "cc-by-4.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [
+    "make",
+    "python",
+    "r",
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "3-replication-package/code/main.do",
+    "3-replication-package/code/master (Martin Andresen's conflicted copy 2025-05-29).do",
+    "3-replication-package/code/master.do",
+    "3-replication-package/userprogs/lpdensity-master/Python/lpdensity/docs/Makefile",
+    "3-replication-package/userprogs/lpdensity-master/Python/lpdensity/docs/build/latex/Makefile",
+    "3-replication-package/userprogs/rddensity-master/Python/rddensity/docs/Makefile",
+    "3-replication-package/userprogs/rddensity-master/Python/rddensity/docs/build/latex/Makefile"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "a2reg",
+      "avar",
+      "dataex",
+      "distinct",
+      "estout",
+      "esttab",
+      "fastxtile",
+      "ftools",
+      "group3hdfe",
+      "gtools",
+      "ivreg2",
+      "ivreghdfe",
+      "moremata",
+      "outreg2",
+      "ranktest",
+      "reg2hdfe",
+      "reghdfe",
+      "tuples",
+      "unique",
+      "xmiss"
+    ],
+    "r": [
+      "data.table",
+      "ggplot2",
+      "lpdensity",
+      "rddensity",
+      "rdrobust"
+    ],
+    "python": [
+      "lpdensity",
+      "math",
+      "numpy",
+      "os",
+      "pandas",
+      "pathlib",
+      "plotnine",
+      "random",
+      "rddensity",
+      "rdrobust",
+      "re",
+      "scipy",
+      "shutil",
+      "sklearn",
+      "statistics",
+      "sympy",
+      "sys",
+      "warnings",
+      "zipfile"
+    ]
+  },
+  "required_datasets": [
+    "norwegian_ssb_registers"
+  ],
+  "retrieved_at": "2026-12-31T23:11:03Z",
+  "archive_filenames": [
+    "3-replication-package.zip"
+  ],
+  "archive_sha256": {
+    "3-replication-package.zip": "9d80173ed0cc81e636fb1bd63dd651b2e9a14e45449c066b5213975587f18803"
+  },
+  "total_files": 873,
+  "total_bytes": 32965448,
+  "notes": "Official Economic Journal replication package downloaded from Zenodo (record 15837650, 873 files including Stata/R/Python code and collapsed/auxiliary data files)."
+}

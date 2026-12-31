@@ -1,0 +1,16 @@
+[
+  {
+    "relative_path": "Ambiguous Incidents Survey_Soc Sci_Open_Short.xlsx",
+    "size_bytes": 50304,
+    "sha256": "9c94e91d38c7b8fb69e7fa9186f66f4790eb78b518b2900635a851df2c046304",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "Metadata_Ambiguous Incidents.docx",
+    "size_bytes": 15116,
+    "sha256": "42c5d66a2a17b4465a50e5edc36368bfc6af25fb15f80b11b41173994ec329f6",
+    "role": "documentation",
+    "language": null
+  }
+]

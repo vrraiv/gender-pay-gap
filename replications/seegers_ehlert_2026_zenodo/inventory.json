@@ -1,0 +1,72 @@
+[
+  {
+    "relative_path": "Seegorsson-replication-package-gendered-training-returns-755126c/.gitattributes",
+    "size_bytes": 66,
+    "sha256": "1a1dbe176bc233b499d35a57db7513f2941c99ab9759f177830c9149be99005b",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Seegorsson-replication-package-gendered-training-returns-755126c/1_0_master.do",
+    "size_bytes": 48384,
+    "sha256": "3ed8c9df76be0bc0adb9466a22bf4e42445d947ffe230089e156518b7ca7128b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Seegorsson-replication-package-gendered-training-returns-755126c/1_1_imputation.do",
+    "size_bytes": 14209,
+    "sha256": "0cf90fd28973ebd0c9deccfcd830cc117ddcf7e594a75d1c20bbbdd341be3661",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Seegorsson-replication-package-gendered-training-returns-755126c/1_2_merge.do",
+    "size_bytes": 9023,
+    "sha256": "e7b1027d65810eee2c18bbdceb6934096d143ea45a9987d0ea1a27a3509dc184",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Seegorsson-replication-package-gendered-training-returns-755126c/2_1_descriptives.do",
+    "size_bytes": 19412,
+    "sha256": "8c36dba05991a37a5be95676ef077621e70ba3f7acdc7d2a08eb89f2f69b220e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Seegorsson-replication-package-gendered-training-returns-755126c/2_2_multivariat.do",
+    "size_bytes": 27877,
+    "sha256": "897fc9f5845357465452ff4ecd0033b82ff61147dfbcda3629826710ea924d69",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Seegorsson-replication-package-gendered-training-returns-755126c/2_3_robustness_checks.do",
+    "size_bytes": 47808,
+    "sha256": "b118fa64b71641cdfecb2457c862ff3f56bf6e3b127e3979732f162718d253e5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Seegorsson-replication-package-gendered-training-returns-755126c/CITATION.cff",
+    "size_bytes": 453,
+    "sha256": "c4b01e8ac9fd49c1fd3c18fb43f059977ba0b82d0ebae0416048c5475ef6e970",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Seegorsson-replication-package-gendered-training-returns-755126c/LICENSE",
+    "size_bytes": 1070,
+    "sha256": "e44a53f4b69fa17a41c4aa5127588e8f51cf7490623785dd8106cfd9c7a73435",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Seegorsson-replication-package-gendered-training-returns-755126c/README.md",
+    "size_bytes": 4086,
+    "sha256": "3a6a2c2932733147d635d772b833b175f41acb2f53f12f6403ccf94d730f19cb",
+    "role": "documentation",
+    "language": null
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "relative_path": "b1x2.ado",
+    "size_bytes": 44559,
+    "sha256": "9bc1a3d41d7801cf1f778058f0ba23b1ddc636b8056254ffebed7979ec291875",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "b1x2.sthlp",
+    "size_bytes": 15782,
+    "sha256": "cd9e43999b58bea60de88046f9b92d75cb339fc2a1e46e23eb0f88d3d99ab56d",
+    "role": "documentation",
+    "language": "stata"
+  }
+]

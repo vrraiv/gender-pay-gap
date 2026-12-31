@@ -1,0 +1,82 @@
+{
+  "study_id": "sogaolu_2026_borealis",
+  "title": "The Long-run Impacts of Parental Leave Policies on the Motherhood Penalty: Evidence from Canada",
+  "authors": [
+    "Moyosore Sogaolu"
+  ],
+  "year": 2026,
+  "venue": "Borealis Research Deposit",
+  "doi": null,
+  "archive_source": "Borealis Dataverse",
+  "archive_url": "https://doi.org/10.5683/SP4/8SLQMJ",
+  "archive_doi": "10.5683/SP4/8SLQMJ",
+  "license": "CC BY-NC-SA 4.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier2_public_microdata_rebuild",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "00_setdir.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "coefplot",
+      "esttab",
+      "outreg2",
+      "reghdfe"
+    ]
+  },
+  "required_datasets": [
+    "statscan_cis_slid",
+    "statscan_lfs_pumf"
+  ],
+  "retrieved_at": "2026-12-31T23:23:07Z",
+  "archive_filenames": [
+    "000_master.do",
+    "00_setdir.do",
+    "01_data cleaning.do",
+    "02_merge.do",
+    "03_appending.do",
+    "04_sampledata.do",
+    "05_workdata.do",
+    "06_penalty_before.do",
+    "07_estimation.do",
+    "07_estimation_heterogenietykids.do",
+    "07_estimation_income groups.do",
+    "07_estimation_post 2005.do",
+    "07_placebo.do",
+    "08_summarystats.do",
+    "08_summarystats_byinc.do",
+    "08_summarystats_bykids.do",
+    "09_births over time.do",
+    "0readme.txt",
+    "Read me.pdf",
+    "live births in canada 2004-2007.csv"
+  ],
+  "archive_sha256": {
+    "000_master.do": "99539b1e8faed77938c44662da2e1bbc629aa049201ce21aae0b92d2779d8e96",
+    "00_setdir.do": "e5dab7d70cc5f0bcc663249847a211ce1ee41a74dccc8fe9512ac7762cd7f476",
+    "01_data cleaning.do": "e42d905bcc5913cbd28f5d2b15effc80ed79b2427956021e76193522a743a973",
+    "02_merge.do": "2fa40dbd424a6b3652e5397763a533aa3afb6f5f5f6c38d999f4eb387fe6d177",
+    "03_appending.do": "9b09d21f1f97a71e4d501043bf5e8ad5c7c63f2489a99c6c5f9fd1c525ea6731",
+    "04_sampledata.do": "d585ecfa68eb62abe64e304275f6df5647148ff75e1acec0ee6104377ccbd7ae",
+    "05_workdata.do": "3396e0aef8b9badce4ef8b5e8de88f11be569232e10fd125b2156cc9ee336226",
+    "06_penalty_before.do": "3976a1e5d73254f7fb2bcc4a4e1116f3a17d24acb8dfb7bcb73ff01752f3e0bd",
+    "07_estimation.do": "22f7bf641afc774da0805ccfb5637b7c35af961317f471aeadca5653a9ddafa9",
+    "07_estimation_heterogenietykids.do": "5e9a642247b39dc0a2e4f83b4e88ebf9064c1897642907481b8fe1dd97392bbd",
+    "07_estimation_income groups.do": "b75820fc9f7a1d8b91af016721183d1292ed4baf2e15186dc9f5ba339766f42e",
+    "07_estimation_post 2005.do": "4937f559bb052930b0ccb55fe079e942c22344bd56744440214aed51020e9237",
+    "07_placebo.do": "da661cc4be2194a5be3e503bcf5528500bca08a3025d6a9c37ee14ec2e8c9f32",
+    "08_summarystats.do": "0e1233bc64001c5044e899269da5d3bcd0b347d734e004443268905426d06ab3",
+    "08_summarystats_byinc.do": "60275abb8001c775fc32feb7f092485da452d32680ebdfb1152e68cfb859d11d",
+    "08_summarystats_bykids.do": "3b10097a2c22c133c36cbce4735b13b40c7389477373bca6812c0e71903e9dd2",
+    "09_births over time.do": "7e452c6ef69392e3c3e097205becd2e457088ea5b83452801cc47e84bbc12409",
+    "0readme.txt": "4882f30656588011c2b2ce33c128a8e4da067f273056741e85ccdb23d7ccd556",
+    "Read me.pdf": "22e7420b512458f8ecf052cca0b1260bb574c5b17b539df121e1b3b97ddf44ab",
+    "live births in canada 2004-2007.csv": "17d84de9e943479da70f571a575d22d18c844a3f65563ee9aa80b4d6e1e4375d"
+  },
+  "total_files": 20,
+  "total_bytes": 229166,
+  "notes": "Borealis deposit bundling 16 Stata cleaning and regression scripts plus Canadian live-birth counts (2004-2007), operating on Statistics Canada survey microdata."
+}

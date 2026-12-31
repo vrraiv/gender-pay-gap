@@ -1,0 +1,128 @@
+[
+  {
+    "relative_path": "EEREV-D-24-01087-Replication/00_readme.pdf",
+    "size_bytes": 197435,
+    "sha256": "36e10391eda725bbd3f43d4536c0e4462ee62836c436c7f78486d27273e29068",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "EEREV-D-24-01087-Replication/0_master.do",
+    "size_bytes": 2238,
+    "sha256": "88d005fb775388d4d47c89b8532341d8712dc4407621d74d3a0f07039f5ba3a3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "EEREV-D-24-01087-Replication/Data/deciles.dta",
+    "size_bytes": 25719,
+    "sha256": "627c5de73bda33565cf4b094bea70e2dcfc2d70d5eda0dd586622a6f1a502cbd",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "EEREV-D-24-01087-Replication/Data/iso23.dta",
+    "size_bytes": 18162,
+    "sha256": "d9c3d7b599ef8f666a4aabd6c23ab6fd7b27a2dcda38551a4f366680515583d3",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "EEREV-D-24-01087-Replication/Data/isocode.dta",
+    "size_bytes": 2066,
+    "sha256": "69718c76efcb490529f5e169d0ebd299ce2127604f511261354a4b371e466e1d",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "EEREV-D-24-01087-Replication/Data/penalties.dta",
+    "size_bytes": 8235,
+    "sha256": "bbdd8b9ee3617d057d8da26e09ef7ed7bd6971a2a8ff8cb591afdfd539abcd1e",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "EEREV-D-24-01087-Replication/Data/PF3_1_Public_spending_on_childcare_and_early_education.xlsx",
+    "size_bytes": 99833,
+    "sha256": "fd8f9c44474f9ff139cd28d3e4b4304010efc87072c5768818a45dbc9b31f749",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "EEREV-D-24-01087-Replication/Data/PF3_2_Enrolment_childcare_preschool.xlsx",
+    "size_bytes": 194501,
+    "sha256": "f370d71ddcdb35a072dfdf387af0a0a4ac4d41445899cb12a4de4b00cd0dde17",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "EEREV-D-24-01087-Replication/Data/ZA7505_v5-0-0.dta",
+    "size_bytes": 66415887,
+    "sha256": "16407d91bcb9dff1ff246ee5a515a2089bd2d1ca8525e69a824b6212cc4743ce",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "EEREV-D-24-01087-Replication/PIAAC_0_import_PUF.do",
+    "size_bytes": 186630,
+    "sha256": "a07213f392a7de5d262db76f8d93a52804c5b66620c488083ffddade887ee400",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "EEREV-D-24-01087-Replication/PIAAC_1_data_prep.do",
+    "size_bytes": 1122,
+    "sha256": "92b767a600ea1002479ae14f8fbe8972dfad30b4c8da5d6a8d548b28c6a445be",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "EEREV-D-24-01087-Replication/PIAAC_2_edit.do",
+    "size_bytes": 40916,
+    "sha256": "a678b9118b2f49a6ec99e4f33d58189f707fae36420073cacd0a66fe0a562321",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "EEREV-D-24-01087-Replication/PIAAC_3_descriptives.do",
+    "size_bytes": 19996,
+    "sha256": "a044aefb9808bc0dc9a760cb5b5329290034145c6547ffed898aa898efecabea",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "EEREV-D-24-01087-Replication/PIAAC_4_results.do",
+    "size_bytes": 41506,
+    "sha256": "3f1eb6cbecb055e1f1d3eefd79169d7ec5a475a42a01458f90e235a900ab6f4f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "EEREV-D-24-01087-Replication/SOEP_1_edit.do",
+    "size_bytes": 4343,
+    "sha256": "7f2a9e5348363a9dfe12889df7403e992f84f9829cc7006e20ea397348b6bcb3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "EEREV-D-24-01087-Replication/SOEP_2_event_panel.do",
+    "size_bytes": 4210,
+    "sha256": "7798c7b007b09d43a558af887f0defcb35b04c7f3f048e9ec1e1b4e309cd9bf1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "EEREV-D-24-01087-Replication/SOEP_3_event_pseudo.do",
+    "size_bytes": 5182,
+    "sha256": "5658bbc7bfeb0889a6eb21eeeed523d6a3edf5950d6a242f96851f2e9cbfa5db",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "EEREV-D-24-01087-Replication/SOEP_4_event_cross_section.do",
+    "size_bytes": 6087,
+    "sha256": "d54e351a71155b2a3e563b21e39b629cb62d9805ac838c744770033c529dd938",
+    "role": "code_stata",
+    "language": "stata"
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "study_id": "nopo_2008",
+  "title": "Matching as a Tool to Decompose Wage Gaps",
+  "authors": [
+    "Hugo Ñopo"
+  ],
+  "year": 2008,
+  "venue": "The Review of Economics and Statistics",
+  "doi": "10.1162/rest.90.2.290",
+  "archive_source": "RePEc SSC",
+  "archive_url": "http://fmwww.bc.edu/repec/bocode/n/nopomatch.ado",
+  "archive_doi": null,
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier2_public_microdata_rebuild",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "nopomatch.ado"
+  ],
+  "detected_dependencies": {},
+  "required_datasets": [
+    "Peruvian National Household Survey (ENAHO) / MTPS Urban Wage Surveys"
+  ],
+  "retrieved_at": "2026-12-31T23:12:27Z",
+  "archive_filenames": [
+    "nopomatch.ado"
+  ],
+  "archive_sha256": {
+    "nopomatch.ado": "0a104b798899a4a1eaf959d768c2c1d7a22bdfd81368272224c11cf675da7b81"
+  },
+  "total_files": 1,
+  "total_bytes": 12625,
+  "notes": "Official RePEc SSC Stata implementation (nopomatch.ado) of Ñopo (2008) exact covariate-matching wage-gap decomposition into common-support and out-of-support components."
+}

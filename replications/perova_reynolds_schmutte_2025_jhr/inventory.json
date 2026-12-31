@@ -1,0 +1,450 @@
+[
+  {
+    "relative_path": "0_DownloadSIM.Rmd",
+    "size_bytes": 1143,
+    "sha256": "cef424af2598242160c5b452e591f10322bb033b3eddaca488a2b20edb32848a",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "1_OrganizeSIM.Rmd",
+    "size_bytes": 7939,
+    "sha256": "cf31a0751d9febb06013d1bf7be3e64a37e6d21435367036643921b42681b8c6",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "[Content_Types].xml",
+    "size_bytes": 1420,
+    "sha256": "c51690c5096838117b323abaf41fcfd917c04be68c3400cddbcd8d2f4708d79e",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "_rels/.rels",
+    "size_bytes": 588,
+    "sha256": "73e5a29f48d5ab979eeda062493bc7e679265c1344ef936978b8becec5549497",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "analysis_allsinan.do",
+    "size_bytes": 4239,
+    "sha256": "44b67fc377e77183cdef8b70090d947885fbfe0b6af19405352126dd9f86bb8e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "analysis_main_sample.do",
+    "size_bytes": 22573,
+    "sha256": "00fb53cf66e33ddf28d6cd3acb6d810b6b5f2ce41d22a32d87a1aee18eea898e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "analysis_prfx_newoutcome.do",
+    "size_bytes": 5633,
+    "sha256": "87664f515bc48bc8a289ab520a4e3ddf17a1a7906f7b53717c6d504ecdbb6501",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "analysis_rob_sample.do",
+    "size_bytes": 1936,
+    "sha256": "9710512c32182993534aed055aaed57f41c001ceea6e29b1d65ac656fa107c24",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "census_validation.do",
+    "size_bytes": 6474,
+    "sha256": "935c185aa0b05d234f4cb250d11b14cdccc7c5429e17d358c06731a189bbaabc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "check_4_leave_out_ratio.do",
+    "size_bytes": 1554,
+    "sha256": "654ce4529ac061bf2580166421a8bdf136649a9cad6d2dc15d46fab0c6cd89a9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "check_SIM.do",
+    "size_bytes": 2301,
+    "sha256": "338c99c38bdef80bb323d098ba97994624670bb2813ab5d6d8367c3f5288a2b2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "clean_censusBR2010.do",
+    "size_bytes": 3878,
+    "sha256": "3a81fc399c0b52fe034613aad9daf2d17bb5c9e434007d07a683657df3dbca8f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "clean_CNES.do",
+    "size_bytes": 2351,
+    "sha256": "1bd1c5055fa2c9fc473e7cb48a86d10cfca151bdd1b012a2261f66413e8f1d61",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "clean_Finbra.do",
+    "size_bytes": 4212,
+    "sha256": "4cdcd5d1ecd5427707cf7662ba0507372e209e7d67b511e3191bb801ae881884",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "clean_idh.do",
+    "size_bytes": 505,
+    "sha256": "acdf8c7d196cca063c69f7cfbb4fc5f15f149282fe4ca3ab94f87a84681260f0",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "clean_other_controls.do",
+    "size_bytes": 5639,
+    "sha256": "fbfe900edbc28272bb85a20ca8999df9e5704c3d0f2a6700621e5f26d58defa5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "clean_pnad.do",
+    "size_bytes": 4271,
+    "sha256": "b7ca7d934d96732c0c71960fa8e9bce00e0c73646b0f0e3fdcb0f3a9b216bb76",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "clean_RAIS.do",
+    "size_bytes": 2650,
+    "sha256": "ef79e6dae794649a092363a41e11cfd3ae63ee4692ee777a5c245b2f3c6cdfba",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "clean_SIH.do",
+    "size_bytes": 3287,
+    "sha256": "49ea53c8d13ab4c5f13801429817e9426d398afd42640dae46d8e7066c5ff560",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "clean_SIH_microdata.do",
+    "size_bytes": 5212,
+    "sha256": "500a0602cb1341e160739ae16d4fd34d36b6b5d17b2c86ffb2f0dabbb7031aa2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "clean_SINAN.do",
+    "size_bytes": 13419,
+    "sha256": "60585dba89630391e46b79fcb4ccaf403319ac7144a807d8e3156e2045cad5a5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "clean_tse.do",
+    "size_bytes": 3475,
+    "sha256": "1374babc0387f5b417fa87958d53ddf6cf61cb4018ca442c2dabc621f3fafafc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "clean_tse_SR.do",
+    "size_bytes": 3664,
+    "sha256": "60a81241bd44329074f90b8eff3cb221bbf4eb7c5a3d125717114338f748347f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "correlations.do",
+    "size_bytes": 8869,
+    "sha256": "db1a6c68bda3e8db4e77a54fa69a2ee3822139af3afb96f31c8f154374e37e98",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "correlations_descriptive.do",
+    "size_bytes": 14334,
+    "sha256": "a9f0fbb19a57508d839b948577430dcc1575ba50a202e248093d9beb57a4fbe6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "correlations_hosp_cleaning.do",
+    "size_bytes": 2741,
+    "sha256": "fd161d408ca92798aca88be94a52ec670d4bcc64c7e5e704e4ee712ae6d70126",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "describe_homicides.do",
+    "size_bytes": 6106,
+    "sha256": "ca09a4f967d84ab1ec02754f26450ab7a1f954427eb70b9aa1358f0bf69dc0eb",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "describe_hosp.do",
+    "size_bytes": 1920,
+    "sha256": "4bee5b309cf54dab50f422c18ed9f4a1067d410e7fadfcfccd79fbb746d8b50d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "describe_hosp_sinan.do",
+    "size_bytes": 9787,
+    "sha256": "13255748c867dc6c9e144650806f1acf672b876a64f56dac4165ad135645b943",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "describe_outcomes.do",
+    "size_bytes": 2404,
+    "sha256": "955dfe0e1f2fa2d5030458683bc207675ac54e4a15bddcb62950d283b8f5fa75",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "describe_reports.do",
+    "size_bytes": 6425,
+    "sha256": "95366bf11c6bdc0ed6f51d1a0ae69ee2960c7df798b3322f5ae9d4bcee9a726d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "docProps/app.xml",
+    "size_bytes": 828,
+    "sha256": "09c5ab30106a2c1e6afb78549e6f87b523f2eaaa61a9ab34a3ef9de2a5d06b81",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "docProps/core.xml",
+    "size_bytes": 627,
+    "sha256": "52d210e1e9088fe9b24080683576ce9341c9045ffd1af4d0c3013487080066fe",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Download_CNES_ST.R",
+    "size_bytes": 824,
+    "sha256": "0c0dd57ba2954062ff410c4c203eafcf3e059d01b2875824d7bef6d0c1484d89",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "Download_SIH.R",
+    "size_bytes": 833,
+    "sha256": "4c0067f1c21998c0f63151c67b9d18b45df35fc65f15f018c999275b5de776dc",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "final_dataset.do",
+    "size_bytes": 13852,
+    "sha256": "6dd50e3dd6acceaf9db3f1f2433de63d2a875354a1577e12e99ac52da1ee93d0",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "final_dataset_correlations.do",
+    "size_bytes": 9304,
+    "sha256": "054c39df739616a6b4f628a51d2f197be2732d861947d2f698d218079dea7d6e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "histogram_pop.do",
+    "size_bytes": 2437,
+    "sha256": "e04a57b2604a7e4686b3ba1a851caddaeb2be735b8bd24b82679044f27d2a20d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "interacted_tables.do",
+    "size_bytes": 8421,
+    "sha256": "6344ebd6900d88bf46d4b8ef2cbeb9b34e84954e2da23e0fa4299cec3039f3b3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "label_dataset_corr.do",
+    "size_bytes": 8147,
+    "sha256": "456950ca886aaab590dd5aaeb046d39399aff5b1727578b4c09a053c50b97dd2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "label_final_dataset.do",
+    "size_bytes": 15231,
+    "sha256": "4e9389b5a172f44109620f78c7e60338e74edcdc95b583a7e2b922ad2d4b6edc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "limpa_acento.do",
+    "size_bytes": 2449,
+    "sha256": "aac3e3976654fd00809805549bbcf394e89c6f035e3f1d50d48d7e5d84262c8d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "maps.do",
+    "size_bytes": 5399,
+    "sha256": "5d5af3d86b2f4ddc287e4db8602cd1c3b4db1f0cfad94075ca686857065005e6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "merge_controls.do",
+    "size_bytes": 6847,
+    "sha256": "80f3637d6054d1afded10e2f47fa57cd8398bc6615c4d69a6a71cc29cccbe83a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "merge_outcomes.do",
+    "size_bytes": 7424,
+    "sha256": "3a7311e7642afa2564b2f6a437dedaaf4015435c04d0daba87a96a2bf7d12158",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Organize_CNES_ST.R",
+    "size_bytes": 1390,
+    "sha256": "5275372fa414385c511149d0e8111e93dd8425f0303d19f85e311b4cb658dd6f",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "Organize_SIH.R",
+    "size_bytes": 1125,
+    "sha256": "f5ab84b2791154a06124a8ae22a9de791c53569d675cd5bb37273b3799ebc301",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "pnad_validation.do",
+    "size_bytes": 5299,
+    "sha256": "afabf7895c0befb2dea93b3560a23b8eb5ec75be3b4288a8d7bc56fa3b4e37f2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "PRS_JHR_MAIN.do",
+    "size_bytes": 5914,
+    "sha256": "3220855e13fd9a5d6792e09756258988a8c4ba60c858f226ba0e0344c4721f83",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "read_pnad.R",
+    "size_bytes": 1199,
+    "sha256": "b4f2d1b3f86543a835018b1668e1b4a0f685eb992b8340ed22a73eb3f2176537",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "README.md",
+    "size_bytes": 914,
+    "sha256": "114183219156cc08fc7f262d68a896622ab49da436bffb6d14f6d87e0a1f85e3",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "stats_female_policestation.do",
+    "size_bytes": 2145,
+    "sha256": "76e9ebf54e1fc3c3af8fa03fa498bbec7011ebf6150b12b8a3c4962d1055d29f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "stats_text.do",
+    "size_bytes": 1604,
+    "sha256": "cc621f28417a91524e64747f44ae01dde53ff5bd7193b9cb8017a627c66cb83c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "xl/_rels/workbook.xml.rels",
+    "size_bytes": 839,
+    "sha256": "15e353ac27ab7362603f4a0d0754a97885e8e2ce523615a3cd59b458ddcd60e9",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/printerSettings/printerSettings1.bin",
+    "size_bytes": 5420,
+    "sha256": "f41103bc4b4b4f4b182b1cc2df79b5197395084cfb78d5a90250104c7c5c8897",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/printerSettings/printerSettings2.bin",
+    "size_bytes": 5420,
+    "sha256": "f41103bc4b4b4f4b182b1cc2df79b5197395084cfb78d5a90250104c7c5c8897",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/sharedStrings.xml",
+    "size_bytes": 8958,
+    "sha256": "e969b1b1f5b186befc5d01bc893d57802fe598c0f9ae77393b33fe5ddd613948",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/styles.xml",
+    "size_bytes": 4629,
+    "sha256": "ede856f1f1481ba4d758abd9a8ad69bef69256d1001b5c854bc7a6709e523a0a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/theme/theme1.xml",
+    "size_bytes": 8390,
+    "sha256": "b16106f4229f6ece6d74426b3e73ff6a677df2908d2a06f76ef0329fa27c0282",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/workbook.xml",
+    "size_bytes": 2121,
+    "sha256": "d949904c0320e6245b1dd227fa1cf3e1d267948718d3a96a68fe2af228fd73b9",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/worksheets/_rels/sheet1.xml.rels",
+    "size_bytes": 322,
+    "sha256": "65cefb6727e21f882eb83bb6c10370afa59aafda7f007f531df0c30026dc4684",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/worksheets/_rels/sheet2.xml.rels",
+    "size_bytes": 322,
+    "sha256": "fe0fffb5ec78558e2b46557177888c220c2b7d2389c24965089ed5618d66be54",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/worksheets/sheet1.xml",
+    "size_bytes": 4980,
+    "sha256": "f66e76daa51f9ef03ec3f4da836d06c3110e2636dcc83ae9f14620a75e411c76",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/worksheets/sheet2.xml",
+    "size_bytes": 12590,
+    "sha256": "366489de02d63dfdeb46e4a5afa45ee2aa61e14ef079c28d2cd36f6d3ff4d6b8",
+    "role": "other",
+    "language": null
+  }
+]

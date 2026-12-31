@@ -1,0 +1,49 @@
+{
+  "study_id": "birkelund_etal_2022",
+  "title": "Gender Discrimination in Hiring: Evidence from a Cross-National Harmonized Field Experiment",
+  "authors": [
+    "Gunn Elisabeth Birkelund",
+    "Bram Lancee",
+    "Edvard Nerg\u00e5rd Larsen",
+    "Javier G. Polavieja",
+    "Jonas Radl",
+    "Ruta Yemane"
+  ],
+  "year": 2022,
+  "venue": "European Sociological Review",
+  "doi": "10.1093/esr/jcab043",
+  "archive_source": "DANS Data Station (Dataverse)",
+  "archive_url": "https://doi.org/10.17026/dans-zrz-m9cm",
+  "archive_doi": "10.17026/dans-zrz-m9cm",
+  "license": "CC0-1.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "Dependentvars_code.do"
+  ],
+  "detected_dependencies": {},
+  "required_datasets": [],
+  "retrieved_at": "2026-12-31T23:08:39Z",
+  "archive_filenames": [
+    "Dependentvars_code.do",
+    "easy-migration.zip",
+    "GEMM codebook_v1.2.pdf",
+    "GEMM technical report_v1.2.pdf",
+    "GEMM_v3_5.csv",
+    "Readme.txt"
+  ],
+  "archive_sha256": {
+    "Dependentvars_code.do": "4895a6b40c69a7a77794f9e78331200f0f9ef5c47b3d402415a7038709a4b01e",
+    "easy-migration.zip": "d4085df719f67789a101f357856be049eec7add08cc848140f0ed473e22c65f1",
+    "GEMM codebook_v1.2.pdf": "cbb5ac5d377e62701a60a81b28fdb3b56e9fa6c849424920cd648292d3528a57",
+    "GEMM technical report_v1.2.pdf": "b160a8c4afb952d15279a9b6c5f762bf2262932ceceefad1dfc91298d9d41ec3",
+    "GEMM_v3_5.csv": "a8bca53771d22aff2085269c60e6f4cd82948c8e6ded097f6a5a9ddfabb173b7",
+    "Readme.txt": "dbea87c6e8900cf74d5dd55eac1a7436ec08062689f47299f1d51b7c2ee105cf"
+  },
+  "total_files": 9,
+  "total_bytes": 10835022,
+  "notes": "GEMM cross-national harmonized correspondence experiment microdata and Stata code from DANS Data Station."
+}

@@ -1,0 +1,44 @@
+{
+  "study_id": "campbell_etal_2023_zenodo",
+  "title": "Beyond the Gender Binary: Transgender Labor Force Status and Earnings",
+  "authors": [
+    "Travis Campbell",
+    "M. V. Lee Badgett",
+    "Everest Dalton-Quartz"
+  ],
+  "year": 2023,
+  "venue": "Working Paper (Zenodo / GitHub)",
+  "doi": "10.2139/ssrn.3784771",
+  "archive_source": "Zenodo",
+  "archive_url": "https://zenodo.org/records/8219492",
+  "archive_doi": "10.5281/zenodo.8219492",
+  "license": "other-open",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "tcampbell3-Beyond-the-Gender-Binary-c65ae2d/Do Files/Master.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "esttab",
+      "gtools",
+      "reghdfe"
+    ]
+  },
+  "required_datasets": [
+    "ipums_cps"
+  ],
+  "retrieved_at": "2026-12-31T23:23:38Z",
+  "archive_filenames": [
+    "Beyond-the-Gender-Binary-v2.0.0.zip"
+  ],
+  "archive_sha256": {
+    "Beyond-the-Gender-Binary-v2.0.0.zip": "56613d61341fffdf483572fdd0661cffbfd342f9f746a5061db100daeeeef1a9"
+  },
+  "total_files": 41,
+  "total_bytes": 71220741,
+  "notes": "End-to-end push-button Zenodo archive (record 8219492; 41 files, 71.2 MB unpacked) bundling the 48.1 MB final.dta analysis dataset and Stata estimation/figure scripts."
+}

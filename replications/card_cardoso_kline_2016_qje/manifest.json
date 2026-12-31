@@ -1,0 +1,46 @@
+{
+  "study_id": "card_cardoso_kline_2016_qje",
+  "title": "Bargaining, Sorting, and the Gender Wage Gap: Quantifying the Impact of Firms on the Relative Pay of Women",
+  "authors": [
+    "David Card",
+    "Ana Rute Cardoso",
+    "Patrick Kline"
+  ],
+  "year": 2016,
+  "venue": "Quarterly Journal of Economics",
+  "doi": "10.1093/qje/qjv038",
+  "archive_source": "Patrick Kline Website (UC Berkeley)",
+  "archive_url": "https://eml.berkeley.edu/~pkline/papers/CCK_Code.zip",
+  "archive_doi": null,
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier3_code_audit_restricted_data",
+  "languages": [
+    "matlab",
+    "sas",
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "Step 1 Basic data creation/cck_analysis_sample.do",
+    "Step 2 Estimate AKM/AKM_portugal_twice.m",
+    "Step 6 Decompositions/decompositions_v2.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "oaxaca"
+    ]
+  },
+  "required_datasets": [
+    "portugal_quadros_pessoal"
+  ],
+  "retrieved_at": "2026-12-31T23:07:01Z",
+  "archive_filenames": [
+    "CCK_Code.zip"
+  ],
+  "archive_sha256": {
+    "CCK_Code.zip": "7d54714bc97eb37f8c47cbb34084fa5cd56f4e31b29a88dfcefba85d052c0ee7"
+  },
+  "total_files": 20,
+  "total_bytes": 418386,
+  "notes": "Complete 9-step Stata, MATLAB, and SAS replication code for AKM firm-premium estimation, event studies, value-added normalizations, and sorting-versus-bargaining decompositions on restricted Portuguese Quadros de Pessoal linked to SABI/central-balance-sheet records."
+}

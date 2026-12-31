@@ -1,0 +1,58 @@
+[
+  {
+    "relative_path": "appendix.do",
+    "size_bytes": 34902,
+    "sha256": "3db6461fc0c66835b6867be2b20ec7b9529dc775c315d1d0e89ebf6048d8517f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "cm-variables.txt",
+    "size_bytes": 8978,
+    "sha256": "e046333c0d04661419f16429f052b579aeaf7a3b455a68565cb142b7e8f34d82",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "cps.csv",
+    "size_bytes": 105462632,
+    "sha256": "57bd84fd5422adafac601dd4466b0117946cacd531ea621262e1f8f3e689a968",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "june.csv",
+    "size_bytes": 10293612,
+    "sha256": "2c48fa157fc9f51c8abaf37fb973c5cbc9d598a9579ee99965d90c1d5add651c",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "main.do",
+    "size_bytes": 19677,
+    "sha256": "453141ec9bafa27e1b6e4fa84e459b06ae15a2d001d81aa671f3575f3b9dc6e8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "mar_match.csv",
+    "size_bytes": 154139743,
+    "sha256": "3b9f3ae98a1648e98c30549f5d6f89550f7eedc63b5bc943eac883b813460096",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "nlsy79.csv",
+    "size_bytes": 18103626,
+    "sha256": "1484a790e83e22789d00c3351b4e3b8dd15f3558bd55c2d2301d9d458258b641",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "youngwomen.csv",
+    "size_bytes": 2351337,
+    "sha256": "8cd646db31d7add775bc72ae878f795f7c64a89c779f41f0b5f78248f86948b3",
+    "role": "data_tabular",
+    "language": null
+  }
+]

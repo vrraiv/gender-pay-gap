@@ -1,0 +1,54 @@
+{
+  "study_id": "huebener_kuehnle_oberfichtner_2025_ej",
+  "title": "Parental Leave, Worker Substitutability, and Firms' Employment",
+  "authors": [
+    "Mathias Huebener",
+    "Jonas Jessen",
+    "Daniel Kuehnle",
+    "Michael Oberfichtner"
+  ],
+  "year": 2025,
+  "venue": "The Economic Journal",
+  "doi": "10.1093/ej/ueae114",
+  "archive_source": "Zenodo",
+  "archive_url": "https://zenodo.org/records/14277729",
+  "archive_doi": "10.5281/zenodo.14277729",
+  "license": "cc-by-4.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier3_code_audit_restricted_data",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "3-replication-packages/0_master.do",
+    "3-replication-packages/DIM_programmes/master.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "avar",
+      "estout",
+      "esttab",
+      "ftools",
+      "group3hdfe",
+      "heckman",
+      "ivreghdfe",
+      "moremata",
+      "outreg2",
+      "reghdfe",
+      "tuples"
+    ]
+  },
+  "required_datasets": [
+    "german_iab_siab_liab"
+  ],
+  "retrieved_at": "2026-12-31T23:36:13Z",
+  "archive_filenames": [
+    "3-replication-packages.zip"
+  ],
+  "archive_sha256": {
+    "3-replication-packages.zip": "4592bec43f85457b2bcf473be0fcde3ee6e777977a9add39290f3c905fccbdfe"
+  },
+  "total_files": 115,
+  "total_bytes": 2263311,
+  "notes": "Official Economic Journal Zenodo package (record 14277729) bundling complete Stata estimation pipeline (0_master.do, difference-in-discontinuities around Germany's Jan 2007 Elterngeld cutoff) plus commuting-zone and labour-market thickness crosswalks; confidential IAB establishment-worker microdata require FDZ access."
+}

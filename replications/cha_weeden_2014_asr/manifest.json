@@ -1,0 +1,37 @@
+{
+  "study_id": "cha_weeden_2014_asr",
+  "title": "Overwork and the Slow Convergence in the Gender Gap in Wages",
+  "authors": [
+    "Youngjoo Cha",
+    "Kim A. Weeden"
+  ],
+  "year": 2014,
+  "venue": "American Sociological Review",
+  "doi": "10.1177/0003122414528936",
+  "archive_source": "Open Science Framework (https://osf.io/k6vbz/)",
+  "archive_url": "https://osf.io/download/u6vyz/",
+  "archive_doi": null,
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "replication package/MASTER.do"
+  ],
+  "detected_dependencies": {},
+  "required_datasets": [
+    "cps_morg"
+  ],
+  "retrieved_at": "2026-12-31T23:10:00Z",
+  "archive_filenames": [
+    "Replication_Cha_and_Weeden.zip"
+  ],
+  "archive_sha256": {
+    "Replication_Cha_and_Weeden.zip": "99ae0827df74f9f69897632aa88fc346085294fce4195460071099b7f7a78222"
+  },
+  "total_files": 6,
+  "total_bytes": 44984,
+  "notes": "Author OSF replication package based on Cha and Weeden (2014 ASR) with updated CPS ORG extensions."
+}

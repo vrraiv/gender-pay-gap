@@ -1,0 +1,63 @@
+{
+  "study_id": "killewald_cricco_2026_demography",
+  "title": "Trends in the US Gender Pay Gap: Narrowing Starting Points and Persistent Life Course Divergence",
+  "authors": [
+    "Alexandra Killewald",
+    "Nino Jos\u00e9 Cricco"
+  ],
+  "year": 2026,
+  "venue": "Demography",
+  "doi": "10.7910/DVN/NL3WTA",
+  "archive_source": "GitHub",
+  "archive_url": "https://github.com/ninocricco/lifecourse_gendergap",
+  "archive_doi": null,
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier2_public_microdata_rebuild",
+  "languages": [
+    "python",
+    "r"
+  ],
+  "entrypoint_scripts": [],
+  "detected_dependencies": {
+    "r": [
+      "Hmisc",
+      "apyramid",
+      "broom",
+      "data.table",
+      "gganimate",
+      "ggsci",
+      "ggthemes",
+      "gifski",
+      "grid",
+      "gridExtra",
+      "haven",
+      "janitor",
+      "scales",
+      "tidyverse",
+      "viridis"
+    ],
+    "python": [
+      "matplotlib",
+      "numpy",
+      "os",
+      "pandas",
+      "plotly",
+      "traceback",
+      "warnings"
+    ]
+  },
+  "required_datasets": [
+    "ipums_cps"
+  ],
+  "retrieved_at": "2026-12-31T23:20:48Z",
+  "archive_filenames": [
+    "ninocricco_lifecourse_gendergap_main.zip"
+  ],
+  "archive_sha256": {
+    "ninocricco_lifecourse_gendergap_main.zip": "d62ce79e9962eec331f3c19ed119ec87f2bb189422df57ae325a07e700977513"
+  },
+  "total_files": 23,
+  "total_bytes": 411827,
+  "notes": "Open GitHub replication repository (ninocricco/lifecourse_gendergap; 15 R scripts and 2 Python scripts) mirroring Harvard Dataverse deposit doi:10.7910/DVN/NL3WTA and operating on public IPUMS CPS ASEC extracts."
+}

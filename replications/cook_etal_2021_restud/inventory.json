@@ -1,0 +1,898 @@
+[
+  {
+    "relative_path": "1_weekly_analyses_for_entire_US.ipynb",
+    "size_bytes": 20366,
+    "sha256": "a4afb9cfc3e84d5563ad2d67612fd2204a7b9e65bfaaa91e44870c2efcc58622",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "2a_chicago_summary_stats.ipynb",
+    "size_bytes": 45828,
+    "sha256": "0e7dab5476b6e4d62ff8a4abf8a6974059e2bdfe7b72c97f117c4239fdd5aae7",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "2b_chicago_hourly_main_analyses.ipynb",
+    "size_bytes": 67298,
+    "sha256": "7e3b095b1fd4f7235358d7b6e6aeb8409daa18b3d625ffc7d122cf3564e4ca9a",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "2c_chi_geographies.ipynb",
+    "size_bytes": 15513,
+    "sha256": "cbc38e00666d22e16826edccc1a3554322367245a53b9824647b027c69b84f06",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "3_other_cities.ipynb",
+    "size_bytes": 33933,
+    "sha256": "3e6a12c60af8f9aa9e1298cba44301923aff38f2a664c4b56f3afa29b5bf6315",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "4_gelbach_decompositions.do",
+    "size_bytes": 15115,
+    "sha256": "9945a4d491a36fe0d25186b4ea1d09421b45a06d890d676a5a93a39b82d0b4af",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "A1_gas_costs.ipynb",
+    "size_bytes": 6710,
+    "sha256": "180f13e6a1b54516a50ce60e075a91c3d320795267fc408e61ca550e2abdcf84",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "A2_school_and_football.ipynb",
+    "size_bytes": 23213,
+    "sha256": "297c881a2363e093fbdb1a61572396ee893416953ce6aebd031c11342aa995a5",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "A3_cps_taxi_drivers.ipynb",
+    "size_bytes": 6863,
+    "sha256": "a90b1af0ef68e15d506c6d6e8b5e7beeddd525b063a97f67117cffbe24fd47a8",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "A4_race.ipynb",
+    "size_bytes": 12900,
+    "sha256": "9a7f59ee4dbb4add5e12a77c4a4308772daa665d82995c519fa2556c253b9b99",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "A5_incentives.ipynb",
+    "size_bytes": 8971,
+    "sha256": "8acf5511fcb1fbcfed961bbac16bd7594904dc213ad6aa219284e72556ef37ae",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "A6_learning_curve_analysis.do",
+    "size_bytes": 13273,
+    "sha256": "092f619c77a4d29e0c1a449ee84ed46c8315ba953a1e6dafcfe361688515a825",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "A7_NHTS_regressions.do",
+    "size_bytes": 2203,
+    "sha256": "27f773d9619246ccbeb89d9b220ab17ae988e8251ab401be0f2367d3aec22967",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "analyses_helper_functions.py",
+    "size_bytes": 11652,
+    "sha256": "ef6ef82976ba04afd816073944275a4bab80b3a34906b819a742402662facfba",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "html_notebooks/1_weekly_analyses_for_entire_US.html",
+    "size_bytes": 342615,
+    "sha256": "a1e18a90db9754f1f84879594b65a574f48300eb54f0d05f433e89ac3051f7cc",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "html_notebooks/2a_chicago_summary_stats.html",
+    "size_bytes": 450971,
+    "sha256": "2b9dcd6782272f4ef8e12ebf8024d453593731bc8b867563eed4b0bed2a1387e",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "html_notebooks/2b_chicago_hourly_main_analyses.html",
+    "size_bytes": 539927,
+    "sha256": "53f3e6aa60e7a4ad9357bbe8098f441a0f6895bf62fff1e6f93b0cd93cc5ee03",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "html_notebooks/2c_chi_geographies.html",
+    "size_bytes": 324976,
+    "sha256": "efa5b01f0ee33d0a09639fd3eaff4a9652cc2ba6272fe021b1035962701a9c93",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "html_notebooks/3_other_cities.html",
+    "size_bytes": 390778,
+    "sha256": "84da6a56ef5ca40b1543eb1297b31e29216e047fe842678648bfef1a4e5924f8",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "html_notebooks/A1_gas_costs.html",
+    "size_bytes": 297419,
+    "sha256": "bf41eddb126fc9db122589e16fc3b17682f46344f45d466592a116edd9505a12",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "html_notebooks/A2_school_and_football.html",
+    "size_bytes": 369053,
+    "sha256": "299e0e4b9f6901a2b3db8c40f439b79f67f7e06c9b85f8e3ce55d82f8548f75b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "html_notebooks/A3_cps_taxi_drivers.html",
+    "size_bytes": 294252,
+    "sha256": "01ad44a7198b7ae5e3aea31ec72f2902229b728e6730ec6291a9f1aed736da2f",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "html_notebooks/A4_race.html",
+    "size_bytes": 319625,
+    "sha256": "d1c49b44993f0a5316b8701cc53f70a27fd06285bb6bebbd54e1ff8294d31823",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "html_notebooks/A5_incentives.html",
+    "size_bytes": 298248,
+    "sha256": "98c8a354fbb305ebcf565b6a2008fb3c88d4f0905775363ec90ec60de8bc0ee1",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig10a_gelbach_baseline.eps",
+    "size_bytes": 14659,
+    "sha256": "5c0db6bd740f289e1d6f1286e5bb128936b2db760a82918b86c2939c3a660a26",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig10a_gelbach_baseline.png",
+    "size_bytes": 19668,
+    "sha256": "6820609e1e8a932c8f318e925279f88f63218940020b93335cbccb7b4077426d",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig10b_gelbach_crime.eps",
+    "size_bytes": 15217,
+    "sha256": "3c42b95fb1921c06c53559562ffbc565243723c945769819f76c3514f1a1d820",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig10b_gelbach_crime.png",
+    "size_bytes": 21165,
+    "sha256": "42e013f6f6b6336f902ab19cff60d27c216bf688ec649f5b78a19e30e2c22660",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig11_compare_learning_curves_means.eps",
+    "size_bytes": 15331,
+    "sha256": "1bf566851726cebd39d792986bd6ad8ed87097fee8798bf882be99dbb48a0172",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig11_compare_learning_curves_means.pdf",
+    "size_bytes": 2296,
+    "sha256": "5688fd092b99786e3a378287a59d9489cef740f0914887d253c1b65fca378b5c",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig12_compare_learning_curves_fes.eps",
+    "size_bytes": 15359,
+    "sha256": "e4cb090817f3a71efce213c2d3b4b3b15ed48bf0c5ce1d21b0ea6c73f2ac1daa",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig12_compare_learning_curves_fes.pdf",
+    "size_bytes": 2292,
+    "sha256": "8c4dc1638173a8dbcf76a86ece033c43619c1e095350bb085a8eb48968661233",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig13_experience_by_gender.eps",
+    "size_bytes": 14973,
+    "sha256": "e2713a34e6dfa241e869f8d8e31b070824a40f3e570bee8927d35bddcc18a7a7",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig13_experience_by_gender.pdf",
+    "size_bytes": 1745,
+    "sha256": "dafd73ebce28f7f8b4b800b9540894e7f84a6d8fc390a4571947ce165b7ded51",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig14a_gelbach_learning.eps",
+    "size_bytes": 14659,
+    "sha256": "4b89b3a73e456f1c100d225c7681e4618a78634d50330a43741f5bd026af5dd9",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig14a_gelbach_learning.pdf",
+    "size_bytes": 1597,
+    "sha256": "521d9add26beae77e4da0efcf9f22b23be345424fe7bcce4ed1abc791f37913f",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig14b_gelbach_learning.eps",
+    "size_bytes": 15036,
+    "sha256": "21df1cd8925652540b9240c969cdda19de4b4887486bfdceb54ea8c509c45b6a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig14b_gelbach_learning.pdf",
+    "size_bytes": 1508,
+    "sha256": "7e46b4930da892e17f444e9defafe67ef6508fa98683a181769dbc37c451eea4",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig15_earnings_over_week.eps",
+    "size_bytes": 42258,
+    "sha256": "f06014689c46aea6c7a4e7939a0674e4e6b187dbc734d076e292fad1c5038f46",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig15_earnings_over_week.png",
+    "size_bytes": 379576,
+    "sha256": "506921e4407c2271eca75fdd5cc8a9120e6dd924d0fd7da1626d2f8fa4697262",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig16_pay_gap_by_hrs_worked.eps",
+    "size_bytes": 38584,
+    "sha256": "1036ec9168376c105db4d1e21adbfa5b1456a6d96e215e3df335366a3ee22331",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig16_pay_gap_by_hrs_worked.png",
+    "size_bytes": 226317,
+    "sha256": "b23a045d744e7b1abf8585b4b67e88313fd358796df124cad8401e0a28f48a44",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig1_ts_total_earnings_US.eps",
+    "size_bytes": 34098,
+    "sha256": "bc8de0f7c7811d68e3aa2a937d94aaac4373927df9899799d8fef8d863272f05",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig1_ts_total_earnings_US.png",
+    "size_bytes": 312900,
+    "sha256": "e2f142a846e335f90b12f35e6a79905b033220922189fe3d7f5ea9fff38b4d79",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig2_distribution_of_hours.eps",
+    "size_bytes": 44188,
+    "sha256": "f6a3e16382ec565e9d41330630fd24b2393040df65b8b81acb6ba59910d44b82",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig2_distribution_of_hours.png",
+    "size_bytes": 448709,
+    "sha256": "d0f743c7fe1d9f9fa7f8ccb14cfcecd503296a5a755bdedf6ed6f8955277550f",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig3_geohash_maps.eps",
+    "size_bytes": 1909133,
+    "sha256": "6c7495fa9aef7b9347baa75c01c4dc051a978dbe3d26ebcb98b4b5d8d0457942",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig3_geohash_maps.png",
+    "size_bytes": 485932,
+    "sha256": "1d1ea32aeb5547b6ec24f24550b57229e32471c1413a25239f1282083520848d",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig4_tenure_distribution.eps",
+    "size_bytes": 29367,
+    "sha256": "dd31c7f8b8eb0b67655f556b0333c2360d1e2999de4450f26e707365677d8877",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig4_tenure_distribution.png",
+    "size_bytes": 125560,
+    "sha256": "84c5614c0ba89361513ebc0efc8ac8a41255b01c82eb44e7bdad0ba883f4563f",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig5_trips_accumulated_by_tenure.eps",
+    "size_bytes": 41102,
+    "sha256": "bff6f4688fbc7824aa8749719b3c31b15d5800be08e7d1df58383f17d18b98ed",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig5_trips_accumulated_by_tenure.png",
+    "size_bytes": 353642,
+    "sha256": "cfe8fe5c4556e1cedf8c7b71e961936860d2210572e66e7bb60fd4d39e0cf8d5",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig6_returns_to_experience.eps",
+    "size_bytes": 21145,
+    "sha256": "a8dad6486f0b5b2f1f0d322195b081b6efeb6915f7ddf839583e3913043ba728",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig6_returns_to_experience.png",
+    "size_bytes": 209675,
+    "sha256": "79c2a3e5ea89d5743bdf15861a996e15ce8c31e8df80799e64e8bcebca818b27",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig7_returns_to_work_intensity.eps",
+    "size_bytes": 47938,
+    "sha256": "9eee86ebbe44ae68e89eb244aa1966e754948083244e55bdf7269cf839ee36b3",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig7_returns_to_work_intensity.png",
+    "size_bytes": 574877,
+    "sha256": "6b907e454b6f533d42a573bf887af9b1f3cf7650418cb2cf34ce2bf4e055499f",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig8a_gelbach_baseline.eps",
+    "size_bytes": 14659,
+    "sha256": "1ad19d9f3f82b989027ee71881ebdbf78c1b9a20a14694749d6a55d53593cf88",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig8a_gelbach_baseline.png",
+    "size_bytes": 18480,
+    "sha256": "b88bbd6ac7fded07f9b97d54a4e949848c76957aca694441c56c21a859172b08",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig8b_gelbach_crime.eps",
+    "size_bytes": 15093,
+    "sha256": "904df66b91ce910d31aa0fcc8637620fb8018fa5fd61d1cfee9a7ac35ade1d2c",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig8b_gelbach_crime.png",
+    "size_bytes": 20624,
+    "sha256": "de124dcfd0fd9ef0ea4edbef3dfe1c09d873cfc842dfb2eef058181250eee649",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig8c_gelbach_experience_home.eps",
+    "size_bytes": 13449,
+    "sha256": "26ae726cbeb286493d7a654d0a6e77106f8145bbca9e36b1a3d776daa221c0d6",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig8c_gelbach_experience_home.png",
+    "size_bytes": 15819,
+    "sha256": "fd54ac530e7c50b985517597a3e1a7ecf201e93c8e0dd6c1c94f54b5b1dbfa63",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig9_driving_during_football.eps",
+    "size_bytes": 25112,
+    "sha256": "38f29141838b801988ba856ba4e2ba8ff17b6b1e2da0d5b3e2d225a1ca05516b",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/fig9_driving_during_football.png",
+    "size_bytes": 176316,
+    "sha256": "7fc326f79ef1b943abfda4a704240174c9c3492ff2709327cce05b9087f05a8b",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "output/table10_school_and_football_regressions.csv",
+    "size_bytes": 1108,
+    "sha256": "d4c4abbc8d8bf343cf828a5ad89b3e432e8e27b0d416f105d231a175ea06260a",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "output/table11_cps_taxi.csv",
+    "size_bytes": 476,
+    "sha256": "f338bb5bf68938c996cbf150a08efbbbeeb5a4957d5b1e23a8c9820d21bcdb53",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "output/table12_no_incentives_regressions.csv",
+    "size_bytes": 253,
+    "sha256": "2db67dd3de2d769bc2985bb3360b2aa6f6c2171cc0f9745bd0be94bdc6f6be5e",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "output/table13_geohash_share_regressions.csv",
+    "size_bytes": 845,
+    "sha256": "8051b37422893b6bf685fc8c62dc5aaa7ae46ea4e9bde915c0bf49b6d3503f0d",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "output/table15_race_distribution.csv",
+    "size_bytes": 228,
+    "sha256": "3464c563be9a5b63abba7f258f77fafe9b3ce33dc3053b1ad0d59e53eaaf3ce0",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "output/table16_race_regressions.csv",
+    "size_bytes": 1291,
+    "sha256": "23d721fa1f5468d06933cc593a839d20c446e1922ce751686f0eb6d67b70608f",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "output/table17_differential_learning.csv",
+    "size_bytes": 874,
+    "sha256": "681bb3b3d7356234dcb3d2a2f5b8488ccdec87c1a756368f65853783b6b4eee5",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "output/table18_cancel_and_rejection_rates.csv",
+    "size_bytes": 738,
+    "sha256": "1a49efed3d043ff8aa0bf85c621c47e95cadb6c5cddc7da45272703da7272e09",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "output/table19_strategic_dispatch.csv",
+    "size_bytes": 1488,
+    "sha256": "750a8f8274fd84d02e9ee1308e64a893be0235d0c7977776dc97c7df6a92932c",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "output/table1_national_summary_stats.csv",
+    "size_bytes": 383,
+    "sha256": "9964ca8766b7f06bef28d01dd9d80b41820d40ae7219e98d0a5dee60eeb7651d",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "output/table20_speed_on_LHS.csv",
+    "size_bytes": 500,
+    "sha256": "1ea0fefb3df7da0b70a367ea8d889ce461209b138696c268e0646bfbe0846c9a",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "output/table21_speed_NHTS.tex",
+    "size_bytes": 1275,
+    "sha256": "bdf23f294117e49d92b9f90d35925183a76b433f74cefd5d4081d5fbff5a8ea0",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "output/table2_weekly_regressions.csv",
+    "size_bytes": 344,
+    "sha256": "bf2588c34b974c94ddf76441dfef76133ab6e3ca624bd89e321ab275348a3f8f",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "output/table3_param_averages.csv",
+    "size_bytes": 688,
+    "sha256": "8ef752ce887f6284657d9244d82b8d4b7e9aa4a3a61a1d1004e40c9477be9ede",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "output/table4_summary_regressions.csv",
+    "size_bytes": 545,
+    "sha256": "0a5699eb4a59dd71663d39a8ebefc77f8b39f230dd96da1f233da0011124d7ac",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "output/table5_where_when_regressions.csv",
+    "size_bytes": 902,
+    "sha256": "046dbc507450793b963afa717d96a96eff1fba62ebbb694a5e0e6721b53109a2",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "output/table6_experience_regressions.csv",
+    "size_bytes": 811,
+    "sha256": "40d03e4f49071cd75386147521c451f1627f72b48b29008f07a6a6952b317aff",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "output/table7_speed_regressions.csv",
+    "size_bytes": 994,
+    "sha256": "91d981351e1d15814cb878233be227bcb80008b5eb05347a95f40ad70dd6e71c",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "output/table8_param_averages_tenure.csv",
+    "size_bytes": 856,
+    "sha256": "b54111683a244c354d6ad54519fec79770cf8fbe22116588a0204075b08c7850",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "output/table9_other_cities.csv",
+    "size_bytes": 802,
+    "sha256": "cc923561cac061ee6a12f3eb3c08a7432dab49bc3730044bdde49d5adb302bd3",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "production/cites.bib",
+    "size_bytes": 171081,
+    "sha256": "26d451a6b29390b87b0c83dc14488f5c02a53cf587de4c456ee2827823cb87c1",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_graphs/fig1_ts_total_earnings_US.eps",
+    "size_bytes": 34098,
+    "sha256": "bc8de0f7c7811d68e3aa2a937d94aaac4373927df9899799d8fef8d863272f05",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_graphs/fig1_ts_total_earnings_US.png",
+    "size_bytes": 312900,
+    "sha256": "e2f142a846e335f90b12f35e6a79905b033220922189fe3d7f5ea9fff38b4d79",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_graphs/fig2_distribution_of_hours.eps",
+    "size_bytes": 44188,
+    "sha256": "f6a3e16382ec565e9d41330630fd24b2393040df65b8b81acb6ba59910d44b82",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_graphs/fig2_distribution_of_hours.png",
+    "size_bytes": 448709,
+    "sha256": "d0f743c7fe1d9f9fa7f8ccb14cfcecd503296a5a755bdedf6ed6f8955277550f",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_graphs/fig3_geohash_maps.eps",
+    "size_bytes": 1909133,
+    "sha256": "6c7495fa9aef7b9347baa75c01c4dc051a978dbe3d26ebcb98b4b5d8d0457942",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_graphs/fig3_geohash_maps.png",
+    "size_bytes": 485932,
+    "sha256": "1d1ea32aeb5547b6ec24f24550b57229e32471c1413a25239f1282083520848d",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_graphs/fig4_tenure_distribution.eps",
+    "size_bytes": 29367,
+    "sha256": "dd31c7f8b8eb0b67655f556b0333c2360d1e2999de4450f26e707365677d8877",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_graphs/fig4_tenure_distribution.png",
+    "size_bytes": 125560,
+    "sha256": "84c5614c0ba89361513ebc0efc8ac8a41255b01c82eb44e7bdad0ba883f4563f",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_graphs/fig5_trips_accumulated_by_tenure.eps",
+    "size_bytes": 41102,
+    "sha256": "bff6f4688fbc7824aa8749719b3c31b15d5800be08e7d1df58383f17d18b98ed",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_graphs/fig5_trips_accumulated_by_tenure.png",
+    "size_bytes": 353642,
+    "sha256": "cfe8fe5c4556e1cedf8c7b71e961936860d2210572e66e7bb60fd4d39e0cf8d5",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_graphs/fig6_returns_to_experience.eps",
+    "size_bytes": 21145,
+    "sha256": "a8dad6486f0b5b2f1f0d322195b081b6efeb6915f7ddf839583e3913043ba728",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_graphs/fig6_returns_to_experience.png",
+    "size_bytes": 209675,
+    "sha256": "79c2a3e5ea89d5743bdf15861a996e15ce8c31e8df80799e64e8bcebca818b27",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_graphs/fig7_returns_to_work_intensity.eps",
+    "size_bytes": 47938,
+    "sha256": "9eee86ebbe44ae68e89eb244aa1966e754948083244e55bdf7269cf839ee36b3",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_graphs/fig7_returns_to_work_intensity.png",
+    "size_bytes": 574877,
+    "sha256": "6b907e454b6f533d42a573bf887af9b1f3cf7650418cb2cf34ce2bf4e055499f",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_graphs/fig8a_gelbach_baseline.eps",
+    "size_bytes": 14659,
+    "sha256": "1ad19d9f3f82b989027ee71881ebdbf78c1b9a20a14694749d6a55d53593cf88",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_graphs/fig8a_gelbach_baseline.png",
+    "size_bytes": 18480,
+    "sha256": "b88bbd6ac7fded07f9b97d54a4e949848c76957aca694441c56c21a859172b08",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_graphs/fig8b_gelbach_crime.eps",
+    "size_bytes": 15093,
+    "sha256": "904df66b91ce910d31aa0fcc8637620fb8018fa5fd61d1cfee9a7ac35ade1d2c",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_graphs/fig8b_gelbach_crime.png",
+    "size_bytes": 20624,
+    "sha256": "de124dcfd0fd9ef0ea4edbef3dfe1c09d873cfc842dfb2eef058181250eee649",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_graphs/fig8c_gelbach_experience_home.eps",
+    "size_bytes": 13449,
+    "sha256": "26ae726cbeb286493d7a654d0a6e77106f8145bbca9e36b1a3d776daa221c0d6",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_graphs/fig8c_gelbach_experience_home.png",
+    "size_bytes": 15819,
+    "sha256": "fd54ac530e7c50b985517597a3e1a7ecf201e93c8e0dd6c1c94f54b5b1dbfa63",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_tables/table1_national_summary_stats.tex",
+    "size_bytes": 505,
+    "sha256": "a683fb8ab4a43692e5720bc8eb8d399c648384f47bcebc072b25ca605b1be93e",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_tables/table2_weekly_gender_pay_gap.tex",
+    "size_bytes": 1011,
+    "sha256": "2261876f2e235c48c39b50e22a62dfcb969ab443a38900bc2a16a2c9d13b8f53",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_tables/table3_param_averages.tex",
+    "size_bytes": 921,
+    "sha256": "e1ef48f2a0cef94910e5f363ae270e463c082f7462cd032561f19eb1af5c033e",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_tables/table4_summarize_pay_regressions.tex",
+    "size_bytes": 941,
+    "sha256": "e5e3116d77bdfa9142c11d94288c319da8a9e2aeccd6f262681e85b4e84b7211",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_tables/table5_where_when_regressions.tex",
+    "size_bytes": 1603,
+    "sha256": "042e81fd0c6df7d0fcf563ed202619994dc0fd1d2fba9039690e537d4111b0e9",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_tables/table6_experience_regressions.tex",
+    "size_bytes": 1460,
+    "sha256": "8a4c39d72ca590b74153eb2de91d9280a62bf757674a131feae3858c0b22e05a",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_tables/table7_speed_regressions.tex",
+    "size_bytes": 1428,
+    "sha256": "3186ed14b0cfd1d3afdae1efdca8a4d7d5778a53cdcc7879ea91635edf9f0db3",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_tables/table8_param_averages_tenure.tex",
+    "size_bytes": 1624,
+    "sha256": "8f852029e38339278d1a17d60ec25eb83a5b27187f1b902a750d99e0b20b19ce",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "production/final_tables/table9_other_cities.tex",
+    "size_bytes": 2212,
+    "sha256": "e35348738ccf064bd46cd7f5279fa030492ef95eea526732aa72120ad90b7951",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "production/MS26715manuscript.pdf",
+    "size_bytes": 3679025,
+    "sha256": "75447e9e37150d028c5726f9f19233df77ebcf772fef599bcde516016d1bfb5f",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "production/MS26715manuscript.tex",
+    "size_bytes": 1025,
+    "sha256": "0bd90e5a6f53233fd8cdd4298eca559fc85df7e9c471e1a1ecb12466821edde0",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "production/README.pdf",
+    "size_bytes": 171443,
+    "sha256": "e116e32fa0b81e78622fa88828a86c03ca116ebcd0adad3b1af26a123bf82712",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "production/sections/0_titlepage.tex",
+    "size_bytes": 2845,
+    "sha256": "1abd42860dc80781559d9e7e2fdb7a900acd602dc78bb3d89ca6beeaf53630f5",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "production/sections/1_introduction.tex",
+    "size_bytes": 17820,
+    "sha256": "bd9b6cc3ae7b7055968359985c1113e63ef7332e7ea3e9b7f078ac66ec7dd0ac",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "production/sections/3_uber_marketplace.tex",
+    "size_bytes": 14948,
+    "sha256": "2b21e36dd50bd42c021b29681aa73a43cafef4c6bcbbc9e6869e9ea1f4a12e97",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "production/sections/4_decomposing_gap.tex",
+    "size_bytes": 39873,
+    "sha256": "186ee452972765ad66e6d1abe0eb89661b2dd2ebb0003307653c648acb12c978",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "production/sections/5_summarize_gap.tex",
+    "size_bytes": 16404,
+    "sha256": "7273623dca15f3751c47806109ebc581f7f48093d56bb0ea2dec881434197a20",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "production/sections/7_conclusion.tex",
+    "size_bytes": 2558,
+    "sha256": "8ce9432600344eb88f7b949c4aaa586073e75bc0cf64519cba53d11f20813e47",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "production/sections/8_appendix.tex",
+    "size_bytes": 48689,
+    "sha256": "86058582f9387e08510e5707b75b7667aed924ff57d0a971154f95e17be0faef",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "production/setup.tex",
+    "size_bytes": 9088,
+    "sha256": "60f4fe4f5fdd3fe50424e2926b48012b1db62080a161f2237748254ae9347cdf",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "README.pdf",
+    "size_bytes": 171443,
+    "sha256": "e116e32fa0b81e78622fa88828a86c03ca116ebcd0adad3b1af26a123bf82712",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "requirements.txt",
+    "size_bytes": 1191,
+    "sha256": "8d28c89e9a81617e75ca40de2b0de58422f2273cb7c31d065364674eadfc7eff",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "RESTUD Manuscript Submission Form.docx",
+    "size_bytes": 30287,
+    "sha256": "e8117518994f4efae8ad605dce5b9ec3053f7ee376485152769e66b66fa5e516",
+    "role": "documentation",
+    "language": null
+  }
+]

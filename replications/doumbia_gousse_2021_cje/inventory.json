@@ -1,0 +1,44 @@
+[
+  {
+    "relative_path": "CDR_2020.do",
+    "size_bytes": 5619,
+    "sha256": "1a5de67f704317017ce39fb07bdbc54e5a786cc260a2d23a4b67a3b29725209a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "dcdensity.do",
+    "size_bytes": 19890,
+    "sha256": "098e533fa6d1bb20b654b200ee458d936a376fb5023a96777fef2bea6d551aa2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "GenderNorms_2020.do",
+    "size_bytes": 16380,
+    "sha256": "cb9f3219e3ffaaecffdf9ca1f3e9ccf47940d4b03a80b325db10f2c70ef39cdc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "outreg2.ado",
+    "size_bytes": 279249,
+    "sha256": "27ff284eef52ad2351b06af98e5455f6e276c99a4dc0c7e86f6e9d1135ab0775",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ReadMe.pdf",
+    "size_bytes": 12567,
+    "sha256": "94c1f9a942c2d0281a75e0fae41177b211f6099c4ee8950fcda93fc6b9f07f64",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "ReadMe.txt",
+    "size_bytes": 4429,
+    "sha256": "33181f82a02f6633f2a6bc0cae1d42126779f0b0a1681cc64ea56c78ba50e80d",
+    "role": "documentation",
+    "language": null
+  }
+]

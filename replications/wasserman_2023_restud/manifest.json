@@ -1,0 +1,47 @@
+{
+  "study_id": "wasserman_2023_restud",
+  "title": "Hours Constraints, Occupational Choice, and Gender: Evidence from Medical Residents",
+  "authors": [
+    "Melanie Wasserman"
+  ],
+  "year": 2023,
+  "venue": "Review of Economic Studies",
+  "doi": "10.1093/restud/rdac042",
+  "archive_source": "Zenodo",
+  "archive_url": "https://zenodo.org/records/6578263",
+  "archive_doi": "10.5281/zenodo.6578263",
+  "license": "cc-by-4.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "replication-files-tosubmit/do/masterfile-cmclogit-event.do",
+    "replication-files-tosubmit/do/masterfile-cmclogit.do",
+    "replication-files-tosubmit/do/masterfile-duncan.do",
+    "replication-files-tosubmit/do/masterfile-graphs.do",
+    "replication-files-tosubmit/do/masterfile-prep.do",
+    "replication-files-tosubmit/do/masterfile-prepost.do",
+    "replication-files-tosubmit/do/masterfile-stats.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "esttab",
+      "outreg2"
+    ]
+  },
+  "required_datasets": [
+    "cps_asec_march"
+  ],
+  "retrieved_at": "2026-12-31T23:18:55Z",
+  "archive_filenames": [
+    "replication-files-tosubmit.zip"
+  ],
+  "archive_sha256": {
+    "replication-files-tosubmit.zip": "4291df8f3edbe3fe2dee167ab437b48196342c1478ce8c3b3d66d23b89fc42a0"
+  },
+  "total_files": 52,
+  "total_bytes": 6658869,
+  "notes": "Official REStud Zenodo package (record 6578263) bundling 15 Stata scripts, CPS physician extracts (cps8993-doc.dta, cps9414.dta, hours-baldwin.dta), and specialty-level GME panel files; individual AMA Masterfile microdata subset is proprietary."
+}

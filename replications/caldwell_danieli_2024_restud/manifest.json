@@ -1,0 +1,47 @@
+{
+  "study_id": "caldwell_danieli_2024_restud",
+  "title": "Outside Options in the Labor Market",
+  "authors": [
+    "Sydnee Caldwell",
+    "Oren Danieli"
+  ],
+  "year": 2024,
+  "venue": "Review of Economic Studies",
+  "doi": "10.1093/restud/rdae006",
+  "archive_source": "Zenodo",
+  "archive_url": "https://zenodo.org/records/8376886",
+  "archive_doi": "10.5281/zenodo.8376886",
+  "license": "cc-by-4.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier3_code_audit_restricted_data",
+  "languages": [
+    "r",
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "replication package/master_clean.do",
+    "replication package/master_r.R"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "estout",
+      "esttab"
+    ],
+    "r": [
+      "foreign"
+    ]
+  },
+  "required_datasets": [
+    "german_iab_liab"
+  ],
+  "retrieved_at": "2026-12-31T23:07:17Z",
+  "archive_filenames": [
+    "OOLM replication package.zip"
+  ],
+  "archive_sha256": {
+    "OOLM replication package.zip": "31daeae422d1431263a030dd98f2b5204b77a6bf3d736b1ad5e7766df5635995"
+  },
+  "total_files": 44,
+  "total_bytes": 235539,
+  "notes": "Official Review of Economic Studies Zenodo replication package (Stata and R) implementing the Outside Options Index (OOI), mass-layoff IV regressions, commuting-cost counterfactuals, and gender earnings gap decompositions on restricted German IAB LIAB microdata."
+}

@@ -1,0 +1,233 @@
+[
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/CCL_GP_ReStud.stpr",
+    "size_bytes": 2667,
+    "sha256": "334cafd6a1634f38beab29df84b6e03c59e45a61bf62cac65120947575172d69",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/CCL_ReplicationFiles_ReadMe.pdf",
+    "size_bytes": 101700,
+    "sha256": "d5e07033c4e64dfe0da6d314b6e44f01740b4e8d7be134f044d71422a543ef8a",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/do/0a_project_folders.do",
+    "size_bytes": 1406,
+    "sha256": "bc8d5a2dedc43a2b8fe54c44a0b0d13b8a7cea86cefd5b19d16e01f26769bb81",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/do/0b_run_all.do",
+    "size_bytes": 1268,
+    "sha256": "7210fd1510efe0c00e6484e89f433d002da5d69a59d49ccb5510bb904ea5ae19",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/do/0c_paths.do",
+    "size_bytes": 428,
+    "sha256": "8f7cf72eeb9b0c8a239a8228b9bcbeea4781708301b32700b273e847ca2972d6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/do/0d_install_programs.do",
+    "size_bytes": 1355,
+    "sha256": "67195a7b90292d0b51d8929c706c3e93d9b97c41be300a1e37b99d5253c38aa6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/do/1a_merge_clean.do",
+    "size_bytes": 3884,
+    "sha256": "fbdbaa7d21db0f60b67726d201f2e45a4bac6082d56f3c481c2f680303939886",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/do/1b_get_inflows.do",
+    "size_bytes": 7364,
+    "sha256": "49bd0585faf8a0b8fd54c95090bab7b8683070865e525306b46e0084543845fa",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/do/1c_gen_benr_stich_btnr_key.do",
+    "size_bytes": 6250,
+    "sha256": "2d15781c0308aaf09c16ed785c70fd863f298ad0a71506ad84c39bad32a13b61",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/do/1d_match_ads_firms.do",
+    "size_bytes": 3564,
+    "sha256": "778f65bdfa27da5512102300029b7349f6234f3c087308a11f6c5c5ae2edb0e3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/do/1e_vars_and_labels.do",
+    "size_bytes": 12990,
+    "sha256": "e9cd1755b02229129484bb5020c59d60f8b006a7fe82880547fb1d05e93ddcde",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/do/1f_vars_and_labels_control.do",
+    "size_bytes": 10012,
+    "sha256": "c4ab493d7043332caefb905d4cd4159809cde032f874a9167f4c868fb0b77db3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/do/1g_get_wages.do",
+    "size_bytes": 4100,
+    "sha256": "68dbfc2e6665b0947ef43d1de5a7692377bb64b996722dfc7f53d74b40a2fac1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/do/1h_gen_firm_employment.do",
+    "size_bytes": 3252,
+    "sha256": "2037cf2f3ecb3ac115090fe5aa10a1451dafd54aaed5c3c87a30b624158e7c74",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/do/1i_get_wages_size_firm_year.do",
+    "size_bytes": 4768,
+    "sha256": "d23ab264b56c3a9d519b8b3d719a4979833eb5754b923a5811dade3dad70185c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/do/1j_generate_the_subsamples.do",
+    "size_bytes": 34099,
+    "sha256": "5617a0537b35a4a1784ab1cbda6479a686c10739e78dea8213814a7ac116660c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/do/2a_samples_descriptives.do",
+    "size_bytes": 12770,
+    "sha256": "ad1cf5c0f5bad773d8ec644c130b4b70f4be775da8cc9808f3d90090ef92ca46",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/do/2b_descriptives.do",
+    "size_bytes": 18439,
+    "sha256": "9d31779f11640d57e79219e106c9536e8fd3b24e717bf23015ae1293e7039b6a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/do/2c_descriptives_appendix.do",
+    "size_bytes": 14543,
+    "sha256": "aef0328ee1d35c9998dd526b02e2480a1da36ad749a17bcce974077eee71ca99",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/do/2d_descriptives_appendix_ext_sample.do",
+    "size_bytes": 18218,
+    "sha256": "201dd87d292aed11c45b4512266f5acb5a8f8574bfeef21699743e7e63f66b79",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/do/3a_results_main.do",
+    "size_bytes": 12795,
+    "sha256": "e8f23c27a2bd4111adace7767a9b537d94fc3adac62c79070092af9203c74d95",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/do/3b_results_extended_sample.do",
+    "size_bytes": 3848,
+    "sha256": "83edce9b4ea073b5d0ee5aa628eb08be60ba668856b1bdb85f21dbd2c4e5ce85",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/do/3c_results_firm_level.do",
+    "size_bytes": 20043,
+    "sha256": "5067e5fa9e9b3235e04f8ea88c661f19a0637ba149be8d698ef45a3311e89cab",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/do/3d_results_appendix_main.do",
+    "size_bytes": 11728,
+    "sha256": "8c698a7264f9ee9448b48e1c2aaf9cad7fe57c013aa012732f3d85cbc264ec39",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/do/3e_results_appendix_ext_sample.do",
+    "size_bytes": 13477,
+    "sha256": "6715f2d5633d42cb74402ab8ee886512c9f8e8723e8af5ce32ff5049ea217451",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/do/3f_results_appendix_freq_sample_FIO.do",
+    "size_bytes": 12715,
+    "sha256": "6d999f15259060cbbaa1c64d2e5ba195636c218f4cd971e602651559178ed2d4",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/scripts/ncw_fc.dta",
+    "size_bytes": 4847,
+    "sha256": "5e31a7cb111d1613c29b58fe0ea87c4fbc53d8a7ae5e602a0f2e96ed041a04c2",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/scripts/normspell2.do",
+    "size_bytes": 1947,
+    "sha256": "3255e832ab1b794f9847b9201f358cd15181f12259d07dfcb2f061e5dc664b9f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/scripts/occupations.dta",
+    "size_bytes": 3469357,
+    "sha256": "e9a7d9b59502ebf586c07c17b3cf854d84ab2c501ee0aeb7bc780d4ddf21ea22",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/scripts/official_aggregates_AMS.dta",
+    "size_bytes": 2585,
+    "sha256": "5565b3c7283d9f1cd5109a81ff446b55c06aff13e80f12edd561003009e1f7da",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/scripts/script_get_previous_wage.do",
+    "size_bytes": 1783,
+    "sha256": "fb97428e15fe01dc9330fb50018159f2f3a33287e824aaed81b09680f2175e51",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/scripts/status7.do",
+    "size_bytes": 11636,
+    "sha256": "87d54d18678975c469042e9508e3598ea8c92cbfaed42002dd640db84267d286",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "CCL_GP_ReStud_replication_files/tex/CCL_all_tables_figures_replication.tex",
+    "size_bytes": 43480,
+    "sha256": "2a9fe328faad14cf8c8dfc44dd111640f8a1cfbfa2760d467c980e7af66bf9a9",
+    "role": "documentation",
+    "language": null
+  }
+]

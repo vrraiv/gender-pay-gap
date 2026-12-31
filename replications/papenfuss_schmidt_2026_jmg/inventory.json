@@ -1,0 +1,44 @@
+[
+  {
+    "relative_path": "01_Data/01a_analysis_dataset.xlsx",
+    "size_bytes": 821427,
+    "sha256": "fae3463b907628e9a54d8df52b40df4cb936fccc9bf2cd501c5af4255b7d6caa",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "01_Data/01b_analysis_dataset.csv",
+    "size_bytes": 489528,
+    "sha256": "82a1f9d759ec87bd0105a71f93a3cb85b53c4e8fb3aad8da5b9728c5c48ba5dc",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "02_Documentation/02a_codebook.xlsx",
+    "size_bytes": 20471,
+    "sha256": "2b49b1722140134e40b35d0da002ae5d4b66a8dd14f53e5db9531a7cae543cf0",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "02_Documentation/02b_data_sources_and_collection.xlsx",
+    "size_bytes": 20234,
+    "sha256": "a40a96cdb663e76a5e5b6e810f89d432c90827712efb510d5ce295dfd6dde7bf",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "03_Code/03_analysis_code.do",
+    "size_bytes": 11855,
+    "sha256": "5b52c674cc855f0489262bd2ea02c0015e17e4a916ac588202902833e5b13d4c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "04_Additional informations/04_software_version.txt",
+    "size_bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "role": "documentation",
+    "language": null
+  }
+]

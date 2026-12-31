@@ -1,0 +1,70 @@
+{
+  "study_id": "schaerer_etal_2023",
+  "title": "On the trajectory of discrimination: A meta-analysis and forecasting survey capturing 44 years of field experiments on gender and hiring decisions",
+  "authors": [
+    "Michael Schaerer",
+    "Christilene du Plessis",
+    "My Hoang Bao Nguyen",
+    "Robbie C. M. van Aert",
+    "Leo Tiokhin",
+    "Dani\u00ebl Lakens",
+    "Elena Giulia Clemente",
+    "Thomas Pfeiffer",
+    "Anna Dreber",
+    "Magnus Johannesson",
+    "Cory J. Clark",
+    "Gender Audits Forecasting Collaboration",
+    "Eric Luis Uhlmann"
+  ],
+  "year": 2023,
+  "venue": "Organizational Behavior and Human Decision Processes",
+  "doi": "10.1016/j.obhdp.2023.104280",
+  "archive_source": "OSF",
+  "archive_url": "https://osf.io/pt4gn/",
+  "archive_doi": null,
+  "license": "CC-BY-4.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [
+    "r"
+  ],
+  "entrypoint_scripts": [],
+  "detected_dependencies": {
+    "r": [
+      "XLConnect",
+      "groundhog",
+      "metafor",
+      "puniform",
+      "weightr"
+    ]
+  },
+  "required_datasets": [],
+  "retrieved_at": "2026-12-31T23:09:51Z",
+  "archive_filenames": [
+    "Study1_MetaAnalysis_Data.xlsx",
+    "Study1_MetaAnalysis_R_Syntax.Rmd",
+    "Study1_MetaAnalysis_R_Output.pdf",
+    "Study2_Code_6_figures.R",
+    "Study2_Code_2_tables.R",
+    "Study2_Code_1_data_cleaning.R",
+    "Study2_Code_5_exploratory_analyses.R",
+    "Study2_Code_7_robustness_100.R",
+    "Study2_Code_4_secondary_hypotheses.R",
+    "Study2_Code_3_primary_hypotheses.R"
+  ],
+  "archive_sha256": {
+    "Study1_MetaAnalysis_Data.xlsx": "74e7be740f54aa26ad01a695a7bc0865cf92ef13c2303a9fb66ea4fc0d17a4d6",
+    "Study1_MetaAnalysis_R_Syntax.Rmd": "b0b27940a8ade8019bdbb3dbde855806f79b98bbc8157b9d05c8750137da459f",
+    "Study1_MetaAnalysis_R_Output.pdf": "dc1db12b106fae8bd5c28b2d6e18cf0bd8391d65410e7819339dd3868a8ad5e3",
+    "Study2_Code_6_figures.R": "8417d4b57b5f1bdf16df01a41c1ecec8f78d37c8ec5ac77030dbe25f18cb9ab5",
+    "Study2_Code_2_tables.R": "31dc8f188a00ce1a061bbba91a43ecde826b0138b1dff47e0a8dc0353416f9b4",
+    "Study2_Code_1_data_cleaning.R": "8815a5749eee2ceb1c252a3963e2335bd81fd0193dcaca1d933b68d8f2c3fa96",
+    "Study2_Code_5_exploratory_analyses.R": "f3064f24507b6a2d2e15ec01d7e7c8f7cb98dbb3d34948bd3c166817ab95bcc4",
+    "Study2_Code_7_robustness_100.R": "fb26f0e727abddaa1bbcf4026789a0c28437e828071a7e36fd94d77dd0201a18",
+    "Study2_Code_4_secondary_hypotheses.R": "955a48e450b6059f04287f0e65e219a31d330c2d10ea67d1fe7f499ea0854146",
+    "Study2_Code_3_primary_hypotheses.R": "a9d25d0623c24bc45bb4c312a495ffd04fcb95ecd36bf6ac78923186357e64c2"
+  },
+  "total_files": 10,
+  "total_bytes": 1352393,
+  "notes": "Study 1 meta-analysis dataset (44 years of gender hiring field experiments, 1976-2020) and R Markdown analysis code from OSF (pt4gn), plus Study 2 forecasting survey data and R code (ds6r2)."
+}

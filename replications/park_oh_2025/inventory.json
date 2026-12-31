@@ -1,0 +1,72 @@
+[
+  {
+    "relative_path": "occupationlevel.Rmd",
+    "size_bytes": 5417,
+    "sha256": "957f21a42b3982326b3248e08e6b7a30879fd20f3cd552ccfa6e4fe33a3ed8a9",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "occupationlevel.xlsx",
+    "size_bytes": 22883,
+    "sha256": "bf640dc96a2cb873fc5922c6c85d08e07e2adbc84d70f6ac987a6e08b0beddb5",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "occupationlevel_black.xlsx",
+    "size_bytes": 16629,
+    "sha256": "8ca9e43100f5fd9db414ad4fad4243e7a97bb423b8b381f7459431b98bad5a5b",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "occupationlevel_race.Rmd",
+    "size_bytes": 9213,
+    "sha256": "7609417edde5bc1113b7c837ca3af2930306138d953cb170f5fd9bae7d3cae34",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "occupationlevel_race_robust.Rmd",
+    "size_bytes": 5668,
+    "sha256": "940f8946e2741f67eb1ade3c0d4dcad7758b536e2772132174ec6c4cdc57f0f9",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "occupationlevel_robust.Rmd",
+    "size_bytes": 2106,
+    "sha256": "aa2eb135b2765c9be212a8b93cced26c989afbe8bbe41f8d0f6f105c4bd95a33",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "occupationlevel_white.xlsx",
+    "size_bytes": 21911,
+    "sha256": "7256ff9a34231967f821c9e5cc0b6c348f37fa16edb3586bc825a7733df21808",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "Readme.txt",
+    "size_bytes": 833,
+    "sha256": "3accac9bd995b6d2a2417ec7c7a312b789bcc644982efc29f3910f86dc7fce87",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "studylevel.Rmd",
+    "size_bytes": 2720,
+    "sha256": "98e48780e95a86c62f774a42ce058da4a23032c1ea3bf0f4868aed29ba92f8aa",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "studylevel.xlsx",
+    "size_bytes": 12106,
+    "sha256": "02969ab582e70d165cd82a20b9924b83320ec517e6e07684f2c9d90d6726901f",
+    "role": "data_tabular",
+    "language": null
+  }
+]

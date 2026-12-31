@@ -1,0 +1,919 @@
+[
+  {
+    "relative_path": ".gitignore",
+    "size_bytes": 206,
+    "sha256": "7e886159f4108346b87f3f39481cf44cbd892051c34d5d9041c30e47c3327df2",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "data/processed/.gitkeep",
+    "size_bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "data/raw/.gitkeep",
+    "size_bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "data/temp/.gitkeep",
+    "size_bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "docs/.gitkeep",
+    "size_bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "docs/manuscript_results.pdf",
+    "size_bytes": 61909,
+    "sha256": "0d86c321afcf64ae9f684a43a3a636fd0249cdb2da8670fa6191be2f29d5006d",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "docs/manuscript_results.tex",
+    "size_bytes": 8094,
+    "sha256": "4c1aa45480964d45b48791db555538923fc24dc076b222a2df50c571859b377e",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "docs/supplemental_results.pdf",
+    "size_bytes": 304813,
+    "sha256": "8e88915e361e47e5165f804ab90d06333046232f2cd2db7a53633fa02c1d4285",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "docs/supplemental_results.tex",
+    "size_bytes": 32415,
+    "sha256": "0dbc03fc86977cc85d665741a1053e6a828615de94ffb67ae1c1a35544edaf38",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "environment.yml",
+    "size_bytes": 133,
+    "sha256": "2ffbd8e6ebfca1328f2a4aa8ff07028d5ebfd09857f45ac7b2eed3ee082f4849",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "LICENSE.md",
+    "size_bytes": 1118,
+    "sha256": "4f0ae1a896c73c8164602b353d6755a95717b0d2f7d44bb74d9d49edb1c82dd6",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Makefile",
+    "size_bytes": 397,
+    "sha256": "50cfd8f3777cbf82784d0e6fcb613553670be2474efc79aa524d7e2aebc54ed0",
+    "role": "code_build",
+    "language": "make"
+  },
+  {
+    "relative_path": "README.html",
+    "size_bytes": 23319,
+    "sha256": "6143e1736e07cd8441cef03a336666569f0543348d760b27ba6c648fd7923ebf",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "README.md",
+    "size_bytes": 6160,
+    "sha256": "19d3df04f0d6e673ea70b0966b03c82ca96568bb85e2e4fbaa84651d32ac9e77",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/figures/.gitkeep",
+    "size_bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "results/figures/decomposition_by_comparison.eps",
+    "size_bytes": 25747,
+    "sha256": "7db5473f38a57110a54206526a55d7fee9bffa7331b010cf9beaa807df3da9cd",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "results/figures/decomposition_by_comparison.pdf",
+    "size_bytes": 2783,
+    "sha256": "7fa57231a2603deca69ae9c6495f173429c2ca818e60c4e92c0fefd5b899d053",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/figures/mz_unmatched.pdf",
+    "size_bytes": 1907,
+    "sha256": "457a752000746573cbc26942553e374a334d05f35179e75154cfd04e479de859",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/figures/occ_cum_contribution_dt_dc_imnm.pdf",
+    "size_bytes": 6474,
+    "sha256": "283a246288ff3baa4611ece5b528aa6dcd7b5b00dcdbf66252af3fff24bdb622",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/figures/occ_cum_contribution_dt_dc_iwim.pdf",
+    "size_bytes": 6435,
+    "sha256": "99fb1f25598cc1e571c3a7f94ffb8e212d39a17cef6dd5b3b34f553588fbc6aa",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/figures/occ_cum_contribution_dt_dc_iwnm.eps",
+    "size_bytes": 88466,
+    "sha256": "4f90ecbcbc003a929486bb9e2bfbd4c554291e378de913fa6a4c20d7dd6b8de7",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "results/figures/occ_cum_contribution_dt_dc_iwnm.pdf",
+    "size_bytes": 6448,
+    "sha256": "f13ebbc4140a21919c8127c841a54c86431c5f2f057d23627e2cb0e1e90a037c",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/figures/occ_cum_contribution_dt_dc_iwnw.pdf",
+    "size_bytes": 6373,
+    "sha256": "2bf82a8d5c7543109b7ec9b945394a3bd083331465ab3fba0054713ea1e4ba74",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/figures/occ_cum_contribution_dt_dc_nwim.pdf",
+    "size_bytes": 6488,
+    "sha256": "359191d1c17d3dfdc4fc796d9f1288dac5acac11155bd965a314eea2d87fb69e",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/figures/occ_cum_contribution_dt_dc_nwnm.pdf",
+    "size_bytes": 6578,
+    "sha256": "d5acd801f28f0916818d06256da35b9fadfd2fd020576b8ba7f1e85a0546f830",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/figures/occ_shares_matched_imnm.pdf",
+    "size_bytes": 29879,
+    "sha256": "79427ec8cd2bb386657796eee06eaa6c1c81dd6399f91715e0bfd49b5ab2cbcf",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/figures/occ_shares_matched_iwim.pdf",
+    "size_bytes": 21695,
+    "sha256": "27fe56ce2b979abfa7c055db2f4402762ac17167c762698c281cc89ae656c5fe",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/figures/occ_shares_matched_iwnm.pdf",
+    "size_bytes": 28914,
+    "sha256": "b3b6e59c2be126d1a3a1851fbf1ab33b66c2a85c11ccf27b842636f2432dc348",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/figures/occ_shares_matched_iwnw.pdf",
+    "size_bytes": 28488,
+    "sha256": "2d826538c008a63c3151a48fb0d534e680830eea7c96baf67b5fc9ce99cf5aa1",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/figures/occ_shares_matched_nwim.pdf",
+    "size_bytes": 30743,
+    "sha256": "5bc0095ab13d53aa38fcf76711e8e4ca3906ad589f90c85e0ab36d38e9989098",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/figures/occ_shares_matched_nwnm.pdf",
+    "size_bytes": 37634,
+    "sha256": "9d45a52e13a325f4f6e37329e3cdba4c2fa787f97e894931e194f9f25cc137b8",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/tables/.gitkeep",
+    "size_bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "results/tables/cem_spec.tex",
+    "size_bytes": 578,
+    "sha256": "6b5588043401bdc6aebde97925d14e03efd6aa61226fdfba39b60acbb6bfc2da",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/tables/grp_isco2d.tex",
+    "size_bytes": 8768,
+    "sha256": "2224a63ebb3439a5b094f774837960039022fc7e001bf6676aff531dff93afed",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/tables/nopo_group_comparison.tex",
+    "size_bytes": 815,
+    "sha256": "f6e470cf785e3750a325c987fc3826fd3fa91d53a4ab49ec2d3b04a6f6e6419d",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/tables/nopo_group_comparison_robustness_EU28.tex",
+    "size_bytes": 809,
+    "sha256": "625e9fceb95f9684670888025af09735b8c00e71c703ed78fa879033d2029115",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/tables/nopo_group_comparison_robustness_log.tex",
+    "size_bytes": 815,
+    "sha256": "31d2859c770790a26150631a1dfc42db8f0814902c9c971dd49dc6b8d577575c",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/tables/nopo_group_comparison_robustness_nonEU28.tex",
+    "size_bytes": 814,
+    "sha256": "0737582515e2e55a698576eafed19b8cfbec5492376b8ff78d6e143b87264062",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/tables/nopo_group_comparison_robustness_refgroupB.tex",
+    "size_bytes": 816,
+    "sha256": "6e9e73b85d00098423880f852457f906ec046448f3a881d96ccad38b0e3d75f3",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/tables/nopo_group_comparison_robustness_wo_refugees.tex",
+    "size_bytes": 815,
+    "sha256": "d38374c0a08f045bbffa0035863252be25b74f08a85a7833de8f476fbf58ac3d",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/tables/nopo_group_comparison_selcorr.tex",
+    "size_bytes": 815,
+    "sha256": "1bcc92380be5ae6923a2959818ea4933628848397054255580a656be3cfba030",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/tables/nopo_main.tex",
+    "size_bytes": 1761,
+    "sha256": "ca52f80d64c45083ceedb98622df14fe095639c0967e0ab0f7719c2e5b8aad3a",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/tables/nopo_vs_kbo.tex",
+    "size_bytes": 3182,
+    "sha256": "f331ca8b34ce395fdc0faa731811ff2e06e102312edbad45a3257290fb16e5bf",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/tables/sumstats_employed.tex",
+    "size_bytes": 5904,
+    "sha256": "0020c69ea3c1e7d6c87659d4529c3fde58b106a235b11cbd22320870c6e8d84b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/tables/sumstats_expost1_imnm.tex",
+    "size_bytes": 5986,
+    "sha256": "18bfe10385db63ac6f77b2039677a69bb1ff3a31f38625ff7f52608fc6d56ebb",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/tables/sumstats_expost1_iwim.tex",
+    "size_bytes": 6369,
+    "sha256": "fe78c533d7013a798db54feaac239b11edf9f12d4632fe59f2f5bb99c0f5af44",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/tables/sumstats_expost1_iwnm.tex",
+    "size_bytes": 5983,
+    "sha256": "c37f728ce56d5251c553a4511ff7788899e2d74b4003f47c45c8d6be531b9cd3",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/tables/sumstats_expost1_iwnw.tex",
+    "size_bytes": 5984,
+    "sha256": "41ae77d5b41788e75a2d1bd1baf8cf637094805b2b5927067ae9fb7f808ab091",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/tables/sumstats_expost1_nwim.tex",
+    "size_bytes": 5983,
+    "sha256": "27b324117529353ae725a306fc06f19eb9bd75538aa44bc215e71e28b2db3a1d",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/tables/sumstats_expost1_nwnm.tex",
+    "size_bytes": 2739,
+    "sha256": "a9210eec7cc6c4c7183fb88804308714dc21cf490f92449b0e4a1873a3823bc4",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/tables/sumstats_expost2_imnm.tex",
+    "size_bytes": 1681,
+    "sha256": "32790785b00d8c09acb7cfce4ae5f8f04a9854202da2f86286119e87c6153057",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/tables/sumstats_expost2_iwim.tex",
+    "size_bytes": 4581,
+    "sha256": "31d644e45aa2019425bb8e55e588181f95715093b1ca261b541d906166ec2c0b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/tables/sumstats_expost2_iwnm.tex",
+    "size_bytes": 1683,
+    "sha256": "eeba5df09046020c99fc3dabea39098a536fedce3ea1b800fd59798d537a01a7",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/tables/sumstats_expost2_iwnw.tex",
+    "size_bytes": 1687,
+    "sha256": "772da4ca48a6cb4b788d4bfb5690984e6bb735597882eca8b6d32fd92a896d68",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/tables/sumstats_expost2_nwim.tex",
+    "size_bytes": 4366,
+    "sha256": "66f0ad84c413bd9a92a1ea92bd6462f8ad6268954eacd793012810b64d5fe48b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/tables/sumstats_expost2_nwnm.tex",
+    "size_bytes": 1098,
+    "sha256": "1ea98eea8a7c2125c728538795a931252c11fe0db28430123588c3c0f5e6ba41",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "results/tables/sumstats_selection.tex",
+    "size_bytes": 591,
+    "sha256": "3873f4a70a81a893807d0a2b664ddb19e545876e7be8399a8967b69c920facbd",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "src/.gitkeep",
+    "size_bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "src/00_ddd_master.do",
+    "size_bytes": 2788,
+    "sha256": "0b9d1d5a25a10f20489fb1bf7553cfb3ecc534ea771e4530e2b691102903a546",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/01_ddd_gen.do",
+    "size_bytes": 26936,
+    "sha256": "54b9fa0446807056605ae18417681b2e7e8c86e89091636ca6b3ea6ce82d2c07",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/02_ddd_data.do",
+    "size_bytes": 11644,
+    "sha256": "0eac28667fcb6845f7a39a729a55682e5b4a621f442b973004659a0cf1462d26",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/03_ddd_analysis_mz.do",
+    "size_bytes": 9275,
+    "sha256": "3cc0391ff8bbfdfd7c7a2b88a49b3a1ba0829da01ae23ed2f51c1c88fa5dd220",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/03_ddd_analysis_robustness.do",
+    "size_bytes": 12692,
+    "sha256": "6f25743b91828a70a5c471c26ba8f83a40d3dea274fa8d192538fb926d4889c4",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/03_ddd_analysis_soep.do",
+    "size_bytes": 39685,
+    "sha256": "5b15a3d0df4998aeffe653c7f8f4994cffa0eed108a63565d80d97b959724654",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/99_ddd_isco_labels.do",
+    "size_bytes": 51269,
+    "sha256": "28063842b06423ba465cbe308b2aad149dbd16b5a7d095caaef43d94dc40cdf1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/.gitkeep",
+    "size_bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "src/external/_/_eststo.ado",
+    "size_bytes": 813,
+    "sha256": "c7d12cf1c1ef2388becfc8a17f90fcf197f41d77d9170373d01d6a87591a4a50",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/_/_eststo.hlp",
+    "size_bytes": 10,
+    "sha256": "422a3a6bbe4c9d9b670af1eb159ce8af43af5a2d78a3c6d2de10f2a31d56ec8f",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "src/external/backup.trk",
+    "size_bytes": 42063,
+    "sha256": "c3d9337be15ddd1fac19075490660f43c3b3950b0824e8ff15537f47338e35b8",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "src/external/c/cem-mata.do",
+    "size_bytes": 23095,
+    "sha256": "e3ad68889a7ccc9a7f4f9582b19b4ef3e6722041f490caed26c4e47312a5c911",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/c/cem.ado",
+    "size_bytes": 2965,
+    "sha256": "47f5699f3cdbaacab8b3331a49a96e975ec4f0181d673130a2ec7ba178d82b54",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/c/cem.sthlp",
+    "size_bytes": 9175,
+    "sha256": "2c6d5b2a5cfafd739a52eda91c379d65ebbc20c7f2d3b7b9ffed0d45c0ac56c6",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/c/colorcheck.ado",
+    "size_bytes": 10176,
+    "sha256": "8e1300a8287cf9e0770b757d09a5e6d94cda14f1223261431d72755434184aa2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/c/colorcheck.sthlp",
+    "size_bytes": 16,
+    "sha256": "457b2bd2faace92a8a4de6086e18ed6d9150700a102b137b51c1c61d685d156a",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/c/colorpalette.ado",
+    "size_bytes": 36729,
+    "sha256": "e8e5ede300b3194a94245096d85be26e0beb5f39572177882559c7002979b636",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/c/colorpalette.sthlp",
+    "size_bytes": 127217,
+    "sha256": "8e353dc25ec83ae4792d7079f08668e0012bd163bf4cf8ab792346288bf13e33",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/c/colorpalette9.ado",
+    "size_bytes": 111650,
+    "sha256": "e70e18262a5515ed4f715de0eba25ec48eb26c77d59129090dbcecd7e3335728",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/c/colorpalette9.hlp",
+    "size_bytes": 49790,
+    "sha256": "2f402c6f90c204abdc21ef7c8883fffbfee3e832f89f22fcb25eb3fa405c9810",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "src/external/c/colrspace.sthlp",
+    "size_bytes": 167310,
+    "sha256": "c5bcb76a274242a3667579a96527258b09ab69d88f2560a97c073b7cd0680b4e",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/c/colrspace_library_generators.sthlp",
+    "size_bytes": 7516,
+    "sha256": "e8b0fce54052441ad83cfa4fc91ce1d8d07bfef1cad875aec2e93ee59bc98953",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/c/colrspace_library_lsmaps.sthlp",
+    "size_bytes": 6340,
+    "sha256": "d456faadce5bf0f741d06186f357518104a335bff5b0c0a9ea7c493ca583b6cc",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/c/colrspace_library_namedcolors.sthlp",
+    "size_bytes": 15997,
+    "sha256": "6911ec89f4edb4c86b89ede7df39ab387763a7b30b12b472526a54a1a7d22623",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/c/colrspace_library_palettes.sthlp",
+    "size_bytes": 146524,
+    "sha256": "bcc5ccae8032c6d5e92daed81d45dfb18225bb4421f8456bfdfdd037a37d81a4",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/c/colrspace_library_rgbmaps.sthlp",
+    "size_bytes": 529073,
+    "sha256": "8252c7242814e3a58df667705a400c0251b8a779dc6c232f054006963df392b2",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/c/colrspace_source.sthlp",
+    "size_bytes": 159076,
+    "sha256": "13c92d0b15f350f207f827b4963cdb785b431ad301cb7aa5ec1614a2a2ed28e6",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/e/estadd.ado",
+    "size_bytes": 78191,
+    "sha256": "215bb477394db489bdcb4dcf44011863ebb11d34b730503969b084b87c4f18ea",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/e/estadd.hlp",
+    "size_bytes": 35939,
+    "sha256": "7699b78be5b6c44923d1958a5c49b1e3eaa5b9acf13ea637665f7bb940198ae0",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "src/external/e/estout.ado",
+    "size_bytes": 173797,
+    "sha256": "a29f912477317ecad72a83b6c0a5df2381f063dc27dd78f072a01fb0b0698d6c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/e/estout.hlp",
+    "size_bytes": 107069,
+    "sha256": "96c69bb842cc1a0b31e5b3ea42059c785f0605919e082ddc3d36c540315a3833",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "src/external/e/estpost.ado",
+    "size_bytes": 67113,
+    "sha256": "b89b83420838093784fb928a031ab120783a7f192794905c027a309c819c31a8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/e/estpost.hlp",
+    "size_bytes": 66393,
+    "sha256": "614f132f406e6c178bc21d3119d12e1a220f64ec7218d882f76cb3eecca018c8",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "src/external/e/eststo.ado",
+    "size_bytes": 9880,
+    "sha256": "8abde23b7a1085ea415d83cbe8be34e31236fd180dc4386b7b6435b06c69cd3a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/e/eststo.hlp",
+    "size_bytes": 11270,
+    "sha256": "9b4a1714e22ba895c2f7df0eb1b044a0e0a993f8c6aa2535b64073f91b1ba9a5",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "src/external/e/esttab.ado",
+    "size_bytes": 51499,
+    "sha256": "3360fe86888f5db1598baa2b4e3678a07f9376f5399209a3e8fd3cb532976b04",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/e/esttab.hlp",
+    "size_bytes": 38219,
+    "sha256": "ab82ca05f540394a2713f6ad1c01c3e4cbd9ac7208a7d8c4c51f15c26180c3df",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "src/external/f/frmt_opts.sthlp",
+    "size_bytes": 62314,
+    "sha256": "2980c199d66d69d9ce8ac7ef825eb1678a0896436097fa8475c17dcf9559ff8c",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/f/frmttable.ado",
+    "size_bytes": 79853,
+    "sha256": "27b785c4c55eb9737dda70c3c1170a0280cf368287e868acbc58cea4f288e938",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/f/frmttable.sthlp",
+    "size_bytes": 49073,
+    "sha256": "fd9aa5cc6f36c410f8496dbaabd0237c04adb36f8d31f8666d9ffcd2d253af97",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/frmttable.ado",
+    "size_bytes": 79853,
+    "sha256": "27b785c4c55eb9737dda70c3c1170a0280cf368287e868acbc58cea4f288e938",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/g/greek_in_word.sthlp",
+    "size_bytes": 3063,
+    "sha256": "51ebb3b8b489ec5a347702b5393dc7ffddd82f637a8c0bd9f3e287dc7d3d5657",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/g/grstyle.ado",
+    "size_bytes": 4454,
+    "sha256": "a055f64e5670eec4cbd6b9a92b77bce3f511194559a9f96011f27160b088848d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/g/grstyle.hlp",
+    "size_bytes": 9204,
+    "sha256": "7cb2565484143e77abd57f70cb082d949396459e93e57411e09fdae66b387a47",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "src/external/g/grstyle_set.ado",
+    "size_bytes": 24872,
+    "sha256": "2d56dc43ac72bc47f85d8443982c495226ef498af7114c2557e8db24637ca95a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/g/grstyle_set.hlp",
+    "size_bytes": 47499,
+    "sha256": "15c61817560f0b2ce500ec4649a7c36f0bc20ce3f822e78eccb03665825387cd",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "src/external/i/imb.ado",
+    "size_bytes": 1013,
+    "sha256": "84ea911522de98d37d37cb89baf12428ebd0f1c4bdb19555fa3989d741d5c598",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/i/imb.sthlp",
+    "size_bytes": 3497,
+    "sha256": "0234f4265545b1bf718121d5b81ea968064ce687b87f5f42d500eadae42b1fc3",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/i/iscogen.ado",
+    "size_bytes": 315098,
+    "sha256": "b14bbcbbcd2fbf33d0c8efd90fab86380a44308f6504a28b45c93bf8fec4dd05",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/i/iscogen.sthlp",
+    "size_bytes": 31254,
+    "sha256": "d107a4a7c83c2f4b5ff168d662c4beb0cc30060f06efe8a62894bbbf11ce03b1",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/i/iscolbl.ado",
+    "size_bytes": 771,
+    "sha256": "39beaf71673436850ef14fb963ae6413b11175de9d55ac359573f4de3b2a1816",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/i/iscolbl.sthlp",
+    "size_bytes": 11,
+    "sha256": "be02e9f8d78d6f1b73d6bb4a5be36128e7e7c3dcbca5da3f9870b2d90c686105",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/l/l_cfrmt.mlib",
+    "size_bytes": 26440,
+    "sha256": "7b184a0f9b3ba5d91b5459472702ff80d257e4c6b81ca35e305258d42d905057",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "src/external/l/lcem.mlib",
+    "size_bytes": 333464,
+    "sha256": "ba84acba6b1a6220b3b00749d640d9b1bfad97b93a1dbe3594be77e10788289f",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "src/external/l/lcolrspace.mlib",
+    "size_bytes": 903176,
+    "sha256": "dfdb786262ef706c9518b2beaed290967564768cfa2229caa37b5b0634819d83",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "src/external/l/linepalette.ado",
+    "size_bytes": 11725,
+    "sha256": "8a30f15f6cf5389f6b79c202f7b18334239f7411dd2ec56b0ceb892df751cbd0",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/l/linepalette.hlp",
+    "size_bytes": 8291,
+    "sha256": "b2a157e2930af713d5a1aae20500c3e6c58f847a75dd00cfa1908530f618c31a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "src/external/l/listwise.ado",
+    "size_bytes": 272,
+    "sha256": "e51166fea2ac7a22d4930d34f28694368da7f632dba7711b2d227fc3a67dda08",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/l/listwise.sthlp",
+    "size_bytes": 958,
+    "sha256": "b01fef88f65f7d708b5836575f6557c59b246e3bd4dbf8a7e6e05553d1ff7c7d",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/n/nopomatch.ado",
+    "size_bytes": 13120,
+    "sha256": "d962f15a63df1f81fbae7e7b70fd3d0fb3b47b0c226ed0d686fe88df53760115",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/n/nopomatch.sthlp",
+    "size_bytes": 5217,
+    "sha256": "fdc98e2e2194bfdcc9bad1df73c9eec3538a36aa743724a60f9a2e930e8ba881",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/o/oaxaca.ado",
+    "size_bytes": 59015,
+    "sha256": "74772831e5900711abb572c3bfb9680208274f70f6dcb593d35fc73f8702e2f8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/o/oaxaca.hlp",
+    "size_bytes": 20550,
+    "sha256": "7d67b327346f3b857d86248722b5afa1dd6f03995a5dc945a26458844d255cd0",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "src/external/o/outreg.ado",
+    "size_bytes": 31071,
+    "sha256": "007d3815708fc3e1356a901d8733926466e80a9e4d0f6838e64e4b5667fd2e01",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/o/outreg.sthlp",
+    "size_bytes": 25424,
+    "sha256": "d0053a7f1dc451187df9f315e8c9449f7236ee569c6115a791fc3b277add2117",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/o/outreg_complete.sthlp",
+    "size_bytes": 80854,
+    "sha256": "b022cb286bc62a1b2e701309571d5258169d012c66fe584c99570e48331249b9",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/o/outreg_update.sthlp",
+    "size_bytes": 3200,
+    "sha256": "771933cacf81374f6784fc6e456ce2ef53e3bfe8f8791af000b479a9bf593746",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/p/palettes.hlp",
+    "size_bytes": 2072,
+    "sha256": "7c79af48590b9d3924346036967d26817e60bb98027b12680fe52ac75bd06fdd",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "src/external/s/symbolpalette.ado",
+    "size_bytes": 13143,
+    "sha256": "9b55c3cd37f056d5fa12ee396483a83dac2ccb50315128d848647825823747e5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "src/external/s/symbolpalette.hlp",
+    "size_bytes": 9675,
+    "sha256": "c14e8407b971662a2f19bbf25fd7052f7f7cbaa9bf802a48e7b92d33a29c7d39",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "src/external/scheme-_GRSTYLE_.scheme",
+    "size_bytes": 15318,
+    "sha256": "3bd593148ab178b2b1319f8071a690128a68bcf7e4083d63f12908c0cef031ec",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "src/external/stata.trk",
+    "size_bytes": 42927,
+    "sha256": "cb6d9e71d2fdf9e46f23bc3edb281c2c658752d6072ea35c86f15e4b96cf8542",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "supplemental_results.pdf",
+    "size_bytes": 304813,
+    "sha256": "8e88915e361e47e5165f804ab90d06333046232f2cd2db7a53633fa02c1d4285",
+    "role": "documentation",
+    "language": null
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "study_id": "chernozhukov_fernandez_val_melly_2013",
+  "title": "Inference on Counterfactual Distributions",
+  "authors": [
+    "Victor Chernozhukov",
+    "Iván Fernández-Val",
+    "Blaise Melly"
+  ],
+  "year": 2013,
+  "venue": "Econometrica",
+  "doi": "10.3982/ECTA10582",
+  "archive_source": "Econometric Society Supplementary Material",
+  "archive_url": "https://www.econometricsociety.org/publications/econometrica/2013/11/01/inference-counterfactual-distributions/supp/10582_data_and_programs_0.zip",
+  "archive_doi": null,
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [
+    "r",
+    "stata"
+  ],
+  "entrypoint_scripts": [],
+  "detected_dependencies": {
+    "r": [
+      "corpcor",
+      "foreign",
+      "quantreg",
+      "snow"
+    ]
+  },
+  "required_datasets": [
+    "cps_morg"
+  ],
+  "retrieved_at": "2026-12-31T23:11:49Z",
+  "archive_filenames": [
+    "10582_data_and_programs_0.zip"
+  ],
+  "archive_sha256": {
+    "10582_data_and_programs_0.zip": "fc23624fb148cdfd8f061a1bf0fbc0d38ccae645ebd789341187ac5d0cc89107"
+  },
+  "total_files": 23,
+  "total_bytes": 33370710,
+  "notes": "Official Econometric Society replication archive (10582_data_and_programs_0.zip) containing R and Stata counterfactual distribution estimation scripts and bundled CPS wage microdata extracts."
+}

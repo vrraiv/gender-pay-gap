@@ -1,0 +1,30 @@
+[
+  {
+    "relative_path": "Doering & Tilcsik (2024)_Data for Distribution.dta",
+    "size_bytes": 241543,
+    "sha256": "01d6c3b8b43edd16049bfa59d45d33c8e68f08ce9c076cd8490300cc872f846c",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "Doering & Tilcsik (2024)_Stata Code for Distribution.do",
+    "size_bytes": 3313,
+    "sha256": "a4aec3572a3c503dcc27e866f71781eac789ff70dbec4750f80954312ee523fb",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Metadata.docx",
+    "size_bytes": 7421,
+    "sha256": "9676e1b51af2527d15cc29027c31bd4e2bdb37aa540d8fded5b58e9a76eb48d9",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Survey Instrument Information.pdf",
+    "size_bytes": 134351,
+    "sha256": "0aed8ca1766129fe7bada4d92ed4987cdaafa068529ff70f6ea77598b37a6ca1",
+    "role": "documentation",
+    "language": null
+  }
+]

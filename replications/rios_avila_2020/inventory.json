@@ -1,0 +1,37 @@
+[
+  {
+    "relative_path": "oaxaca_rif.ado",
+    "size_bytes": 20946,
+    "sha256": "1156f2adc26d1e0c82a4240a0a4ddda61680f2bb02127dcc28a6bca81ebe5fbc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "oaxaca_rif.sthlp",
+    "size_bytes": 20070,
+    "sha256": "229277d8dc5c19781bd7bc0d398bc03537fae4f308c82cae792cb549d125037b",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "rifhdreg.ado",
+    "size_bytes": 13309,
+    "sha256": "ef5dc3422310e3e474548f612db70c538f3a579fb4e8a092564cb27a919f8c91",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "rifhdreg.sthlp",
+    "size_bytes": 28385,
+    "sha256": "2b3d44d6c7ab1ac87dc5665c49527299a3440c6df6fbd530152b11c72c3596c8",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "rifvar.sthlp",
+    "size_bytes": 8730,
+    "sha256": "b0f92707e9183f5606ac55d6a9ba3284938b084ed3a4bbc7e8e9f083affaad17",
+    "role": "documentation",
+    "language": "stata"
+  }
+]

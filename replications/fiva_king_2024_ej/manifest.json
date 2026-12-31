@@ -1,0 +1,42 @@
+{
+  "study_id": "fiva_king_2024_ej",
+  "title": "Child Penalties in Politics",
+  "authors": [
+    "Jon H. Fiva",
+    "Max-Emil M. King"
+  ],
+  "year": 2024,
+  "venue": "The Economic Journal",
+  "doi": "10.1093/ej/uead084",
+  "archive_source": "Zenodo",
+  "archive_url": "https://zenodo.org/records/8370627",
+  "archive_doi": "10.5281/zenodo.8370627",
+  "license": "cc-by-4.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier3_code_audit_restricted_data",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "3 replication package/MASTER.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "coefplot",
+      "esttab"
+    ]
+  },
+  "required_datasets": [
+    "norwegian_ssb_registers"
+  ],
+  "retrieved_at": "2026-12-31T23:11:06Z",
+  "archive_filenames": [
+    "3 replication package.zip"
+  ],
+  "archive_sha256": {
+    "3 replication package.zip": "ef9edc026af03e33da9f452178651e4fdd8537d636edca3144d0091aa1ce6f70"
+  },
+  "total_files": 40,
+  "total_bytes": 349861,
+  "notes": "Official Economic Journal Stata replication code downloaded from Zenodo (record 8370627, 40 files); administrative candidate-register microdata require Statistics Norway access."
+}

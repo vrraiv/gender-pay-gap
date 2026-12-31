@@ -1,0 +1,36 @@
+{
+  "study_id": "song_et_al_2019_qje",
+  "title": "Firming Up Inequality",
+  "authors": [
+    "Jae Song",
+    "David J. Price",
+    "Fatih Guvenen",
+    "Nicholas Bloom",
+    "Till von Wachter"
+  ],
+  "year": 2019,
+  "venue": "Quarterly Journal of Economics",
+  "doi": "10.1093/qje/qjy025",
+  "archive_source": "Nicholas Bloom Website (Stanford)",
+  "archive_url": "https://docs.google.com/uc?export=download&id=1bvxUmvna_krjQ7MaxMTEunLHuZ79VLub",
+  "archive_doi": null,
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier3_code_audit_restricted_data",
+  "languages": [],
+  "entrypoint_scripts": [],
+  "detected_dependencies": {},
+  "required_datasets": [
+    "us_ssa_mef"
+  ],
+  "retrieved_at": "2026-12-31T23:13:54Z",
+  "archive_filenames": [
+    "Firming_Up_Inequality_Data.xls"
+  ],
+  "archive_sha256": {
+    "Firming_Up_Inequality_Data.xls": "20aba849823fafaffcdefdfd43ca0f6ec5fdc78bce2699307fe90cd294fa46d1"
+  },
+  "total_files": 1,
+  "total_bytes": 260096,
+  "notes": "Public aggregate SSA earnings-inequality and AKM variance-component workbook retrieved from Nicholas Bloom's Stanford archive; companion Stata/SAS scripts for confidential U.S. SSA Master Earnings File are archived at Harvard Dataverse (doi:10.7910/DVN/QVVHOM)."
+}

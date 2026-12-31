@@ -1,0 +1,170 @@
+[
+  {
+    "relative_path": "cancpi.dta",
+    "size_bytes": 694,
+    "sha256": "53043332aa7e64f46f991d46bd618e7b971cf12bde0f473f9f4699ee0f226a1d",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "Extract7617_V1.do",
+    "size_bytes": 1122,
+    "sha256": "62313c348c37b94ceb7d2f06544b8081c99e528e226d8f0aaa66cdd3cf79c10b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Extract9715_V4.do",
+    "size_bytes": 1605,
+    "sha256": "28a213b41db14ae068cde0b043f37278ba8e5367bb6e25ab300cb0a524c3babb",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Extract9716wX_V4.do",
+    "size_bytes": 2018,
+    "sha256": "da34567f1383d3e8aa5554165ca2dce50ebddc0076be0f87c10ee8ca5d106723",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Fig1_lfpbysex7617_V8.do",
+    "size_bytes": 2636,
+    "sha256": "4030c2fe792d73fb7123f8dd36a9c3aec0b75e8cb5c6dac69a9dbfc64a7c3ef5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Fig2_lfpbycohort7617_V5.do",
+    "size_bytes": 4313,
+    "sha256": "c1d09ca87c146ea3396073aee43734228e84f923b6b880c8e58eaf27a8e719dc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Fig3_grhrbycohort7617_V4.do",
+    "size_bytes": 5757,
+    "sha256": "0132180ad9c95599c6142b4eee8188af3c2f504e9571720369b1a118842ff7af",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Fig4_gergbycohort9717_V8.do",
+    "size_bytes": 7656,
+    "sha256": "bb892a2c27769ce61ead959bcae2d72a04ac65316fd581496937e9097c1fe4fd",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Fig5_dens2tp_V15.do",
+    "size_bytes": 6070,
+    "sha256": "2c9eed523c6ec8edd40adf75dc919525e9ba00228f803c6eaf81a2eb92125ce8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Fig6_genderrbypr_V11.do",
+    "size_bytes": 6713,
+    "sha256": "dd76498c52eca0a5b35be6cddea8cd100d344f44fac034d4b2d5d9c206768f6c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Fig7_oaxaca_bar_V8.do",
+    "size_bytes": 9948,
+    "sha256": "c83790ead65bff53b4e5d772be79d321db87616f6eba76598e19b36f1e8e12b3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "figCJE1_1.gph",
+    "size_bytes": 13184,
+    "sha256": "07e0750d3f73842012e04e7d92af45e62850ae83b4637006fab3cf33a826e04c",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "figCJE2_2.gph",
+    "size_bytes": 25289,
+    "sha256": "117e93b506e553d0123e71649e48ec2561476469a35c682eb5e7794d66200e45",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "figCJE3_1.gph",
+    "size_bytes": 25278,
+    "sha256": "a1887591289116b9622fc0b6dda011c9468389a69cf7e6efaef31c07d8ef7af0",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "FigCJE4_A.gph",
+    "size_bytes": 24197,
+    "sha256": "c6d2687f68fcbb72b8f37bceecee03194fa6084c83338f0ffb906bd12e38805a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "FigCJE5_1.gph",
+    "size_bytes": 44712,
+    "sha256": "193cc03c8cf4ebcc0e59b8997a114c67b49066f6f177e567cde1533d07bc5fcc",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "FigCJE6_2.gph",
+    "size_bytes": 26073,
+    "sha256": "927ea93bbb153ff7903c8858c7123f97cbb8e0b4ec81a2a41cb5165e8485ae1d",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "FigCJE7_3.gph",
+    "size_bytes": 25694,
+    "sha256": "575b4e8dc44c0ea87fffc9f1b4c75408ddf7b77543983d8c7e01d6026c92e2e7",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "lfs16.dta",
+    "size_bytes": 71481110,
+    "sha256": "d440bab5ef029583d0a93c390f33fd50e2d85a16dbaa82e7545c9a54bd916114",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "minwage2017.dta",
+    "size_bytes": 43725,
+    "sha256": "c903fc143beee8179feabeacb198303680dcc1ac38f0039ae64a4eaa6fead53a",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "ReadMe.pdf",
+    "size_bytes": 63416,
+    "sha256": "c2699be5548abf472981f1d0015243bd5ba9922e689d82f65d5e183418777cfe",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Table1_V8.do",
+    "size_bytes": 3384,
+    "sha256": "f9c9632d8d0cba2beb1e0bd870d514140692f2c1392b4775699e408fe381e89a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Table2_did_V8.do",
+    "size_bytes": 6542,
+    "sha256": "3170bc39483a3b2a37fd6d1d14c56687a16e14cb209010992c4ba9ae109c4dda",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "TableA1_oaxaca_lfs9716_V7.do",
+    "size_bytes": 10583,
+    "sha256": "71ad4e552a0d164a72f0ea4321e9bb4356a998554e8a8671d4174ef664064a19",
+    "role": "code_stata",
+    "language": "stata"
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "relative_path": "AKM_portugal_twice.log",
+    "size_bytes": 47658,
+    "sha256": "9c4498f97d9efcdbcdc52e42532f7d43b5da5e413cb0f060a958aa4bac517d6a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "AKM_portugal_twice.m",
+    "size_bytes": 8646,
+    "sha256": "aa3c905fb7dc7bdf025d5a76e6a2a9a9fa4d2f311856d8c20a134f9c1e933dc1",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "AKM_portugal_twoskills2.m",
+    "size_bytes": 8575,
+    "sha256": "a60b38a66989b31c4dfd86ae720792c256c214fb95c5bdf291f4ff3bc9315faf",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "cchk_analysis_sample_all_vars.do",
+    "size_bytes": 6242,
+    "sha256": "501004bcadc77981c5d8d9adba491ef120ca170bd145b5dd5fb1adbaa2568c0a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "cchk_analysis_sample_workers.do",
+    "size_bytes": 5572,
+    "sha256": "ec76023ff22afa48aca1ed7cbd0564318814f27c446cc372ceb850fa4aa91f2e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "cchk_figure8_part1.do",
+    "size_bytes": 2111,
+    "sha256": "85db78ab5cbe64fdd176e2456fa70a2c88b4b9fde60cee991532b46849b8e5ef",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "cchk_figure8_part2_pctls_VA.xls",
+    "size_bytes": 82432,
+    "sha256": "64a5a478c9ff0d688c8d5fb5245f513d4b66513152872f22cd68bc8247514345",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "cchk_tables2_4.do",
+    "size_bytes": 2911,
+    "sha256": "fe38f3d4592f44f19861b0e36dcd6186e5b58c85a3de3015b13f127261db04eb",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "normalization-table3-figure2/AKM_portugal_norm.log",
+    "size_bytes": 53704,
+    "sha256": "4c8944ab0f146e8aede0b783d7e87f4d801383777ec3fe3d70518b1ff01e7543",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "normalization-table3-figure2/AKM_portugal_norm.m",
+    "size_bytes": 9032,
+    "sha256": "530e18edc3f1a079a5e3a4948713d7fd89c44b817215d5f564a6874932c0fc96",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "normalization-table3-figure2/norm4.sas",
+    "size_bytes": 1028,
+    "sha256": "b45f685ccd924c17d842d0c90df9723a40a9c94cbe711368a309b93f96840f0a",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "normalization-table3-figure2/norm4b.lst",
+    "size_bytes": 23572,
+    "sha256": "68d8a25a266e1c60f70f7cc102d45330f131fac5eeb1d6e3e5cb89ea2f287fb6",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "normalization-table3-figure2/norm4b.sas",
+    "size_bytes": 613,
+    "sha256": "e983606f3aae0e54d87b6d04c52a34fa3c454481951f3bc48999743461db7b66",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "normalization-table3-figure2/table3.xls",
+    "size_bytes": 27136,
+    "sha256": "22e60a1dadc32e09f99adcc8c334810ad1e0bd588595bdb255b27bba2919e98c",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "readme_data_appendix_JOLE_CCHK.docx",
+    "size_bytes": 18087,
+    "sha256": "2311fc108eadc378a1e2f553b9834b79e304c5ec8ba5ef150512562fc7171680",
+    "role": "documentation",
+    "language": null
+  }
+]

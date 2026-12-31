@@ -1,0 +1,163 @@
+[
+  {
+    "relative_path": "Codes/data preparation.do",
+    "size_bytes": 1868,
+    "sha256": "3d7c37b335fafc4c5431ee99c4ff5e377bef57e10f7cec234a411cc8cd5cf3f9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Codes/estimation cqr.do",
+    "size_bytes": 5004,
+    "sha256": "0738ba8996cd6f5359e422e7620f5d6961efad8c601218e37ff89a8c64b41522",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Codes/estimation cqr.R",
+    "size_bytes": 5385,
+    "sha256": "d1de6db97b32f939f72d749a3cd7cb04770a2ec22aad1f1d6a9cfa2614e4f135",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "Codes/estimation dr.do",
+    "size_bytes": 15124,
+    "sha256": "79140e57defdd48a8bab268aab2cc961babec8a99f5d607a48455c30ea99260d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Codes/figures and tables.do",
+    "size_bytes": 74570,
+    "sha256": "0596ed7732e9e3c0f94f115c5e202ae11e428caaa6708462ec7b09184b165f3e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Codes/simulations.R",
+    "size_bytes": 13868,
+    "sha256": "caab2cdd2c13a91cc86dd7f14a61d9de8fd9d5a53b70e0951bf83b06bd56f8d8",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "Data/cps88.dta",
+    "size_bytes": 4635842,
+    "sha256": "e1322c106b2a24915558aedbcae72250d23fb8f2f270a82edab3b271efb936f4",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "Data/un79rw.dta",
+    "size_bytes": 1808846,
+    "sha256": "b9a340f907e4b2837a67256dc4a8e56a7df7423452f2e4c04798660f4b15b7e5",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "README.pdf",
+    "size_bytes": 15821,
+    "sha256": "a4b7651bfa7cd40e660e247b6057baa8edd06ba5f10b21c5c0cc5a9328a636e2",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Results/boot",
+    "size_bytes": 3851700,
+    "sha256": "ffbb0b5d2f0a97bd7be7eca7495fe2dd50f8284dd11c740da943cb682415fb5b",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Results/boot_inv",
+    "size_bytes": 3851700,
+    "sha256": "5fb6d015bd5586f23eb99d46f6d9168eaba877aba12a8111e58f34f490c579c4",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Results/boot_men_cqr",
+    "size_bytes": 5389300,
+    "sha256": "f2fdf9c9870669ebb7c842cbd234b9b6dd587b567450f4e991024fe5d0647b74",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Results/boot_women_cqr",
+    "size_bytes": 5389300,
+    "sha256": "09032fe433e7e8384d059d4e1a85650896318d1b0642146c9c654677fef2f544",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Results/boot_women_inv",
+    "size_bytes": 3851700,
+    "sha256": "8593b876adf08dcacc98cb5e408fffb3ae6e390f84a1e4079b1dcb050d626477",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Results/bootw",
+    "size_bytes": 3813260,
+    "sha256": "c933d4f8da66de87445dc59e17cc6e6067bea97ab19994c7dd6040c5975111df",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Results/compare_dr.dta",
+    "size_bytes": 192784,
+    "sha256": "b9530b7d58f789ef90c43973b2ff71651fc4befcb811858fa01dfd0811d685cc",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "Results/men_cqr",
+    "size_bytes": 53893,
+    "sha256": "1455c1993ed4247750385a23ade307b631f9763b2e8e2e11ab2b66f9a91dedbf",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Results/men_inv_logit",
+    "size_bytes": 38517,
+    "sha256": "567f8315e93180d1b59616d208b34edb130eb55fb3e024e15296ee10f34ed469",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Results/men_logit",
+    "size_bytes": 38517,
+    "sha256": "bc4e5a5af5b109a2a7c857bedf4de7d2483fe13e35914b3d4d84ead0d9f46ccd",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Results/w_compare_dr.dta",
+    "size_bytes": 192784,
+    "sha256": "2f6d710381d89105924d162fa6a91270a7329948845db5466af7ce8b60229b18",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "Results/women_cqr",
+    "size_bytes": 53893,
+    "sha256": "d56e5ae826e08ee7cb536a6db2e8511c4173596947e1bdb853035e0255d3a051",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Results/women_inv_logit",
+    "size_bytes": 38517,
+    "sha256": "6f111f7199fe4518a2283d596af9901e49bff444fbcdbe4e644602c1153bc37a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Results/women_logit",
+    "size_bytes": 38517,
+    "sha256": "c47f4ae2dfbcab8602a51992ccca3b9ca9e36a83c68e95ab7ea332f962fe9180",
+    "role": "other",
+    "language": null
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "study_id": "ahmed_granberg_khanna_2021",
+  "title": "Gender discrimination in hiring: An experimental reexamination of the Swedish case",
+  "authors": [
+    "Ali Ahmed",
+    "Mark Granberg",
+    "Shantanu Khanna"
+  ],
+  "year": 2021,
+  "venue": "PLOS ONE",
+  "doi": "10.1371/journal.pone.0245513",
+  "archive_source": "OSF",
+  "archive_url": "https://osf.io/pjrf5/",
+  "archive_doi": "10.17605/OSF.IO/PJRF5",
+  "license": "CC-BY-4.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "gender_discr_rev.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "heckman",
+      "outreg2"
+    ]
+  },
+  "required_datasets": [],
+  "retrieved_at": "2026-12-31T23:11:41Z",
+  "archive_filenames": [
+    "skolverket.xlsx",
+    "mergedata.dta",
+    "scb_01to18_wide.dta",
+    "gender_discr_rev.do"
+  ],
+  "archive_sha256": {
+    "skolverket.xlsx": "4a620a2e0337e7ecbf1eadde61a401ce5a7ff730614fc5ab12dd5b703a6bf3cf",
+    "mergedata.dta": "7caa30cef742994d092da05af70af18d0ba7234a5802deee52803205886a09e0",
+    "scb_01to18_wide.dta": "b38c6b30192dfe5a79d1cdfdf5f687baec842503588c594ddff7df5d627b2a77",
+    "gender_discr_rev.do": "2f959238cd2cb0522c0197b7b672e0f26a45f08ed0ff69d4cc73d81ec05cfc31"
+  },
+  "total_files": 4,
+  "total_bytes": 1460801,
+  "notes": "Swedish hiring correspondence experiment (3,244 fictitious job applications across 15 occupations) Stata microdata and replication do-file from OSF."
+}

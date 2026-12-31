@@ -1,0 +1,58 @@
+{
+  "study_id": "morchio_moser_2026_aer",
+  "title": "The Gender Pay Gap: Micro Sources and Macro Consequences",
+  "authors": [
+    "Iacopo Morchio",
+    "Christian Moser"
+  ],
+  "year": 2026,
+  "venue": "American Economic Review",
+  "doi": "10.1257/aer.20231107",
+  "archive_source": "GitHub",
+  "archive_url": "https://github.com/economoser/MM2026",
+  "archive_doi": null,
+  "license": "MIT",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier3_code_audit_restricted_data",
+  "languages": [
+    "matlab",
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "MM2026-main/code/cleaning_rais/RAIS_0_MASTER.do",
+    "MM2026-main/code/cleaning_orbis/ORBIS_0_MASTER.do",
+    "MM2026-main/code/data/MM_0_MASTER.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "avar",
+      "binscatter",
+      "chunky",
+      "confirmdir",
+      "egenmore",
+      "estout",
+      "esttab",
+      "ftools",
+      "group3hdfe",
+      "gtools",
+      "ivreghdfe",
+      "moremata",
+      "oaxaca",
+      "reghdfe",
+      "tuples"
+    ]
+  },
+  "required_datasets": [
+    "brazil_rais"
+  ],
+  "retrieved_at": "2026-12-31T23:07:14Z",
+  "archive_filenames": [
+    "economoser_MM2026_main.zip"
+  ],
+  "archive_sha256": {
+    "economoser_MM2026_main.zip": "c6ba5fe2ffb883f3ba9f4e0793ffd926a648edc9b775a8cfbee71c0f989bd5c6"
+  },
+  "total_files": 693,
+  "total_bytes": 74233661,
+  "notes": "Full Stata and MATLAB replication repository (693 files, MIT License) including RAIS cleaning pipeline, AKM and leave-out variance decompositions, equilibrium search-and-amenities model estimation, and precomputed MATLAB calibration inputs. Requires confidential identified RAIS (1985-2018) and proprietary Orbis Historical firm financials for raw Part 1-2 rebuilds."
+}

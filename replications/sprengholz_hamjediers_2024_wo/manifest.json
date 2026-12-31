@@ -1,0 +1,52 @@
+{
+  "study_id": "sprengholz_hamjediers_2024_wo",
+  "title": "Intersections and Commonalities: Using Matching to Decompose Wage Gaps by Gender and Nativity in Germany",
+  "authors": [
+    "Maximilian Sprengholz",
+    "Maik Hamjediers"
+  ],
+  "year": 2024,
+  "venue": "Work and Occupations",
+  "doi": "10.1177/07308884221141100",
+  "archive_source": "Zenodo",
+  "archive_url": "https://zenodo.org/records/7670946",
+  "archive_doi": "10.5281/zenodo.7670946",
+  "license": "mit-license",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier3_code_audit_restricted_data",
+  "languages": [
+    "make",
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "Makefile",
+    "src/00_ddd_master.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "colrspace",
+      "estout",
+      "esttab",
+      "gtools",
+      "heckman",
+      "oaxaca",
+      "outreg2",
+      "palettes"
+    ]
+  },
+  "required_datasets": [
+    "german_soep"
+  ],
+  "retrieved_at": "2026-12-31T23:20:20Z",
+  "archive_filenames": [
+    "supplemental_results.pdf",
+    "double-disadvantage-decomposition.zip"
+  ],
+  "archive_sha256": {
+    "supplemental_results.pdf": "8e88915e361e47e5165f804ab90d06333046232f2cd2db7a53633fa02c1d4285",
+    "double-disadvantage-decomposition.zip": "c08cb36a92e871ddee243f778eabb0e3e75914502044b48c3a4bee57054418c1"
+  },
+  "total_files": 131,
+  "total_bytes": 5709987,
+  "notes": "Zenodo open-materials deposit (record 7670946) orchestrated by GNU Makefile with 31 modular Stata scripts implementing exact matching wage decompositions on scientific-use German SOEP waves."
+}

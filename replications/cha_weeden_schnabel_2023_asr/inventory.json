@@ -1,0 +1,23 @@
+[
+  {
+    "relative_path": "1.data_processing.do",
+    "size_bytes": 25277,
+    "sha256": "244d51197ad03eb06038f964964bd3de9726f2d6754cad117712369922dbd9f1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "2.estimation.do",
+    "size_bytes": 57657,
+    "sha256": "8ce3e21274e5c4993d9f2da5c7b03da2232502345dbdce404c009dc7b2adc540",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "implog.ado",
+    "size_bytes": 2565,
+    "sha256": "73784ee2432382be4ebc95f8a7a95adcfeed4bdb2b671b6ee101d087688a1364",
+    "role": "code_stata",
+    "language": "stata"
+  }
+]

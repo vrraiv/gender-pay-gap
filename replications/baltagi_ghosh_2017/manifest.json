@@ -1,0 +1,41 @@
+{
+  "study_id": "baltagi_ghosh_2017",
+  "title": "Replication of unconditional Quantile Regressions by Firpo, Fortin and Lemieux (2009)",
+  "authors": [
+    "Badi H. Baltagi",
+    "Pallab Kumar Ghosh"
+  ],
+  "year": 2017,
+  "venue": "Journal of Applied Econometrics",
+  "doi": "10.1002/jae.2477",
+  "archive_source": "JAE Data Archive",
+  "archive_url": "http://qed.econ.queensu.ca/jae/2017-v32.1/baltagi-ghosh/",
+  "archive_doi": "10.15456/jae.2022326.0700507010",
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [],
+  "entrypoint_scripts": [],
+  "detected_dependencies": {},
+  "required_datasets": [
+    "cps_morg"
+  ],
+  "retrieved_at": "2026-12-31T23:12:27Z",
+  "archive_filenames": [
+    "readme.bg.txt",
+    "ffl-dta.zip",
+    "ffl-txt.zip",
+    "akk-dta.zip",
+    "akk-txt.zip"
+  ],
+  "archive_sha256": {
+    "readme.bg.txt": "2d2afa39164060e56cd5accca3fd498f362e3266910951091f574dcb67e037bd",
+    "ffl-dta.zip": "20546a94df5ba52640a82cdd7ed0d1d30fcf89319a0b33232452507f9838b02b",
+    "ffl-txt.zip": "08c840eae0a5305bfc7a1424dd9614865f6f32bfe5626b468823784f1e616cc1",
+    "akk-dta.zip": "fce778fcee3b704fef19b200016e06ca162f7cfdd890927c6c02a246ce6d67c3",
+    "akk-txt.zip": "4ebb50c08b284f1f092fd9035c6094ce2c8e02a4813ddcc4651eee6879a55671"
+  },
+  "total_files": 15,
+  "total_bytes": 92888830,
+  "notes": "Official JAE Data Archive bundle replicating Firpo, Fortin, and Lemieux (2009) unconditional quantile regressions and extending RIF decompositions to 1973-2005 male and female CPS wage files."
+}

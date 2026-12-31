@@ -1,0 +1,39 @@
+{
+  "study_id": "card_cardoso_heining_kline_2018_jole",
+  "title": "Firms and Labor Market Inequality: Evidence and Some Theory",
+  "authors": [
+    "David Card",
+    "Ana Rute Cardoso",
+    "Joerg Heining",
+    "Patrick Kline"
+  ],
+  "year": 2018,
+  "venue": "Journal of Labor Economics",
+  "doi": "10.1086/694153",
+  "archive_source": "Patrick Kline Website (UC Berkeley)",
+  "archive_url": "https://eml.berkeley.edu/~pkline/papers/CCHK-JOLE-archive.tar",
+  "archive_doi": null,
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier3_code_audit_restricted_data",
+  "languages": [
+    "matlab",
+    "sas",
+    "stata"
+  ],
+  "entrypoint_scripts": [],
+  "detected_dependencies": {},
+  "required_datasets": [
+    "portugal_quadros_pessoal"
+  ],
+  "retrieved_at": "2026-12-31T23:09:36Z",
+  "archive_filenames": [
+    "CCHK-JOLE-archive.tar"
+  ],
+  "archive_sha256": {
+    "CCHK-JOLE-archive.tar": "9476c18feb7e9b8e0673b6ce82f9c7490fa6e67d0085de2620d401b727f32f53"
+  },
+  "total_files": 15,
+  "total_bytes": 297319,
+  "notes": "Stata/MATLAB/SAS replication programs and AKM log outputs for Portuguese Quadros de Pessoal rent-sharing and sorting analysis."
+}

@@ -1,0 +1,54 @@
+{
+  "study_id": "doumbia_gousse_2021_cje",
+  "title": "Gender identity and relative income within households: Evidence from Canada",
+  "authors": [
+    "Maéva Doumbia",
+    "Marion Goussé"
+  ],
+  "year": 2021,
+  "venue": "Canadian Journal of Economics",
+  "doi": "10.1111/caje.12554",
+  "archive_source": "Borealis Dataverse",
+  "archive_url": "https://doi.org/10.5683/SP3/ASJQCK",
+  "archive_doi": "10.5683/SP3/ASJQCK",
+  "license": "CC BY-NC 4.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier3_code_audit_restricted_data",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "CDR_2020.do",
+    "GenderNorms_2020.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "outreg2",
+      "sqreg"
+    ]
+  },
+  "required_datasets": [
+    "statscan_census_pumf",
+    "statscan_cis_slid"
+  ],
+  "retrieved_at": "2026-12-31T23:10:34Z",
+  "archive_filenames": [
+    "CDR_2020.do",
+    "GenderNorms_2020.do",
+    "ReadMe.pdf",
+    "ReadMe.txt",
+    "dcdensity.do",
+    "outreg2.ado"
+  ],
+  "archive_sha256": {
+    "CDR_2020.do": "1a5de67f704317017ce39fb07bdbc54e5a786cc260a2d23a4b67a3b29725209a",
+    "GenderNorms_2020.do": "cb9f3219e3ffaaecffdf9ca1f3e9ccf47940d4b03a80b325db10f2c70ef39cdc",
+    "ReadMe.pdf": "94c1f9a942c2d0281a75e0fae41177b211f6099c4ee8950fcda93fc6b9f07f64",
+    "ReadMe.txt": "33181f82a02f6633f2a6bc0cae1d42126779f0b0a1681cc64ea56c78ba50e80d",
+    "dcdensity.do": "098e533fa6d1bb20b654b200ee458d936a376fb5023a96777fef2bea6d551aa2",
+    "outreg2.ado": "27ff284eef52ad2351b06af98e5455f6e276c99a4dc0c7e86f6e9d1135ab0775"
+  },
+  "total_files": 6,
+  "total_bytes": 338134,
+  "notes": "Open Borealis Stata code deposit (CDR_2020.do, GenderNorms_2020.do, McCrary dcdensity.do) estimating within-couple female-to-male relative earnings distributions on Canadian Census (1991-2016) and SLID (1993-2011) CRDCN Master Files; adaptable to Census and SLID PUMFs."
+}

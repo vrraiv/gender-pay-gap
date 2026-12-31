@@ -1,0 +1,35 @@
+{
+  "study_id": "laliberte_2025_borealis",
+  "title": "Canadian Atlas of Child Penalties",
+  "authors": [
+    "Jean-William Lalibert\u00e9"
+  ],
+  "year": 2025,
+  "venue": "Borealis Data Deposit (University of Calgary)",
+  "doi": "10.5683/SP3/GLB5TI",
+  "archive_source": "Borealis Dataverse",
+  "archive_url": "https://doi.org/10.5683/SP3/GLB5TI",
+  "archive_doi": "10.5683/SP3/GLB5TI",
+  "license": "CC-BY 4.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [],
+  "entrypoint_scripts": [],
+  "detected_dependencies": {},
+  "required_datasets": [
+    "canadian_child_penalty_atlas",
+    "statcan_lad"
+  ],
+  "retrieved_at": "2026-12-31T23:17:08Z",
+  "archive_filenames": [
+    "README Canadian Child Penalty Atlas.pdf",
+    "penalties_atlas.xls"
+  ],
+  "archive_sha256": {
+    "README Canadian Child Penalty Atlas.pdf": "af415803f554c421fa3e60cfd7f72a3cb2c92731ac70ed517b3fc0adcec3b3dc",
+    "penalties_atlas.xls": "f12a9d3cdf8f0a8626438205c40cac8b7867ab2a7cb88b9f065f7a18be0ce1ee"
+  },
+  "total_files": 2,
+  "total_bytes": 1021898,
+  "notes": "Open CC-licensed Borealis benchmark release containing Canadian Census Division child-penalty and grandparent-penalty estimates (penalties_atlas.xls) and technical documentation."
+}

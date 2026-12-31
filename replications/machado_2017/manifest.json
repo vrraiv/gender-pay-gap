@@ -1,0 +1,43 @@
+{
+  "study_id": "machado_2017",
+  "title": "Unobserved selection heterogeneity and the gender wage gap",
+  "authors": [
+    "Cecilia Machado"
+  ],
+  "year": 2017,
+  "venue": "Journal of Applied Econometrics",
+  "doi": "10.1002/jae.2561",
+  "archive_source": "JAE Data Archive",
+  "archive_url": "http://qed.econ.queensu.ca/jae/2017-v32.7/machado/cm-files.zip",
+  "archive_doi": null,
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "main.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "estout",
+      "esttab"
+    ]
+  },
+  "required_datasets": [
+    "cps_asec_march",
+    "nlsy79",
+    "nls_young_women_men"
+  ],
+  "retrieved_at": "2026-12-31T23:10:32Z",
+  "archive_filenames": [
+    "cm-files.zip"
+  ],
+  "archive_sha256": {
+    "cm-files.zip": "d4acaca640e80955033cc1c2c0c2440eaaea15d7d7b7a428b15e10d8c62f28dc"
+  },
+  "total_files": 8,
+  "total_bytes": 290414507,
+  "notes": "Complete push-button JAE Data Archive replication package (cm-files.zip) containing main.do, appendix.do, codebook, and five cleaned CSV analysis extracts (CPS ASEC 1976-2005, CPS June Fertility, NLSY79, and NLS Young Women)."
+}

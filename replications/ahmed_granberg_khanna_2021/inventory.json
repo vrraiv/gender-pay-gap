@@ -1,0 +1,30 @@
+[
+  {
+    "relative_path": "gender_discr_rev.do",
+    "size_bytes": 78889,
+    "sha256": "2f959238cd2cb0522c0197b7b672e0f26a45f08ed0ff69d4cc73d81ec05cfc31",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "mergedata.dta",
+    "size_bytes": 970659,
+    "sha256": "7caa30cef742994d092da05af70af18d0ba7234a5802deee52803205886a09e0",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "scb_01to18_wide.dta",
+    "size_bytes": 385497,
+    "sha256": "b38c6b30192dfe5a79d1cdfdf5f687baec842503588c594ddff7df5d627b2a77",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "skolverket.xlsx",
+    "size_bytes": 25756,
+    "sha256": "4a620a2e0337e7ecbf1eadde61a401ce5a7ff730614fc5ab12dd5b703a6bf3cf",
+    "role": "data_tabular",
+    "language": null
+  }
+]

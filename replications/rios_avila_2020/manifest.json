@@ -1,0 +1,49 @@
+{
+  "study_id": "rios_avila_2020",
+  "title": "Recentered influence functions (RIFs) in Stata: RIF regression and RIF decomposition",
+  "authors": [
+    "Fernando Rios-Avila"
+  ],
+  "year": 2020,
+  "venue": "The Stata Journal",
+  "doi": "10.1177/1536867x20909690",
+  "archive_source": "RePEc SSC",
+  "archive_url": "http://fmwww.bc.edu/repec/bocode/o/oaxaca_rif.ado",
+  "archive_doi": null,
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier2_public_microdata_rebuild",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "oaxaca_rif.ado",
+    "rifhdreg.ado"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "oaxaca",
+      "reghdfe",
+      "rifhdreg"
+    ]
+  },
+  "required_datasets": [],
+  "retrieved_at": "2026-12-31T23:12:28Z",
+  "archive_filenames": [
+    "oaxaca_rif.ado",
+    "oaxaca_rif.sthlp",
+    "rifhdreg.ado",
+    "rifhdreg.sthlp",
+    "rifvar.sthlp"
+  ],
+  "archive_sha256": {
+    "oaxaca_rif.ado": "1156f2adc26d1e0c82a4240a0a4ddda61680f2bb02127dcc28a6bca81ebe5fbc",
+    "oaxaca_rif.sthlp": "229277d8dc5c19781bd7bc0d398bc03537fae4f308c82cae792cb549d125037b",
+    "rifhdreg.ado": "ef5dc3422310e3e474548f612db70c538f3a579fb4e8a092564cb27a919f8c91",
+    "rifhdreg.sthlp": "2b3d44d6c7ab1ac87dc5665c49527299a3440c6df6fbd530152b11c72c3596c8",
+    "rifvar.sthlp": "b0f92707e9183f5606ac55d6a9ba3284938b084ed3a4bbc7e8e9f083affaad17"
+  },
+  "total_files": 5,
+  "total_bytes": 91440,
+  "notes": "Official RePEc SSC Stata modules (oaxaca_rif, rifhdreg, rifvar) implementing high-dimensional fixed-effects RIF regressions and hybrid DFL-reweighted Oaxaca-RIF decompositions."
+}

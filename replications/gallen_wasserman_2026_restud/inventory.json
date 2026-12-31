@@ -1,0 +1,310 @@
+[
+  {
+    "relative_path": "informed_choices_replication_package/.DS_Store",
+    "size_bytes": 26628,
+    "sha256": "23888ca6ba788fa33c70a78c965af255d1c3f893994104e2d3c94296c6774d4e",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/analysis/.DS_Store",
+    "size_bytes": 8196,
+    "sha256": "65250d73502e4957065905ab0a68ae564b83f9bcd013234d721108205a951e9f",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/analysis/experiment-analyze.do",
+    "size_bytes": 117224,
+    "sha256": "49ede07b390b99f98962bd96eb44bcedb315c19ee505da9e45d2c1fe8fdbf86c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "informed_choices_replication_package/analysis/experiment-clean.do",
+    "size_bytes": 27683,
+    "sha256": "b1bcde551bb6c57844091197feab4ab917495c11160853c62306c5c601fdd7cb",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "informed_choices_replication_package/analysis/experiment-endline.do",
+    "size_bytes": 10287,
+    "sha256": "3934036c7a1530bd5e69999a5a2f59b9c7cca1dea85308a3620b4159783dffd6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "informed_choices_replication_package/analysis/experiment-survey.do",
+    "size_bytes": 7128,
+    "sha256": "dabbff5d33903334bdc1ffc474ca1de96071e85f4fef96195ab150d70e7e782e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "informed_choices_replication_package/analysis/final_KL.R",
+    "size_bytes": 6781,
+    "sha256": "e025e4dd77029cd0a96f7ed77f65e76a02011f333d69c8c9e9c01092b7c57f69",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "informed_choices_replication_package/analysis/final_sentiment1.R",
+    "size_bytes": 5019,
+    "sha256": "3a90e35219ef63a68c4e348cf106b6fd2b51d39f6834392044048a1048d3060b",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "informed_choices_replication_package/analysis/final_sentiment2.R",
+    "size_bytes": 6467,
+    "sha256": "4ef8ab40beaf9de6f579d15945df7a77e364e61edc851df03b39b549d237375c",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "informed_choices_replication_package/analysis/final_vocab.R",
+    "size_bytes": 3043,
+    "sha256": "8c5baa0c1430706add4eceaae2738a1309f55966269ef8078c8d4fdda73ba364",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "informed_choices_replication_package/analysis/master.do",
+    "size_bytes": 6427,
+    "sha256": "c5f1eb4ad1c5db709e6222a9639b87a261cc23f5643fab470978185cd863315e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "informed_choices_replication_package/analysis/outcomes-survey-round2.do",
+    "size_bytes": 17482,
+    "sha256": "0bf7c8bb3d6615e6e2fc86741d1abecdbd7a6177769828d918da2129598ccf2b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "informed_choices_replication_package/analysis/prof-survey-final.do",
+    "size_bytes": 12715,
+    "sha256": "5a3d43f43f070b3fd34d238c5c1c0d75842aa92cad5a00d642e632bd3558255d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "informed_choices_replication_package/analysis-figs-paper/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/analysis-tabs-paper/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "0e7a98542b23dafcc5f5650d0ea89d47479388af51b632c04a5db9f218719aad",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/conf/.DS_Store",
+    "size_bytes": 8196,
+    "sha256": "923022a51f0d4a0bd617c1b09e9e8839505dcbc8f15544f7248d13c62e26cfb6",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/log/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/raw/.DS_Store",
+    "size_bytes": 10244,
+    "sha256": "d30967c5060d9b5e6441fcfafd8b2c2caae4aed21654768e951be63c5c3aaa0b",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/raw/C2022_A/c2022_a.csv",
+    "size_bytes": 61615966,
+    "sha256": "3b7a195a677588a9f99456d7de3a6ff1e34c86b1704455aac8e094cbb4e79b1a",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/raw/C2022_A/c2022_a_rv.csv",
+    "size_bytes": 61652091,
+    "sha256": "27f818f42df365ffdef01caf2d6e494c238aea0dc02ad30ef7f8c595eb85423f",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/raw/c2022_a.do",
+    "size_bytes": 140964,
+    "sha256": "6c121b16351f6f667fba625c103d0d135acf0a55d40a2b85e09952fa1f796356",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "informed_choices_replication_package/raw/c2022_a.xlsx",
+    "size_bytes": 164706,
+    "sha256": "f6ace449df9540c7273d5ce526b9636290bed059959be34aa8557df24d889d42",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/raw/C2022_A_Data_Stata/c2022_a_data_stata.csv",
+    "size_bytes": 60816195,
+    "sha256": "4e88ba7d6d2695fd24cfbba2da76bf470971052a8a8686d62badeb0b7b2380b8",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/raw/C2022_A_Data_Stata/c2022_a_rv_data_stata.csv",
+    "size_bytes": 60851866,
+    "sha256": "5de222f1b0770721fb555fa4647935beaa70ba9a340f3204fd9220857d2d29d4",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/README.md",
+    "size_bytes": 8592,
+    "sha256": "868ebaeee495a86c416d43417752e85ae2428cb823d329f785672e72045c6d21",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/refined/.DS_Store",
+    "size_bytes": 10244,
+    "sha256": "5392c190ebdee56658c85b27b0d92949a47fe5a21472d9ae579a1e46f43d981b",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/refined/bing_frac_bootstrap.dta",
+    "size_bytes": 9297,
+    "sha256": "265299da9f7a3a577d4d2c3625bfe7d1542dab20f7d62e20f0e2f186fe4a3e7f",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/refined/bing_frac_bootstrap_noclust.dta",
+    "size_bytes": 9297,
+    "sha256": "1f70e26cf263ca5533367b1955cf9ae4ee851238d1fdb8f29d4462b026d1f826",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/refined/bootstrap/.gitkeep",
+    "size_bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/refined/bootstrap/bootstrap_se.dta",
+    "size_bytes": 371755,
+    "sha256": "c01fae1b7137a17aaa749095aaa333d129740b4d4c1f1fd3cccb8e6e96fdbd1b",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/refined/data_percentage_bar_chart.dta",
+    "size_bytes": 12815,
+    "sha256": "51558f390bc9989083bb16c39c2bc4d2f033108144571da24ab12cf3777717b1",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/refined/free-form-responses-future.dta",
+    "size_bytes": 12868235,
+    "sha256": "a524d181e2fd4f5038bff8f2fa27eee7c17f053807d5824429f197e489e8d058",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/refined/messages-classified-redacted.dta",
+    "size_bytes": 5156296,
+    "sha256": "18a04ae7769164b51fb27c58b7b81c744abbb160235b247435ea819107a8df29",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/refined/nrc_frac_bootstrap.dta",
+    "size_bytes": 25434,
+    "sha256": "0daa932c7d2caee19d1e662489b67cb0e1819e3aef7441c11bd44df24d8f1deb",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/refined/nrc_frac_bootstrap_noclust.dta",
+    "size_bytes": 25434,
+    "sha256": "9472eddf80373e95c2906dfc1c1e00057e8cf79a66139251c3c94d4f55e89aa5",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/refined/outcomes-survey-round2.dta",
+    "size_bytes": 1633192,
+    "sha256": "73f719d91b4977915737b98ef1cf19486d3d11c657b6381742280e4bbe201b69",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/refined/outcomes_sample.dta",
+    "size_bytes": 2021917,
+    "sha256": "1f3f223e86d0d92d359f77030a964f75376b75ec2effd9c28cf0632a9a3a9e1c",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/refined/overall_rating_redacted.dta",
+    "size_bytes": 7395,
+    "sha256": "6198f1c7b5407cef89d385a9e596738369b42d680e0312cae0a2b59329148725",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/refined/prof-survey-final.dta",
+    "size_bytes": 16304073,
+    "sha256": "8fa176b671033cab46a21c82caa2db81c6d05535c61f453e6a4d97963bd650af",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/refined/sentiment_data_bing.dta",
+    "size_bytes": 724081,
+    "sha256": "9e08ed6bbf9416c61841fa9b064cf329571e62c8d742ed409f8419291f0e61b2",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/refined/sentiment_data_nrc.dta",
+    "size_bytes": 787633,
+    "sha256": "06a4ee3addb41deb434b68863c7dc60e4495745b6519c084142dde15a1d36490",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/refined/student_prefs_prof_char.dta",
+    "size_bytes": 8817408,
+    "sha256": "aceb4f5615a1655a1f3bdbc81e551e595845a4ad80cc2f75ca7076c82e796d86",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "informed_choices_replication_package/refined/undergrad_survey.dta",
+    "size_bytes": 1081763,
+    "sha256": "813c60d1ad8d6fa191c12b2a5d07f1be0bfe20bc4d27350733b11362d3e3614f",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "README.md",
+    "size_bytes": 8592,
+    "sha256": "868ebaeee495a86c416d43417752e85ae2428cb823d329f785672e72045c6d21",
+    "role": "documentation",
+    "language": null
+  }
+]

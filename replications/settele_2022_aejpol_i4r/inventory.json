@@ -1,0 +1,121 @@
+[
+  {
+    "relative_path": "Beliefs_Wage_Gap_DoFiles/Alternative_Specification_Table_5.do",
+    "size_bytes": 23266,
+    "sha256": "6128c9e2daee911ac4f1a58a72e39b332f4c66f759d5d090761e77d52e051439",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Beliefs_Wage_Gap_DoFiles/CH_fdr_sharpened_qvalues.do",
+    "size_bytes": 3936,
+    "sha256": "2f9384c8c616b758c6e9df053dfc6a242b06263083d056d605ebc1123952facc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Beliefs_Wage_Gap_DoFiles/CH_OsloReplicationGames_Table5.do",
+    "size_bytes": 5550,
+    "sha256": "f2febad2b1d467f0a9db85252f96be00c2ce42de7fb488bda9d090cf7bd5b886",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Beliefs_Wage_Gap_DoFiles/CH_OsloReplicationGames_Table6.do",
+    "size_bytes": 5360,
+    "sha256": "e106d5f5ba12395b8382cef95255fa000fd031baf95ea237b3b96863cd25ae47",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Beliefs_Wage_Gap_DoFiles/Master_Do_File.do",
+    "size_bytes": 2064,
+    "sha256": "0de07a62897802d45b86569fe4d81f7bbb3a7e2cc1e15b4605ffc2b6839eed9f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Beliefs_Wage_Gap_DoFiles/Replication_Table_3.do",
+    "size_bytes": 6024,
+    "sha256": "771359c9a712fec616aa7bfeeffe98c76608e4690104386eca75b0b577304e6a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Beliefs_Wage_Gap_DoFiles/Replication_Table_4.do",
+    "size_bytes": 8276,
+    "sha256": "992af1a7917efbe3dc75c7527b2f127f12984728a2b85961f664a8c31481aa38",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Beliefs_Wage_Gap_DoFiles/Stage_I_Merge_Table_3.do",
+    "size_bytes": 4296,
+    "sha256": "f9edd851beaf9cd2c201ca78f61829b01170c38de6f286fc87726d48252be9df",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Beliefs_Wage_Gap_DoFiles/Stage_I_Merge_Table_4.do",
+    "size_bytes": 5918,
+    "sha256": "f2890f9467c7ff3b82d662b16ffd59e0e1d542835070fca790a5f331f6d97465",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Beliefs_Wage_Gap_DoFiles/Stage_I_Merge_Table_5.do",
+    "size_bytes": 7952,
+    "sha256": "92ba9ae47beb3cba27c7cd2f20d8ea187403c5a5c775c9e38120391edc4f48a2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Beliefs_Wage_Gap_DoFiles/Stage_II_Merge.do",
+    "size_bytes": 6471,
+    "sha256": "7980543044ac199c2698419b0eda4b420f71c4ffdef8be95ed24886a9b3b25ea",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Beliefs_Wage_Gap_DoFiles/Star_Check_for_Write_Up.do",
+    "size_bytes": 1459,
+    "sha256": "d06ef401e42c9698019829cd025ad59110262fdc6914c0579af75a01d1b4efcd",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Beliefs_Wage_Gap_DoFiles/Survey_A_Stage_II_Relabel_Cleaning.do",
+    "size_bytes": 11684,
+    "sha256": "a3dc5ab67ba95292209b04ad0363baaa638ae1b5dd3e584e7166767a8d5a8ca1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Beliefs_Wage_Gap_DoFiles/Survey_A_StageI_Relabel_Cleaning.do",
+    "size_bytes": 28180,
+    "sha256": "8e4739f30dc878a9a4ba7cfcb60712e18d0a494bce9e230f1674e4e6c26cc569",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Beliefs_Wage_Gap_DoFiles/Survey_B_Stage_II_Relabel_Cleaning.do",
+    "size_bytes": 15484,
+    "sha256": "2515dc431f9cea9ee27cc60b62dc4c4de831fb48db0e928136dfa487ec6315bc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Beliefs_Wage_Gap_DoFiles/Survey_B_StageI_Relabel_Cleaning.do",
+    "size_bytes": 28029,
+    "sha256": "d9513e45236c9b5f5e49c3a87c7a699aef1780d91d70404ca431cac724317a9b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Beliefs_Wage_Gap_DoFiles.zip",
+    "size_bytes": 38576,
+    "sha256": "7d4e6a362ec905be6f8796c1bd99b88f9a5553007caf4a9ec41a1e1c4ef28da2",
+    "role": "other",
+    "language": null
+  }
+]

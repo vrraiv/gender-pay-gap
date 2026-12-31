@@ -1,0 +1,100 @@
+[
+  {
+    "relative_path": "gender-wage-gap-bhutan-main/00_master.do",
+    "size_bytes": 3180,
+    "sha256": "ed73ce379816920f4bb967a279b9cebf8deaff7e5b05144b97b0a4f2ad174c22",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "gender-wage-gap-bhutan-main/data/processed/README_processed_data_created_by_code.txt",
+    "size_bytes": 56,
+    "sha256": "c53280ad51fc39aae7721c9a18c0d2af12e21634994a749a10fd763bacd42714",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "gender-wage-gap-bhutan-main/data/raw/README_place_raw_data_here.txt",
+    "size_bytes": 91,
+    "sha256": "09d13a0550985dcef6d6c7a3eb35bb8727d5b491497b5a85baff995f1782563f",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "gender-wage-gap-bhutan-main/data_access.md",
+    "size_bytes": 430,
+    "sha256": "261b4f9c0a75a3250f23345aeb95382a53aa4429c906090a3cd02acd00b85888",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "gender-wage-gap-bhutan-main/do_files/01_clean_harmonise_lfs.do",
+    "size_bytes": 21558,
+    "sha256": "3cc6ec205851bda8cc55bc7763ccb2cbbd99f390ab3228aa8c6dfd11220c0ec6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "gender-wage-gap-bhutan-main/do_files/02_summary_statistics.do",
+    "size_bytes": 4055,
+    "sha256": "aa4da3070cae0495c522e1d84ecbe65e253b81e470082022c65d7440912227f9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "gender-wage-gap-bhutan-main/do_files/03_table2_wage_gap_by_year.do",
+    "size_bytes": 7636,
+    "sha256": "a566c3f283317aabacda71e91d04966f76933cfffbff546125c1d91315ee8825",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "gender-wage-gap-bhutan-main/do_files/04_main_wage_models_decompositions.do",
+    "size_bytes": 13171,
+    "sha256": "ec1a4288968b3d392d1c9d8ca93544e01c9315bae3ae519a6e10444b794dfc0c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "gender-wage-gap-bhutan-main/do_files/05_jmp_decomposition.do",
+    "size_bytes": 9996,
+    "sha256": "f9d7d99719a1f49013fa531ccd9477401162f501a6fb1c845ec7912e2d63347f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "gender-wage-gap-bhutan-main/do_files/06_robustness_age_15_65.do",
+    "size_bytes": 10373,
+    "sha256": "53c3bb2d760837f116ebb5ce2d201ae4eb9758cbfd2601502177621b867e5a7e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "gender-wage-gap-bhutan-main/do_files/07_robustness_family_agri_workers.do",
+    "size_bytes": 6858,
+    "sha256": "e00a8a4d0393029181700b869b7d56c5c2afc5baceff4cd54bfd7c04298a625e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "gender-wage-gap-bhutan-main/do_files/99_optional_lfp_descriptives.do",
+    "size_bytes": 7852,
+    "sha256": "f8818e5ad3e8e9415ffe409c3490a37dbb92b627ea331b44f99939a6a5cb7759",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "gender-wage-gap-bhutan-main/docs/variable_construction_notes.md",
+    "size_bytes": 430,
+    "sha256": "9f6f036e87c303ebecc6bf9b98bbd0182e21adc5a723ed1269cfbf1aa6b8c63a",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "gender-wage-gap-bhutan-main/README.md",
+    "size_bytes": 7118,
+    "sha256": "02fb6572d2ea10d604fa7790eb18e367f3cf2ddb9ea25a4b0edd079b47cf563f",
+    "role": "documentation",
+    "language": null
+  }
+]

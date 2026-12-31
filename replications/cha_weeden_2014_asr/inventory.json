@@ -1,0 +1,44 @@
+[
+  {
+    "relative_path": "replication package/d1.do",
+    "size_bytes": 16165,
+    "sha256": "ad847fd18c7f7fb2e9ec6b246e65a41073159706c89f42ff80a319785b1a5f82",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication package/d2.do",
+    "size_bytes": 6107,
+    "sha256": "ee1e044d988e3fd6c1933eb72a8ac9549b7a51553bef5462e679b28ec39353ae",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication package/d3.do",
+    "size_bytes": 1627,
+    "sha256": "2aefcee6396d6c992bad675c69cf39ee0c7e816a940106cc9dce126ad1dedf84",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication package/estimate.do",
+    "size_bytes": 8057,
+    "sha256": "534ad526b8aacdfbd745afb33a8f9bbf3cd4a341d0cc7e291288f1bb9ecb9847",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication package/IPD.xlsx",
+    "size_bytes": 11563,
+    "sha256": "f6842da285825068862effc60d13d022c3efdd0296edfabd87a3b1b73b9e1b12",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication package/MASTER.do",
+    "size_bytes": 1465,
+    "sha256": "458df324b0a8d0312c138e267e3b157f62401ff2dfe9e55d60efa43532e5c9ca",
+    "role": "code_stata",
+    "language": "stata"
+  }
+]

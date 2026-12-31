@@ -1,0 +1,604 @@
+[
+  {
+    "relative_path": "[Content_Types].xml",
+    "size_bytes": 2676,
+    "sha256": "f705dd2b157dbb99e790893e9cced470608cb5cfc279fbfae27cb4f47f683f72",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "_rels/.rels",
+    "size_bytes": 588,
+    "sha256": "73e5a29f48d5ab979eeda062493bc7e679265c1344ef936978b8becec5549497",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "AllFigures-CJE2024-119.do",
+    "size_bytes": 418,
+    "sha256": "105419da3925f33f102074c63aefc438957e63034987ee4d3a03a1121d1890f5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Card_figure1.dta",
+    "size_bytes": 19765,
+    "sha256": "577c1533d694b1c2b18546f6177bd098f311b00590f142cff1762e959c64a49c",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "Card_figure2.dta",
+    "size_bytes": 24429,
+    "sha256": "f75566a7c7de1e8d200162e2fc6e94311d3fb9ba88827a678095a26e886caacf",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "docProps/app.xml",
+    "size_bytes": 1109,
+    "sha256": "9ead29b4a2ccad29c36d49fa2f618836b3e14a4c87a42a96dc2799a1c4a0d435",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "docProps/core.xml",
+    "size_bytes": 619,
+    "sha256": "ce50216601448aa618f53ee66ad9cafbc1f35bda2afcedbf2a99e5a6e6f03293",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Figure1-CJE-2024-119.do",
+    "size_bytes": 1983,
+    "sha256": "7497a91b6f5633f6a53ef42607ad61bacbb0e420df0c56662c8b85240deafa8b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Figure1-CJE-2024-119.dta",
+    "size_bytes": 13185,
+    "sha256": "87a6dd28273bd8178aaec6d3c4828de1a3beaaa30df3c8791d2f660f53bb1ba8",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "Figure1_Fortin.emf",
+    "size_bytes": 377012,
+    "sha256": "197fa1360c597fd2dc17aba43fa3359b4f7d2abaf95781fbab3f72f79fb06b6f",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Figure1_Fortin.gph",
+    "size_bytes": 19594,
+    "sha256": "5d67933ebeb24e7277cf2d95a2bda6ed3245ba3e794fc19756f21e405cbbae10",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Figure1_Fortin.pdf",
+    "size_bytes": 77144,
+    "sha256": "1e18e36c0f2631199414622be55317b99360195dbb3c758a7d747de5921bb80f",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Figure1_Fortin.png",
+    "size_bytes": 102105,
+    "sha256": "383c1bc196a8ec9036efceef73be1e7e84b2ff91d42ce387f27d763a11408052",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Figure2-CJE-2024-119.do",
+    "size_bytes": 1850,
+    "sha256": "7bca7509fb31038f6797b1a5a5514cceb2ae0bfc9f4d810abd0b5e52a90fd9d4",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Figure2-CJE-2024-119.dta",
+    "size_bytes": 7190,
+    "sha256": "5ca1c94e5388c63d01e8757f6cda898375d1a7db0f5852b67613f52218b35ffa",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "Figure2_Fortin.emf",
+    "size_bytes": 163792,
+    "sha256": "3182b403feeb06cfd82da6bd3a0d4cf2db33ab90bd55beec6c20f8bab59dfd79",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Figure2_Fortin.gph",
+    "size_bytes": 21257,
+    "sha256": "5dad0d57171b36676ae77d43cd2a0eb02362d2518249b2ab99d16e29c448606a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Figure2_Fortin.pdf",
+    "size_bytes": 68447,
+    "sha256": "10a603da7a258e4d9988170790a7055270c751c0e33f99ae17c3d2e86ccaa0f9",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Figure2_Fortin.png",
+    "size_bytes": 54767,
+    "sha256": "a4d1b8acedb8fe84d11884126f78d8063838b987e6b3deda902bef28ee06af0f",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Figure3-CJE-2024-119.do",
+    "size_bytes": 1466,
+    "sha256": "ec078bf59697805dc6c229b8345098c6ea03691b9517b47260b3093a35f9da22",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Figure3-CJE-2024-119.dta",
+    "size_bytes": 6713,
+    "sha256": "ccf1751bed7955d1d2c457863479556ba44f0a05ce17f03e4673bda06eb11663",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "Figure3_Fortin.emf",
+    "size_bytes": 286644,
+    "sha256": "0ab8a54d6aa58be033fb4d8a9f85fcdd4541a024067f3527c33ec5dd0692dcd6",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Figure3_Fortin.gph",
+    "size_bytes": 12879,
+    "sha256": "e62edaff72d9c179e552c141fc2aeea155a9799b34b5c8b390013499ce20de38",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Figure3_Fortin.pdf",
+    "size_bytes": 72181,
+    "sha256": "973cf6155a87fde4057dd13cc50f05103f1beba5e1599c9af164aa5e543ac9c4",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Figure3_Fortin.png",
+    "size_bytes": 72120,
+    "sha256": "ff7e9efa645a46f024c0c6a61e304b2c5f4a3d3bed7d761ee357b103b2d25d09",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Figure4-CJE-2024-119.do",
+    "size_bytes": 1603,
+    "sha256": "ce6b687feceebc971afbb7c1708d064e5999955ee0328791abe0a9827855f934",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Figure4-CJE-2024-119.dta",
+    "size_bytes": 5691,
+    "sha256": "4dc1ae00734c571bd246288b7f652a7dca2f7a07e4a910eba62cb8d5802a288d",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "Figure4_Fortin.emf",
+    "size_bytes": 110840,
+    "sha256": "f23b288c6ebb8c561489a801e619388ee834dcf0cfde29b1ebe2204f8c1983e6",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Figure4_Fortin.gph",
+    "size_bytes": 13212,
+    "sha256": "95f81cf136646b13f967318c1a2d6e2912415bd94b9b7c696dcd554b7acf1098",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Figure4_Fortin.pdf",
+    "size_bytes": 66564,
+    "sha256": "ae542829b0de228d6f4e3095b1da9a1d22f007dc827ac6410c8496dec74f97b3",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Figure4_Fortin.png",
+    "size_bytes": 48722,
+    "sha256": "e51b2c481bccd453f50311ea98fd6c161c814af82421b46aa359cbb36df14747",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Figure5-CJE-2024-119.do",
+    "size_bytes": 2510,
+    "sha256": "95dbb0ea7a2faa86535836f7e83f7ca2078490fb5a26c9855a8caf91ed2bb7c4",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "figure5_FLRa.gph",
+    "size_bytes": 13974,
+    "sha256": "6a13d55f013da6d180aca61d3e400db426af41364682b76ead0db47a6021cc57",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "figure5_FLRb.gph",
+    "size_bytes": 5127,
+    "sha256": "85c88b112bf313abdf6a7d682a9b391389347856fedb4e9a119ab596a1603f28",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Figure5_Fortin.emf",
+    "size_bytes": 65380,
+    "sha256": "3a6722376976d1a4888c58af26db5f502f491fd8f99f796b8db48097745f4a6d",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Figure5_Fortin.gph",
+    "size_bytes": 20217,
+    "sha256": "83d8ef32a66b14776e2251be1867f07ebe1c8e07badffc953407a1d945a5ad6c",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Figure5_Fortin.pdf",
+    "size_bytes": 69272,
+    "sha256": "7458fd6f6e2b31c2c3575adbceb20b17bf8eea86b36ddfe2dcefaf60066008f8",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Figure5_Fortin.png",
+    "size_bytes": 30573,
+    "sha256": "ec93f0468d2790ea63d08a7ff8c40f61f41a2dd6c9f0e45b77371cfc651ac8f7",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Figure5a-CJE-2024-119.dta",
+    "size_bytes": 4555,
+    "sha256": "a6da0fa7fc63688107c6d345560aef90f726b8304f934b3b36752bab4630b52d",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "Figure5b-CJE-2024-119.dta",
+    "size_bytes": 5860,
+    "sha256": "75344b5e8ba6cffe6c0dbf5003cdd27a0c4a5bb6e67cb45269aec919dca03047",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "Figure6-CJE-2024-119.do",
+    "size_bytes": 1099,
+    "sha256": "fa378ee5322be416668223456455af5c6bfb4d6b2ffba4878c751ae373731a77",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Figure6-CJE-2024-119.dta",
+    "size_bytes": 5474,
+    "sha256": "b377eca0c8cd091b7a6b04803ff6316ee770ff8786fa2dbe93f2001718454c5e",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "Figure6_Fortin.emf",
+    "size_bytes": 123620,
+    "sha256": "60db2c20d5cc0a3c911816f1bc240bf558fc41c07b41bab6638b70880856bbe2",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Figure6_Fortin.gph",
+    "size_bytes": 5062,
+    "sha256": "d472dc7c5ce0f0d0146f8107745bd43167b3d391b010cd56bdfe51f0eb0df537",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Figure6_Fortin.pdf",
+    "size_bytes": 65916,
+    "sha256": "cb4fd79a4ab0698d136338e23c205c1f7c753ba49f25d64adc3fe23c3b2ca30a",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Figure6_Fortin.png",
+    "size_bytes": 44144,
+    "sha256": "916756e2442a0148b956f79467a4a05d65237b405ac5bcfff3aa1ed993f26b91",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Figure7-CJE-2024-119.do",
+    "size_bytes": 1338,
+    "sha256": "2cb7ad3a328ba92d1db69eef7ca73e6546d9b73f9aaaa1aeec86b44905b249b6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Figure7-CJE-2024-119.dta",
+    "size_bytes": 5773,
+    "sha256": "5f0023bcebe1032a8b688c317c050d89379d31650245809f4c8906c75627a58f",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "Figure7_Fortin.emf",
+    "size_bytes": 357832,
+    "sha256": "9858cec61d3da545e2a9cb02b523eb7afd794b171504090f62e0c55bc7cd56c3",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Figure7_Fortin.gph",
+    "size_bytes": 20944,
+    "sha256": "7849ef697381abd76e4942410661bff31869b1d09c6059013fd23e129cd114cf",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Figure7_Fortin.pdf",
+    "size_bytes": 80473,
+    "sha256": "d096c3cd1e190f083caa46f677de41d415e24c34d64d6efeaae51d13599941c8",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Figure7_Fortin.png",
+    "size_bytes": 82890,
+    "sha256": "bc46ea4c85f8dd4d7dffeed02b8c2bddeb6cd0b3b0328137366562ee7aa9f7be",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Figure8-CJE-2024-119.do",
+    "size_bytes": 1659,
+    "sha256": "f703cae6cf91a97f73128800613fe3c7c3933962bdc9074a4c9700f08672e1a6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Figure8-CJE-2024-119.dta",
+    "size_bytes": 32047,
+    "sha256": "32c2f29f281af298bd6458497740dce18a046a92880f17572eb2aa94b472b797",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "Figure8_Fortin.emf",
+    "size_bytes": 336996,
+    "sha256": "c8c1ba22e53a95d928098ab532c0a3218cbac1d07dc2ee1c0f286977f2fc8156",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Figure8_Fortin.gph",
+    "size_bytes": 10818,
+    "sha256": "dcefb0454f9a97b1e501c9d65f2bd18b69cef89c6401ea827898b1ff6c23aff9",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Figure8_Fortin.pdf",
+    "size_bytes": 71633,
+    "sha256": "94f71988df4ec474068f10c7f6cbd4b86a97a813fd977e4091679ce0ad609da9",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Figure8_Fortin.png",
+    "size_bytes": 96600,
+    "sha256": "7cca6cbb6506554fc6cea773a56439904c7097d3b63324cb5f75924e972a4e85",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Gendered Language in Teaching Evaluations.pdf",
+    "size_bytes": 154312,
+    "sha256": "6f1e63a6e5c1d6eef3acc4caa5c6c4c70607e9cf5736e9fdd9eebd7375778d41",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "README.pdf",
+    "size_bytes": 303981,
+    "sha256": "3226d3233f70c5d6bbef3f4d9b6bb427dd8af8f8c96d0dbd52c5503acbb28cd0",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "xl/_rels/workbook.xml.rels",
+    "size_bytes": 1679,
+    "sha256": "cba88cc6c179af47ac5f375796dfa0d25cd299ea284b82c1a386db7fc454c342",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/calcChain.xml",
+    "size_bytes": 2155,
+    "sha256": "063275e27df2bffd233321d89b610496904e38cb8cf45cf6fcbb98ec052b494c",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/charts/_rels/chart1.xml.rels",
+    "size_bytes": 399,
+    "sha256": "1509ddaf2f7bc5d13e7a44c19ba59d526c7baf3549f284ddd3753758fbe3de6c",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/charts/chart1.xml",
+    "size_bytes": 46711,
+    "sha256": "9efe1a3ed627fdc431cde2f3e30732b3277c331e1585854a99734b5b44602b40",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/charts/colors1.xml",
+    "size_bytes": 878,
+    "sha256": "04fefba7d31853fa0aa636e5c8b8e308fc3126a9b48a1f4490947fff91d5a92f",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/charts/style1.xml",
+    "size_bytes": 9863,
+    "sha256": "77cdb029b8649d777a06ba38f8fa0ba9ca94393a15b79b4fd1160faf5941c722",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/drawings/_rels/drawing1.xml.rels",
+    "size_bytes": 293,
+    "sha256": "b81851df8558c606f8f94bc8454fe26b5c88c6d0c0b0ae0ae4ba02e650793dc8",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/drawings/drawing1.xml",
+    "size_bytes": 1232,
+    "sha256": "4d34fcb5cbf478cc3f91f2434276c05bdea08d75b6d13fa2eadf86239bc5dbb0",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/printerSettings/printerSettings1.bin",
+    "size_bytes": 4156,
+    "sha256": "efd2fab38a5bb64e8d956f9e01f948ae347993d826cc1cb229f1c1f73c072a0b",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/printerSettings/printerSettings2.bin",
+    "size_bytes": 1712,
+    "sha256": "2f5e946afd3c5fbcae31d4d2bdf9588cbb9feb2c842a3b15521109353fa31148",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/printerSettings/printerSettings3.bin",
+    "size_bytes": 1712,
+    "sha256": "2f5e946afd3c5fbcae31d4d2bdf9588cbb9feb2c842a3b15521109353fa31148",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/sharedStrings.xml",
+    "size_bytes": 3947,
+    "sha256": "1fcb320ed9df2235837db577bfab002afbd13fa76acd32cffcd238cffc8c5274",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/styles.xml",
+    "size_bytes": 15345,
+    "sha256": "ab2254e33d6e8d809647e245b4be6ba4f05e8fa9ac5df1d8207085e4eb554605",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/theme/theme1.xml",
+    "size_bytes": 8390,
+    "sha256": "b16106f4229f6ece6d74426b3e73ff6a677df2908d2a06f76ef0329fa27c0282",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/workbook.xml",
+    "size_bytes": 2160,
+    "sha256": "e29cf869da89bd607c97dddc383e7f42b2797ff07ae7caa65449d0c2208bb61d",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/worksheets/_rels/sheet1.xml.rels",
+    "size_bytes": 2502,
+    "sha256": "00258bbe6f8d74c491ae5e7c2ed09ff8d0da4da3a95aa0b5e1ab7892856a0f3c",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/worksheets/_rels/sheet2.xml.rels",
+    "size_bytes": 299,
+    "sha256": "ee9fa12d10c5ee0ae23c711aad3be36f1d99d87934a588aac4ecaf1028bdef16",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/worksheets/_rels/sheet3.xml.rels",
+    "size_bytes": 322,
+    "sha256": "fe0fffb5ec78558e2b46557177888c220c2b7d2389c24965089ed5618d66be54",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/worksheets/_rels/sheet4.xml.rels",
+    "size_bytes": 322,
+    "sha256": "08bb3cc2258e8b92a5b8837d7580917fafdf0341a466d85361d3543a9960f1ef",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/worksheets/sheet1.xml",
+    "size_bytes": 3939,
+    "sha256": "20a38c2c6a09be78b6f79f159dddb98f600cb002334c8b296946f48ff4ee71a2",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/worksheets/sheet2.xml",
+    "size_bytes": 15817,
+    "sha256": "e03ab86f2967cceca5fc43fdde39d22ac759154fcdba35237823f22e093960b7",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/worksheets/sheet3.xml",
+    "size_bytes": 26391,
+    "sha256": "c9d7bf85d5e5cbc3c54a9e9d5d9627d5ba09270b58c0da674cd32442de49848f",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/worksheets/sheet4.xml",
+    "size_bytes": 25051,
+    "sha256": "18f6cbc26eb8c2530d18bb6f060fc98db1e2306d6625865460ebf52a08bfa941",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/worksheets/sheet5.xml",
+    "size_bytes": 15220,
+    "sha256": "322cca94344fbee5374b0b93a5095897098c096493c64398c3855515ddde9bbf",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/worksheets/sheet6.xml",
+    "size_bytes": 17315,
+    "sha256": "5c554f075edaff0ec0a6cef865df5b651be6f75a907a0a616f6c4c563269289a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/worksheets/sheet7.xml",
+    "size_bytes": 6137,
+    "sha256": "6e1d591384a185a475aad2a00480b5ac0239f401dff183032b019740cd08ca40",
+    "role": "other",
+    "language": null
+  }
+]

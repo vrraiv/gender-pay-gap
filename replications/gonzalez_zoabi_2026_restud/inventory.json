@@ -1,0 +1,513 @@
+[
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/codes/0_setup.do",
+    "size_bytes": 315,
+    "sha256": "3e8d7eedb08a43091607faeb1e7c9525be6d9d1bcc76627f369aee3945d81f12",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/codes/1_data prep.do",
+    "size_bytes": 19049,
+    "sha256": "59a4451bd82a450653a25c1225ce12b05680e1e8c67a9c21ce4f73f269b19fb1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/codes/2_analysis.do",
+    "size_bytes": 63826,
+    "sha256": "617b8bc8f9f7f6b65ae86a7fc4f9dc7e4877e97f51e94343a6c1b2f5bb87d279",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/codes/3_appendix.do",
+    "size_bytes": 30889,
+    "sha256": "f9158c1639095e3aa6f88fb9efe2f17902a680ef6484eb6a1dfe4dc35b181f77",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/data/birth_analysis/fert2y.dta",
+    "size_bytes": 56319557,
+    "sha256": "54f3cf2996ac9f50514c5910108ec3e5a0dca8aab0d933cfc94edaa7e185ff02",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/data/birth_analysis/fert2y_reg.dta",
+    "size_bytes": 73648837,
+    "sha256": "d3bcd75f1433c4519f255c217e580b42f2e94bd8d01e68f187a1c603266db882",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/data/birth_analysis/fert4y.dta",
+    "size_bytes": 56319557,
+    "sha256": "052d571123a48611a18138b06ed69add3bf62f1b8f4a440af6d2def89a4dcac5",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/data/birth_analysis/fert4y_reg.dta",
+    "size_bytes": 73648837,
+    "sha256": "b60dc6aa4e2cf6549ab113f8f0a6ab479f4ff20eeb7b62e05a8a37dc3e61ddff",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/data/birth_analysis/fert6y.dta",
+    "size_bytes": 56319557,
+    "sha256": "57cb82ca4b3f9dfaed7aa82e15d864dfa0854cc40d3a3a124fae7e89ff270205",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/data/birth_analysis/fert6y_reg.dta",
+    "size_bytes": 73648837,
+    "sha256": "5cb3082e20d9172a21b4d7e02f2fab49fd4890e1850a1027c4332f65b04dd33e",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/data/birth_analysis/FigureA1_PanelA.jpg",
+    "size_bytes": 33784,
+    "sha256": "194420f2ee4cadac93e9bc5d9a4958c9715cc8d44a8a27db4c92534668bda48e",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/data/birth_analysis/FigureA1_PanelB.jpg",
+    "size_bytes": 38012,
+    "sha256": "200aa14b2e378fb6c3b4b916b09bf8722471f827b8c7d26968244e0d29ac2d54",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/data/LFS/LFS_divorce.dta",
+    "size_bytes": 4042211,
+    "sha256": "d29cbe616daf9d19e8a1219e2ffa596ed001e1729230b176ff50b1412ed993ac",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/data/MCVL/labor_market_sample.dta",
+    "size_bytes": 24370832,
+    "sha256": "bee2906d261ce0797eed0487ee75879edad1335b13e5c3fb6b6339b473051734",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/data/MCVL/labor_market_simulated.dta",
+    "size_bytes": 9852131,
+    "sha256": "2477074ee906849908e6f237f636fdd16d335eae15108a1bdb65ea3a2ae22f38",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/data/MCVL/wage_regs.dta",
+    "size_bytes": 117141851,
+    "sha256": "93c7c64cc610493b511bed2da94a4ffe24db2c97d600cf25b1c62291d6946dad",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/data/MCVL/wage_regs_simulated.dta",
+    "size_bytes": 9346190,
+    "sha256": "d43f7b64c524536d4d3e15cc4412d5c3be1efcdb0ed5c9cf55127fe05b34577e",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/data/MS/totalpat.dta",
+    "size_bytes": 1580985,
+    "sha256": "ab8400b6bd68128ff40f4a7e5c0aacf72493c1cb85ff2274a85e76e1cd302986",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/data/TUS/tuse.dta",
+    "size_bytes": 1836919,
+    "sha256": "d87f35537c7dd6a700e3f28c8e4fe841c7c894d6a0771efa45055ac71e51df44",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/appendix/FigureA1_PanelA.jpg",
+    "size_bytes": 33784,
+    "sha256": "194420f2ee4cadac93e9bc5d9a4958c9715cc8d44a8a27db4c92534668bda48e",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/appendix/FigureA1_PanelB.jpg",
+    "size_bytes": 38012,
+    "sha256": "200aa14b2e378fb6c3b4b916b09bf8722471f827b8c7d26968244e0d29ac2d54",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/appendix/TableB2.xlsx",
+    "size_bytes": 6620,
+    "sha256": "83165a908b6cba5e3b7a6ca17e3652625e94a748692cbc58d88bf28b90e54091",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/appendix/TableB3.xlsx",
+    "size_bytes": 3885,
+    "sha256": "c7eb6e2075f59e893aa4369f61a1bb3032b34b7d5aaee5dc402bd8ad5dded297",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/appendix/TableB4.xlsx",
+    "size_bytes": 6065,
+    "sha256": "75d6bc7464c25069d00e56f1ac34d86ab4fbaf55cfa3184d94d8546f734d0996",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/appendix/TableB5.xlsx",
+    "size_bytes": 5334,
+    "sha256": "d057480d77fefc6625be8ef260b7925974965eae3b1dd0ced056314f8620a221",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/appendix/TableB6.xlsx",
+    "size_bytes": 4162,
+    "sha256": "da4abc0d31cd46e4e5f82c180a5403d7d2e10561199a05052bb7b702dff98477",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Figures/Figure3_PanelA.png",
+    "size_bytes": 49166,
+    "sha256": "2d58d7bd869d652ba58484775f43c9b97cb6bb3598b149b63037e3b15cf9edb2",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Figures/Figure3_PanelB.png",
+    "size_bytes": 51892,
+    "sha256": "7b5133b04dade12f4c2a14f1315b54e602666520039a43038501b91ed6386a06",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Figures/Figure3_PanelD.png",
+    "size_bytes": 49930,
+    "sha256": "e22b38f6a37e37481737c1853db69139d3d3a6a0e72d71f1d4b4910b09fed1c0",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Figures/Figure3_PanelE.png",
+    "size_bytes": 48801,
+    "sha256": "2a63e8cf1f1a027b5cd2288511ab75210b411c682fd76592e1c40dca80c9ab5f",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Figures/Figure3_Panel\u0421.png",
+    "size_bytes": 51109,
+    "sha256": "f380bbc79b497e852a00a6709186e7105bfcdd6e50210daaab9b029a04de7c6a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/STUa3c_00014l.tmp",
+    "size_bytes": 219,
+    "sha256": "7afcedfa3357152296e703e6bc44b10b730feb40f1a6bb9e3540d63839f47369",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/STUa3c_000153.tmp",
+    "size_bytes": 269,
+    "sha256": "c6b783c01c68f57e42a2466f116c23e896927c59ba1f8e42b2238e96638d2b75",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/STUa3c_0001jh.tmp",
+    "size_bytes": 321,
+    "sha256": "2b890bbb7757fd5a250459d59ad0a58922c28a67b0112a9ac7e9967c30d3e1e3",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table2_col12.txt",
+    "size_bytes": 511,
+    "sha256": "a63be71b99fd42d20d8b976b0294f8aa22e90fddf02052a428d01612a5407b59",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table2_col12.xls",
+    "size_bytes": 7792,
+    "sha256": "f09882ef22567e6de0894bf8199b467a5f7f33a10fd22b653b504abc03843fb9",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table2_col34.txt",
+    "size_bytes": 503,
+    "sha256": "2ed2e359b24ce95d0599af12cf777df33f98505214bdda7aa863bdc7782cb19b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table2_col34.xls",
+    "size_bytes": 7784,
+    "sha256": "0f397763b847646c4ad4de1751e7f23666ce8a3a17efe427d1d8d991093e047c",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table2_col56.txt",
+    "size_bytes": 493,
+    "sha256": "0466ba2c928c3ac8c34eebbfcaab85398b9ec930eeb13d4aed7f3dc01ce9c75b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table2_col56.xls",
+    "size_bytes": 7774,
+    "sha256": "0dc37061a3a529e0e9277d7b8c6742b02dd6fffd01999d304413626bc6c3dbde",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table3_PanelA.txt",
+    "size_bytes": 581,
+    "sha256": "47cbddde63af5efb244f8d4f7ec1a6e53f76d3b1fd09c017934644dc074175aa",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table3_PanelA.xls",
+    "size_bytes": 8951,
+    "sha256": "0c9b748592989afd6c5ddc901a7cb827291322b039d299cf8acc0be29e939216",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table3_PanelB.txt",
+    "size_bytes": 552,
+    "sha256": "916de470be6662908f6354ad7846714cb3c5903b5e29625045ff35c39ff65413",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table3_PanelB.xls",
+    "size_bytes": 8922,
+    "sha256": "f27169b376a48e43846c185e91f42d9470283f85f7b4e1b2bc736fd5e42e605b",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table3_PanelC.txt",
+    "size_bytes": 558,
+    "sha256": "6a4d87fd23e9491e7b5238d9ada835049639399147784ee3059806c24378c3c8",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table3_PanelC.xls",
+    "size_bytes": 8928,
+    "sha256": "6b1674d77a485466a2b6e4fc81c642499a64771d65d5fbe77a1f0acc2a910d22",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table3_PanelD.txt",
+    "size_bytes": 550,
+    "sha256": "61eb95ce4e514d371aa3aa15cda30b39e5eaf53ac0056a476f0e82bc363e0e51",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table3_PanelD.xls",
+    "size_bytes": 8920,
+    "sha256": "ebd12c1ee891f8b6080889eadad6a3475e4230bffc1189eef5ff85ba5c8fd4fd",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table4_PanelA.txt",
+    "size_bytes": 411,
+    "sha256": "df465384e20bad1dbd6b36e606c98c7b1efb57b8ffcd65c1ba1c08bf1cd34f2e",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table4_PanelA.xls",
+    "size_bytes": 6666,
+    "sha256": "15056b7121bab9be9abcdb1688f58b02c1c8d37d5c3fedda57e9125d99fa5fb9",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table4_PanelB.txt",
+    "size_bytes": 413,
+    "sha256": "aa0d01c2431704ea2877aa585e3a9e7da2c1a14ba6c8950596e534bfbda55704",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table4_PanelB.xls",
+    "size_bytes": 6668,
+    "sha256": "12d3faba998938bb884c9882f8cf24d1af7ef09600323eba2a6c91226456a894",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table4_PanelC.txt",
+    "size_bytes": 418,
+    "sha256": "4b3299695b4146c8736da43ed8b566889835e6c20b9571a725514157a17d2c7e",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table4_PanelC.xls",
+    "size_bytes": 6673,
+    "sha256": "889998989d6c6fdd7e3e25434afb31a0bdad8902d25cc34ef5c41485cc76a19d",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table4_PanelD.txt",
+    "size_bytes": 411,
+    "sha256": "22fea4bc3d9f750eb5c7ea10017e764fc9f5328452734ab70bf59bc91dc1e873",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table4_PanelD.xls",
+    "size_bytes": 6666,
+    "sha256": "bc2da34525b0bc5c63e392669130c902c8e2d9092184753c78fb76efe42c30b1",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table5_PanelA.txt",
+    "size_bytes": 577,
+    "sha256": "882e46f7d21cfec9adca18114ca785fb0d01401feaa9a10403c55a0fb7702adc",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table5_PanelA.xls",
+    "size_bytes": 8947,
+    "sha256": "a00a6121757bc5566d5284447322b9d7752f1bb95325d7b4856c9d345d20c6d7",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table5_PanelB.txt",
+    "size_bytes": 580,
+    "sha256": "d9926fba17a1712ad2d86d4ff33b0d26426dd64fc60db8adda1eb20791ca8cd8",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table5_PanelB.xls",
+    "size_bytes": 8950,
+    "sha256": "28e451fe74aacec49446bcc72a8a7db554808a9610d46ce76ddb3818a191305d",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table5_PanelC.txt",
+    "size_bytes": 581,
+    "sha256": "a4ee233c008d5929560d58feedbd2da81b35422dc30d4d61fe7ce498faa903f6",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table5_PanelC.xls",
+    "size_bytes": 8951,
+    "sha256": "f120a10e0b163ccbc401dbf7664b8483a2e2bdd1b8931125e88428db6e625c0e",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table5_PanelD.txt",
+    "size_bytes": 533,
+    "sha256": "cafbd87a93be000da55a224fede947049f2580012cf43d7f4fc940a038f571b8",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table5_PanelD.xls",
+    "size_bytes": 8903,
+    "sha256": "f47046bf0d5114671f4740fd9b5d7127c0a24aaa7a8b85e7aa74991cc9164739",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table6_PanelA.txt",
+    "size_bytes": 417,
+    "sha256": "f6f03c17203c3fda0490cb1f8755e401af7a486e82824de5c4c135aeb01fd6e9",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table6_PanelA.xls",
+    "size_bytes": 6672,
+    "sha256": "6a1a347f877db40f8ace504a3e1f9fdf538ca796398b7d0e089bc24817acfcfa",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table6_PanelB.txt",
+    "size_bytes": 490,
+    "sha256": "3c3aa41b4bb1fabdbb5cd56a7d60066218089192b6e16267dbeb2c191541be40",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table6_PanelB.xls",
+    "size_bytes": 7168,
+    "sha256": "092540c3df094bf98ffc05a29e4ac0b3d615a3d0634e29a05d7c371b04f4d4e7",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table6_PanelC.txt",
+    "size_bytes": 498,
+    "sha256": "9d3c00d9fdf6c867424277e2941023626a32241981eb4407651e0fd17deb8ac2",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table6_PanelC.xls",
+    "size_bytes": 7176,
+    "sha256": "004ddafdf4d0415e74cbcbe3ed920afc2c1c5a9db9628fd0d457904040278a3c",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table6_PanelD.txt",
+    "size_bytes": 440,
+    "sha256": "c3d92b7bf5acf6bf0b0af4c1446de958bcbd05600b874e4508d23c431ec4c664",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/output/Tables/Table6_PanelD.xls",
+    "size_bytes": 7118,
+    "sha256": "e48f20c532e74e2ecb87a8b1ed6be78a1416dda87826b1232f23312a2cbcfb89",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication_Gonzalez_Zoabi_1/README.pdf",
+    "size_bytes": 392611,
+    "sha256": "e0db8f978a960cefede2f4c5b1688f099699bfed44e2323dd808db0bf3575401",
+    "role": "documentation",
+    "language": null
+  }
+]

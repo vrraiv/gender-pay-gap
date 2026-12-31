@@ -1,0 +1,53 @@
+{
+  "study_id": "ronchi_smith_2026_restud",
+  "title": "Daddy's Girl: Daughters, Managerial Decisions, and Gender Inequality",
+  "authors": [
+    "Maddalena Ronchi",
+    "Nina Smith"
+  ],
+  "year": 2026,
+  "venue": "Review of Economic Studies",
+  "doi": "10.1093/restud/rdag096",
+  "archive_source": "Zenodo",
+  "archive_url": "https://zenodo.org/records/21562174",
+  "archive_doi": "10.5281/zenodo.21562174",
+  "license": "cc-by-4.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier3_code_audit_restricted_data",
+  "languages": [
+    "sas",
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "Code/00_setup.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "blindschemes",
+      "coefplot",
+      "did_multiplegt_dyn",
+      "distinct",
+      "estout",
+      "esttab",
+      "ftools",
+      "gtools",
+      "reghdfe",
+      "winsor2"
+    ]
+  },
+  "required_datasets": [
+    "danish_ida_registers"
+  ],
+  "retrieved_at": "2026-12-31T23:19:37Z",
+  "archive_filenames": [
+    "Replication_Package_MS34861.zip",
+    "README.md"
+  ],
+  "archive_sha256": {
+    "Replication_Package_MS34861.zip": "152274a15045919784bb5ddbd8b8b6807e05f1012764b9036f69cfcf8423f8f4",
+    "README.md": "fda862cb736de40f9afbb4746bea70a3807364b3544d2981dcb4af3a99cf7eda"
+  },
+  "total_files": 84,
+  "total_bytes": 9976998,
+  "notes": "Official REStud Zenodo package (record 21562174) containing 13 Stata 18 scripts, 1 SAS data-extraction script, and public OECD benchmark CSVs; primary microdata reside on Statistics Denmark servers."
+}

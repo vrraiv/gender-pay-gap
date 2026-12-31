@@ -1,0 +1,324 @@
+[
+  {
+    "relative_path": "[Content_Types].xml",
+    "size_bytes": 1548,
+    "sha256": "560559e61e094050cefaf5d76ce32185fcfa607536d5b2fba2a2bfec86fb0d5d",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "_rels/.rels",
+    "size_bytes": 588,
+    "sha256": "73e5a29f48d5ab979eeda062493bc7e679265c1344ef936978b8becec5549497",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "docProps/app.xml",
+    "size_bytes": 804,
+    "sha256": "e368d8f51df4be3704c6e80357acc17c405be094e01cc4acbcd5beba883a1804",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "docProps/core.xml",
+    "size_bytes": 658,
+    "sha256": "8a6a0204f442153321a7b8bc7542bd4981df471424665dd9207f1c3e3f270689",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "figure1.do",
+    "size_bytes": 500,
+    "sha256": "c9a39a30d30120f2943484cf6ee950b13ad9d82345fd6dfa804a1d362cfba0fc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "figure1_fpriv.do",
+    "size_bytes": 12144,
+    "sha256": "9b5fbeeda06c1c0b346211ab9abfadc94c3b850d05cbf12f790f2b1b1b36a115",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "figure1_fpub.do",
+    "size_bytes": 12139,
+    "sha256": "c8ce4311ef2f1868dbab6a3162b8970458c5707aa729e4f4b1d1b9ae30fe16be",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "figure1_mpriv.do",
+    "size_bytes": 12142,
+    "sha256": "b9d14fc0d42356663d800e07fe8d53b73a48a3226c8547c3ac48946eba6d86f6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "figure1_mpub.do",
+    "size_bytes": 12135,
+    "sha256": "45fb8dbee379b3e442037de5e9626670d202beb35b282545826edf59af49dadb",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "figure2.do",
+    "size_bytes": 486,
+    "sha256": "678e5218361d7b69551910dfc8ecd12b4348736e5024c188714e79b27b71718a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "figure2_fpriv.do",
+    "size_bytes": 8356,
+    "sha256": "9b38e36cf7fd25c4ffaa8cbca0d3fc69356013e4e5492262fd9cc62ba73591e9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "figure2_fpub.do",
+    "size_bytes": 8350,
+    "sha256": "52155dd0c4f54b84d8019058b37cf6cc2c7c1aba01109a2e582f3bbb97059bdc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "figure2_mpriv.do",
+    "size_bytes": 8352,
+    "sha256": "c7b2e39763d609501793495ab1302231803755eeee766c92e9d86c5bab63ff28",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "figure2_mpub.do",
+    "size_bytes": 8346,
+    "sha256": "d013cc07b4d7281f0d1a76d12a0bd2f0b574dfca7e7a9e8836d98fc9c7506e9a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "figure3a.do",
+    "size_bytes": 6333,
+    "sha256": "6a641aafc7e67d4fc718706b43719d38ff02a7f8ffe0de19bfa354ec7d173120",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "figure3b.do",
+    "size_bytes": 6647,
+    "sha256": "b9161a7dccf27f43c9e2d8eb936553c14606916a7ff5ab79e996c29fb5f2ca5e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "figure3c.do",
+    "size_bytes": 6924,
+    "sha256": "7e7865d44b425fdbacb0e359b50e9d448f99746c4231b3e37f87bb63c311180a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "lfs15.dta",
+    "size_bytes": 54800657,
+    "sha256": "ee250f4b15a13e90caa8fb1c724473fca4e1b90c5dc5d4e67ad0cf7752e99020",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "lfs15n_cor.dta",
+    "size_bytes": 13994214,
+    "sha256": "e581019384fbf3d8ad8a577274514104d753dd7b51d74c35afaf0dfcf8ec3f70",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "morgf2015.dta",
+    "size_bytes": 5229416,
+    "sha256": "f76018c6b05e967a352bb8bbae64e4910dd16b7595a9385abfd85a3a50b293d9",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "morgf2015.sas7bdat",
+    "size_bytes": 14417920,
+    "sha256": "661379a650a11333bcb078c18b926fc84c24c7995410e551b49df8cab25ac841",
+    "role": "data_sas",
+    "language": null
+  },
+  {
+    "relative_path": "readme.pdf",
+    "size_bytes": 18068,
+    "sha256": "1e7385035c5e1605826e36add9114c6db6dc5eb118d1be61d5125f790d95ed11",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "readme.txt",
+    "size_bytes": 3339,
+    "sha256": "deca9ce4be88fe945fb6ee95730592972e9da17636fa0e7ab7e488ba5da040b2",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "short73.dta",
+    "size_bytes": 1991339,
+    "sha256": "76a9da2f24e9b2114905ef9f3facc4342652184b97f1ceddcee5cfdc57542388",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "table1_1973.sas",
+    "size_bytes": 3191,
+    "sha256": "c4afc7f53951816e31a84348229d5b9221d7723d0d80f3f9ce3531a41bbcf56a",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "table1_1984.sas",
+    "size_bytes": 3115,
+    "sha256": "63bc7d6ee7612076016d6fd2776015a971d039bbd314dff1ff0376d0a37e5db8",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "table1_1993.sas",
+    "size_bytes": 3111,
+    "sha256": "6a4e1c56b26c8e865b0308f359841de109c202326dc58b7a010516a59045d499",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "table1_2015.sas",
+    "size_bytes": 3945,
+    "sha256": "e57963a4639d761de1dc2855f6e0848b758698570336abbc3cf95abf1ae5f153",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "table2_1984.do",
+    "size_bytes": 11301,
+    "sha256": "6717dfb59c5005210aed9c449475fbab98bd409b7878cf2c40e184433fce9f19",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "table2_1993.do",
+    "size_bytes": 11567,
+    "sha256": "5e94610916d5ebe8060339b58a10ee7c2674b62b08f146fe294a9f0ac9371037",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "table2_2015.do",
+    "size_bytes": 11480,
+    "sha256": "22f08a0b82cb4bbe44c9dcddb89975c3d63bad7fdd5c3df0c61006de5cf3aa9c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tableA2a.do",
+    "size_bytes": 1780,
+    "sha256": "26620a0a278f7731a6c8254570683a13d9b9b4aeb4bdb9b759a35e74941b13c7",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "tableA2b.do",
+    "size_bytes": 636,
+    "sha256": "254bb08d99de199285e1b8f1822662969d063a46541736a4f3d949871261130b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "theme/theme/_rels/themeManager.xml.rels",
+    "size_bytes": 283,
+    "sha256": "2983db3781942d11b9497551888ee8774f861ff9cbc5c64ddb79eaa0698f87bd",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "theme/theme/theme1.xml",
+    "size_bytes": 7646,
+    "sha256": "af2fb29aa44e18757cbc03afd5c6ddf60deef78419009b6d07367fff46136fb1",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "theme/theme/themeManager.xml",
+    "size_bytes": 138,
+    "sha256": "09ddbe6d159c1fae7299f5d4e1281dad6068331d9f651f45a51265277b80f0ed",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/_rels/workbook.xml.rels",
+    "size_bytes": 972,
+    "sha256": "cdfadfc3644446f546a1e23248eaa72a0f11d256d49678b775947450308e2c0f",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/calcChain.xml",
+    "size_bytes": 1094,
+    "sha256": "9ea8298b24918492590369c6cbd51b06ca5cb7d0c13c19ac9a698f45ac9958db",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/printerSettings/printerSettings1.bin",
+    "size_bytes": 1680,
+    "sha256": "4ee9465f3e7effbaaba6540cec473e09931c13c3f14505dff880ed4d75fc83e9",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/sharedStrings.xml",
+    "size_bytes": 3643,
+    "sha256": "7e2f5bc083b908fb04f7b3e4c841b8b05b1c75d0e6cdeca742f47b63055da0ae",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/styles.xml",
+    "size_bytes": 9443,
+    "sha256": "03becd10be786d17035a7c01029dabeceb4f0c5d3cde76327de7cbd7ef1ca452",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/theme/theme1.xml",
+    "size_bytes": 7079,
+    "sha256": "ea7678093691b7c2abe37d2fef425965934a555414fcf9c0a176d986ae578d87",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/workbook.xml",
+    "size_bytes": 781,
+    "sha256": "46a6d6337d0f05e0dfafc105d6cfd8c31ab07442e1180e28dcacea08dca3ade1",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/worksheets/_rels/sheet1.xml.rels",
+    "size_bytes": 322,
+    "sha256": "65cefb6727e21f882eb83bb6c10370afa59aafda7f007f531df0c30026dc4684",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/worksheets/sheet1.xml",
+    "size_bytes": 12490,
+    "sha256": "daa4dbf2ad2c58442fd0df1685de17fdb28df91c162843db49bcbfbb37d332c0",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "xl/worksheets/sheet2.xml",
+    "size_bytes": 10283,
+    "sha256": "2189153af34a772b336090ce4a91fbe4ce93bdb1a27799e5eec94cb1c3c27e37",
+    "role": "other",
+    "language": null
+  }
+]

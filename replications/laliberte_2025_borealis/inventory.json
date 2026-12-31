@@ -1,0 +1,16 @@
+[
+  {
+    "relative_path": "penalties_atlas.xls",
+    "size_bytes": 900096,
+    "sha256": "f12a9d3cdf8f0a8626438205c40cac8b7867ab2a7cb88b9f065f7a18be0ce1ee",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "README Canadian Child Penalty Atlas.pdf",
+    "size_bytes": 121802,
+    "sha256": "af415803f554c421fa3e60cfd7f72a3cb2c92731ac70ed517b3fc0adcec3b3dc",
+    "role": "documentation",
+    "language": null
+  }
+]

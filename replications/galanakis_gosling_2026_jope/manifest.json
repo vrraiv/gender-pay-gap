@@ -1,0 +1,44 @@
+{
+  "study_id": "galanakis_gosling_2026_jope",
+  "title": "Mind the (gender pay) gap: the role of board gender composition",
+  "authors": [
+    "Yannis Galanakis",
+    "Amanda Gosling"
+  ],
+  "year": 2026,
+  "venue": "Journal of Population Economics",
+  "doi": "10.1007/s00148-026-01159-x",
+  "archive_source": "GitHub",
+  "archive_url": "https://github.com/ygalanak/GalanakisGosling2026",
+  "archive_doi": null,
+  "license": "MIT",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier2_public_microdata_rebuild",
+  "languages": [
+    "r",
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "GalanakisGosling2026-main/replication_scripts/STATA/master.do"
+  ],
+  "detected_dependencies": {
+    "r": [
+      "SciViews",
+      "genderizeR",
+      "vtable"
+    ]
+  },
+  "required_datasets": [
+    "uk_gpg_reporting"
+  ],
+  "retrieved_at": "2026-12-31T23:10:57Z",
+  "archive_filenames": [
+    "ygalanak_GalanakisGosling2026_main.zip"
+  ],
+  "archive_sha256": {
+    "ygalanak_GalanakisGosling2026_main.zip": "7d1e7e2f5baa9f4baa004216748a1d2484ec4668a8edcb9455e0972202ff1a25"
+  },
+  "total_files": 10,
+  "total_bytes": 207332,
+  "notes": "MIT-licensed GitHub replication package containing Stata master.do and R director-gender matching scripts operating on public UK Gender Pay Gap Reporting Service employer disclosures linked to Companies House."
+}

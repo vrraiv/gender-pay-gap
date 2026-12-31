@@ -1,0 +1,142 @@
+[
+  {
+    "relative_path": "000_master.do",
+    "size_bytes": 594,
+    "sha256": "99539b1e8faed77938c44662da2e1bbc629aa049201ce21aae0b92d2779d8e96",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "00_setdir.do",
+    "size_bytes": 954,
+    "sha256": "e5dab7d70cc5f0bcc663249847a211ce1ee41a74dccc8fe9512ac7762cd7f476",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "01_data cleaning.do",
+    "size_bytes": 6679,
+    "sha256": "e42d905bcc5913cbd28f5d2b15effc80ed79b2427956021e76193522a743a973",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "02_merge.do",
+    "size_bytes": 842,
+    "sha256": "2fa40dbd424a6b3652e5397763a533aa3afb6f5f5f6c38d999f4eb387fe6d177",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "03_appending.do",
+    "size_bytes": 1826,
+    "sha256": "9b09d21f1f97a71e4d501043bf5e8ad5c7c63f2489a99c6c5f9fd1c525ea6731",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "04_sampledata.do",
+    "size_bytes": 9197,
+    "sha256": "d585ecfa68eb62abe64e304275f6df5647148ff75e1acec0ee6104377ccbd7ae",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "05_workdata.do",
+    "size_bytes": 2270,
+    "sha256": "3396e0aef8b9badce4ef8b5e8de88f11be569232e10fd125b2156cc9ee336226",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "06_penalty_before.do",
+    "size_bytes": 4925,
+    "sha256": "3976a1e5d73254f7fb2bcc4a4e1116f3a17d24acb8dfb7bcb73ff01752f3e0bd",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "07_estimation.do",
+    "size_bytes": 13995,
+    "sha256": "22f7bf641afc774da0805ccfb5637b7c35af961317f471aeadca5653a9ddafa9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "07_estimation_heterogenietykids.do",
+    "size_bytes": 10186,
+    "sha256": "5e9a642247b39dc0a2e4f83b4e88ebf9064c1897642907481b8fe1dd97392bbd",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "07_estimation_income groups.do",
+    "size_bytes": 9261,
+    "sha256": "b75820fc9f7a1d8b91af016721183d1292ed4baf2e15186dc9f5ba339766f42e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "07_estimation_post 2005.do",
+    "size_bytes": 10205,
+    "sha256": "4937f559bb052930b0ccb55fe079e942c22344bd56744440214aed51020e9237",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "07_placebo.do",
+    "size_bytes": 10030,
+    "sha256": "da661cc4be2194a5be3e503bcf5528500bca08a3025d6a9c37ee14ec2e8c9f32",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "08_summarystats.do",
+    "size_bytes": 6032,
+    "sha256": "0e1233bc64001c5044e899269da5d3bcd0b347d734e004443268905426d06ab3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "08_summarystats_byinc.do",
+    "size_bytes": 4627,
+    "sha256": "60275abb8001c775fc32feb7f092485da452d32680ebdfb1152e68cfb859d11d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "08_summarystats_bykids.do",
+    "size_bytes": 4796,
+    "sha256": "3b10097a2c22c133c36cbce4735b13b40c7389477373bca6812c0e71903e9dd2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "09_births over time.do",
+    "size_bytes": 1329,
+    "sha256": "7e452c6ef69392e3c3e097205becd2e457088ea5b83452801cc47e84bbc12409",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "0readme.txt",
+    "size_bytes": 3359,
+    "sha256": "4882f30656588011c2b2ce33c128a8e4da067f273056741e85ccdb23d7ccd556",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "live births in canada 2004-2007.csv",
+    "size_bytes": 2582,
+    "sha256": "17d84de9e943479da70f571a575d22d18c844a3f65563ee9aa80b4d6e1e4375d",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "Read me.pdf",
+    "size_bytes": 125477,
+    "sha256": "22e7420b512458f8ecf052cca0b1260bb574c5b17b539df121e1b3b97ddf44ab",
+    "role": "documentation",
+    "language": null
+  }
+]

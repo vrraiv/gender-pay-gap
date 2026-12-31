@@ -1,0 +1,44 @@
+[
+  {
+    "relative_path": "analysis.do",
+    "size_bytes": 20566,
+    "sha256": "e469c8fcf6d369c41ebbd58007bdefa1aea0c00e132adf68f70ee0a12ef87a75",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "export.do",
+    "size_bytes": 1005,
+    "sha256": "b1e620e950fd031d5868b7b921dea1084cd09fc0b2aa9a9d3d1dc8f0fe32afa3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "master.do",
+    "size_bytes": 696,
+    "sha256": "9a5c87757ecbcd90280e47504ab844d4f7d0cd1daca6449490ed2e3b5eb0099e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "README.txt",
+    "size_bytes": 1006,
+    "sha256": "0afba2bc830cbab073205982d724fca842dfd6aedffac14cfbf04ae28fc50459",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "variables.do",
+    "size_bytes": 23002,
+    "sha256": "22f8988b5b979d0dacd5d5dbe7f27006f6cdfce07e04336465443aaa5c04c69c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "variables_noempl.do",
+    "size_bytes": 8298,
+    "sha256": "33f060462803f381c350407e97260acc54ac8de9ffb0a43b629cf52ccd401474",
+    "role": "code_stata",
+    "language": "stata"
+  }
+]

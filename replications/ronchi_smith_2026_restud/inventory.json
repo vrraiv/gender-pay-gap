@@ -1,0 +1,590 @@
+[
+  {
+    "relative_path": "Code/00_setup.do",
+    "size_bytes": 1081,
+    "sha256": "9a85256c1923e7e9e80b0b0175205944d79cf31105ec0cc5f02f7dd3f7c5b207",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Code/_master.do",
+    "size_bytes": 3236,
+    "sha256": "cbb1d345b1566bc4314f9e1ee8d6b60bc919f77e27def314a527721027529cf0",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Code/build_employer_employee.sas",
+    "size_bytes": 118895,
+    "sha256": "0be0fe00c61edc1db6da1fb627be234c00184360e0c32546d8051de331db336d",
+    "role": "code_sas",
+    "language": "sas"
+  },
+  {
+    "relative_path": "Code/confidential/01_mgr_estab_spells.do",
+    "size_bytes": 17859,
+    "sha256": "e5f1f3b28892a5516fc8671b1d0f251195fcc1aa4f7821a6753454cff9f3a0da",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Code/confidential/02_birth_sample.do",
+    "size_bytes": 29896,
+    "sha256": "3218d41f10b19ee869d3a59d8f6d370b9651d9237072469c09f699633f44f229",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Code/confidential/03_create_analysis_data.do",
+    "size_bytes": 9376,
+    "sha256": "83794adfb89f7f6ee1b7233811124967d438e0fab7ccb2939228752f1ac5f63d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Code/confidential/04_analysis_part1.do",
+    "size_bytes": 30738,
+    "sha256": "1ef8809de2f8d063679bf6b1c358f3f2bf95264b85ebe3da06af73c7792170b7",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Code/confidential/05_analysis_part2.do",
+    "size_bytes": 47888,
+    "sha256": "e3526a5b0f1ae4284711cce994f189509421a8b5cd81580054e0f3fdb4b848d1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Code/config.do",
+    "size_bytes": 1204,
+    "sha256": "56119bf1d6585ae95512b79fbf46b767fcbc2ab2e43a5744887a3b209876420a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Code/public/figA10_evs_denmark.do",
+    "size_bytes": 4297,
+    "sha256": "32e784cb8fd6e7c61f0b4933523f27d151a2d467f5b977bc8c1e590563022058",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Code/public/figA1_oecd_crosscountry.do",
+    "size_bytes": 3560,
+    "sha256": "7176d2cf932f990385f04dd807e2aba74373867125fec76e82272615c0e5ecd0",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Code/public/figA2_evs_crosscountry.do",
+    "size_bytes": 3840,
+    "sha256": "b6b5cabdb672fa02f784c96dfcd2dadcc94133ccc9a483a6174cefb33a0564a0",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Code/public/figA8_parental_leave.do",
+    "size_bytes": 933,
+    "sha256": "a3f2f07e925982ae566f221c3300904bd360989f14737afe4a5884874bccdd94",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Code/public/figA9_oecd_denmark.do",
+    "size_bytes": 2387,
+    "sha256": "cc6e53caf1a64e405159158d074b5f52bb2196f9ea6aa5a9a78e05aa8f746aa3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Data/Raw/EVS/HOW_TO_OBTAIN.txt",
+    "size_bytes": 1645,
+    "sha256": "c86620038cdc4fb01fc169a4ddef9ad1017dfce06c97c92d2fda727fa74a9e9d",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Data/Raw/EVS/SOURCE.txt",
+    "size_bytes": 436,
+    "sha256": "0ec58cd82c7360827410d7bc1eee78bd195bf0d65fd4bd650dfce79bed41b19b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Data/Raw/OECD/OECD_GPG_all.csv",
+    "size_bytes": 163313,
+    "sha256": "66ef53d8049a2864b13dcc657cee9aa4d96d788962fce2b19eeb0f72b955ab0d",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "Data/Raw/OECD/OECD_GWP.csv",
+    "size_bytes": 6171,
+    "sha256": "351a45151ced5b5d00f0d9a4868a6f0af709af17b7c745bcb37eacfafd090746",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "Data/Raw/OECD/OECD_hours.csv",
+    "size_bytes": 29796,
+    "sha256": "f664faee71ba65b079f0a057e4f283f7ea798d1a78abf6a2733c9b09cd8c7c7b",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "Data/Raw/OECD/OECD_LFPR.csv",
+    "size_bytes": 628631,
+    "sha256": "14580901a3606564fd02212e66d1237132c127bc6e304c25c7a69f547b72af36",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "Data/Raw/OECD/OECD_LFPR_all.csv",
+    "size_bytes": 5926513,
+    "sha256": "997e2bf80a34cd0587f7be11d95dbacf74520e1044cc66c8740f94b02032322e",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "Data/Raw/OECD/SOURCE.txt",
+    "size_bytes": 1196,
+    "sha256": "baea27766de0b0f62e1dde04700be3e8d48de0d34607aa2524f1ebcb83bcd432",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Data/Raw/parental_leave/maternity_leave.xlsx",
+    "size_bytes": 10066,
+    "sha256": "c65ca21e58b9dad2ce47d7e4326c29fcd749643a9348216c004cbde38af91b36",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "Data/Raw/parental_leave/SOURCE.txt",
+    "size_bytes": 430,
+    "sha256": "099602c6c3ba49729116c2759a10c679c8ec1c4a7a030cea653526571b6e16fc",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Data/Raw/StatisticsDenmark/placeholder.txt",
+    "size_bytes": 1182,
+    "sha256": "ad6e1c4e5ca6e95324348d1f84859f10dbea5e44284cc94ef56de2259b527ae4",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Data/Raw/Valid_Branche_Mapping/branche03tobranche07validcodes.sas7bdat",
+    "size_bytes": 327680,
+    "sha256": "8acd0406615c899b5068798447570d3e0c7800c1dcce067d106df6d9b4b308a2",
+    "role": "data_sas",
+    "language": null
+  },
+  {
+    "relative_path": "Data/Raw/Valid_Branche_Mapping/branche07.sas7bdat",
+    "size_bytes": 196608,
+    "sha256": "e103427c90d07b560d2bbdff57e1035abc5acb0604484880d358206a6de65fc1",
+    "role": "data_sas",
+    "language": null
+  },
+  {
+    "relative_path": "Data/Raw/Valid_Branche_Mapping/branche1tobranche07validcodes.sas7bdat",
+    "size_bytes": 393216,
+    "sha256": "29661647e5474ddc32c7e9aaf08139b06f8a25856838b402d89246b02760f804",
+    "role": "data_sas",
+    "language": null
+  },
+  {
+    "relative_path": "LICENSE.txt",
+    "size_bytes": 1518,
+    "sha256": "281a37c3560203de8f5ad428daf971fe77abc7089fa6891e20fcf459cad55305",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Figures/Figure_1.pdf",
+    "size_bytes": 62119,
+    "sha256": "4a7313ce97d7430c67287a76147abda8002005c5885b5f58771987d64d7f938b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Figures/Figure_2.pdf",
+    "size_bytes": 78921,
+    "sha256": "26a3b2608d217334f2283f977293b25a8a9d68300421c0a55599da8ef2e279fd",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Figures/Figure_3_sharef.pdf",
+    "size_bytes": 68975,
+    "sha256": "e373fa558baa092ebf24308b687e84978ce139b7281b02f3b603a2c823d2acba",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Figures/Figure_3_wage_adj_ratio.pdf",
+    "size_bytes": 70590,
+    "sha256": "865c40b992eedaaa068e1289f2741aa28c38303b28bf8df6a4a2085a75ce1971",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Figures/Figure_4_sharef.pdf",
+    "size_bytes": 61600,
+    "sha256": "d35b7275a69f070ba9f21e295ba1d85b918442897ffd0745566a85637fc327ec",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Figures/Figure_4_wage_adj_ratio.pdf",
+    "size_bytes": 61210,
+    "sha256": "da054f4548a93abf522618eae84a8dd5dfab0b4ee863bb93eed2e3d51fedfe16",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Figures/Figure_5.pdf",
+    "size_bytes": 68877,
+    "sha256": "85b78a9b9975f7f6c11d57a570e051aa87a54586744a8a39ace65dd330ecf01b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Figures/Figure_A10_panelA.pdf",
+    "size_bytes": 62075,
+    "sha256": "2ff94bf6ee3fb6d1ed27daecfe216d3434a7c0dc353bea5393fc52674976437f",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Figures/Figure_A10_panelB.pdf",
+    "size_bytes": 62016,
+    "sha256": "28b924bca5acddf1dd77ddf48738252cbffc4345bcfa10a55540bec4c155e951",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Figures/Figure_A10_panelC.pdf",
+    "size_bytes": 62312,
+    "sha256": "591cac640e52b15f4107de459edc40f6dda47f1d19edf3e2716f803e96ad2f36",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Figures/Figure_A10_panelD.pdf",
+    "size_bytes": 62311,
+    "sha256": "6db50f002de1f729cfb91e3be7a5cb0bf15c67d413e19cf821058fd4c45c5ed0",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Figures/Figure_A10_panelE.pdf",
+    "size_bytes": 58472,
+    "sha256": "5f3a328473974ed469e0ba8982e5755d5920966b12c976312a30386175a35360",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Figures/Figure_A1_panelA.pdf",
+    "size_bytes": 111487,
+    "sha256": "8dca1fe3bc4fc1740d9ab9b69500d5362a87b53518fa9bba7cabba8b85b5de50",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Figures/Figure_A1_panelB.pdf",
+    "size_bytes": 105354,
+    "sha256": "e2ea762b6273604ba3009b665c28f8d6183b2e7a3b3ae201d6109c43f343771a",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Figures/Figure_A2_panelA.pdf",
+    "size_bytes": 66928,
+    "sha256": "5ed281ca9895dfea8e5a709e7541b52666a257012a9d0ae3c386031f3825e2c6",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Figures/Figure_A2_panelB.pdf",
+    "size_bytes": 65637,
+    "sha256": "630a1448e8a5464599b89dfd552a73bb59b5d087995be7bed41f15f39069a6f8",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Figures/Figure_A3_sharef.pdf",
+    "size_bytes": 72079,
+    "sha256": "d3f26a63f5b3657ed4f1adb6f6f6d8a3b4c8bafb83cccb159b2025788adf0e23",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Figures/Figure_A3_wage_adj_ratio.pdf",
+    "size_bytes": 70586,
+    "sha256": "7da54cc18b1e2cc7f2aefbed71b9d7a08dc0f9e729cf72c461029bc849984f6f",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Figures/Figure_A4_sharef.pdf",
+    "size_bytes": 72827,
+    "sha256": "3b632a3f26b392f10d38fe85f6717cedd53f99e0ded858e0cd124464f18e59a1",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Figures/Figure_A4_wage_adj_ratio.pdf",
+    "size_bytes": 71119,
+    "sha256": "e217e95496c166a2ba5e19d8a416e8dd693939ca7c9a9f01af5d73085f582380",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Figures/Figure_A5_sharef.pdf",
+    "size_bytes": 74407,
+    "sha256": "1f642aed09939d5c0f85fb37c81383be3c0dfbe92935f71cd4dcaac2b34a331e",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Figures/Figure_A5_wage_adj_ratio.pdf",
+    "size_bytes": 75628,
+    "sha256": "82351ee016bb808115d60d67a0fcfd66b1a375532e67d357be8cb1d80255a7a2",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Figures/Figure_A6_sharef.pdf",
+    "size_bytes": 61253,
+    "sha256": "a2076635286d5ad4dc9f0504591fabfa94410ae18a3d0967770079b45a6c80ee",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Figures/Figure_A6_wage_adj_ratio.pdf",
+    "size_bytes": 60180,
+    "sha256": "c513013bb7a30488a26cb5f557e3476f5ceb6ae2f6c28842315777fe0327f6f1",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Figures/Figure_A7_sharef_hired_3y_tot.pdf",
+    "size_bytes": 68718,
+    "sha256": "492d76fad663bd09a751dbf8cf8e110f88c4031f01343f7de4087577d50bc2b1",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Figures/Figure_A7_sharef_sep3y_tot.pdf",
+    "size_bytes": 70440,
+    "sha256": "38015291e91c4d9c313cd87e4acb565b6b4b0559d4cde9829325b247b7906f3b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Figures/Figure_A8.pdf",
+    "size_bytes": 65306,
+    "sha256": "967b7e20404c8f7575f14d697285682018d4e4688334d73f06000f054eb303b4",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Figures/Figure_A9.pdf",
+    "size_bytes": 71602,
+    "sha256": "1d459eb147ba958d3698ddeb1ee42b165b82b6fd494fab22faebe66c6b3dcaa3",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Tables/intext_decomposition.tex",
+    "size_bytes": 174,
+    "sha256": "2177114b1f84afb116823c07cd7af3dc7b1152153da173a7dc29032ed61b6790",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Tables/intext_section2_coverage.tex",
+    "size_bytes": 81,
+    "sha256": "4ad99e1b299cbd344532f1643f93108014ba4f36baa5072e2894e2e8f6235a4a",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Tables/intext_spell_births.tex",
+    "size_bytes": 176,
+    "sha256": "96d90e61faa0dfb51a7a6bf28e7d1d5ad50a12beae1a7805e1a1867d463cc099",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Tables/intext_table8_meanslvl.tex",
+    "size_bytes": 131,
+    "sha256": "62d1a51c9fa20f6a76b51fad2ebce73f932b08d4a79caa6759ba2a21706ca4f1",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Tables/Table_1_employees.tex",
+    "size_bytes": 840,
+    "sha256": "4a99bbfc1c8fde96752d2b9705df39583389154f12607354e64806a9d7508d17",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Tables/Table_1_estab.tex",
+    "size_bytes": 569,
+    "sha256": "bb1594c08e8449b1f1ddb7d3b8ab0ac83a71173e21a4adfa56f88af82f373e93",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Tables/Table_1_managers.tex",
+    "size_bytes": 646,
+    "sha256": "5617681e3d601105a009486eb903c878133308862eeeca39197cf5c7ad8c5aeb",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Tables/Table_2_panelA.tex",
+    "size_bytes": 186,
+    "sha256": "ef3fcc9b191939cbcbed1d151116baa991ede3e0691ce9f4b04b2bdfb61d4215",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Tables/Table_2_panelB.tex",
+    "size_bytes": 993,
+    "sha256": "b769acfd557356364c3e04ff2ce17a210be9ad9fbdd1e50a7be908e1b2e15a83",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Tables/Table_3.tex",
+    "size_bytes": 2545,
+    "sha256": "987cbb9f2573b494112efd7825560304878a17a9d355a1e1bcff5eed4141360e",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Tables/Table_4.tex",
+    "size_bytes": 1969,
+    "sha256": "346d4046100df2a9ae59fa880073910a485d477a3397d4e13ec3bcd7417ef918",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Tables/Table_5_panelA.tex",
+    "size_bytes": 186,
+    "sha256": "551eba75641771f8e87c6bd5d097bc4210d318afcedc5592b275b23aac672d4d",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Tables/Table_5_panelB.tex",
+    "size_bytes": 905,
+    "sha256": "f0fc59acb6817bff1956bc5c3320e4dae7d8bcccd3ef9f9156ed544a087b154d",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Tables/Table_6.tex",
+    "size_bytes": 1969,
+    "sha256": "48bd3ae465c0d69eee0d21545a7fe12098861b88387c9657840171417528dff8",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Tables/Table_7.tex",
+    "size_bytes": 1240,
+    "sha256": "62da72f3cddd7178cf46166a15e0baab74511cfbb589740f313a26070ae2d066",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Tables/Table_8.tex",
+    "size_bytes": 985,
+    "sha256": "2c0068fa859d3ea6c7fde64640fcd15441db823a4a6e840890dcecd0c856bd14",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Tables/Table_9_panelA.tex",
+    "size_bytes": 314,
+    "sha256": "45637e5a0d3e24e315f9fdaa83f2c054b96001c1621dbbcbec925429aad38b90",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Tables/Table_9_panelB.tex",
+    "size_bytes": 1545,
+    "sha256": "28a3938cf810852cab097e109b56045925404d8bb540ae87582e31bfb5392ea3",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Tables/Table_A1_employees_female.tex",
+    "size_bytes": 864,
+    "sha256": "b8dd3397d947cb6034f848181825ce8ea30625855ca2f17e3093d30116235a82",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Tables/Table_A1_employees_male.tex",
+    "size_bytes": 864,
+    "sha256": "cee90986d0b9eede6981d434656614f8b85e4783b29a94e430c95c6ff2da74ad",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Tables/Table_A1_estab.tex",
+    "size_bytes": 1548,
+    "sha256": "f7dfa8c109db521cf494c77e4944c074e4d735d553938356d8d90e0161f5308b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Tables/Table_A1_managers.tex",
+    "size_bytes": 1016,
+    "sha256": "c5117949b17edff03a3bf2b16c419b2215ed4fe1c2fb8802f37539f3481c2c22",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Tables/Table_A2.tex",
+    "size_bytes": 1010,
+    "sha256": "b5e53d342121ca695d6aa46618fad5d9f4495e975020c5eeec498d8f8574bfc3",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Tables/Table_A3.tex",
+    "size_bytes": 1209,
+    "sha256": "5c26ba155af2e27e629f86f016ae17cbf95e6277f9baf00359db3e4aa707a149",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Tables/Table_A4.tex",
+    "size_bytes": 1223,
+    "sha256": "7ff19640f4dbb4bb281bded27dbbc9dde650e1225f5a85a270e6c0d70a5f8277",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Output/Tables/Table_A5.tex",
+    "size_bytes": 1969,
+    "sha256": "791ddc49cbd5d57fd81907c118966346b1134145ea418e52268b6fbaf91a5a31",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "README.md",
+    "size_bytes": 25221,
+    "sha256": "fda862cb736de40f9afbb4746bea70a3807364b3544d2981dcb4af3a99cf7eda",
+    "role": "documentation",
+    "language": null
+  }
+]

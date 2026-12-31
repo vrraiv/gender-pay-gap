@@ -1,0 +1,65 @@
+[
+  {
+    "relative_path": "Dependentvars_code.do",
+    "size_bytes": 5229,
+    "sha256": "4895a6b40c69a7a77794f9e78331200f0f9ef5c47b3d402415a7038709a4b01e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "easy-migration/dataset.xml",
+    "size_bytes": 7323,
+    "sha256": "3567fd2034e893b263ed3aeb6bc65bb8813283a529cbdf64a9da02156c49bb3e",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "easy-migration/emd.xml",
+    "size_bytes": 7724,
+    "sha256": "e973422056ae56fa5057b33b0675c9362c83c31b08673d2d6e7e9ccf241e0741",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "easy-migration/files.xml",
+    "size_bytes": 2592,
+    "sha256": "cd6b9157536ca57aa1700f8449cf051f4848afc0fbe0ff27e0742294d48e10e2",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "easy-migration/provenance.xml",
+    "size_bytes": 3325,
+    "sha256": "f52ca3e9071664dae22c27493399dd8f0df69d969803f87fe02e552d24b77aec",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "GEMM codebook_v1.2.pdf",
+    "size_bytes": 888327,
+    "sha256": "cbb5ac5d377e62701a60a81b28fdb3b56e9fa6c849424920cd648292d3528a57",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "GEMM technical report_v1.2.pdf",
+    "size_bytes": 1088567,
+    "sha256": "b160a8c4afb952d15279a9b6c5f762bf2262932ceceefad1dfc91298d9d41ec3",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "GEMM_v3_5.csv",
+    "size_bytes": 8829124,
+    "sha256": "a8bca53771d22aff2085269c60e6f4cd82948c8e6ded097f6a5a9ddfabb173b7",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "Readme.txt",
+    "size_bytes": 2811,
+    "sha256": "dbea87c6e8900cf74d5dd55eac1a7436ec08062689f47299f1d51b7c2ee105cf",
+    "role": "documentation",
+    "language": null
+  }
+]

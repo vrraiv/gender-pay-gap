@@ -1,0 +1,36 @@
+{
+  "study_id": "firpo_fortin_lemieux_2009",
+  "title": "Unconditional Quantile Regressions",
+  "authors": [
+    "Sergio Firpo",
+    "Nicole M. Fortin",
+    "Thomas Lemieux"
+  ],
+  "year": 2009,
+  "venue": "Econometrica",
+  "doi": "10.3982/ECTA6822",
+  "archive_source": "Econometric Society Supplementary Material",
+  "archive_url": "https://www.econometricsociety.org/publications/econometrica/2009/05/01/unconditional-quantile-regressions/supp/6822_data%20and%20programs_0.zip",
+  "archive_doi": null,
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [],
+  "detected_dependencies": {},
+  "required_datasets": [
+    "cps_morg"
+  ],
+  "retrieved_at": "2026-12-31T23:11:47Z",
+  "archive_filenames": [
+    "6822_data_and_programs_0.zip"
+  ],
+  "archive_sha256": {
+    "6822_data_and_programs_0.zip": "3623c5f36d45b831d2aba3355592ae24145d9d0bbc4913340b16059b3f0b1182"
+  },
+  "total_files": 24,
+  "total_bytes": 22502699,
+  "notes": "Official Econometric Society replication archive (6822_data_and_programs_0.zip) containing Stata rifreg.ado, replication .do scripts, and CPS MORG 1983-1985 microdata extract (men8385.dta, 266,956 observations)."
+}

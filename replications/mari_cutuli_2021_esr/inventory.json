@@ -1,0 +1,100 @@
+[
+  {
+    "relative_path": "1datagen.do",
+    "size_bytes": 2590,
+    "sha256": "d00651648c41b422d4354f8b51a3d18536871d9d66328eaa7c84c5f44be15811",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "2datamanage.do",
+    "size_bytes": 5258,
+    "sha256": "abc17b9d16b9c3f5fe144ad66c1fa4facec74e360c3d4d98d202d11622774f7c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3fertility.do",
+    "size_bytes": 1955,
+    "sha256": "6db9f11bb0005a67e4a08686d494fb1d894aea25255090c659dacd4fe4af0890",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "4sample.do",
+    "size_bytes": 2501,
+    "sha256": "c9f5cee5e8ceaebc1304b6c2cb3efd9867574479cb8b743b98f42cf636e4764e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "5weight.do",
+    "size_bytes": 779,
+    "sha256": "c09c04f48d0e0c4d7bcf4707b2abc7f7f6a527e8f6f3862b7115fc9f45199da6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "6descriptive.do",
+    "size_bytes": 10319,
+    "sha256": "884c404ce44bffe8aaf18546b413121c903ab56f1f4d85d0a3c887abd06bde4a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "7analysis.do",
+    "size_bytes": 13905,
+    "sha256": "c936c19152578846ea7096faee409f18db69a9e67b4129d4c0bc8627e3081c94",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "A4_appendix.do",
+    "size_bytes": 4693,
+    "sha256": "d0b47f3705bab4ad0d0975556c4975c791f2850fcea2b49cac87cd5a17dc154f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "A5_appendix.do",
+    "size_bytes": 5359,
+    "sha256": "1f3caef415b12ea8bcfd6902a6add1f3977cae119ebdf3653142f412d25077bd",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "A6_appendix.do",
+    "size_bytes": 5890,
+    "sha256": "7cf7a337845a55f3ca73dd5a05f2539eb6097e2314e04f5880145c2777e4c8cf",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "A7_appendix.do",
+    "size_bytes": 2888,
+    "sha256": "036e708c476789c7d81004b4b7489b3306ea97bce4302b9693a323c32a7d4d1b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "A8_appendix.do",
+    "size_bytes": 3091,
+    "sha256": "57eee6df493fed943dc89da3408f4ca68446dd0b42461955015e9daad77d24a6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "master.do",
+    "size_bytes": 2011,
+    "sha256": "86e6b22b34cfa5c915a36c5530f5fa5824c6c9352842037c11040e049be9be08",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "readme.txt",
+    "size_bytes": 444,
+    "sha256": "8c191e036d21c58ac03a72f40640f77e7add6e12bd2e6d74d1d8e8ff8095a69b",
+    "role": "documentation",
+    "language": null
+  }
+]

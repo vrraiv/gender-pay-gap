@@ -1,0 +1,982 @@
+[
+  {
+    "relative_path": "3 Replication package/raw_data/FLFP/census_1954.xlsx",
+    "size_bytes": 43790,
+    "sha256": "f9f4385e172d519772a3d49cb297e8b9b1e301e9eeacb7457f7d7a4dcd6241a4",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/FLFP/flfp_01_46.csv",
+    "size_bytes": 20202,
+    "sha256": "1f403adc437c67731fc2f2ceab8ecdd81ff8c3ff6c0888396744c82dda9eefbf",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/FLFP/flfp_01_46.dta",
+    "size_bytes": 18965,
+    "sha256": "7dfba1e6f7c0efca57a3781c087760d931d64d0dc2019802b393a1482f974c92",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/FLFP/pop-act-empl-sexe-age-cd_reduced.xlsx",
+    "size_bytes": 46984,
+    "sha256": "4ef13d38b2ecddb9acded4f03d08c0da03e80927a7a63946a4284b9cc24dd3ec",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/FLFP/pop-sexe-age-quinquennal6812_reduced.xlsx",
+    "size_bytes": 250204,
+    "sha256": "cec5fdd71992867b11ee8070446f04036f830f2a03213fb3a5f8b02336b3640a",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/GEO/geo_france.xlsx",
+    "size_bytes": 1471624,
+    "sha256": "12b9d76fe6c815de6ba67035cfa4b7eef677188e5db8e94660f1b66fbc0083b4",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/GEO/table-appartenance-geo-communes-08.xlsx",
+    "size_bytes": 4027500,
+    "sha256": "9c5d1fa7b9a50b4d099a6976b13a9c27dca334fa645f4fe6f9335fa326c08432",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/GEO/table-appartenance-geo-communes-12.xlsx",
+    "size_bytes": 4121280,
+    "sha256": "0998266ef54333ef6bc8a57348d533a6981905fabc561efef8f39c5e7fd952ff",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/HIST/1946_bilateral.xlsx",
+    "size_bytes": 108331,
+    "sha256": "3c9d46f279eb5af9ad743db5d9ba1485728353ea3e18c9e007e101fceca15881",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/HIST/boehnke_gay_2022.csv",
+    "size_bytes": 14477,
+    "sha256": "56ce076ff56d552ceb0cdc6735f93121b4ac0bbac5a8990df18da629d6009942",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/HIST/boehnke_gay_2022.dta",
+    "size_bytes": 36270,
+    "sha256": "0cea6b038c6a41d3669d8e0a757ced103ff4c8c3d5e1aaff5040f76df9473012",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/HIST/boehnke_gay_2022_sexratio_dep.csv",
+    "size_bytes": 119833,
+    "sha256": "b9a0d1d14966310bdde944eda37135f028b9e705030f67bd621bb2484f09d108",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/HIST/boehnke_gay_2022_sexratio_dep.dta",
+    "size_bytes": 141111,
+    "sha256": "60950087022377afa925e21d5c2b638b0bab9abc1b02c10fb210299c7837d3e6",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/HIST/boehnke_gay_2022_sexratio_nat.csv",
+    "size_bytes": 368,
+    "sha256": "17022b71e550a4ae84337fc6f645e0ebd2723d6162b492925a87d1837c977d9b",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/HIST/boehnke_gay_2022_sexratio_nat.dta",
+    "size_bytes": 4180,
+    "sha256": "3d703aba392597114f4e7dd209d15f47a4a9f7dba633efab1303a743abe59096",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/HIST/irsocsd2013_t6_fm.xlsx",
+    "size_bytes": 1481677,
+    "sha256": "d1d21f124d86e82571c071fac00176049f62d8b60024392d80d6ac6d83461ec3",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/HIST/rec_t226_i.xlsx",
+    "size_bytes": 119212,
+    "sha256": "6eec4199c2b4caf04a0e295db1d1e80eee824306819edf47804e068ea0dfc076",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/HIST/rec_t226_ii.xlsx",
+    "size_bytes": 104458,
+    "sha256": "05384568ccda2c39a260ba272a5d0d416b21d0018b8caccd8ed4cc1b8cc9b779",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/HIST/scrutins.xlsx",
+    "size_bytes": 62409,
+    "sha256": "0f3d82633a16418a9c6919fae58cd89ec3e34300809da25a17eeef4b1aacc51f",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/HIST/sd19992006_t6_fm.xlsx",
+    "size_bytes": 1375920,
+    "sha256": "e9c6e8c97e6116c7e5ea47e0b4bb19052db1ade2a352321abc33f6e52f673590",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/HIST/vote_1905.csv",
+    "size_bytes": 9031,
+    "sha256": "a06267d698227a7101b4bb4ce151cf82fd406054a9b39d928b97714c667ed031",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/HIST/vote_1905.dta",
+    "size_bytes": 38044,
+    "sha256": "78605d5419bb207b0bf5168bc37cb8becd5d5ae73fb64906e334008ba1fcba16",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/HIST/WW2.xlsx",
+    "size_bytes": 40582,
+    "sha256": "255551cba69529800f5ba8a7fba3f8514183e67cbce79653c5872983a9926306",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/TRF-GIS/DEPARTEMENTS_1914/DEPARTEMENTS_1914.cpg",
+    "size_bytes": 5,
+    "sha256": "5cf1fa8d836a5e82ead36fb0854a6a68a4b8f7542038a346357d2424ddb60f5e",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/TRF-GIS/DEPARTEMENTS_1914/DEPARTEMENTS_1914.dbf",
+    "size_bytes": 115249,
+    "sha256": "f300b0ca524394f24c22aa68919ccef4cd89f096256fb02aac7e69aff499dff1",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/TRF-GIS/DEPARTEMENTS_1914/DEPARTEMENTS_1914.prj",
+    "size_bytes": 464,
+    "sha256": "594ebb29b719c2baf93650826be4e9f0692b638c2aee59b5ffba771be462c670",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/TRF-GIS/DEPARTEMENTS_1914/DEPARTEMENTS_1914.shp",
+    "size_bytes": 585800,
+    "sha256": "a66fbc809d1877d661443e062face9560b5aca53ec2fccf106932cdcf7d684bd",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/TRF-GIS/DEPARTEMENTS_1914/DEPARTEMENTS_1914.shx",
+    "size_bytes": 796,
+    "sha256": "c97b7f382fbb10a5ea4212a87f850999bcff6c63dd257ba324c8ebd4f06795af",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/TRF-GIS/MIL_REGIONS_1914/MIL_REGIONS_1914.cpg",
+    "size_bytes": 5,
+    "sha256": "5cf1fa8d836a5e82ead36fb0854a6a68a4b8f7542038a346357d2424ddb60f5e",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/TRF-GIS/MIL_REGIONS_1914/MIL_REGIONS_1914.dbf",
+    "size_bytes": 22939,
+    "sha256": "4b65402eb2933d130f4d265e74aa8082a2f41abbb24d47ea9a276eaa16803e20",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/TRF-GIS/MIL_REGIONS_1914/MIL_REGIONS_1914.prj",
+    "size_bytes": 464,
+    "sha256": "594ebb29b719c2baf93650826be4e9f0692b638c2aee59b5ffba771be462c670",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/TRF-GIS/MIL_REGIONS_1914/MIL_REGIONS_1914.shp",
+    "size_bytes": 368420,
+    "sha256": "6ae0cf7eb45b07a7a1addd5ad41cff9ab2eee6a4e8dbc8abe0442bbbc94b216d",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/raw_data/TRF-GIS/MIL_REGIONS_1914/MIL_REGIONS_1914.shx",
+    "size_bytes": 268,
+    "sha256": "48286b39708e42b0f6d0edc72d7cb45e56527944b3f198a403d8cc141822107a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/ReadMe.pdf",
+    "size_bytes": 127973,
+    "sha256": "2bd5cce9c8175459aaad6861eba67f096f1aea0614d12689566f9d11f0f67b76",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/gay_2023_analysis.do",
+    "size_bytes": 471931,
+    "sha256": "41348daae32b0e12192298d373305aca237a1656b9cbd4517e266170f0da73e6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/script/gay_2023_data.do",
+    "size_bytes": 393083,
+    "sha256": "2231bd46aa606820212412fc8030a1329e8b24f747456e73ac96e18640020c3e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_1.eps",
+    "size_bytes": 19504,
+    "sha256": "c10c09b2a8e28c0189a55ca7b89d68653caaf6908aca3d7e84f53fcfef94a498",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_3.pdf",
+    "size_bytes": 60352,
+    "sha256": "dee6279bc411b1b1c7095b23ecd699c0cb2d185d2f72931d3645dba0cea5c800",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_4.pdf",
+    "size_bytes": 60738,
+    "sha256": "30933cfc88a8dd660ec648cd690c56af9a2ad2c163ad8beecb9a0dd475738d44",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_5.pdf",
+    "size_bytes": 63899,
+    "sha256": "f289590265c3b3436f3b4b6ee7ee0139388916835cae4dec13fce3470ce4d9f6",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_6a.pdf",
+    "size_bytes": 61073,
+    "sha256": "2e7d0cbae71bdff53546ef0a7ef461d70e8c8d5861fae058607d3aea5da90bd5",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_6b.pdf",
+    "size_bytes": 61060,
+    "sha256": "0af9f08d09eb7febb9dcd9fabf247867f9bd04b5c92ad6af89d571243e7ae114",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_A1.pdf",
+    "size_bytes": 53515,
+    "sha256": "e85784a52344cc273139f2f13047d64cf5124338846c1a6071925209d440e487",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_A10a.pdf",
+    "size_bytes": 61062,
+    "sha256": "59e42502ef271001e2e9883d1c73ad11f9da6fb7d687388354e0420be34367d9",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_A10b.pdf",
+    "size_bytes": 61056,
+    "sha256": "78c4b01935385fc0583edb1a384da698e5e367f1041db39c4a7aad81085b8686",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_A11.eps",
+    "size_bytes": 19428,
+    "sha256": "1d167445293a833b5073d7e5149e437c8e4257be39ea1438ddfa7917d94bc26d",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_A2a.eps",
+    "size_bytes": 16606,
+    "sha256": "779fbbc5be61aadc71b2df1abf2e72a14b866fe2934070bf357f017adc78aafe",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_A2b.eps",
+    "size_bytes": 15525,
+    "sha256": "707c7fbc542585849036ff83e0fa1e7cffc727ce23e6f8b46890c4d0757fab44",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_A2c.eps",
+    "size_bytes": 16627,
+    "sha256": "2266a5a2938c1f29c58467e4ef04c077bc045f05158545a21c1108e4b7e4d8fe",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_A2d.eps",
+    "size_bytes": 16589,
+    "sha256": "bbd7727f333051bda55f85627a8e2900437cb5bc30f7c0b1abc0ff7df8487313",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_A3a.eps",
+    "size_bytes": 16629,
+    "sha256": "6077a7c759f6eeff61a0d71f9d6a560d89f9c36d9aa95c88dc7643c47ab48f23",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_A3b.eps",
+    "size_bytes": 16629,
+    "sha256": "84a359bc67c04aa0a6289cadabdcfc5bda25254c6bdb9872ade7e9e433668972",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_A3c.eps",
+    "size_bytes": 16584,
+    "sha256": "1817d5d03c4bde3406496209577dfe0f493268736e7f32a6b4bf2610b1d2bb88",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_A3d.eps",
+    "size_bytes": 16602,
+    "sha256": "98ad2e20a221c072dc84cb82d1fdb043817868147d2f7457b4e3afe489367e08",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_A4.eps",
+    "size_bytes": 18811,
+    "sha256": "d82f5afbb0cc7bb39c48264f28d59cc7e834cca483746ed33b313952dda2840a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_A5.pdf",
+    "size_bytes": 60747,
+    "sha256": "d58605f942270a70683c52f6d39a6fe1c9cdc783c3e4f48f40e2f35732dcc804",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_A6.pdf",
+    "size_bytes": 63753,
+    "sha256": "9cf5b175e5621a896430305c77f6b0f98c4bcaf28bcb81f94219e4dfa66f4911",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_A7.pdf",
+    "size_bytes": 62818,
+    "sha256": "c354a9505dc9aeef7b2ad81b74febef21f6d52187dbcd761b6323155f2ea4d61",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_A8.pdf",
+    "size_bytes": 63802,
+    "sha256": "cdd7f9547fc5e2822d4feb896aca58e95a57e6593bf3b5d46d40358612f36ed0",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_A9.pdf",
+    "size_bytes": 63644,
+    "sha256": "88b89dec99e4a25e2d4bc9f0a0f72fcfd19441577f925c2d9a497d93ab2b72c0",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_C1a.eps",
+    "size_bytes": 19974,
+    "sha256": "eefe9a23efe297569d4cacc62e0beca9f797f57b44ae737fc889e98cc6f7ac56",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_C1b.pdf",
+    "size_bytes": 61170,
+    "sha256": "91b52320d85beb34d871ce48139084e88a91d1ecf25950d60b2fe1709ac3d72b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_C1c.eps",
+    "size_bytes": 18937,
+    "sha256": "2f7ec6f536da4193cef306dd60498f2008bb322101c15268fb4b4c05f70e4ec0",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_C1d.eps",
+    "size_bytes": 18933,
+    "sha256": "2ed32d754ee819835d4ec3a60f0ed36aad8fd68b05f2489ac78e957140ad2023",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_C2a.pdf",
+    "size_bytes": 59495,
+    "sha256": "956b09e7dc380aed1608ff4f7a7838725f3b6bcd603a8f908b6d4fd9a468622d",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_C2b.pdf",
+    "size_bytes": 60721,
+    "sha256": "5da8a125254e530b608ad760ffc55fe029e6e9f35305ba3d9fefb4c922be1e6c",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_C2c.pdf",
+    "size_bytes": 59494,
+    "sha256": "70e80af1deb494e7b39ad52e1b058ace5f54b50ca2643b9beb24bc53a2a4ce0a",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_C2d.pdf",
+    "size_bytes": 59302,
+    "sha256": "0eb632b5d1658f57bd59088ab04dd61a5fcb8d1af050c774e4e0ffc6ce462eb9",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_C3a.pdf",
+    "size_bytes": 62792,
+    "sha256": "99d8bf85639d205a0a6ef87c8c7165df5c65a00519a2b386b5d0b0707c414463",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_C3b.pdf",
+    "size_bytes": 63441,
+    "sha256": "e0ba8aeb4ac9d9b5fbf8eb039858f4189032170a92770b5be23f326b2d3b0c2b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_C3c.pdf",
+    "size_bytes": 62934,
+    "sha256": "3b496c05458e3502d48e766393141644ffcb2b4322ea3d0468c9e0ca33acf421",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_C4a.eps",
+    "size_bytes": 20662,
+    "sha256": "49d7444de8a4e43aa473280ab432e2d9fdbfd18d1d38f27853d38396a8323410",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_C4b.eps",
+    "size_bytes": 19666,
+    "sha256": "7a16cbc72d82aad055ed2ca2458173a06e4dd4249b258ec51c16201652f33752",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_C4c.eps",
+    "size_bytes": 19658,
+    "sha256": "90e65208113403115d3c3b5151be8fb9a4c37d4c68b3d7417ee6afc79516d9d4",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_C4d.eps",
+    "size_bytes": 18489,
+    "sha256": "bbb2ee5d72b7edc1980fd46449aec61df1dc1e02ab2d6ffb53b0ec1785003706",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_C5.eps",
+    "size_bytes": 21082,
+    "sha256": "ea8906af4618e1e8ade1229b55f29230efd7501f21be236047b6824c2b56f148",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_D1a.eps",
+    "size_bytes": 18690,
+    "sha256": "6aeac4ec2561183161afd86e112bb4889f71125c47f1df84da78c1ad3827be7d",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_D1b.eps",
+    "size_bytes": 18942,
+    "sha256": "4aa60e61d52473673497992b0a685c6712882b1f612248fa421e12bd21e193e9",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_D2.eps",
+    "size_bytes": 18969,
+    "sha256": "d8f4180a36cf983dd3b98c4aa9961ff171d7ddefed0563b2f300faf2bd81596e",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_E10.pdf",
+    "size_bytes": 59766,
+    "sha256": "f5b1bcda4a723df478c37b92714561ae8f216b884f5fda386661bebb2acae9a0",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_E1a.pdf",
+    "size_bytes": 60224,
+    "sha256": "9d29cbed3ef8f67a59d85906737c742c9d52b974034ef50cd4fa4171c4850751",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_E1b.pdf",
+    "size_bytes": 60389,
+    "sha256": "c7762ce43de694e497e09ca44aba646ec0ed975d8720f028d4b83f0b1d075750",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_E1c.pdf",
+    "size_bytes": 60228,
+    "sha256": "f3e528e86e323c0e34e5fb8fdf79271ec9d4bef3458fd755228c2c7b09e0f7be",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_E1d.pdf",
+    "size_bytes": 60371,
+    "sha256": "bc3755d2db6b2987b26c725fd91acd68e5f1a7a54dda27b282634bcbd9f88fdd",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_E2a.pdf",
+    "size_bytes": 60395,
+    "sha256": "dba22508a72bfa293df806f878df4af233ee7feec95c564d6c0eeb27db904c51",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_E2b.pdf",
+    "size_bytes": 60383,
+    "sha256": "e5be6f2374cfccd92f1edb0d9c3d202b668284f61c7b2494fc62961728e0a857",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_E2c.pdf",
+    "size_bytes": 60370,
+    "sha256": "f11d136e0e006243d1404ce7bcf06ba77a4d2f32c5ef4282cfe1066365c95433",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_E2d.pdf",
+    "size_bytes": 60850,
+    "sha256": "edf438c3e2b6b0b5ca718f5b5864f5d3e987905c64ab9e970e5846feba44adbb",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_E3a.pdf",
+    "size_bytes": 63057,
+    "sha256": "24de353caa66d0870f12395955f68da39b1e6ed9341fc2b98d41be91287d9a97",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_E3b.pdf",
+    "size_bytes": 63021,
+    "sha256": "4ed5f5f954b4c9f6b50b87f39cbd37793f25c2236cb212eb177ab3e80a3c93cb",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_E3c.pdf",
+    "size_bytes": 63011,
+    "sha256": "7ccce1a748e2f61402a9d2e2d21a483f7021d5f9e952343ce3cc3a972c8b2aab",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_E3d.pdf",
+    "size_bytes": 63480,
+    "sha256": "a34601c04406b18281f69d546fa2fc4c3092a68cd75d9dd3bc84e2c83aa0003b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_E4.pdf",
+    "size_bytes": 60741,
+    "sha256": "0bcddceffa9c9b8ace45cbf62ad7212e630d1fd7b11cec3a1abe4a4102a63664",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_E5.pdf",
+    "size_bytes": 62911,
+    "sha256": "e8d69a5a0e60b2d71af71fca42c795e746275be4b22cf7cb90a49bbe71f54318",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_E6a.pdf",
+    "size_bytes": 60475,
+    "sha256": "69195e951e58b6bd3561d422b4f9b8807e4d4e6c6d7aa190ae15e0c20cc5a67b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_E6b.pdf",
+    "size_bytes": 60762,
+    "sha256": "2b456cc4ef0022409bb65bfa0b3071b8d093695f0aba0276964ce73179b03b22",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_E6c.pdf",
+    "size_bytes": 60516,
+    "sha256": "8409e64305e98016d12dcec905e5cf1287d86103350921cda2e44fc2bdea3eac",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_E6d.pdf",
+    "size_bytes": 60766,
+    "sha256": "da209d89f0e93295983690e39893e23aceb3017537567d50cfb0b85fb3b6ca25",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_E7a.pdf",
+    "size_bytes": 60242,
+    "sha256": "b48a50ae698797c662974ac89c6e593aec61e1eb9dceae2a05847e2ece0d8316",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_E7b.pdf",
+    "size_bytes": 60381,
+    "sha256": "05ac76f7510f576efacfae422b478c5d69cf0d029725049f32758b9923f0c55a",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_E8a.pdf",
+    "size_bytes": 63464,
+    "sha256": "7a66ddd1d1270094c053bf2ce705d0a9a8b5f471e963863c3fd0d599938a050e",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_E8b.pdf",
+    "size_bytes": 63449,
+    "sha256": "72194cb7a64bad3d9ffe25876e5003623f69f41c4fc371a8cc92412da1de6258",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_E8c.pdf",
+    "size_bytes": 63457,
+    "sha256": "529a828d8c9781b6ace3a5ba757ecf0940de656b62ab5312baf51c17d09236f0",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_E8d.pdf",
+    "size_bytes": 63445,
+    "sha256": "40c07f9ee93632b5dbab4a96cf8c9160482ae07e9b4dfbd55c6f2cd983748a8e",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_E9a.eps",
+    "size_bytes": 18127,
+    "sha256": "de60d884bf0659528dca639d3e7bafcac5f46b3deb7afd0ef40d467c080c73d2",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_E9b.eps",
+    "size_bytes": 18142,
+    "sha256": "89d4c9da39896c5e3f1540421110fac701b70377e1297dbcbc094168a8362173",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_F1a.pdf",
+    "size_bytes": 61228,
+    "sha256": "1585725aefabda92f91fe83fe1f39cd81cbe35e59c746ee4278ce7df4f792612",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/figures/gay_2023_figure_F1b.pdf",
+    "size_bytes": 61264,
+    "sha256": "dd0eff4ae66bc11ba5a2b181766e9121c99b2eef52f1d8cb954b9f95e2fc4583",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_1.tex",
+    "size_bytes": 2270,
+    "sha256": "f9c94172d8960a2c80cfab519670640d463046983266faaf6f9c9a212e60a555",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_2.tex",
+    "size_bytes": 4949,
+    "sha256": "e066ba7c0eda4c990d86ffc8c88d096b29e3b32d6f4cffb543a4ebeb355123df",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_3.tex",
+    "size_bytes": 2461,
+    "sha256": "07baba15d4b366989b11667de4ca187b63393fde7abcdb7e2785413a0f474ba4",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_4.tex",
+    "size_bytes": 2327,
+    "sha256": "d045fe037b8633c22921f2378d652b73c9066a062ed2ffe96652334587f7d1cc",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_5.tex",
+    "size_bytes": 2831,
+    "sha256": "77ff1a40a892f41c4ba1e0b0c868fcfe78603bc2a77345c9572b0159513be38b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_6.tex",
+    "size_bytes": 2929,
+    "sha256": "fb91f960b499bbbd8fe0109f4f785727ac9bcd5716f8924baf6a90b6b2ce29fd",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_A1.tex",
+    "size_bytes": 3200,
+    "sha256": "28b332f6b67e6d7b8c8888cd82eea2da2471b342d9156d524393f4612a442a28",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_A10.tex",
+    "size_bytes": 1732,
+    "sha256": "57913abf0cc6b43d5ff0da4d2ec160b219babab5150ab93684069a86c6a3a60b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_A11.tex",
+    "size_bytes": 2406,
+    "sha256": "06397a5ceb94356deff2e5b68bbdecc491ee7302b9e27f7546a43859f539e344",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_A12.tex",
+    "size_bytes": 2324,
+    "sha256": "dce08629b3e106f3c2f2dfe6eb32c66f4b59d590f1c071a195f83e0a93489d19",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_A13.tex",
+    "size_bytes": 2613,
+    "sha256": "04bc1bb04c91d22d00d342f4fef9428f2b3011a0f38ffc4d873362787b6d6add",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_A14.tex",
+    "size_bytes": 2413,
+    "sha256": "6a5237e77c2fa6dbd95af48ce5575d7b82641e7c2daf2d0cfaa92124328d2c6e",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_A2.tex",
+    "size_bytes": 2441,
+    "sha256": "429dc6f964eb05f325530a6e176acf9e699148e2611799b5cf91beca90098ebb",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_A3.tex",
+    "size_bytes": 2254,
+    "sha256": "47579ed120b5f253f91fe4344d23f2a5a3930f60703ea7f90a286910846a0ad4",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_A4.tex",
+    "size_bytes": 2812,
+    "sha256": "bf05fbe149281cc678a08f919b7ab24fe9f2a8138018cb8b962ba111e4c50aba",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_A5.tex",
+    "size_bytes": 2004,
+    "sha256": "fdce07b74cf0615423c2dbaf354c1d21bc83033c9e2c993a26944b8e499b49fb",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_A6.tex",
+    "size_bytes": 2825,
+    "sha256": "e13cff0d00206a95c5b203c2a3d4b01bdcbcb9f5fe2ea7c823ceba0aafeff60f",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_A7.tex",
+    "size_bytes": 2790,
+    "sha256": "8fe282c3a7c7aed6cce380ae8db26b0ac27c1ec8a6d24ecf882061ada6ac8f70",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_A8.tex",
+    "size_bytes": 3182,
+    "sha256": "3a151115e4eedca9176f6a857eef71cbb81e5cf7959d33753e9c4bdd1e9b589a",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_A9.tex",
+    "size_bytes": 1828,
+    "sha256": "4f760c26930029eded3212e660d9984fe65bc3ec226805119eafb04043f163ee",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_B1.tex",
+    "size_bytes": 1818,
+    "sha256": "eba07d9338134f560408ce1fa23562baa4150109ac351089e0289fac2977804e",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_C1.tex",
+    "size_bytes": 2204,
+    "sha256": "f2094c7036619b066c758b6ad3b14c2de360c0717a870de386a9862330be2558",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_C2.tex",
+    "size_bytes": 2400,
+    "sha256": "e69e1324527b1ed89c6d880f5afdfe492bee016af04e3f165f6fa00259116457",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_D1.tex",
+    "size_bytes": 2494,
+    "sha256": "d64973c879836fe07903d51e0e2c1ca66cb9649ddee5dee0acd8b5a291cd4651",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_D2.tex",
+    "size_bytes": 1085,
+    "sha256": "47f6976a840393cec7a94afa9da4e6d8650092a83a82efde50d1abc738754ab0",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_D3.tex",
+    "size_bytes": 2379,
+    "sha256": "41308f684286f71c5d660dc82c94adc15a3dec228a0841095a94dbb059d0b736",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_E1.tex",
+    "size_bytes": 1936,
+    "sha256": "69d5c00871692c4a59ad5a5b7919424a9be24e9c81895f3e9d77ae8e90bd64ba",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_E2.tex",
+    "size_bytes": 2260,
+    "sha256": "e1c5c4abacd348b045cb6e4a2e2a4f1aeb589e7653f3e4c4a1b545a8d26fbcef",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_E3.tex",
+    "size_bytes": 2355,
+    "sha256": "e2e97e7a645ef29128e539652399581b84ec809e55aa6ae6970eb3fc22a49337",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_E4.tex",
+    "size_bytes": 1938,
+    "sha256": "98317889ece84f181b31ecb1b2911fd6a8d2aa77d7dba5828dcb9d57a4edc8bf",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_G1.tex",
+    "size_bytes": 2443,
+    "sha256": "4106aa56c1135352ce971bddcd98dbdd550cc4f9986fc2637c678c429d534a07",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/script/output/tables/gay_2023_table_G2.tex",
+    "size_bytes": 2665,
+    "sha256": "8957be8fe4b7e9e2a96d99d62a118863ab5906e06b230747a00ca66944401d12",
+    "role": "documentation",
+    "language": null
+  }
+]

@@ -1,0 +1,919 @@
+[
+  {
+    "relative_path": "1810000501-eng.csv",
+    "size_bytes": 9582,
+    "sha256": "b6b6a7393ed57a69701aca86879380f29718dc190e419b7d5f79a91b4d15f249",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "[Content_Types].xml",
+    "size_bytes": 2090,
+    "sha256": "6393b788b5a592b12dfaddf32fafa5d23a44d9e000c2b27ec351a63446fe68cd",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "_rels/.rels",
+    "size_bytes": 737,
+    "sha256": "c30fe099dbcfed4ecc4ae544ccf82f432c8d3bb665e2a301df283738b196d803",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "AN 01 - Generate Data for Figures and Tables.do",
+    "size_bytes": 4041,
+    "sha256": "3b96e39d42a89f15e062b711dfc9ce5bfaf79912b1f3cf94d3de6c8c75b1db60",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 02 - Draw Figures.do",
+    "size_bytes": 1666,
+    "sha256": "fc61d2ef71cddaf3b1e3a15619ffd93e21e016c37fbe2ef87da7da67557f5f43",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 03 - Generate Data for Figure 1.do",
+    "size_bytes": 3932,
+    "sha256": "fe26e86e389579688ab6b2caf70774b25f4ad89c0358f4aed99e3227cc0cfb5f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 03 - Generate Data for Figure 2.do",
+    "size_bytes": 2910,
+    "sha256": "8231ff708d342f5a040b14854002881672d6fc9cf9cd03a5e6fb0ce7df369ffb",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 03 - Generate Data for Figure 3.do",
+    "size_bytes": 2819,
+    "sha256": "c1a54abef59eb8a1941a35a5a239b5789f96b000758e20efd45a8620cfe1b1d3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 03 - Generate Data for Figure 4.do",
+    "size_bytes": 2782,
+    "sha256": "b99702e49127d253a1f8b69c17471b67c2b96bf1af4e465b93982ae20443149d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 03 - Generate Data for Figure 5.do",
+    "size_bytes": 2836,
+    "sha256": "59a2d5df0f62106724ca62afe4cd76c50e739036aef29914e20efd77fa8a840e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 03 - Generate Data for Figure 6.do",
+    "size_bytes": 5491,
+    "sha256": "5da6581732cd859e18441fa41899375f8e7acc609c67e7d2202b70b041750bda",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 03 - Generate Data for Figure A1.do",
+    "size_bytes": 3942,
+    "sha256": "7d26ce9b2a218b1dbdddc54a5cf09fbf0663ed0e48a8fde9a201e6e35d4bd0b3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 03 - Generate Data for Figure A10.do",
+    "size_bytes": 6329,
+    "sha256": "0b6cc9af563d15ab01f7ee094b435559b36803316c2e9fc45fa8ca388c9a5290",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 03 - Generate Data for Figure A2.do",
+    "size_bytes": 3889,
+    "sha256": "515e7e693aeb60e11e0d2cbb9f407d16272ba5cdde1c1f5107cb8f296773814f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 03 - Generate Data for Figure A3.do",
+    "size_bytes": 3970,
+    "sha256": "1ad4be67a80bdd6bd797524c96a2c5939d462be64a0da7006b58cb8a50b559e2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 03 - Generate Data for Figure A4.do",
+    "size_bytes": 2811,
+    "sha256": "2b2ecfc910b3ff229bff67889df8c2c84949ec5d498f11fb75d8bf6a50a941d3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 03 - Generate Data for Figure A5.do",
+    "size_bytes": 2818,
+    "sha256": "10aa5e80c3ea09a324a3d8194542b7b1428dae798939fbdec624bc7b03a2b13f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 03 - Generate Data for Figure A6.do",
+    "size_bytes": 2909,
+    "sha256": "83b7e180eeb030b36a1bab0e34986145870a2e71fd28b7c5fde05f15ea8d7906",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 03 - Generate Data for Figure A7.do",
+    "size_bytes": 2817,
+    "sha256": "2c7048fac4b64a4ce03fac4fc7f9d9c46a22eafdc01539c90b3572a350882d71",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 03 - Generate Data for Figure A8.do",
+    "size_bytes": 2775,
+    "sha256": "499a96db3519b7ea1495e8a7fd87100d4a763bb6154433c02560de4617bed96d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 03 - Generate Data for Figure A9.do",
+    "size_bytes": 2833,
+    "sha256": "3576276fc7c15b5cfe4c172c1fd1823848b72b4060bb2e388ac4da229c4d63b2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 03 - Generate Data for Table 1.do",
+    "size_bytes": 28529,
+    "sha256": "1223d96d001bb7c39f463799b7235f8c255cd9126831cee726ce214694c2e56e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 04 - Draw Figure 1.do",
+    "size_bytes": 2449,
+    "sha256": "311b2b61abf383965aaf170667a7d8930d280e5f91eeb13d8e95ae1b94ba1dbc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 04 - Draw Figure 2.do",
+    "size_bytes": 1787,
+    "sha256": "85b81c9c73b2982caeecf9942e5f4991ba9a8e0f45cafc00ba7e20428ded3eca",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 04 - Draw Figure 3.do",
+    "size_bytes": 2063,
+    "sha256": "39d1ec660f6263ecded3b924cdb9f086ca4c4740cd19649716a37d6f9d4e56c3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 04 - Draw Figure 4.do",
+    "size_bytes": 1846,
+    "sha256": "3a803120e5d5af162136c028a3a832cfcf7a130efadd7f0f7135419aeb420c05",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 04 - Draw Figure 5.do",
+    "size_bytes": 1821,
+    "sha256": "dca225c977ba9331c64961076c9c10193e3beb41e1dd0d81be172474286e69e1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 04 - Draw Figure 6.do",
+    "size_bytes": 2302,
+    "sha256": "3a7fc42f19bcb6d6677388400446601a99990d97b349eb3c49e50c52ddc9b01e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 04 - Draw Figure A1.do",
+    "size_bytes": 2441,
+    "sha256": "72fb8d9e46bdafd86f6fb72626a75eace6304805c51c66a9ca04a42b15b1d2ff",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 04 - Draw Figure A10.do",
+    "size_bytes": 2785,
+    "sha256": "56b0564d24ebe07c60ccb1bb865e05786d94ecd3c26e7527de6aaeed367c3938",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 04 - Draw Figure A2.do",
+    "size_bytes": 1447,
+    "sha256": "72e7041de1e7712ad4f849a1d753641bd6f9bee061a2345b79fa90eafdad5cbb",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 04 - Draw Figure A3.do",
+    "size_bytes": 2450,
+    "sha256": "427c5225b9e902378a55a5cb8f1dc6edc54aaf6b879ec71c44fe2171c203ee74",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 04 - Draw Figure A4.do",
+    "size_bytes": 1801,
+    "sha256": "e73ba7f49458fca0467414d4c978c760dedcf1bf062d18185f6045817bd1b866",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 04 - Draw Figure A5.do",
+    "size_bytes": 1820,
+    "sha256": "068ce71d2de25a6a1e70d640015664e998824b5b7f8624ec920774a960a0a3f9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 04 - Draw Figure A6.do",
+    "size_bytes": 1800,
+    "sha256": "5cdfebad3800787740ec49d1c4b686e3d024fe36dd762e65603b601a0168057d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 04 - Draw Figure A7.do",
+    "size_bytes": 2062,
+    "sha256": "1d7a6e905e3b7dbdee2233480d3d531ccc22385e61da85548e0407820efd3c5a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 04 - Draw Figure A8.do",
+    "size_bytes": 1853,
+    "sha256": "15c8160546c9e1ce6a37e17a3275b6905cfa13d0cde0423320c00ed8e6646562",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 04 - Draw Figure A9.do",
+    "size_bytes": 1826,
+    "sha256": "913fc38e939142e43b2879a27566745256b729b3ef6ab8a79777403aa6dbbda1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 05 - graph combine.do",
+    "size_bytes": 2005,
+    "sha256": "c82905104324c152cab3c460d76ef7b12907ea6edc55b11afe3d23d62d1a5b4e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AN 10 - Utilities.do",
+    "size_bytes": 4468,
+    "sha256": "dcb3f549f7be9b255838bec96bcda11f0c2f7e54a35929a2cc34ee1150a04ebc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "docProps/app.xml",
+    "size_bytes": 996,
+    "sha256": "ccbc4e55173ff3ed93a952f46689ef81015e5ecbff3f60e5046e12cdbeeafe61",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "docProps/core.xml",
+    "size_bytes": 752,
+    "sha256": "2e7fbf8512a9116782f1c81767d5cd1ad4a79f3e5c50326ac9ae88b24bcc889e",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "docProps/custom.xml",
+    "size_bytes": 361,
+    "sha256": "1d3600a3bb3be7c3d6f540578f76d65297a91e192a26d84dbfa18653c56efed6",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Family Gap Output.xls",
+    "size_bytes": 407552,
+    "sha256": "fb078504a72ab5547e27ba06a41e2237cbd8c65aab77ffff5d6db9e9fe99ad2f",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_1a.png",
+    "size_bytes": 289084,
+    "sha256": "0bdad18aca296d1f47e0ecbb955066a26a61e682e4f831b6805f891c85671c9d",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_1b.png",
+    "size_bytes": 276018,
+    "sha256": "ac4ddd782f976269461b5b53589160f80cb195dac7b770801a40f69d90ff5ae0",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_2a_full noCI.png",
+    "size_bytes": 202794,
+    "sha256": "c8f535268ff4393cbbbf1e5fad2f91bbddcb8e13443fa02dde04343250cbc4e4",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_2b_full noCI.png",
+    "size_bytes": 203923,
+    "sha256": "68f6aac36f26b9858aec7181a40c349b421e715b25a9ac65a01ea3bbff6e205f",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_3a_full noCI.png",
+    "size_bytes": 221570,
+    "sha256": "bd93e447a6a26f955dba25a419f42d68a26ae3ecf48f9a6d60d2278e8058dd15",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_3b_full noCI.png",
+    "size_bytes": 227168,
+    "sha256": "c72c1e9094c417ea3a71d38d84fad7b8b3ff1bf341479d089fcdebf68b054211",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_4a_full noCI.png",
+    "size_bytes": 207570,
+    "sha256": "bde8f959bebf2e391302f8de556ba6f89f01ebd33e531030abfe7f98351ab1af",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_4b_full noCI.png",
+    "size_bytes": 210898,
+    "sha256": "c865d3c59fbe0fb255bf81dbf534682663d8c8ec89dced017777c1fa600a1a93",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_5a_full noCI.png",
+    "size_bytes": 205461,
+    "sha256": "3949ac823aea1482b536f080cce495a7092bcf22ee7c90176c91cb5a9a969632",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_5b_full noCI.png",
+    "size_bytes": 206817,
+    "sha256": "7e3ae4996b153bdcfbad8fa65f7d5738721cce7d9f61fbd64c0c3799ec685f4b",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_6a noCI.png",
+    "size_bytes": 317917,
+    "sha256": "e899a873fbde292139a7b7f9bd4d60d83f729793a1e8e8e2488b00c48a71041d",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_6b noCI.png",
+    "size_bytes": 328667,
+    "sha256": "f791c43656b21e7d090b86c4ad2e06313b787e7cad12e102e24292ae2dc56459",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_A10a noCI.png",
+    "size_bytes": 408456,
+    "sha256": "b57169ffc3a61336f9e848089156433307be9e3de894e95b290ef409711e3744",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_A10b noCI.png",
+    "size_bytes": 396145,
+    "sha256": "4b42a5ad81c3ad555a794fb15453861fd83b197835d7cca51d8a279ecf9affd5",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_A1a.png",
+    "size_bytes": 286369,
+    "sha256": "267ba739d315077cbac9795e3c6a4fd231876d24cf589e26c34754bb4b9c44e8",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_A1b.png",
+    "size_bytes": 275469,
+    "sha256": "3c996f7ee85deea2efe17b1b4b0d1c11d8be9892a320be5835e7930b596b2264",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_A2a noCI.png",
+    "size_bytes": 238216,
+    "sha256": "d231b2e539fb397c390719423c2dd0ec2d504614b9b8e32014f896f4e7e56893",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_A2b noCI.png",
+    "size_bytes": 221238,
+    "sha256": "751bc00bd415eea63fb992c089819f160df4c9fcc29241d97652d3ebe3d32bd5",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_A3a.png",
+    "size_bytes": 290402,
+    "sha256": "11468c47bed7dbfac7db1e3a784f22672d7b60149b19e4555eed051992bd5a0a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_A3b.png",
+    "size_bytes": 267076,
+    "sha256": "13a82b79e1a51ab98f25b4a0f41e8f2ad003260c2a664e4bbf6bbea16b784df6",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_A4a_full noCI.png",
+    "size_bytes": 209686,
+    "sha256": "78b9c47003ee118a905478f51a998ee84943793ee1d1cfc39cf2f52e4c5648a2",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_A4b_full noCI.png",
+    "size_bytes": 206223,
+    "sha256": "0e4496b670c8e01359f8b4dd952e5fdfbb205cc7f700f7a8d698710b373485c8",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_A5a_full noCI.png",
+    "size_bytes": 207685,
+    "sha256": "4d317994ec2904cd26780a891294b7e90e2f26a91c30066debd0d906d626af10",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_A5b_full noCI.png",
+    "size_bytes": 210170,
+    "sha256": "70fb32b6e49ec1aed84ca2f27367790439b125da12510594a307c29e1933794a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_A6a_full noCI.png",
+    "size_bytes": 192109,
+    "sha256": "476a18d55db0807079f1f4cd6e1bef1b4459a0738311c565390bf9c9c69c1ddd",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_A6b_full noCI.png",
+    "size_bytes": 188796,
+    "sha256": "aac7656259bcba6eb145e110f1f8f11baacd873d0312979d2c663318df0c0048",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_A7a_full noCI.png",
+    "size_bytes": 208083,
+    "sha256": "5440a405a68502df5ac6c7806e38debd76e902c8f680b5bc3156d0fb07a9df52",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_A7b_full noCI.png",
+    "size_bytes": 200538,
+    "sha256": "5df1284c9462b507bb966bc0eb687d1ec39d8852e11b5133f1722edc562301e0",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_A8a_full noCI.png",
+    "size_bytes": 189550,
+    "sha256": "25e83a77dfa2ca84da6ebe6d1cb1abc13120a65b1bb58ef042c4d3601c073fad",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_A8b_full noCI.png",
+    "size_bytes": 188112,
+    "sha256": "6baad50b011979b80b3674405bd0e689216350edd52b202461604d7ade60d41d",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_A9a_full noCI.png",
+    "size_bytes": 197203,
+    "sha256": "62af0b9d5816ae587af1e3d81f801056e4dd49ab581539dc614dd32924d02505",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Fig_A9b_full noCI.png",
+    "size_bytes": 190117,
+    "sha256": "cd93d8e656c0584cf8d52b6ce4cf39e176af53cd25196868747701e13854de02",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "figure1.jpg",
+    "size_bytes": 1556998,
+    "sha256": "ff89c6af90a392e7e39358346e2dc02fc1530e34f5243903730922b024741fc0",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "figure1.png",
+    "size_bytes": 342174,
+    "sha256": "6d2d4aa00961ee5365d3ebf099b53fcd17175f0d053f41dec44037d57fdb50a4",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "figure2.jpg",
+    "size_bytes": 1443985,
+    "sha256": "fbfb760a7f680c17a5ea46bfdd95e713aafda2ad87931a3c448225bdc18ccbc9",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "figure2.png",
+    "size_bytes": 241951,
+    "sha256": "a6621a7804d006bef57cfdfa279292d15f885e659fffd7cc4e298328a0382d30",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "figure3.jpg",
+    "size_bytes": 1607384,
+    "sha256": "65b67514454697356169d5dacda86f425aa60be83618bb96e4a9374411929b11",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "figure3.png",
+    "size_bytes": 269329,
+    "sha256": "daadc3dee83b2993bde2c6b28db06871ae85c0f5ef8a51ed9596e03aa011d2fb",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "figure4.jpg",
+    "size_bytes": 1487940,
+    "sha256": "49455b22766d7e4712241abe580d1d652f334e9e37d4f724a1a9d7f2c44b8a6d",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "figure4.png",
+    "size_bytes": 250425,
+    "sha256": "dc653721b5197396f505b073362bb669622e633a4a7a4a36cf784762b3b57a6b",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "figure5.jpg",
+    "size_bytes": 1495175,
+    "sha256": "c9425189936c9f816ab858a5aecbbfd05563fb7b42802c4f0d0846a62a6e2a25",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "figure5.png",
+    "size_bytes": 248451,
+    "sha256": "af8a7a0550cdb07822476c6c756e0edd20149fac8bf98cdc591c1e511f43c764",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "figure6.jpg",
+    "size_bytes": 1845239,
+    "sha256": "94aecd6c0bb6f9032eb239e6f122cf94d767ccbcc80f295c96223caf47dbff93",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "figure6.png",
+    "size_bytes": 385932,
+    "sha256": "9a63e7898f37daed5980ea30f822e97db0a5a6c4c16ca4d9693ab890acaca9d4",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "figureA1.png",
+    "size_bytes": 338523,
+    "sha256": "cbe868f9ecce3bdc65de8fec587f558a7c927948fb92565fcd5e9b5792299e5b",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "figureA10.png",
+    "size_bytes": 471103,
+    "sha256": "6c090aad764725a150c3b84d524c78b6d63e69dee367d3cccf2d4bfa3a0b1f80",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "figureA2.png",
+    "size_bytes": 277891,
+    "sha256": "9507471f847f7a129c45de4012d29779f1394b52970cfbcd16b7f7d84022b4c8",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "figureA3.png",
+    "size_bytes": 338245,
+    "sha256": "14a047aee1caf3054591f412b4cca8efcdb85c16cdd1f503f558231f2a52d9a6",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "figureA4.png",
+    "size_bytes": 245900,
+    "sha256": "c0b9421d88bf9412c5b5007e0ecc227fea6e7ecb3d2abad3f5f02db05519520f",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "figureA5.png",
+    "size_bytes": 249043,
+    "sha256": "32e8081f06c607f366ce07775511ab9faafe22d7e3a54190cb64270a5a50740a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "figureA6.png",
+    "size_bytes": 227877,
+    "sha256": "4aed330311f42b76753162ab3b0c94fde4cb4da3886e4d0a91ea49a5efaa6fe7",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "figureA7.png",
+    "size_bytes": 243621,
+    "sha256": "a16950b7a06f70e6ca436ed3bedc47e63e0aa309026fcaf65d3e4c87c6b54f04",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "figureA8.png",
+    "size_bytes": 224576,
+    "sha256": "2d8a946529121ec2c852e59bcd871a5eaa7854a6abf99188d1fbaf6568c47df3",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "figureA9.png",
+    "size_bytes": 231652,
+    "sha256": "a1b374f18c0d4c55181954fed9e238e63f88572ffb0ff3531a94cd3657a19b8d",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "grc1leg2.ado",
+    "size_bytes": 48644,
+    "sha256": "c0d9908c17d8add5b14ea63a15e7b9514ed9e34012a6d573840997f30af34dba",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "grc1leg2.dlg",
+    "size_bytes": 22729,
+    "sha256": "eac7651a908f67f13198effaf9c88a54f3f189c7c6e06ec53c46c55881afa866",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "grc1leg2.sthlp",
+    "size_bytes": 85274,
+    "sha256": "bb27923b9b6e59a19601534c5aead4913cf2abbda40cccf509e1467d37cb5337",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "grc1leg2_examples.ado",
+    "size_bytes": 27276,
+    "sha256": "d1f2727d1c7ad08b9d21334e5ce71615f5ed03aff662b1dd5c97b1feeae918e3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "IM 01 - Main.do",
+    "size_bytes": 7628,
+    "sha256": "dad6dfcf90a65e69df8ce7fb22b086d22af93b3d2bdc1d8fc1dcb4296e064b6a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "IM 02 - Import DTA.do",
+    "size_bytes": 7369,
+    "sha256": "02879baeeb541f2da6f930347bf2de31ceccda58b3364499bbbf633d3dbdeba4",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "IM 02 - Import IPC.do",
+    "size_bytes": 3278,
+    "sha256": "32815c93716262f88d277f9181eead8d129482d495181953077d02785ffb66b7",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "IM 03 - Update Var Names.do",
+    "size_bytes": 3953,
+    "sha256": "aba8d36c72f323fad71c12b40803d911cd5c70f6e9c364e531f5ac3659fa92da",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "IM 04 - Build Light Surveys.do",
+    "size_bytes": 8449,
+    "sha256": "e7d5fd3c215cae920fdd3484342a954541f891bd9d788be1eaeda0071d715cbe",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "IM 04 - Build Light Weights.do",
+    "size_bytes": 1468,
+    "sha256": "585f3f508de794a421fe5d7a85bc7482a1c0e76b192aa15a6d7abaa50f33ba00",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "IM 04 - Build Output Tax DB.do",
+    "size_bytes": 6106,
+    "sha256": "7579b3688e8c758cef2ee8e5e81b93ce28889bd28b7c9f8e530e4f9214ef9f40",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "IM 05 - Build Final DB.do",
+    "size_bytes": 4342,
+    "sha256": "034ca66048128fe8d0d121914258588335c06dff3d65016d0728554cbe10a54d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "IM 06 - Prepare DB for Analysis.do",
+    "size_bytes": 12446,
+    "sha256": "d0e04072c6a605814bcf7f23af5143048822c217ee00bb13892f40aadb6c95cf",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "outreg2.ado",
+    "size_bytes": 268767,
+    "sha256": "d366daa9d0621fe1011204879f696c75939202776802991ae96d170ae9d44e3f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "outreg2.hlp",
+    "size_bytes": 55749,
+    "sha256": "a583dd287315d0a32aaf7df94d4cfbb1184b9356d5f0d5f812ff8a663228793c",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "outreg2_prf.ado",
+    "size_bytes": 47,
+    "sha256": "37984439b2159ca82bb6f8cc85deb4101994404bc90faab26f724b16a346895f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "README.pdf",
+    "size_bytes": 120761,
+    "sha256": "c096f611f914c8517ed00b2952cb6b6d8244abd7a62e3394391caddff0cadeba",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Reg Results Fig1a real_T4E female.xls",
+    "size_bytes": 28166,
+    "sha256": "a3286721596f9d648bd7897749eec9ed774d54baf50abe9d7ed0daf75b391fe2",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "Reg Results Fig1a real_T4E male.xls",
+    "size_bytes": 28097,
+    "sha256": "f23573515b929347cdadbc71fe9ac40ec53f20ebb8b72e50a94d480c2ea0a830",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "Reg Results Fig1b employed_0 female.xls",
+    "size_bytes": 28239,
+    "sha256": "1a1c08753f3ca7baef6a831df1751026781f5daefcadd139de7055ab45aa696a",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "Reg Results Fig1b employed_0 male.xls",
+    "size_bytes": 28177,
+    "sha256": "130c89848520f24604dc8e27f31ba59e688775a7feac95075b2a8ce8d051cf28",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "word/_rels/document.xml.rels",
+    "size_bytes": 4326,
+    "sha256": "2fda730e4b1a54416406db81731f03a2a35fcebf941ff1f2ae2650a6e10d5a15",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "word/document.xml",
+    "size_bytes": 152425,
+    "sha256": "fcd0fd56b2324eef906ac54ae7301ac1485cde3212cd7a4f7cb5744c22ebdc33",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "word/endnotes.xml",
+    "size_bytes": 2915,
+    "sha256": "20c18ae8e41f9aa0ffe9ed16dc3506a406943754f10345f84f4f0e553bae06e1",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "word/fontTable.xml",
+    "size_bytes": 2256,
+    "sha256": "85ebb9bd81af2daa6c13e171b720098d72ede512ed94e30e597f4c2d5164e4bc",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "word/footer1.xml",
+    "size_bytes": 3450,
+    "sha256": "21c94bec4bbb3e08d047149f86d916cf926a0c18aff08bead03c6c7ea67b464e",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "word/footer2.xml",
+    "size_bytes": 3624,
+    "sha256": "e9951cd29336b81e563decd72aaca6e95f30f55da4307243590143ebdad6e351",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "word/footnotes.xml",
+    "size_bytes": 2843,
+    "sha256": "e34551fe40b8e4da4e1dfb9128c7bb796e41cbb4a5b99f062686c1538bfda880",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "word/numbering.xml",
+    "size_bytes": 5333,
+    "sha256": "8547cbb47dcccc445ec96f0768d2aed8dc63eab351e3aaaf6e75a4bc9453e1eb",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "word/settings.xml",
+    "size_bytes": 4507,
+    "sha256": "e9513cb3de50e5b8dab6a7b94d6c83ca2c36cdc9c7fa3d34aff953170baa6fb5",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "word/styles.xml",
+    "size_bytes": 37113,
+    "sha256": "7527ac1a38da6585218831d7ecfa62aa4c7463174f158eadd94048e8f9060052",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "word/theme/theme1.xml",
+    "size_bytes": 7559,
+    "sha256": "2d1620c01f702e39fe4e3b5d6a2dbcc1829023127ffec41b793bda1480e9cf34",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "word/webSettings.xml",
+    "size_bytes": 885,
+    "sha256": "898a575e3fa2b19b7df3ed51e73d4d27835dab61d9c66b6d4d70b646a13d24d2",
+    "role": "other",
+    "language": null
+  }
+]

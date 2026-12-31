@@ -1,0 +1,50 @@
+{
+  "study_id": "cha_weeden_schnabel_2023_asr",
+  "title": "Is the Gender Wage Gap Really a Family Wage Gap in Disguise?",
+  "authors": [
+    "Youngjoo Cha",
+    "Kim A. Weeden",
+    "Landon Schnabel"
+  ],
+  "year": 2023,
+  "venue": "American Sociological Review",
+  "doi": "10.1177/00031224231212464",
+  "archive_source": "Open Science Framework (https://osf.io/ujds5/)",
+  "archive_url": "https://osf.io/download/egc6u/",
+  "archive_doi": null,
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier2_public_microdata_rebuild",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "1.data_processing.do",
+    "2.estimation.do",
+    "implog.ado"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "coefplot",
+      "estout",
+      "esttab",
+      "grstyle",
+      "oaxaca"
+    ]
+  },
+  "required_datasets": [
+    "cps_morg",
+    "nlsy79",
+    "nlsy97"
+  ],
+  "retrieved_at": "2026-12-31T23:10:39Z",
+  "archive_filenames": [
+    "ASR2023_replication_files.zip"
+  ],
+  "archive_sha256": {
+    "ASR2023_replication_files.zip": "5545a1233a203daa67f9361438dd3acd528788ea7d8fb9e9044c1a5d75386479"
+  },
+  "total_files": 3,
+  "total_bytes": 85499,
+  "notes": "Author OSF Stata replication scripts downloaded (osf.io/ujds5, 3 files); runs against public CPS ORG and NLSY79/97 extracts."
+}

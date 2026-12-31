@@ -1,0 +1,72 @@
+[
+  {
+    "relative_path": "Study1_MetaAnalysis_Data.xlsx",
+    "size_bytes": 159876,
+    "sha256": "74e7be740f54aa26ad01a695a7bc0865cf92ef13c2303a9fb66ea4fc0d17a4d6",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "Study1_MetaAnalysis_R_Output.pdf",
+    "size_bytes": 1090931,
+    "sha256": "dc1db12b106fae8bd5c28b2d6e18cf0bd8391d65410e7819339dd3868a8ad5e3",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Study1_MetaAnalysis_R_Syntax.Rmd",
+    "size_bytes": 58218,
+    "sha256": "b0b27940a8ade8019bdbb3dbde855806f79b98bbc8157b9d05c8750137da459f",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "Study2_Code_1_data_cleaning.R",
+    "size_bytes": 6532,
+    "sha256": "8815a5749eee2ceb1c252a3963e2335bd81fd0193dcaca1d933b68d8f2c3fa96",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "Study2_Code_2_tables.R",
+    "size_bytes": 2271,
+    "sha256": "31dc8f188a00ce1a061bbba91a43ecde826b0138b1dff47e0a8dc0353416f9b4",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "Study2_Code_3_primary_hypotheses.R",
+    "size_bytes": 5865,
+    "sha256": "a9d25d0623c24bc45bb4c312a495ffd04fcb95ecd36bf6ac78923186357e64c2",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "Study2_Code_4_secondary_hypotheses.R",
+    "size_bytes": 3530,
+    "sha256": "955a48e450b6059f04287f0e65e219a31d330c2d10ea67d1fe7f499ea0854146",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "Study2_Code_5_exploratory_analyses.R",
+    "size_bytes": 6915,
+    "sha256": "f3064f24507b6a2d2e15ec01d7e7c8f7cb98dbb3d34948bd3c166817ab95bcc4",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "Study2_Code_6_figures.R",
+    "size_bytes": 1577,
+    "sha256": "8417d4b57b5f1bdf16df01a41c1ecec8f78d37c8ec5ac77030dbe25f18cb9ab5",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "Study2_Code_7_robustness_100.R",
+    "size_bytes": 16678,
+    "sha256": "fb26f0e727abddaa1bbcf4026789a0c28437e828071a7e36fd94d77dd0201a18",
+    "role": "code_r",
+    "language": "r"
+  }
+]

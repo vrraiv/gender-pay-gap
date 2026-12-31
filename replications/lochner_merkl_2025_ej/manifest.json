@@ -1,0 +1,43 @@
+{
+  "study_id": "lochner_merkl_2025_ej",
+  "title": "Gender-Specific Application Behaviour, Matching, and the Residual Gender Earnings Gap",
+  "authors": [
+    "Benjamin Lochner",
+    "Christian Merkl"
+  ],
+  "year": 2025,
+  "venue": "The Economic Journal",
+  "doi": null,
+  "archive_source": "Zenodo",
+  "archive_url": "https://zenodo.org/records/15342955",
+  "archive_doi": "10.5281/zenodo.15342955",
+  "license": "cc-by-4.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier3_code_audit_restricted_data",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [],
+  "detected_dependencies": {
+    "stata": [
+      "binscatter",
+      "coefplot",
+      "esttab",
+      "outreg2",
+      "reghdfe"
+    ]
+  },
+  "required_datasets": [
+    "german_iab_liab"
+  ],
+  "retrieved_at": "2026-12-31T23:18:45Z",
+  "archive_filenames": [
+    "3-replication-package.zip"
+  ],
+  "archive_sha256": {
+    "3-replication-package.zip": "6dea8e045d3818163581148d47f6c4291ffc2fd9fc478b2f278891e2070166de"
+  },
+  "total_files": 66,
+  "total_bytes": 6853264,
+  "notes": "Official Economic Journal Zenodo package (record 15342955) with 61 Stata scripts and German county distance matrices (2019_direct_dist_kreise.dta); IAB/BA microdata require FDZ on-site/remote execution."
+}

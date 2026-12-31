@@ -1,0 +1,366 @@
+[
+  {
+    "relative_path": "replication-files-tosubmit/.DS_Store",
+    "size_bytes": 14340,
+    "sha256": "18c4a8c4cf1235d778e38dd3b01542881dfc877878d27fe01cd713d359726145",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/csv/.DS_Store",
+    "size_bytes": 14340,
+    "sha256": "99db878aba3bc9f29416d68567cebe28689f664e02b641c6c6876a573265cdab",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/csv/foreign0osteo0start1993end2010/outcome_0.csv",
+    "size_bytes": 1545,
+    "sha256": "ed452708d7903609ed057f9ce13ddffb59fa44163ff74e5b2a246da212d143c4",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/csv/foreign0osteo0start1993end2010/outcome_1.csv",
+    "size_bytes": 1487,
+    "sha256": "ec3b51bcbf5d5596b8875c635d7faafea854043a706214b799babd98457701d6",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/csv/gme-balanced0-drop20001_dropprelim0/gme_regs_fractf_us_py1_excludesmall1.xls",
+    "size_bytes": 10827,
+    "sha256": "37ece1202554a3559e09e5410c08fe73157f0062f1edf04bdf6438544ae5dbff",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/csv/gme-balanced0-drop20001_dropprelim0/gme_regs_hetero_py1_us_fractf_base_child_care_restrict1_alt.xls",
+    "size_bytes": 8599,
+    "sha256": "4de207d83a31a05e9f3e703ad29343539f008ba75e2eef203c81ec40b79cf82a",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/csv/gme-balanced0-drop20001_dropprelim0/gme_regs_hetero_py1_us_fractf_base_lv_restrict1_alt.xls",
+    "size_bytes": 8569,
+    "sha256": "c8325d4eb3f2729eb04f55c273ad4e22f78105aafee53d0d08b4399820c7dd7b",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/csv/gme-balanced0-drop20001_dropprelim0/gme_regs_hetero_py1_us_fractf_f_high_restrict1_alt.xls",
+    "size_bytes": 8568,
+    "sha256": "7131bc19700d80ec29ffdc896ba79a19bd6b025500c86d0d29cfa97853e1ff5b",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/csv/gme-balanced0-drop20001_dropprelim0/gme_regs_hetero_py1_us_fractf_high_restrict1_alt.xls",
+    "size_bytes": 8557,
+    "sha256": "86e79300b728c199e5bda4178d750aff03384c63845a40b95389471f5a86d01d",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/csv/gme-balanced0-drop20001_dropprelim0-clusternocluster/gme-summary-stats.csv",
+    "size_bytes": 167,
+    "sha256": "ed66cc6e15d36b59e8e45b9ee30de5358c9b86451d0a31a0dcfbb4e36bf244fa",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/csv/gme-balanced0-drop20001_dropprelim0-clusternocluster/outcome_py1_f_us.csv",
+    "size_bytes": 1335,
+    "sha256": "5a731bd7e3d1e58db871ce8bfac03d667a25324ede38dd0dd4f2a5b6f19c270a",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/csv/gme-balanced0-drop20001_dropprelim0-clusternocluster/outcome_py1_m_us.csv",
+    "size_bytes": 1417,
+    "sha256": "75ffcd91a0c90bb98776a611ab17129f919c5f80a4c96db0995c19fc6be6ff3c",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/csv/hours_regs.csv",
+    "size_bytes": 274,
+    "sha256": "ce97e172e2ac48c13bf7311d7baf9369b4dc67de60c6279a2d9ab8c7c24dc8b9",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/csv/msq-cluster1/msq_logshare_pgy2_mean_post2.txt",
+    "size_bytes": 1642,
+    "sha256": "a839f6f77cb1567b6252f95c9329de12c785e58984644e25b9020409e408ea90",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/csv/msq-cluster1/msq_logshare_pgy2_mean_post2.xls",
+    "size_bytes": 22136,
+    "sha256": "873876d765ca9f47fc6e1442e1b86cc31b5030e3304c0823e3ff1552ff83c1f4",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/do/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/do/cps-analysis.do",
+    "size_bytes": 9112,
+    "sha256": "1d314eab06878af6499bf740fc293eb53ff17f6964f8bdbd9ca2ac2dc5a3e307",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication-files-tosubmit/do/cps-prep-monthly-1994on.do",
+    "size_bytes": 2945,
+    "sha256": "a8114030732af90da9867a2c337564fe8643d3e1d32f6efee434386d3d3b55b4",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication-files-tosubmit/do/cps-prep-monthly-pre1994.do",
+    "size_bytes": 4523,
+    "sha256": "0d367209eecfa181c03395221a41724765f0c633724efb7c99f4a059eff56ee8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication-files-tosubmit/do/gme-cmclogit.do",
+    "size_bytes": 28055,
+    "sha256": "b0887f26b4e4e012264cb953f21bfffafe890337b1a58c24f1b236c3fd2600be",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication-files-tosubmit/do/gme-prep.do",
+    "size_bytes": 5583,
+    "sha256": "c5d0ec5926d9cb6d10c402795fabc9400e66542b50d758cd4da2d530a2827e45",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication-files-tosubmit/do/gme-regs.do",
+    "size_bytes": 16882,
+    "sha256": "8ed47e5ac8022cea422f46bc0e715c8183ff3f6636e0c3383126fee112cb4b4d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication-files-tosubmit/do/hrs-first-stage.do",
+    "size_bytes": 1883,
+    "sha256": "0ab3f25594e9b382f74d387c7829e06f909f0751ba9c1c27878692062cf3e6ef",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication-files-tosubmit/do/masterfile-cmclogit-event.do",
+    "size_bytes": 8392,
+    "sha256": "3cbc4fe46a00b8a12ed455b2b9c97433264e8bd9fea8bad484b243ca6a6c43ee",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication-files-tosubmit/do/masterfile-cmclogit.do",
+    "size_bytes": 17427,
+    "sha256": "2a7e7c3bb1518a3bfe892cf062c063cc63918b62ffd9321b388c88464d49c6ad",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication-files-tosubmit/do/masterfile-duncan.do",
+    "size_bytes": 2739,
+    "sha256": "cdf0c870b5323186094517e59985f4d719db81587c91b39fd195d748a9ee9734",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication-files-tosubmit/do/masterfile-graphs.do",
+    "size_bytes": 5720,
+    "sha256": "cbefc9e5a42652638c255b7464f248c912adc8dff45d3f3ae288c34d12ae2180",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication-files-tosubmit/do/masterfile-prep.do",
+    "size_bytes": 6224,
+    "sha256": "83eff4356014647cab16f7cf821c2dc671db0d8ef755ac5794b5248f38e1516a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication-files-tosubmit/do/masterfile-prepost.do",
+    "size_bytes": 5989,
+    "sha256": "4d9369cdd65457f7dcd3038f85df11314958e402cb6f33f1af99c21a7b5a3030",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication-files-tosubmit/do/masterfile-stats.do",
+    "size_bytes": 2398,
+    "sha256": "acb73a8769cec9bef495ca4835aa93bb04c1bd888f1f8b49031816669fad1275",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication-files-tosubmit/do/msq.do",
+    "size_bytes": 14609,
+    "sha256": "06885a5e808a7954fe9ef0f68e76a35f95de2242ee9646988222c3732dd911a9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication-files-tosubmit/dta/cps8993-doc.dta",
+    "size_bytes": 1106365,
+    "sha256": "c627f59a2fd57d27db3b1ed79c3edbc8a28b3be5c4d5eb1477f25bb0444e0e8b",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/dta/cps9414.dta",
+    "size_bytes": 4745332,
+    "sha256": "c22a7ce3feb8c83df4e3cf46dbfa7623cc80182b7702b05f12242197f914f010",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/dta/hours-baldwin.dta",
+    "size_bytes": 8047,
+    "sha256": "1858325bd7213f363be5233db5fb68ae73f9220cbbfa9a2879c60cb23684427a",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/gph/.DS_Store",
+    "size_bytes": 14340,
+    "sha256": "746775efe91616d7f3fd6de17c95c95951a0aa8855f0202ad47c3b117533c4dc",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/gph/cps-wt1/cps-monthly-g80-res-mf-wt1.pdf",
+    "size_bytes": 29382,
+    "sha256": "58c9d24dc2486e09d4707b903a7451acfad2f05a11c2f5a9722125b21b6e4a4f",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/gph/cps-wt1/cps-monthly-g80-res-wt1.pdf",
+    "size_bytes": 28271,
+    "sha256": "2dacf86e493fc2e7b04e77c9fd7540b79e9881cc7cfd7cb6c4e995179515a3cc",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/gph/cps-wt1/cps-monthly-hrs1-res-mf-wt1.pdf",
+    "size_bytes": 29752,
+    "sha256": "ccde2f7ea7bcc08b5ad309ef68ac60af8522f77d38f7d243366cca18fa20ed59",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/gph/cps-wt1/cps-monthly-hrs1-res-wt1.pdf",
+    "size_bytes": 28825,
+    "sha256": "49d17a655e7efe1104d18993bb66c083542b040285d63b0c0c99ee87bae544a4",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/gph/duncan-foreign0osteo0/duncan.pdf",
+    "size_bytes": 17484,
+    "sha256": "2dd9c9467b8beb68fa413a44815d4791cc2c547cfd8f8ae64c0bb1da73619f47",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/gph/foreign0osteo0start1993end2010/me_all_0.pdf",
+    "size_bytes": 21460,
+    "sha256": "c8b34483278152d007ab326840dc9abe2e4414798a229f00577d0802aac0f638",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/gph/foreign0osteo0start1993end2010/me_all_1.pdf",
+    "size_bytes": 21685,
+    "sha256": "092ae3d31c36d7ee371230d006da0e18559349d47afe1b6c1d587921360c42e3",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/gph/foreign0osteo0start1993end2010/scatter-specs-female-hrs-lfit.pdf",
+    "size_bytes": 21788,
+    "sha256": "a3719ff18a3ac1db9967bfa1417065079ea4bb709aabfcd7e98237004f8fa65b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/gph/foreign0osteo0start1993end2010/scatter-specs-female-leigh-earnings-lfit.pdf",
+    "size_bytes": 20357,
+    "sha256": "c92259f91060e941f5e086caf2a193574bc2f9e0b35cdfdced94050f488f65d3",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/gph/foreign0osteo0start1993end2010/scatter-specs-ln-sh-female_reg-lfit.pdf",
+    "size_bytes": 22049,
+    "sha256": "9bb6f42285f685002976a3f73e97b056381dc3dff72e5aa73377947991158282",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/gph/foreign0osteo0start1993end2010/scatter-specs-ln-sh-male_reg-lfit.pdf",
+    "size_bytes": 22077,
+    "sha256": "94b7d1ca000355f6814b2701054f441be3d62555c80b463a4b786d96ae7247b2",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/gph/gme-balanced0-drop20001_dropprelim0-clusternocluster/me_all_py1_f_us.pdf",
+    "size_bytes": 20290,
+    "sha256": "71944928f66340ac57e8ed25c52c35db0bba84f7cefe7917108b3cc70ad09693",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/gph/gme-balanced0-drop20001_dropprelim0-clusternocluster/me_all_py1_m_us.pdf",
+    "size_bytes": 20231,
+    "sha256": "2a20bc91184ccedb07f175968a0a410da778326ad988d405dfcad0ac6711a77b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/gph/hrs-first-stage-scatter-lfit.pdf",
+    "size_bytes": 18367,
+    "sha256": "da639813a5798e85e08e7585b7abb36abef8d450485bc105be7b932f9ed95f59",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/log/masterfile-stats-foreign0osteo0start1993end2010.log",
+    "size_bytes": 32271,
+    "sha256": "e4165f68f67bcf0bb8c792bb2525c741e79bfcf6144251cd75c6eeca58d8089d",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/log/masterfile-stats-foreign1osteo1start1993end2010.log",
+    "size_bytes": 31439,
+    "sha256": "42997f4997cd8ebc11bb4fb324e1f3c70a2177749f9fe60af64b8fbd736ee0a1",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication-files-tosubmit/README.pdf",
+    "size_bytes": 156625,
+    "sha256": "96cef5b47487411335d35dc8f4a37176c88f7e6d3b8ed3e27efa78dafe4b0ca8",
+    "role": "documentation",
+    "language": null
+  }
+]

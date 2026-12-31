@@ -1,0 +1,4853 @@
+[
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "eb788d2a77526a6610643002d6238357343a5dac2e74141d4a5df7a8dfc83bc6",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "182f87f0ff0f5a5d5fafa6b7297fdad78325fc05170a307653a955c0d00eaca5",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gadjl.ado",
+    "size_bytes": 685,
+    "sha256": "afd5aca82f61448f23c5dd5844732be3965c440b1523c3347732733a29786097",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gadju.ado",
+    "size_bytes": 684,
+    "sha256": "2a0ad31531562b3a7f1336b91fefc3bca74fc4cc962dcac7730ad637fd7b2939",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gaxis.ado",
+    "size_bytes": 1565,
+    "sha256": "ef76e4a36ca6d7d5aafa0bea47ec4c51b07e5ebe16edce2e0a23ea2cfea69120",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gbase.ado",
+    "size_bytes": 1146,
+    "sha256": "4325edcedc7de385d9179dd5c1c55b04e0cfad25da3ecb0ae0a2c45cfa2d329d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gbom.ado",
+    "size_bytes": 1487,
+    "sha256": "b2ada8e311b50d14dfe95ffa9e113dcb29b33a08c1d42bab858f370a0b3d3a28",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gbomd.ado",
+    "size_bytes": 842,
+    "sha256": "d8b7f5b89071db940a1eee30cc03c7aff20c9326b0963a1b0147df537e2236f4",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gclsst.ado",
+    "size_bytes": 916,
+    "sha256": "c751f44ed1d905dd92dabf0ae5ef5f02a6992ecc3708db5b08bf60db62ffc9f9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gcorr.ado",
+    "size_bytes": 1885,
+    "sha256": "e2c9b6882ba73b002c7444b193854f02e4123d50f108fa11e3897238fea2c0a2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gd2.ado",
+    "size_bytes": 991,
+    "sha256": "a9be97be2fa223531dd6738e1e7c4f05bdf509ed1a4d2567be92c940c5db0bbd",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gdayofyear.ado",
+    "size_bytes": 443,
+    "sha256": "f32a7edc1cdde1fb69ddd3b169b8dce9ba47bd8b0c0040c6e83a7b3b248c5918",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gdecimal.ado",
+    "size_bytes": 801,
+    "sha256": "62c7bb426556a89ceede745570f043892363062a0c93e1bcdd58d7edd58bb21a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gdensity.ado",
+    "size_bytes": 1476,
+    "sha256": "2a4a4f7cb994ac9f160af666d3d389d359861f6d18e269ed413015c4dd3d40f6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gdhms.ado",
+    "size_bytes": 1805,
+    "sha256": "285155c458b09d2225bd1a6320283b15578cc2af424172bb108bbefb5be3c365",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gegroup.ado",
+    "size_bytes": 2302,
+    "sha256": "9ad81a71d2cf99e5a0e161e3cf924a1c2c325cb6396b30c7b30c704bb31a1574",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gelap.ado",
+    "size_bytes": 1290,
+    "sha256": "432d595ce73510229c9e378f6d62f6668609a61d4d8c85d941ca7292b5e603ec",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gelap2.ado",
+    "size_bytes": 1492,
+    "sha256": "e19094d95745ff22e26226af8a94367cbfaaf476b0e39b5a12c9996304b162d1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_geom.ado",
+    "size_bytes": 1517,
+    "sha256": "5afd58579fe66b594c007cf3aa7241ce566d9e6645f8a1ccf6d42bfa98ccdc27",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_geomd.ado",
+    "size_bytes": 886,
+    "sha256": "bdb8adff9ba516f3c86ab0c35f0b6e316e79e609c8d5ac67f6eb2403bf5d9c9c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gewma.ado",
+    "size_bytes": 381,
+    "sha256": "f67a45f775382ba5c39b1159266f4603fb417125fa7cb05e0af9ae696719b78a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gfilter.ado",
+    "size_bytes": 1164,
+    "sha256": "d0e55267e5d885519bc9845e4011ec8ac1b5d606c79576c96bed50e83f716faa",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gfirst.ado",
+    "size_bytes": 431,
+    "sha256": "4aa5771827557d53e216f75a4a405bf7ec26e1f215f8f294f9ddfa80b42f483c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gfoy.ado",
+    "size_bytes": 1168,
+    "sha256": "95e25e5161b01b096e2a656fca7563da7bbaabf6a4aa8b55859258734dcb08a3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_ggmean.ado",
+    "size_bytes": 369,
+    "sha256": "a0b7c87c77ef9d1f308d721004b393ba96293e7ff6392f31ea96700fd93cc358",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_ggroup2.ado",
+    "size_bytes": 2477,
+    "sha256": "e95a4a3e257ac3f35dcf50ad0396df704e546bfff85b652f7518082b56155878",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_ghmean.ado",
+    "size_bytes": 454,
+    "sha256": "639577e4e635cc72101fda264da942d85ca001d92ef851e52cddc363e547dab4",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_ghmm.ado",
+    "size_bytes": 1023,
+    "sha256": "c4fe3800d07484f6983a9a189a91e50c981b2420252f4d440e24e206e0a28bc0",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_ghmmss.ado",
+    "size_bytes": 1185,
+    "sha256": "7b52acac0f6ead98f962bd2eb7c46ab45aed113006332265e8b93c8cdd2456d8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_ghms.ado",
+    "size_bytes": 1605,
+    "sha256": "357486a95e85cc4685eb244d7ccb9ba2f63aa35995371b1be32b68d2e8cfcd90",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gifirst.ado",
+    "size_bytes": 1025,
+    "sha256": "a4c8e2ed28520e99d56854e484ab7abcc3e73b1faf9a1890cbc9092b737c4064",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gilast.ado",
+    "size_bytes": 1186,
+    "sha256": "7648a3a5e14fb70717c2581bb62c1650f1f5406d1a816f8d7927f6ecf37294c3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gincss.ado",
+    "size_bytes": 689,
+    "sha256": "9e81700c580080f134cace243be928978755510b388a8f622d51c67c00db43ac",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_giso3166.ado",
+    "size_bytes": 3315,
+    "sha256": "64c731aefdf06ca83408ccb7f469b9be9e9872b7aa4bbaee297cb25c0dfc4ded",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_glastnm.ado",
+    "size_bytes": 433,
+    "sha256": "1410821f0c0fb3acee3fdeabf6df8ef0e67c82c819fee5251581fdd4c38423b6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gminutes.ado",
+    "size_bytes": 1814,
+    "sha256": "5937f6bd4e0d262843c94b1daa034afd401787b99134671d122d49e5f8e7f081",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gmixnorm.ado",
+    "size_bytes": 980,
+    "sha256": "df34273bea5c8185336a22de15412f5abd7d733af9958bc8e46b2c275096781c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gmlabvpos.ado",
+    "size_bytes": 3074,
+    "sha256": "b7e5fb47b48163e315c73908a3053ddf14871c4e23577a3140b21fee5c94c91d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gmsub.ado",
+    "size_bytes": 1395,
+    "sha256": "9d3de8f59f64b08a0c3516258ba5964574e3865657e1e07c53c6ae5a3b348499",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gncyear.ado",
+    "size_bytes": 1394,
+    "sha256": "d228c43b2ca0f6a9b1810893cfb2c90e65b2d2aed1a99a0167ecea39ef1f2dd5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gnmiss.ado",
+    "size_bytes": 332,
+    "sha256": "b7b0a99644873841440dc5812024b7a7ad83e2134743531a3fbc9e4543a6a9dd",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gnoccur.ado",
+    "size_bytes": 907,
+    "sha256": "fbca0e5c7f440cf634518210cc77e472d8da103170b23b86b201182d6afd1906",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gnss.ado",
+    "size_bytes": 1195,
+    "sha256": "62174c04da69600733783c23975ebcba1d332b91a5d48b331232e7755c1c82e3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gntos.ado",
+    "size_bytes": 665,
+    "sha256": "829a15525bf93bdf4a02c52d4caba0d172a13a64ee49d169483a410d898ec4d5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gnvals.ado",
+    "size_bytes": 712,
+    "sha256": "e014435760c9eeb2a96cbf732f12129d402341e8baca58bce2b404f1872097f9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gnwords.ado",
+    "size_bytes": 591,
+    "sha256": "31a04792ea9258e3553387333b034b057bc05cc33700fe80abfc7e6bc2074690",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_goutside.ado",
+    "size_bytes": 718,
+    "sha256": "21ca2db85621cbd1e21ab79063223bc7c400cbd42ed6705d71f76d7c27abf943",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_grall.ado",
+    "size_bytes": 714,
+    "sha256": "c4aabdf84f4fa07714c77d0e7fa56b67dccfbce0ba59ad0f0ee6fec23dca18df",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_grany.ado",
+    "size_bytes": 669,
+    "sha256": "e65b02aba6ddef66a19027f0874e9f8a3ebe96129f7826c0c0279453d4cc3fe9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_grcount.ado",
+    "size_bytes": 664,
+    "sha256": "395be4a8999b3046e43246887d0ea22f9fa00495b9c2cfb992256c0874424499",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_grecord.ado",
+    "size_bytes": 525,
+    "sha256": "f37060e1f4ab52d3b519c6e3102ab9781abd722e4303d25e8b000eb48e775a66",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_grepeat.ado",
+    "size_bytes": 1059,
+    "sha256": "a47482cd6aab3f3a71f411abaae4c4f36952d2b7c3621cb58cfbb240b92c3426",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gridit.ado",
+    "size_bytes": 756,
+    "sha256": "908adfd6d3620cd5d9523973a1fa07e89ed98b8a9b79943fd6c14cc37ab266a3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_grndint.ado",
+    "size_bytes": 722,
+    "sha256": "8523c2bf928d8eaf4c1e0ef56fa14bf9cdfcad8d01619afdc72134e56bf33b2e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_grndsub.ado",
+    "size_bytes": 1413,
+    "sha256": "2e52e90c560a9c3cbb621c0345d3f7568749900ddee61b2e78d71acd8e8ea95a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_growmedian.ado",
+    "size_bytes": 996,
+    "sha256": "030b192298eb05b81fb1ab52f20008c1cb05259f1b6f44d29f4f4512a70f9878",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_grownvals.ado",
+    "size_bytes": 1047,
+    "sha256": "226364f0e88499cf4c7b47275fbd3a33a7c6ab315873e01666cc51fb1537e3ca",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_growsvals.ado",
+    "size_bytes": 1067,
+    "sha256": "bc5d80b7f3d520d2b1097c253138a7891808d4dc85c40fe23f5a80b52db7c1a8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_grsum2.ado",
+    "size_bytes": 1168,
+    "sha256": "8b4a19114cc108aa110e0469f069855b19855b8e83f7a3a0e62144e4c7ac6a9c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gseconds.ado",
+    "size_bytes": 2550,
+    "sha256": "49c59bdd607bf5470a24b38f34a6ce0e3f20f4a5c7d273d1de25e4da65fe95b5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gsemean.ado",
+    "size_bytes": 654,
+    "sha256": "1e42593aecd589e0fee720ef0c0424177efc842bf6b14c1023ceec1e339e1a0f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gsieve.ado",
+    "size_bytes": 2138,
+    "sha256": "7e24ba6143936c6064b8cbbd4da11659b74843488e27520f8bf07fc56ea7e8e6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gston.ado",
+    "size_bytes": 634,
+    "sha256": "4fdd42130f5bebf7cc547de729d83bd09b21e7c52efa80da93d17970d21c1380",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gsumoth.ado",
+    "size_bytes": 373,
+    "sha256": "8c5a8f00c2296b2721bddbb8efc3a7329444b66ad9d377cf028874871fdb5b0b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gtod.ado",
+    "size_bytes": 1163,
+    "sha256": "aab59f4b815126beb1b0346db3711e3e20d7e919b60a57c9770dfed7b945f6d5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gtools_internal.ado",
+    "size_bytes": 318036,
+    "sha256": "f4e0c5bc9f573af9caa1dadfb350788fce36685519df865da1b106ff0f131f47",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gtools_internal.mata",
+    "size_bytes": 78000,
+    "sha256": "f8868851c5c9186fb691efeb0865d8e4e2c814c1e4c3ed7cf5d3e58d42192706",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gtotal0.ado",
+    "size_bytes": 409,
+    "sha256": "34d763bae289bfb45c2405ae6f8040aa0c5931e4d159710bbbb17964c1f1b4e3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gtruncdig.ado",
+    "size_bytes": 304,
+    "sha256": "23502df81cbeba85644ac09595a854205e3760a3f2676d0046e9954a019db3be",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gvar.ado",
+    "size_bytes": 512,
+    "sha256": "247921ac98279c4d8b4645855033abf2401eafad0268995af1f91e5703ee8f53",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gwordof.ado",
+    "size_bytes": 735,
+    "sha256": "ecb89fc6caf6436444790586606a50e444e4c7ed23ad5e5dbd1421a294f8c87e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gwpctile.ado",
+    "size_bytes": 1094,
+    "sha256": "3be64de0f4f4dd29354b7c7b26d3381ea50939d1a2d03f982e01b9fe8cd58572",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gwtfreq.ado",
+    "size_bytes": 428,
+    "sha256": "86c81dfaac04fa1641f5d60414149369613a54ae350533bce50cb1280c137e1b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/_/_gxtile.ado",
+    "size_bytes": 2337,
+    "sha256": "dfebedc3013ca41d9d4c9cae628e84bbdf8fdb53a1ef9b8527f381bc35754450",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/backup.trk",
+    "size_bytes": 7080,
+    "sha256": "4cf06df761b79ea956a8df6045f375b5f033c47fd5cff7e307bd438a6ac6b547",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/c/chunky.ado",
+    "size_bytes": 9828,
+    "sha256": "b58e12e76549213dde6a81617b2af6fa254af9ee937101ef172d2bcbaffa524f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/c/chunky.hlp",
+    "size_bytes": 8655,
+    "sha256": "59227a7115d5bab99362e039ca3d9f09c71ee151b30373a25a006c285037d35e",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/e/egenmore.sthlp",
+    "size_bytes": 57551,
+    "sha256": "c5d46b69a9e2ae564e4e462a5f7727966b3bd648d2f436fbb0b9036fb9da345c",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/f/fasterxtile.ado",
+    "size_bytes": 3769,
+    "sha256": "83b5363f31309a8912f5104cc78c878d14a05c1c8c6c4d4325e799da51b6255b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/f/fasterxtile.sthlp",
+    "size_bytes": 17634,
+    "sha256": "e7ececc37f085bcfd290cc03906830cbbcccbb8568d8373f6ed7665da759d7d2",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/f/fcollapse.ado",
+    "size_bytes": 7221,
+    "sha256": "bec0014c804a413e40451d1a83e5faee7766dd442d812fe9549b2f8f878a2004",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/f/fcollapse.sthlp",
+    "size_bytes": 7893,
+    "sha256": "3cfd14b325a16209b0d6c4276907f15f699bcada9168bb4ba7e4ac2026256402",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/f/fcollapse_functions.mata",
+    "size_bytes": 8443,
+    "sha256": "eb282f461a357497508d40a3d2c374e94d5ae4242b99c3b2596f736212614bd5",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/f/fcollapse_main.mata",
+    "size_bytes": 8377,
+    "sha256": "375eea05d3e412a0fa2f7406c606f0176f993109bf6e0bfcc7ef2975ba74ea11",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/f/fegen.ado",
+    "size_bytes": 1859,
+    "sha256": "c5d1638f193b142e9c7529b3f36fcf53486d68689b320d21ff7e8cdd93c50e25",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/f/fegen.sthlp",
+    "size_bytes": 2389,
+    "sha256": "9d7662d1c3015361998ab549c7d4a780345ec26268478a86b185d375928ecf7d",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/f/fegen_group.ado",
+    "size_bytes": 3175,
+    "sha256": "92ca1712b8a2d03574d14529c85d390a5561af0b7217c0f103c2b764d9d0dd6b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/f/fisid.ado",
+    "size_bytes": 1119,
+    "sha256": "a889b5fb4c3cd6b0ac90db7500278b8080f0f66b86c71eb992a4477db57232c0",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/f/fisid.sthlp",
+    "size_bytes": 1010,
+    "sha256": "97b7eaa5baee4555c0920f3a797a9019e1535fb0c655c30069e580b5ecd5f806",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/f/flevelsof.ado",
+    "size_bytes": 3133,
+    "sha256": "24cb51b023866abf04420e43d3333abeefd7db66cfcf5beb5f6595b012f53192",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/f/flevelsof.sthlp",
+    "size_bytes": 4769,
+    "sha256": "627333bda5c89f7e40aec78efbeb24ed3c625f588f4f9b6dde3aa744ae0356f2",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/f/fmerge.ado",
+    "size_bytes": 2418,
+    "sha256": "1c2d18a8d72a12f68a7f743fb14c7a8186ece35ae05b0f75093ebc0133bcd697",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/f/fmerge.sthlp",
+    "size_bytes": 2834,
+    "sha256": "db75a458e863fdb726e432419b6075e6192040aba30853df67b7afb1d49dd2a6",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/f/freshape.ado",
+    "size_bytes": 1447,
+    "sha256": "29051f47c412d0e4bde2bae86e6db4f8e6787fc47cef4dd2a2c673c8b075f22f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/f/fsort.ado",
+    "size_bytes": 1488,
+    "sha256": "a9eeb9312323c7898a715733d2baceb46578f5a1a3f698a87108b4cda053d97c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/f/fsort.sthlp",
+    "size_bytes": 1635,
+    "sha256": "6a83df419f1d3068327560eaf4ea37906c55b27151aed2c5ebd1999a0d69700e",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/f/ftab.ado",
+    "size_bytes": 4879,
+    "sha256": "7a6e5d40a7f4beb2cab3b9ff2a96edb725ae5cb1cf6b18098847a81ed3c0f531",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/f/ftools.ado",
+    "size_bytes": 1428,
+    "sha256": "ebe857588a0d5a39b28ff198114f4748a1ae916b51203101eeadaf9f3740e3f5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/f/ftools.mata",
+    "size_bytes": 1984,
+    "sha256": "4af859bca19614684d3dd45566e13e17c6cf44df951ecca538bda5a44ebd1744",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/f/ftools.sthlp",
+    "size_bytes": 21229,
+    "sha256": "68c6a91b593c35eb8c6a3e42076eab634e9bc7d5203e212f95ba8cb6eaf4f016",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/f/ftools_common.mata",
+    "size_bytes": 5263,
+    "sha256": "ce73eae9f933f0c670e1d58f7200234414c68f5a19419357622d1e0b3887bcab",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/f/ftools_experimental.mata",
+    "size_bytes": 1079,
+    "sha256": "a087387a4e44847f1c86f965839743150c494975c51bdd03a7896a755d3abfb2",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/f/ftools_hash1.mata",
+    "size_bytes": 3306,
+    "sha256": "a31bcd5cb93be191bf235cdf1e81f794be0f51cec9a9fb747d615e5c9ee8af0c",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/f/ftools_main.mata",
+    "size_bytes": 26731,
+    "sha256": "b836c7e21872691d6b9c9da84f8407b82365852911d244561ce4bdb1a26e85af",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/f/ftools_plugin.mata",
+    "size_bytes": 2036,
+    "sha256": "897146c21a1fc6e899ef19ed01a3251d19e35c7deb5158ddf3c3f0caf6450125",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/f/ftools_type_aliases.mata",
+    "size_bytes": 2223,
+    "sha256": "27338dcf0d0b5f24795b46aa7fdeab79309bf18c35bacdee2313fce5ef739885",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gcollapse.ado",
+    "size_bytes": 76241,
+    "sha256": "a9b9c3f4a93a9394d7977be7a95cab21d3bcf22a3d83c1d5050a1bcce3abb8b7",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gcollapse.sthlp",
+    "size_bytes": 16338,
+    "sha256": "1bc56dd5a45f226fab6352aecff40fa2951b32ec322d6fc46e16307cf0bd2492",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gcontract.ado",
+    "size_bytes": 12268,
+    "sha256": "2b5acd82ad00b9b655a7e559c89e2a297b6d8d590dbfe0fc8fd0d19f61915adf",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gcontract.sthlp",
+    "size_bytes": 8347,
+    "sha256": "3b2bd7c1784af72d5194c3354c50b8aed9a49e020b209963a99854d5eb53a482",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gdistinct.ado",
+    "size_bytes": 7996,
+    "sha256": "c79d77b4dfaab72da80cb354ecfc69959ac7dca871c72f5086e980f494904113",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gdistinct.sthlp",
+    "size_bytes": 6897,
+    "sha256": "8defdff3174a45053f9bcadc3fc6b23e12adc21a973662a3e499fab804434a9a",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gduplicates.ado",
+    "size_bytes": 10828,
+    "sha256": "353b82cd258071048bd499514a97fc652ab489c1abe7a607e0506aefe489ae69",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gduplicates.sthlp",
+    "size_bytes": 8828,
+    "sha256": "aa507cf547709c1c84168d356e03db82eba579df72f7e5281d9181dce8ea5e76",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gegen.ado",
+    "size_bytes": 35794,
+    "sha256": "09aa92bbab72795bba2dcd7ea4bad0879bf76299cd19ab7303dd2126b3e136da",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gegen.sthlp",
+    "size_bytes": 16491,
+    "sha256": "e2686428775efadafe3030b1fb8af04cb18cb4e457f2b3c5d2102c7970a1dcfd",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gglm.ado",
+    "size_bytes": 625,
+    "sha256": "8d73a7a54feec0f60b3190aa6446fdc524ea266c66608695e131471ea460ebf0",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gglm.sthlp",
+    "size_bytes": 9702,
+    "sha256": "44c978909325e491b03dc705306316d4bcb5b8fbff31513b9f09b36069374f7d",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gisid.ado",
+    "size_bytes": 2279,
+    "sha256": "5aaf1119722b49980d85946819c9942d855334c067c7bcdf1790bf5b51fd676b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gisid.sthlp",
+    "size_bytes": 4016,
+    "sha256": "6eb1883b54e38b066aa3018669c71db60f93ce1e9e1314b9d1c80e916907e2d9",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/givregress.ado",
+    "size_bytes": 652,
+    "sha256": "9ee0081215ce1a1fddc0967cc18386838c150cfc264e005e3f107925a27c8c1e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/givregress.sthlp",
+    "size_bytes": 9016,
+    "sha256": "ce77232e1445ce9401eaa69cecb3908f9991a138a65ddffe28db0ceed42254ec",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/glevelsof.ado",
+    "size_bytes": 8592,
+    "sha256": "be087ac17936252c95770e1035ab3ccd3b575107ec6de3791b4c75c54d5bd8fe",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/glevelsof.sthlp",
+    "size_bytes": 12479,
+    "sha256": "e4321d5286798c8384b9d1096970eb5024746b6095e5f2b661a59fdd5eb3d769",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gpoisson.ado",
+    "size_bytes": 663,
+    "sha256": "78a7385646de8888d1627fb8f6da932980e81b9f9126a9407e515657d573580a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gquantiles.ado",
+    "size_bytes": 20345,
+    "sha256": "8bf668791bdc8445811b4ce078b7673b9a183798369484fbd9d3d3a8d400c977",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gquantiles.sthlp",
+    "size_bytes": 17634,
+    "sha256": "e7ececc37f085bcfd290cc03906830cbbcccbb8568d8373f6ed7665da759d7d2",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/greg.ado",
+    "size_bytes": 557,
+    "sha256": "233c877a5a22cc281cc67f96589bd51b50ac4203a1bd1b03d5379d6e93bd3107",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/greg.sthlp",
+    "size_bytes": 9060,
+    "sha256": "e5b8a39d033b302486ee8257de3ddc363525c18cd05aa64b5964a9c24913f84b",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gregress.ado",
+    "size_bytes": 16218,
+    "sha256": "de1615bc2f6fa478781268fae658538f6a4667a57721064dda9f02a3d3d76950",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gregress.sthlp",
+    "size_bytes": 9060,
+    "sha256": "e5b8a39d033b302486ee8257de3ddc363525c18cd05aa64b5964a9c24913f84b",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/greshape.ado",
+    "size_bytes": 97878,
+    "sha256": "8480237715a6b6433b983acaacffe873b9cf39c5059ca3029df7511d57ce9702",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/greshape.sthlp",
+    "size_bytes": 11734,
+    "sha256": "b7428671757f87be41a3a6da1f644f2b466f7ce7e706b33ed1e67f38d0416249",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gstats.ado",
+    "size_bytes": 9128,
+    "sha256": "2bff86fa8036d0fdb282c0ba1437076dc2338d648cc153d384b00ee6205e7611",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gstats.sthlp",
+    "size_bytes": 2875,
+    "sha256": "5d668a6b5febda89097538036b5c082f339a92d0cbb87db2c0e70ad759cd61e6",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gstats_hdfe.sthlp",
+    "size_bytes": 9324,
+    "sha256": "101cc9299ca53f7a1aeab736f9d7a4556731d6db78a5cf37ca74dfc46993a0b7",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gstats_moving.sthlp",
+    "size_bytes": 12120,
+    "sha256": "b73d2bbe544377241cbe2d13a2118d50b669636d99ae3e5d687f091578985e31",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gstats_range.sthlp",
+    "size_bytes": 12120,
+    "sha256": "b73d2bbe544377241cbe2d13a2118d50b669636d99ae3e5d687f091578985e31",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gstats_residualize.sthlp",
+    "size_bytes": 9324,
+    "sha256": "101cc9299ca53f7a1aeab736f9d7a4556731d6db78a5cf37ca74dfc46993a0b7",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gstats_sum.sthlp",
+    "size_bytes": 13704,
+    "sha256": "57ebaf04dbc4ce4bc300e4e6f1814a0a8d30b16175766c476e502beeabe186a1",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gstats_summarize.sthlp",
+    "size_bytes": 13704,
+    "sha256": "57ebaf04dbc4ce4bc300e4e6f1814a0a8d30b16175766c476e502beeabe186a1",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gstats_tab.sthlp",
+    "size_bytes": 13704,
+    "sha256": "57ebaf04dbc4ce4bc300e4e6f1814a0a8d30b16175766c476e502beeabe186a1",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gstats_transform.sthlp",
+    "size_bytes": 12120,
+    "sha256": "b73d2bbe544377241cbe2d13a2118d50b669636d99ae3e5d687f091578985e31",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gstats_winsor.sthlp",
+    "size_bytes": 6590,
+    "sha256": "6c5d66c9c7023a8a817be709e1275af65aa2d87fcf6e72e226063905f02beac1",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gtools.ado",
+    "size_bytes": 35510,
+    "sha256": "263f37e30fd20aebd29f7dc6d68694d767e8dcdc2e237a6f37fe6027cc5c8f58",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gtools.sthlp",
+    "size_bytes": 10043,
+    "sha256": "3e13607e0845eaf6d744f467167e207f15c1fcebdc07384038f81e493023ca9e",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gtools_macosx_v2.plugin",
+    "size_bytes": 1260816,
+    "sha256": "683bdb8e39633f83f0926f96118e3e02ad6d54a11d4ad9e27bea5a84e99a442a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gtools_macosx_v3.plugin",
+    "size_bytes": 1260816,
+    "sha256": "59471e69102052c0f4c4a3402574128b653edcf22d30d64930b1f8548210c1f5",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gtools_unix_v2.plugin",
+    "size_bytes": 601904,
+    "sha256": "5f9548ae38e3a78eb13ce6b4f8b1ba49c8378ddb53391e172d3b6a80f5d14b6a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gtools_unix_v3.plugin",
+    "size_bytes": 601904,
+    "sha256": "2ebbaf07924f681b6c8eb45872d80564946abeb70874e892358c97670827d4f9",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gtools_windows_v2.plugin",
+    "size_bytes": 910061,
+    "sha256": "1f06c17030d64310e3f9ab9c89792b2aff22f57c1da1afd142fe86c480257c52",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gtools_windows_v3.plugin",
+    "size_bytes": 910573,
+    "sha256": "d621d307471ed8376caa0a5ca488c45665b5d53ffa679e103c06e5d7dd6a9d4d",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gtop.ado",
+    "size_bytes": 1021,
+    "sha256": "24d006688043dfe40d03fe7d73dd7271241a58d117719c1ca492fd13575c32c5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gtop.sthlp",
+    "size_bytes": 16318,
+    "sha256": "aaaf31dc64d3c255a59148ca16757ef440e383924a0f7341864dd368007f1e8c",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gtoplevelsof.ado",
+    "size_bytes": 14334,
+    "sha256": "685c9f6cf4f37b8854ccbe57e013ebcf857d0b3dda9599e25d0bd0c059fae9e9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gtoplevelsof.sthlp",
+    "size_bytes": 16318,
+    "sha256": "aaaf31dc64d3c255a59148ca16757ef440e383924a0f7341864dd368007f1e8c",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gunique.ado",
+    "size_bytes": 5917,
+    "sha256": "12d3435dcf8910fee5b12cf2ef90d5a20f0199b327e9c6291e62d1c463dc9156",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/g/gunique.sthlp",
+    "size_bytes": 5670,
+    "sha256": "0072ee7ecf2a20935db89fdeff4e400b7edf2ca5cd6329b76cf5c1c29e8ccf8d",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/h/hashsort.ado",
+    "size_bytes": 3413,
+    "sha256": "fd0560f278e88f09d8a22ca60b292646b5d0c8bb6cddce12568da4bbd5a21ec8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/h/hashsort.sthlp",
+    "size_bytes": 6498,
+    "sha256": "6816f4ae851bd919e2210e60c8350d599544da0fe459c0f17963561f5d472b30",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/j/join.ado",
+    "size_bytes": 18451,
+    "sha256": "34a6141b43e66a25982f9514bdb8721a167091508a525114449db1648da3b18a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/j/join.sthlp",
+    "size_bytes": 9349,
+    "sha256": "015893b534060334efeca44aa84f676128357adefeda2e0e8e6be48598eb600e",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/l/lgtools.mlib",
+    "size_bytes": 234080,
+    "sha256": "9d46cfe88bb2096c6fb90912ec2c67404625f4cbc9c50f03c38f6651163b7e2b",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/l/local_inlist.ado",
+    "size_bytes": 1680,
+    "sha256": "c4540d6ef1c85d2ea2fdc5e9eefcfaf767f9eb2a2cc40cf3e2e5e019714d71c3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/l/local_inlist.sthlp",
+    "size_bytes": 1165,
+    "sha256": "9912ba9a104be9c6130beb5a387582c6296e3b8d8bf1a3fec935d92d836af100",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/m/ms_add_comma.ado",
+    "size_bytes": 703,
+    "sha256": "62c404231453f13f968e7780823d3235e7c3695b72ac1dbe28275478f2e6e208",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/m/ms_compile_mata.ado",
+    "size_bytes": 6805,
+    "sha256": "4a316f4e00e00cef93d5cfe151308e1a128a1551fc908dd47efe6406ff00ab26",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/m/ms_expand_varlist.ado",
+    "size_bytes": 1623,
+    "sha256": "b862f7ba8f490dc1931b7dda7a37e6d6c9fd6cff9435d378b61da0e353bd91ca",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/m/ms_fvstrip.ado",
+    "size_bytes": 5209,
+    "sha256": "b272704336522f4ea707948549b542d802ab3eb257c3ad2341a1c543685a51f5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/m/ms_fvstrip.sthlp",
+    "size_bytes": 3348,
+    "sha256": "cfe5988bb044628ab33795b04816a5492a8c92917cdf5c7734779d85cbb873dd",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/m/ms_fvunab.ado",
+    "size_bytes": 1134,
+    "sha256": "a4f47474e6d4cead0cf05cf75fd4fa6c36156e997fc2a8aa6584c122bc934900",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/m/ms_get_version.ado",
+    "size_bytes": 1882,
+    "sha256": "c20215fb7583cac63083464ef18b402d8382686c7c4c8cec05caa6b5a6ca9d91",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/m/ms_parse_absvars.ado",
+    "size_bytes": 9364,
+    "sha256": "98bec7d062b656cfc6818d49b6130af151b76798c33cd7031469fc5125ffe2cc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/m/ms_parse_varlist.ado",
+    "size_bytes": 733,
+    "sha256": "bdb27378f1524d332cca571674c4e48c52a3138ee8183aa56bbebadb38cde48f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/m/ms_parse_vce.ado",
+    "size_bytes": 2295,
+    "sha256": "cfb46333fed466e2ca66acbd474e7dc58d84b1cb7fb04b4b2e443dfacbfbf935",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/_stata_packages/stata.trk",
+    "size_bytes": 8185,
+    "sha256": "05178b94cbc7157a0fc7920c52a9b0d8caa6c096164a31af593fb6cda4c95965",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/ORBIS_0_MASTER.do",
+    "size_bytes": 6881,
+    "sha256": "06c9037636a69cccbb7784b26c53ce105ce35717486a80d6227e10cdd4e03f56",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis/cleaning_orbis/ORBIS_1_MERGE.do",
+    "size_bytes": 9771,
+    "sha256": "da8d3c410e0d2c932cff8a1538e101112fbbd91b9d85a65a448fd1cb4cafe249",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_orbis.zip",
+    "size_bytes": 2874891,
+    "sha256": "d95bc84526809745aed0ea67e28dc7fc4cc22249e5e1b7b8554a77e946118c0a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "97e3837cd37f550669458b8fa287addc5c47b43d641dccfe85b260aa5b60bd4c",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_7z/7zz",
+    "size_bytes": 2603472,
+    "sha256": "8235eea796e2f42508a61dfa2bfa088c1e62b690a0c215db30819332d77ffa53",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_7z/History.txt",
+    "size_bytes": 52116,
+    "sha256": "8cd11ce73a0e6318c369f7fc60167678b2b6afb8d48b6d38ec9efb8655bcbdc6",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_7z/License.txt",
+    "size_bytes": 3936,
+    "sha256": "acd745b244c9e105db455a6064fb9483d67123e3e816e55526aa44c88ecdeecf",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_7z/readme.txt",
+    "size_bytes": 3362,
+    "sha256": "b1bb40e7fe1abc8428d807ccec2246644e19749f183123d7eac173fa03838000",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "2a3ef735c24245c5abd012da867c8d0958cd35bd8da1e100e21f09df8da7ca7b",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gadjl.ado",
+    "size_bytes": 685,
+    "sha256": "afd5aca82f61448f23c5dd5844732be3965c440b1523c3347732733a29786097",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gadju.ado",
+    "size_bytes": 684,
+    "sha256": "2a0ad31531562b3a7f1336b91fefc3bca74fc4cc962dcac7730ad637fd7b2939",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gaxis.ado",
+    "size_bytes": 1565,
+    "sha256": "ef76e4a36ca6d7d5aafa0bea47ec4c51b07e5ebe16edce2e0a23ea2cfea69120",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gbase.ado",
+    "size_bytes": 1146,
+    "sha256": "4325edcedc7de385d9179dd5c1c55b04e0cfad25da3ecb0ae0a2c45cfa2d329d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gbom.ado",
+    "size_bytes": 1487,
+    "sha256": "b2ada8e311b50d14dfe95ffa9e113dcb29b33a08c1d42bab858f370a0b3d3a28",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gbomd.ado",
+    "size_bytes": 842,
+    "sha256": "d8b7f5b89071db940a1eee30cc03c7aff20c9326b0963a1b0147df537e2236f4",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gclsst.ado",
+    "size_bytes": 916,
+    "sha256": "c751f44ed1d905dd92dabf0ae5ef5f02a6992ecc3708db5b08bf60db62ffc9f9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gcorr.ado",
+    "size_bytes": 1885,
+    "sha256": "e2c9b6882ba73b002c7444b193854f02e4123d50f108fa11e3897238fea2c0a2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gd2.ado",
+    "size_bytes": 991,
+    "sha256": "a9be97be2fa223531dd6738e1e7c4f05bdf509ed1a4d2567be92c940c5db0bbd",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gdayofyear.ado",
+    "size_bytes": 443,
+    "sha256": "f32a7edc1cdde1fb69ddd3b169b8dce9ba47bd8b0c0040c6e83a7b3b248c5918",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gdecimal.ado",
+    "size_bytes": 801,
+    "sha256": "62c7bb426556a89ceede745570f043892363062a0c93e1bcdd58d7edd58bb21a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gdensity.ado",
+    "size_bytes": 1476,
+    "sha256": "2a4a4f7cb994ac9f160af666d3d389d359861f6d18e269ed413015c4dd3d40f6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gdhms.ado",
+    "size_bytes": 1805,
+    "sha256": "285155c458b09d2225bd1a6320283b15578cc2af424172bb108bbefb5be3c365",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gegroup.ado",
+    "size_bytes": 2302,
+    "sha256": "9ad81a71d2cf99e5a0e161e3cf924a1c2c325cb6396b30c7b30c704bb31a1574",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gelap.ado",
+    "size_bytes": 1290,
+    "sha256": "432d595ce73510229c9e378f6d62f6668609a61d4d8c85d941ca7292b5e603ec",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gelap2.ado",
+    "size_bytes": 1492,
+    "sha256": "e19094d95745ff22e26226af8a94367cbfaaf476b0e39b5a12c9996304b162d1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_geom.ado",
+    "size_bytes": 1517,
+    "sha256": "5afd58579fe66b594c007cf3aa7241ce566d9e6645f8a1ccf6d42bfa98ccdc27",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_geomd.ado",
+    "size_bytes": 886,
+    "sha256": "bdb8adff9ba516f3c86ab0c35f0b6e316e79e609c8d5ac67f6eb2403bf5d9c9c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gewma.ado",
+    "size_bytes": 381,
+    "sha256": "f67a45f775382ba5c39b1159266f4603fb417125fa7cb05e0af9ae696719b78a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gfilter.ado",
+    "size_bytes": 1164,
+    "sha256": "d0e55267e5d885519bc9845e4011ec8ac1b5d606c79576c96bed50e83f716faa",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gfirst.ado",
+    "size_bytes": 431,
+    "sha256": "4aa5771827557d53e216f75a4a405bf7ec26e1f215f8f294f9ddfa80b42f483c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gfoy.ado",
+    "size_bytes": 1168,
+    "sha256": "95e25e5161b01b096e2a656fca7563da7bbaabf6a4aa8b55859258734dcb08a3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_ggmean.ado",
+    "size_bytes": 369,
+    "sha256": "a0b7c87c77ef9d1f308d721004b393ba96293e7ff6392f31ea96700fd93cc358",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_ggroup2.ado",
+    "size_bytes": 2477,
+    "sha256": "e95a4a3e257ac3f35dcf50ad0396df704e546bfff85b652f7518082b56155878",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_ghmean.ado",
+    "size_bytes": 454,
+    "sha256": "639577e4e635cc72101fda264da942d85ca001d92ef851e52cddc363e547dab4",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_ghmm.ado",
+    "size_bytes": 1023,
+    "sha256": "c4fe3800d07484f6983a9a189a91e50c981b2420252f4d440e24e206e0a28bc0",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_ghmmss.ado",
+    "size_bytes": 1185,
+    "sha256": "7b52acac0f6ead98f962bd2eb7c46ab45aed113006332265e8b93c8cdd2456d8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_ghms.ado",
+    "size_bytes": 1605,
+    "sha256": "357486a95e85cc4685eb244d7ccb9ba2f63aa35995371b1be32b68d2e8cfcd90",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gifirst.ado",
+    "size_bytes": 1025,
+    "sha256": "a4c8e2ed28520e99d56854e484ab7abcc3e73b1faf9a1890cbc9092b737c4064",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gilast.ado",
+    "size_bytes": 1186,
+    "sha256": "7648a3a5e14fb70717c2581bb62c1650f1f5406d1a816f8d7927f6ecf37294c3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gincss.ado",
+    "size_bytes": 689,
+    "sha256": "9e81700c580080f134cace243be928978755510b388a8f622d51c67c00db43ac",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_giso3166.ado",
+    "size_bytes": 3315,
+    "sha256": "64c731aefdf06ca83408ccb7f469b9be9e9872b7aa4bbaee297cb25c0dfc4ded",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_glastnm.ado",
+    "size_bytes": 433,
+    "sha256": "1410821f0c0fb3acee3fdeabf6df8ef0e67c82c819fee5251581fdd4c38423b6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gminutes.ado",
+    "size_bytes": 1814,
+    "sha256": "5937f6bd4e0d262843c94b1daa034afd401787b99134671d122d49e5f8e7f081",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gmixnorm.ado",
+    "size_bytes": 980,
+    "sha256": "df34273bea5c8185336a22de15412f5abd7d733af9958bc8e46b2c275096781c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gmlabvpos.ado",
+    "size_bytes": 3074,
+    "sha256": "b7e5fb47b48163e315c73908a3053ddf14871c4e23577a3140b21fee5c94c91d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gmsub.ado",
+    "size_bytes": 1395,
+    "sha256": "9d3de8f59f64b08a0c3516258ba5964574e3865657e1e07c53c6ae5a3b348499",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gncyear.ado",
+    "size_bytes": 1394,
+    "sha256": "d228c43b2ca0f6a9b1810893cfb2c90e65b2d2aed1a99a0167ecea39ef1f2dd5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gnmiss.ado",
+    "size_bytes": 332,
+    "sha256": "b7b0a99644873841440dc5812024b7a7ad83e2134743531a3fbc9e4543a6a9dd",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gnoccur.ado",
+    "size_bytes": 907,
+    "sha256": "fbca0e5c7f440cf634518210cc77e472d8da103170b23b86b201182d6afd1906",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gnss.ado",
+    "size_bytes": 1195,
+    "sha256": "62174c04da69600733783c23975ebcba1d332b91a5d48b331232e7755c1c82e3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gntos.ado",
+    "size_bytes": 665,
+    "sha256": "829a15525bf93bdf4a02c52d4caba0d172a13a64ee49d169483a410d898ec4d5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gnvals.ado",
+    "size_bytes": 712,
+    "sha256": "e014435760c9eeb2a96cbf732f12129d402341e8baca58bce2b404f1872097f9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gnwords.ado",
+    "size_bytes": 591,
+    "sha256": "31a04792ea9258e3553387333b034b057bc05cc33700fe80abfc7e6bc2074690",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_goutside.ado",
+    "size_bytes": 718,
+    "sha256": "21ca2db85621cbd1e21ab79063223bc7c400cbd42ed6705d71f76d7c27abf943",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_grall.ado",
+    "size_bytes": 714,
+    "sha256": "c4aabdf84f4fa07714c77d0e7fa56b67dccfbce0ba59ad0f0ee6fec23dca18df",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_grany.ado",
+    "size_bytes": 669,
+    "sha256": "e65b02aba6ddef66a19027f0874e9f8a3ebe96129f7826c0c0279453d4cc3fe9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_grcount.ado",
+    "size_bytes": 664,
+    "sha256": "395be4a8999b3046e43246887d0ea22f9fa00495b9c2cfb992256c0874424499",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_grecord.ado",
+    "size_bytes": 525,
+    "sha256": "f37060e1f4ab52d3b519c6e3102ab9781abd722e4303d25e8b000eb48e775a66",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_grepeat.ado",
+    "size_bytes": 1059,
+    "sha256": "a47482cd6aab3f3a71f411abaae4c4f36952d2b7c3621cb58cfbb240b92c3426",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gridit.ado",
+    "size_bytes": 756,
+    "sha256": "908adfd6d3620cd5d9523973a1fa07e89ed98b8a9b79943fd6c14cc37ab266a3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_grndint.ado",
+    "size_bytes": 722,
+    "sha256": "8523c2bf928d8eaf4c1e0ef56fa14bf9cdfcad8d01619afdc72134e56bf33b2e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_grndsub.ado",
+    "size_bytes": 1413,
+    "sha256": "2e52e90c560a9c3cbb621c0345d3f7568749900ddee61b2e78d71acd8e8ea95a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_growmedian.ado",
+    "size_bytes": 996,
+    "sha256": "030b192298eb05b81fb1ab52f20008c1cb05259f1b6f44d29f4f4512a70f9878",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_grownvals.ado",
+    "size_bytes": 1047,
+    "sha256": "226364f0e88499cf4c7b47275fbd3a33a7c6ab315873e01666cc51fb1537e3ca",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_growsvals.ado",
+    "size_bytes": 1067,
+    "sha256": "bc5d80b7f3d520d2b1097c253138a7891808d4dc85c40fe23f5a80b52db7c1a8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_grsum2.ado",
+    "size_bytes": 1168,
+    "sha256": "8b4a19114cc108aa110e0469f069855b19855b8e83f7a3a0e62144e4c7ac6a9c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gseconds.ado",
+    "size_bytes": 2550,
+    "sha256": "49c59bdd607bf5470a24b38f34a6ce0e3f20f4a5c7d273d1de25e4da65fe95b5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gsemean.ado",
+    "size_bytes": 654,
+    "sha256": "1e42593aecd589e0fee720ef0c0424177efc842bf6b14c1023ceec1e339e1a0f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gsieve.ado",
+    "size_bytes": 2138,
+    "sha256": "7e24ba6143936c6064b8cbbd4da11659b74843488e27520f8bf07fc56ea7e8e6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gston.ado",
+    "size_bytes": 634,
+    "sha256": "4fdd42130f5bebf7cc547de729d83bd09b21e7c52efa80da93d17970d21c1380",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gsumoth.ado",
+    "size_bytes": 373,
+    "sha256": "8c5a8f00c2296b2721bddbb8efc3a7329444b66ad9d377cf028874871fdb5b0b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gtod.ado",
+    "size_bytes": 1163,
+    "sha256": "aab59f4b815126beb1b0346db3711e3e20d7e919b60a57c9770dfed7b945f6d5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gtools_internal.ado",
+    "size_bytes": 318036,
+    "sha256": "f4e0c5bc9f573af9caa1dadfb350788fce36685519df865da1b106ff0f131f47",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gtools_internal.mata",
+    "size_bytes": 78000,
+    "sha256": "f8868851c5c9186fb691efeb0865d8e4e2c814c1e4c3ed7cf5d3e58d42192706",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gtotal0.ado",
+    "size_bytes": 409,
+    "sha256": "34d763bae289bfb45c2405ae6f8040aa0c5931e4d159710bbbb17964c1f1b4e3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gtruncdig.ado",
+    "size_bytes": 304,
+    "sha256": "23502df81cbeba85644ac09595a854205e3760a3f2676d0046e9954a019db3be",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gvar.ado",
+    "size_bytes": 512,
+    "sha256": "247921ac98279c4d8b4645855033abf2401eafad0268995af1f91e5703ee8f53",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gwordof.ado",
+    "size_bytes": 735,
+    "sha256": "ecb89fc6caf6436444790586606a50e444e4c7ed23ad5e5dbd1421a294f8c87e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gwpctile.ado",
+    "size_bytes": 1094,
+    "sha256": "3be64de0f4f4dd29354b7c7b26d3381ea50939d1a2d03f982e01b9fe8cd58572",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gwtfreq.ado",
+    "size_bytes": 428,
+    "sha256": "86c81dfaac04fa1641f5d60414149369613a54ae350533bce50cb1280c137e1b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/_/_gxtile.ado",
+    "size_bytes": 2337,
+    "sha256": "dfebedc3013ca41d9d4c9cae628e84bbdf8fdb53a1ef9b8527f381bc35754450",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/backup.trk",
+    "size_bytes": 4383,
+    "sha256": "55b7ded3811a15889a3d86225b92736d5f25b026064f9921a2ffc790a0297083",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/e/egenmore.sthlp",
+    "size_bytes": 57551,
+    "sha256": "c5d46b69a9e2ae564e4e462a5f7727966b3bd648d2f436fbb0b9036fb9da345c",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/f/fasterxtile.ado",
+    "size_bytes": 3769,
+    "sha256": "83b5363f31309a8912f5104cc78c878d14a05c1c8c6c4d4325e799da51b6255b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/f/fasterxtile.sthlp",
+    "size_bytes": 17634,
+    "sha256": "e7ececc37f085bcfd290cc03906830cbbcccbb8568d8373f6ed7665da759d7d2",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/f/fcollapse.ado",
+    "size_bytes": 7221,
+    "sha256": "bec0014c804a413e40451d1a83e5faee7766dd442d812fe9549b2f8f878a2004",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/f/fcollapse.sthlp",
+    "size_bytes": 7893,
+    "sha256": "3cfd14b325a16209b0d6c4276907f15f699bcada9168bb4ba7e4ac2026256402",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/f/fcollapse_functions.mata",
+    "size_bytes": 8443,
+    "sha256": "eb282f461a357497508d40a3d2c374e94d5ae4242b99c3b2596f736212614bd5",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/f/fcollapse_main.mata",
+    "size_bytes": 8377,
+    "sha256": "375eea05d3e412a0fa2f7406c606f0176f993109bf6e0bfcc7ef2975ba74ea11",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/f/fegen.ado",
+    "size_bytes": 1859,
+    "sha256": "c5d1638f193b142e9c7529b3f36fcf53486d68689b320d21ff7e8cdd93c50e25",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/f/fegen.sthlp",
+    "size_bytes": 2389,
+    "sha256": "9d7662d1c3015361998ab549c7d4a780345ec26268478a86b185d375928ecf7d",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/f/fegen_group.ado",
+    "size_bytes": 3175,
+    "sha256": "92ca1712b8a2d03574d14529c85d390a5561af0b7217c0f103c2b764d9d0dd6b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/f/fisid.ado",
+    "size_bytes": 1119,
+    "sha256": "a889b5fb4c3cd6b0ac90db7500278b8080f0f66b86c71eb992a4477db57232c0",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/f/fisid.sthlp",
+    "size_bytes": 1010,
+    "sha256": "97b7eaa5baee4555c0920f3a797a9019e1535fb0c655c30069e580b5ecd5f806",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/f/flevelsof.ado",
+    "size_bytes": 3133,
+    "sha256": "24cb51b023866abf04420e43d3333abeefd7db66cfcf5beb5f6595b012f53192",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/f/flevelsof.sthlp",
+    "size_bytes": 4769,
+    "sha256": "627333bda5c89f7e40aec78efbeb24ed3c625f588f4f9b6dde3aa744ae0356f2",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/f/fmerge.ado",
+    "size_bytes": 2418,
+    "sha256": "1c2d18a8d72a12f68a7f743fb14c7a8186ece35ae05b0f75093ebc0133bcd697",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/f/fmerge.sthlp",
+    "size_bytes": 2834,
+    "sha256": "db75a458e863fdb726e432419b6075e6192040aba30853df67b7afb1d49dd2a6",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/f/freshape.ado",
+    "size_bytes": 1447,
+    "sha256": "29051f47c412d0e4bde2bae86e6db4f8e6787fc47cef4dd2a2c673c8b075f22f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/f/fsort.ado",
+    "size_bytes": 1488,
+    "sha256": "a9eeb9312323c7898a715733d2baceb46578f5a1a3f698a87108b4cda053d97c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/f/fsort.sthlp",
+    "size_bytes": 1635,
+    "sha256": "6a83df419f1d3068327560eaf4ea37906c55b27151aed2c5ebd1999a0d69700e",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/f/ftab.ado",
+    "size_bytes": 4879,
+    "sha256": "7a6e5d40a7f4beb2cab3b9ff2a96edb725ae5cb1cf6b18098847a81ed3c0f531",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/f/ftools.ado",
+    "size_bytes": 1428,
+    "sha256": "ebe857588a0d5a39b28ff198114f4748a1ae916b51203101eeadaf9f3740e3f5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/f/ftools.mata",
+    "size_bytes": 1984,
+    "sha256": "4af859bca19614684d3dd45566e13e17c6cf44df951ecca538bda5a44ebd1744",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/f/ftools.sthlp",
+    "size_bytes": 21229,
+    "sha256": "68c6a91b593c35eb8c6a3e42076eab634e9bc7d5203e212f95ba8cb6eaf4f016",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/f/ftools_common.mata",
+    "size_bytes": 5263,
+    "sha256": "ce73eae9f933f0c670e1d58f7200234414c68f5a19419357622d1e0b3887bcab",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/f/ftools_experimental.mata",
+    "size_bytes": 1079,
+    "sha256": "a087387a4e44847f1c86f965839743150c494975c51bdd03a7896a755d3abfb2",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/f/ftools_hash1.mata",
+    "size_bytes": 3306,
+    "sha256": "a31bcd5cb93be191bf235cdf1e81f794be0f51cec9a9fb747d615e5c9ee8af0c",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/f/ftools_main.mata",
+    "size_bytes": 26731,
+    "sha256": "b836c7e21872691d6b9c9da84f8407b82365852911d244561ce4bdb1a26e85af",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/f/ftools_plugin.mata",
+    "size_bytes": 2036,
+    "sha256": "897146c21a1fc6e899ef19ed01a3251d19e35c7deb5158ddf3c3f0caf6450125",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/f/ftools_type_aliases.mata",
+    "size_bytes": 2223,
+    "sha256": "27338dcf0d0b5f24795b46aa7fdeab79309bf18c35bacdee2313fce5ef739885",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gcollapse.ado",
+    "size_bytes": 76241,
+    "sha256": "a9b9c3f4a93a9394d7977be7a95cab21d3bcf22a3d83c1d5050a1bcce3abb8b7",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gcollapse.sthlp",
+    "size_bytes": 16338,
+    "sha256": "1bc56dd5a45f226fab6352aecff40fa2951b32ec322d6fc46e16307cf0bd2492",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gcontract.ado",
+    "size_bytes": 12268,
+    "sha256": "2b5acd82ad00b9b655a7e559c89e2a297b6d8d590dbfe0fc8fd0d19f61915adf",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gcontract.sthlp",
+    "size_bytes": 8347,
+    "sha256": "3b2bd7c1784af72d5194c3354c50b8aed9a49e020b209963a99854d5eb53a482",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gdistinct.ado",
+    "size_bytes": 7996,
+    "sha256": "c79d77b4dfaab72da80cb354ecfc69959ac7dca871c72f5086e980f494904113",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gdistinct.sthlp",
+    "size_bytes": 6897,
+    "sha256": "8defdff3174a45053f9bcadc3fc6b23e12adc21a973662a3e499fab804434a9a",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gduplicates.ado",
+    "size_bytes": 10828,
+    "sha256": "353b82cd258071048bd499514a97fc652ab489c1abe7a607e0506aefe489ae69",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gduplicates.sthlp",
+    "size_bytes": 8828,
+    "sha256": "aa507cf547709c1c84168d356e03db82eba579df72f7e5281d9181dce8ea5e76",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gegen.ado",
+    "size_bytes": 35794,
+    "sha256": "09aa92bbab72795bba2dcd7ea4bad0879bf76299cd19ab7303dd2126b3e136da",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gegen.sthlp",
+    "size_bytes": 16491,
+    "sha256": "e2686428775efadafe3030b1fb8af04cb18cb4e457f2b3c5d2102c7970a1dcfd",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gglm.ado",
+    "size_bytes": 625,
+    "sha256": "8d73a7a54feec0f60b3190aa6446fdc524ea266c66608695e131471ea460ebf0",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gglm.sthlp",
+    "size_bytes": 9702,
+    "sha256": "44c978909325e491b03dc705306316d4bcb5b8fbff31513b9f09b36069374f7d",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gisid.ado",
+    "size_bytes": 2279,
+    "sha256": "5aaf1119722b49980d85946819c9942d855334c067c7bcdf1790bf5b51fd676b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gisid.sthlp",
+    "size_bytes": 4016,
+    "sha256": "6eb1883b54e38b066aa3018669c71db60f93ce1e9e1314b9d1c80e916907e2d9",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/givregress.ado",
+    "size_bytes": 652,
+    "sha256": "9ee0081215ce1a1fddc0967cc18386838c150cfc264e005e3f107925a27c8c1e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/givregress.sthlp",
+    "size_bytes": 9016,
+    "sha256": "ce77232e1445ce9401eaa69cecb3908f9991a138a65ddffe28db0ceed42254ec",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/glevelsof.ado",
+    "size_bytes": 8592,
+    "sha256": "be087ac17936252c95770e1035ab3ccd3b575107ec6de3791b4c75c54d5bd8fe",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/glevelsof.sthlp",
+    "size_bytes": 12479,
+    "sha256": "e4321d5286798c8384b9d1096970eb5024746b6095e5f2b661a59fdd5eb3d769",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gpoisson.ado",
+    "size_bytes": 663,
+    "sha256": "78a7385646de8888d1627fb8f6da932980e81b9f9126a9407e515657d573580a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gquantiles.ado",
+    "size_bytes": 20345,
+    "sha256": "8bf668791bdc8445811b4ce078b7673b9a183798369484fbd9d3d3a8d400c977",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gquantiles.sthlp",
+    "size_bytes": 17634,
+    "sha256": "e7ececc37f085bcfd290cc03906830cbbcccbb8568d8373f6ed7665da759d7d2",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/greg.ado",
+    "size_bytes": 557,
+    "sha256": "233c877a5a22cc281cc67f96589bd51b50ac4203a1bd1b03d5379d6e93bd3107",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/greg.sthlp",
+    "size_bytes": 9060,
+    "sha256": "e5b8a39d033b302486ee8257de3ddc363525c18cd05aa64b5964a9c24913f84b",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gregress.ado",
+    "size_bytes": 16218,
+    "sha256": "de1615bc2f6fa478781268fae658538f6a4667a57721064dda9f02a3d3d76950",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gregress.sthlp",
+    "size_bytes": 9060,
+    "sha256": "e5b8a39d033b302486ee8257de3ddc363525c18cd05aa64b5964a9c24913f84b",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/greshape.ado",
+    "size_bytes": 97878,
+    "sha256": "8480237715a6b6433b983acaacffe873b9cf39c5059ca3029df7511d57ce9702",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/greshape.sthlp",
+    "size_bytes": 11734,
+    "sha256": "b7428671757f87be41a3a6da1f644f2b466f7ce7e706b33ed1e67f38d0416249",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gstats.ado",
+    "size_bytes": 9128,
+    "sha256": "2bff86fa8036d0fdb282c0ba1437076dc2338d648cc153d384b00ee6205e7611",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gstats.sthlp",
+    "size_bytes": 2875,
+    "sha256": "5d668a6b5febda89097538036b5c082f339a92d0cbb87db2c0e70ad759cd61e6",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gstats_hdfe.sthlp",
+    "size_bytes": 9324,
+    "sha256": "101cc9299ca53f7a1aeab736f9d7a4556731d6db78a5cf37ca74dfc46993a0b7",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gstats_moving.sthlp",
+    "size_bytes": 12120,
+    "sha256": "b73d2bbe544377241cbe2d13a2118d50b669636d99ae3e5d687f091578985e31",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gstats_range.sthlp",
+    "size_bytes": 12120,
+    "sha256": "b73d2bbe544377241cbe2d13a2118d50b669636d99ae3e5d687f091578985e31",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gstats_residualize.sthlp",
+    "size_bytes": 9324,
+    "sha256": "101cc9299ca53f7a1aeab736f9d7a4556731d6db78a5cf37ca74dfc46993a0b7",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gstats_sum.sthlp",
+    "size_bytes": 13704,
+    "sha256": "57ebaf04dbc4ce4bc300e4e6f1814a0a8d30b16175766c476e502beeabe186a1",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gstats_summarize.sthlp",
+    "size_bytes": 13704,
+    "sha256": "57ebaf04dbc4ce4bc300e4e6f1814a0a8d30b16175766c476e502beeabe186a1",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gstats_tab.sthlp",
+    "size_bytes": 13704,
+    "sha256": "57ebaf04dbc4ce4bc300e4e6f1814a0a8d30b16175766c476e502beeabe186a1",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gstats_transform.sthlp",
+    "size_bytes": 12120,
+    "sha256": "b73d2bbe544377241cbe2d13a2118d50b669636d99ae3e5d687f091578985e31",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gstats_winsor.sthlp",
+    "size_bytes": 6590,
+    "sha256": "6c5d66c9c7023a8a817be709e1275af65aa2d87fcf6e72e226063905f02beac1",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gtools.ado",
+    "size_bytes": 35510,
+    "sha256": "263f37e30fd20aebd29f7dc6d68694d767e8dcdc2e237a6f37fe6027cc5c8f58",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gtools.sthlp",
+    "size_bytes": 10043,
+    "sha256": "3e13607e0845eaf6d744f467167e207f15c1fcebdc07384038f81e493023ca9e",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gtools_macosx_v2.plugin",
+    "size_bytes": 1260816,
+    "sha256": "683bdb8e39633f83f0926f96118e3e02ad6d54a11d4ad9e27bea5a84e99a442a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gtools_macosx_v3.plugin",
+    "size_bytes": 1260816,
+    "sha256": "59471e69102052c0f4c4a3402574128b653edcf22d30d64930b1f8548210c1f5",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gtools_unix_v2.plugin",
+    "size_bytes": 601904,
+    "sha256": "5f9548ae38e3a78eb13ce6b4f8b1ba49c8378ddb53391e172d3b6a80f5d14b6a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gtools_unix_v3.plugin",
+    "size_bytes": 601904,
+    "sha256": "2ebbaf07924f681b6c8eb45872d80564946abeb70874e892358c97670827d4f9",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gtools_windows_v2.plugin",
+    "size_bytes": 910061,
+    "sha256": "1f06c17030d64310e3f9ab9c89792b2aff22f57c1da1afd142fe86c480257c52",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gtools_windows_v3.plugin",
+    "size_bytes": 910573,
+    "sha256": "d621d307471ed8376caa0a5ca488c45665b5d53ffa679e103c06e5d7dd6a9d4d",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gtop.ado",
+    "size_bytes": 1021,
+    "sha256": "24d006688043dfe40d03fe7d73dd7271241a58d117719c1ca492fd13575c32c5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gtop.sthlp",
+    "size_bytes": 16318,
+    "sha256": "aaaf31dc64d3c255a59148ca16757ef440e383924a0f7341864dd368007f1e8c",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gtoplevelsof.ado",
+    "size_bytes": 14334,
+    "sha256": "685c9f6cf4f37b8854ccbe57e013ebcf857d0b3dda9599e25d0bd0c059fae9e9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gtoplevelsof.sthlp",
+    "size_bytes": 16318,
+    "sha256": "aaaf31dc64d3c255a59148ca16757ef440e383924a0f7341864dd368007f1e8c",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gunique.ado",
+    "size_bytes": 5917,
+    "sha256": "12d3435dcf8910fee5b12cf2ef90d5a20f0199b327e9c6291e62d1c463dc9156",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/g/gunique.sthlp",
+    "size_bytes": 5670,
+    "sha256": "0072ee7ecf2a20935db89fdeff4e400b7edf2ca5cd6329b76cf5c1c29e8ccf8d",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/h/hashsort.ado",
+    "size_bytes": 3413,
+    "sha256": "fd0560f278e88f09d8a22ca60b292646b5d0c8bb6cddce12568da4bbd5a21ec8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/h/hashsort.sthlp",
+    "size_bytes": 6498,
+    "sha256": "6816f4ae851bd919e2210e60c8350d599544da0fe459c0f17963561f5d472b30",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/j/join.ado",
+    "size_bytes": 18451,
+    "sha256": "34a6141b43e66a25982f9514bdb8721a167091508a525114449db1648da3b18a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/j/join.sthlp",
+    "size_bytes": 9349,
+    "sha256": "015893b534060334efeca44aa84f676128357adefeda2e0e8e6be48598eb600e",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/l/lgtools.mlib",
+    "size_bytes": 234080,
+    "sha256": "9d46cfe88bb2096c6fb90912ec2c67404625f4cbc9c50f03c38f6651163b7e2b",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/l/local_inlist.ado",
+    "size_bytes": 1680,
+    "sha256": "c4540d6ef1c85d2ea2fdc5e9eefcfaf767f9eb2a2cc40cf3e2e5e019714d71c3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/l/local_inlist.sthlp",
+    "size_bytes": 1165,
+    "sha256": "9912ba9a104be9c6130beb5a387582c6296e3b8d8bf1a3fec935d92d836af100",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/m/ms_add_comma.ado",
+    "size_bytes": 703,
+    "sha256": "62c404231453f13f968e7780823d3235e7c3695b72ac1dbe28275478f2e6e208",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/m/ms_compile_mata.ado",
+    "size_bytes": 6805,
+    "sha256": "4a316f4e00e00cef93d5cfe151308e1a128a1551fc908dd47efe6406ff00ab26",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/m/ms_expand_varlist.ado",
+    "size_bytes": 1623,
+    "sha256": "b862f7ba8f490dc1931b7dda7a37e6d6c9fd6cff9435d378b61da0e353bd91ca",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/m/ms_fvstrip.ado",
+    "size_bytes": 5209,
+    "sha256": "b272704336522f4ea707948549b542d802ab3eb257c3ad2341a1c543685a51f5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/m/ms_fvstrip.sthlp",
+    "size_bytes": 3348,
+    "sha256": "cfe5988bb044628ab33795b04816a5492a8c92917cdf5c7734779d85cbb873dd",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/m/ms_fvunab.ado",
+    "size_bytes": 1134,
+    "sha256": "a4f47474e6d4cead0cf05cf75fd4fa6c36156e997fc2a8aa6584c122bc934900",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/m/ms_get_version.ado",
+    "size_bytes": 1882,
+    "sha256": "c20215fb7583cac63083464ef18b402d8382686c7c4c8cec05caa6b5a6ca9d91",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/m/ms_parse_absvars.ado",
+    "size_bytes": 9364,
+    "sha256": "98bec7d062b656cfc6818d49b6130af151b76798c33cd7031469fc5125ffe2cc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/m/ms_parse_varlist.ado",
+    "size_bytes": 733,
+    "sha256": "bdb27378f1524d332cca571674c4e48c52a3138ee8183aa56bbebadb38cde48f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/m/ms_parse_vce.ado",
+    "size_bytes": 2295,
+    "sha256": "cfb46333fed466e2ca66acbd474e7dc58d84b1cb7fb04b4b2e443dfacbfbf935",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/_stata_packages/stata.trk",
+    "size_bytes": 7080,
+    "sha256": "4cf06df761b79ea956a8df6045f375b5f033c47fd5cff7e307bd438a6ac6b547",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/RAIS_0_MASTER.do",
+    "size_bytes": 5448,
+    "sha256": "3cb05473dbe5b183cd6b18d46c592df82e345147af95ae6e4374e60d96724ea4",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/RAIS_1_READ.do",
+    "size_bytes": 16063,
+    "sha256": "9a7079d5783c16005150c2a1f90aae29b55a4d3028a5e636462637e495ab06d5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/RAIS_1A_READ_UNZIP.do",
+    "size_bytes": 1382,
+    "sha256": "88d5c91e9c7716ec6c2e88c3b7a894757cb6e93df5c8a6601d701e4890d859b8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/RAIS_1B_READ_ACCENTS.do",
+    "size_bytes": 1185,
+    "sha256": "395cbba7fbd35308f3d5e9242ecccc10caf33821f1828157ebd5ff62eeed0e49",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/RAIS_1C_READ_RENAME.do",
+    "size_bytes": 12075,
+    "sha256": "e4e3a46bce21c7cf9dffb389d60f7806c6dcb451ce05ba45b6641c3c4f563b8d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/RAIS_1D_READ_DESTRING.do",
+    "size_bytes": 2645,
+    "sha256": "965c018cd5c9fbf1efbf468ec922c9db029b0aeb5be72660a36fd4c8839f69e4",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/RAIS_1E_READ_LABEL.do",
+    "size_bytes": 15257,
+    "sha256": "cc42ccadc0efe7d0b53fb82de2eb2e2bb2b74e8eceb51a3366f141b65b44987f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/RAIS_2_CLEAN.do",
+    "size_bytes": 42752,
+    "sha256": "dc25d2644a490f07e5cf4988c4f5a826b55d3fd19917b14fda1c320d2f7da552",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais/cleaning_rais/RAIS_2A_CONVERSION.do",
+    "size_bytes": 4256,
+    "sha256": "b3da8e57f18efea9577767693b8ec67753a275abb631fe4198fb9315c36fcd8a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/cleaning_rais.zip",
+    "size_bytes": 4049251,
+    "sha256": "bce7f07e4376e969ddce8cc1bfb81f41463fa2b195ff52b47d736ea3f4b255a6",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "c5b5e1b067f777691525f0cea6daa079d57c596a42f99b6f22cafe441cc516e5",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_matlab_packages/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_matlab_packages/LeaveOutTwoWay-3.02.zip",
+    "size_bytes": 248229,
+    "sha256": "a16ebeb3026e2ae22b68ddeea87e28764cd4a6cfa6e8fca6afb3d9d04b7bd31e",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_matlab_packages/matlab_bgl.zip",
+    "size_bytes": 11522361,
+    "sha256": "8dbc1b79587817764d1e45d5db53ba252e7d950b088970c96b6053aef990bd17",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/.DS_Store",
+    "size_bytes": 8196,
+    "sha256": "4c1e14f68995b1fca9a36279d31ffe7f4630ad03bcc3d8fe630e9ce4b7fe1222",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gadjl.ado",
+    "size_bytes": 685,
+    "sha256": "afd5aca82f61448f23c5dd5844732be3965c440b1523c3347732733a29786097",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gadju.ado",
+    "size_bytes": 684,
+    "sha256": "2a0ad31531562b3a7f1336b91fefc3bca74fc4cc962dcac7730ad637fd7b2939",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gaxis.ado",
+    "size_bytes": 1565,
+    "sha256": "ef76e4a36ca6d7d5aafa0bea47ec4c51b07e5ebe16edce2e0a23ea2cfea69120",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gbase.ado",
+    "size_bytes": 1146,
+    "sha256": "4325edcedc7de385d9179dd5c1c55b04e0cfad25da3ecb0ae0a2c45cfa2d329d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gbom.ado",
+    "size_bytes": 1487,
+    "sha256": "b2ada8e311b50d14dfe95ffa9e113dcb29b33a08c1d42bab858f370a0b3d3a28",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gbomd.ado",
+    "size_bytes": 842,
+    "sha256": "d8b7f5b89071db940a1eee30cc03c7aff20c9326b0963a1b0147df537e2236f4",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gclsst.ado",
+    "size_bytes": 916,
+    "sha256": "c751f44ed1d905dd92dabf0ae5ef5f02a6992ecc3708db5b08bf60db62ffc9f9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gcorr.ado",
+    "size_bytes": 1885,
+    "sha256": "e2c9b6882ba73b002c7444b193854f02e4123d50f108fa11e3897238fea2c0a2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gd2.ado",
+    "size_bytes": 991,
+    "sha256": "a9be97be2fa223531dd6738e1e7c4f05bdf509ed1a4d2567be92c940c5db0bbd",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gdayofyear.ado",
+    "size_bytes": 443,
+    "sha256": "f32a7edc1cdde1fb69ddd3b169b8dce9ba47bd8b0c0040c6e83a7b3b248c5918",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gdecimal.ado",
+    "size_bytes": 801,
+    "sha256": "62c7bb426556a89ceede745570f043892363062a0c93e1bcdd58d7edd58bb21a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gdensity.ado",
+    "size_bytes": 1476,
+    "sha256": "2a4a4f7cb994ac9f160af666d3d389d359861f6d18e269ed413015c4dd3d40f6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gdhms.ado",
+    "size_bytes": 1805,
+    "sha256": "285155c458b09d2225bd1a6320283b15578cc2af424172bb108bbefb5be3c365",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gegroup.ado",
+    "size_bytes": 2302,
+    "sha256": "9ad81a71d2cf99e5a0e161e3cf924a1c2c325cb6396b30c7b30c704bb31a1574",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gelap.ado",
+    "size_bytes": 1290,
+    "sha256": "432d595ce73510229c9e378f6d62f6668609a61d4d8c85d941ca7292b5e603ec",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gelap2.ado",
+    "size_bytes": 1492,
+    "sha256": "e19094d95745ff22e26226af8a94367cbfaaf476b0e39b5a12c9996304b162d1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_geom.ado",
+    "size_bytes": 1517,
+    "sha256": "5afd58579fe66b594c007cf3aa7241ce566d9e6645f8a1ccf6d42bfa98ccdc27",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_geomd.ado",
+    "size_bytes": 886,
+    "sha256": "bdb8adff9ba516f3c86ab0c35f0b6e316e79e609c8d5ac67f6eb2403bf5d9c9c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gewma.ado",
+    "size_bytes": 381,
+    "sha256": "f67a45f775382ba5c39b1159266f4603fb417125fa7cb05e0af9ae696719b78a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gfilter.ado",
+    "size_bytes": 1164,
+    "sha256": "d0e55267e5d885519bc9845e4011ec8ac1b5d606c79576c96bed50e83f716faa",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gfirst.ado",
+    "size_bytes": 431,
+    "sha256": "4aa5771827557d53e216f75a4a405bf7ec26e1f215f8f294f9ddfa80b42f483c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gfoy.ado",
+    "size_bytes": 1168,
+    "sha256": "95e25e5161b01b096e2a656fca7563da7bbaabf6a4aa8b55859258734dcb08a3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_ggmean.ado",
+    "size_bytes": 369,
+    "sha256": "a0b7c87c77ef9d1f308d721004b393ba96293e7ff6392f31ea96700fd93cc358",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_ggroup2.ado",
+    "size_bytes": 2477,
+    "sha256": "e95a4a3e257ac3f35dcf50ad0396df704e546bfff85b652f7518082b56155878",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_ghmean.ado",
+    "size_bytes": 454,
+    "sha256": "639577e4e635cc72101fda264da942d85ca001d92ef851e52cddc363e547dab4",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_ghmm.ado",
+    "size_bytes": 1023,
+    "sha256": "c4fe3800d07484f6983a9a189a91e50c981b2420252f4d440e24e206e0a28bc0",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_ghmmss.ado",
+    "size_bytes": 1185,
+    "sha256": "7b52acac0f6ead98f962bd2eb7c46ab45aed113006332265e8b93c8cdd2456d8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_ghms.ado",
+    "size_bytes": 1605,
+    "sha256": "357486a95e85cc4685eb244d7ccb9ba2f63aa35995371b1be32b68d2e8cfcd90",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gifirst.ado",
+    "size_bytes": 1025,
+    "sha256": "a4c8e2ed28520e99d56854e484ab7abcc3e73b1faf9a1890cbc9092b737c4064",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gilast.ado",
+    "size_bytes": 1186,
+    "sha256": "7648a3a5e14fb70717c2581bb62c1650f1f5406d1a816f8d7927f6ecf37294c3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gincss.ado",
+    "size_bytes": 689,
+    "sha256": "9e81700c580080f134cace243be928978755510b388a8f622d51c67c00db43ac",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_giso3166.ado",
+    "size_bytes": 3315,
+    "sha256": "64c731aefdf06ca83408ccb7f469b9be9e9872b7aa4bbaee297cb25c0dfc4ded",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_glastnm.ado",
+    "size_bytes": 433,
+    "sha256": "1410821f0c0fb3acee3fdeabf6df8ef0e67c82c819fee5251581fdd4c38423b6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gminutes.ado",
+    "size_bytes": 1814,
+    "sha256": "5937f6bd4e0d262843c94b1daa034afd401787b99134671d122d49e5f8e7f081",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gmixnorm.ado",
+    "size_bytes": 980,
+    "sha256": "df34273bea5c8185336a22de15412f5abd7d733af9958bc8e46b2c275096781c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gmlabvpos.ado",
+    "size_bytes": 3074,
+    "sha256": "b7e5fb47b48163e315c73908a3053ddf14871c4e23577a3140b21fee5c94c91d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gmsub.ado",
+    "size_bytes": 1395,
+    "sha256": "9d3de8f59f64b08a0c3516258ba5964574e3865657e1e07c53c6ae5a3b348499",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gncyear.ado",
+    "size_bytes": 1394,
+    "sha256": "d228c43b2ca0f6a9b1810893cfb2c90e65b2d2aed1a99a0167ecea39ef1f2dd5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gnmiss.ado",
+    "size_bytes": 332,
+    "sha256": "b7b0a99644873841440dc5812024b7a7ad83e2134743531a3fbc9e4543a6a9dd",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gnoccur.ado",
+    "size_bytes": 907,
+    "sha256": "fbca0e5c7f440cf634518210cc77e472d8da103170b23b86b201182d6afd1906",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gnss.ado",
+    "size_bytes": 1195,
+    "sha256": "62174c04da69600733783c23975ebcba1d332b91a5d48b331232e7755c1c82e3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gntos.ado",
+    "size_bytes": 665,
+    "sha256": "829a15525bf93bdf4a02c52d4caba0d172a13a64ee49d169483a410d898ec4d5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gnvals.ado",
+    "size_bytes": 712,
+    "sha256": "e014435760c9eeb2a96cbf732f12129d402341e8baca58bce2b404f1872097f9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gnwords.ado",
+    "size_bytes": 591,
+    "sha256": "31a04792ea9258e3553387333b034b057bc05cc33700fe80abfc7e6bc2074690",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_goutside.ado",
+    "size_bytes": 718,
+    "sha256": "21ca2db85621cbd1e21ab79063223bc7c400cbd42ed6705d71f76d7c27abf943",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_grall.ado",
+    "size_bytes": 714,
+    "sha256": "c4aabdf84f4fa07714c77d0e7fa56b67dccfbce0ba59ad0f0ee6fec23dca18df",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_grany.ado",
+    "size_bytes": 669,
+    "sha256": "e65b02aba6ddef66a19027f0874e9f8a3ebe96129f7826c0c0279453d4cc3fe9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_grcount.ado",
+    "size_bytes": 664,
+    "sha256": "395be4a8999b3046e43246887d0ea22f9fa00495b9c2cfb992256c0874424499",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_grecord.ado",
+    "size_bytes": 525,
+    "sha256": "f37060e1f4ab52d3b519c6e3102ab9781abd722e4303d25e8b000eb48e775a66",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_grepeat.ado",
+    "size_bytes": 1059,
+    "sha256": "a47482cd6aab3f3a71f411abaae4c4f36952d2b7c3621cb58cfbb240b92c3426",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gridit.ado",
+    "size_bytes": 756,
+    "sha256": "908adfd6d3620cd5d9523973a1fa07e89ed98b8a9b79943fd6c14cc37ab266a3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_grndint.ado",
+    "size_bytes": 722,
+    "sha256": "8523c2bf928d8eaf4c1e0ef56fa14bf9cdfcad8d01619afdc72134e56bf33b2e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_grndsub.ado",
+    "size_bytes": 1413,
+    "sha256": "2e52e90c560a9c3cbb621c0345d3f7568749900ddee61b2e78d71acd8e8ea95a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_growmedian.ado",
+    "size_bytes": 996,
+    "sha256": "030b192298eb05b81fb1ab52f20008c1cb05259f1b6f44d29f4f4512a70f9878",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_grownvals.ado",
+    "size_bytes": 1047,
+    "sha256": "226364f0e88499cf4c7b47275fbd3a33a7c6ab315873e01666cc51fb1537e3ca",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_growsvals.ado",
+    "size_bytes": 1067,
+    "sha256": "bc5d80b7f3d520d2b1097c253138a7891808d4dc85c40fe23f5a80b52db7c1a8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_grsum2.ado",
+    "size_bytes": 1168,
+    "sha256": "8b4a19114cc108aa110e0469f069855b19855b8e83f7a3a0e62144e4c7ac6a9c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gseconds.ado",
+    "size_bytes": 2550,
+    "sha256": "49c59bdd607bf5470a24b38f34a6ce0e3f20f4a5c7d273d1de25e4da65fe95b5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gsemean.ado",
+    "size_bytes": 654,
+    "sha256": "1e42593aecd589e0fee720ef0c0424177efc842bf6b14c1023ceec1e339e1a0f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gsieve.ado",
+    "size_bytes": 2138,
+    "sha256": "7e24ba6143936c6064b8cbbd4da11659b74843488e27520f8bf07fc56ea7e8e6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gston.ado",
+    "size_bytes": 634,
+    "sha256": "4fdd42130f5bebf7cc547de729d83bd09b21e7c52efa80da93d17970d21c1380",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gsumoth.ado",
+    "size_bytes": 373,
+    "sha256": "8c5a8f00c2296b2721bddbb8efc3a7329444b66ad9d377cf028874871fdb5b0b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gtod.ado",
+    "size_bytes": 1163,
+    "sha256": "aab59f4b815126beb1b0346db3711e3e20d7e919b60a57c9770dfed7b945f6d5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gtools_internal.ado",
+    "size_bytes": 318036,
+    "sha256": "f4e0c5bc9f573af9caa1dadfb350788fce36685519df865da1b106ff0f131f47",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gtools_internal.mata",
+    "size_bytes": 78000,
+    "sha256": "f8868851c5c9186fb691efeb0865d8e4e2c814c1e4c3ed7cf5d3e58d42192706",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gtotal0.ado",
+    "size_bytes": 409,
+    "sha256": "34d763bae289bfb45c2405ae6f8040aa0c5931e4d159710bbbb17964c1f1b4e3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gtruncdig.ado",
+    "size_bytes": 304,
+    "sha256": "23502df81cbeba85644ac09595a854205e3760a3f2676d0046e9954a019db3be",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gvar.ado",
+    "size_bytes": 512,
+    "sha256": "247921ac98279c4d8b4645855033abf2401eafad0268995af1f91e5703ee8f53",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gwordof.ado",
+    "size_bytes": 735,
+    "sha256": "ecb89fc6caf6436444790586606a50e444e4c7ed23ad5e5dbd1421a294f8c87e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gwpctile.ado",
+    "size_bytes": 1094,
+    "sha256": "3be64de0f4f4dd29354b7c7b26d3381ea50939d1a2d03f982e01b9fe8cd58572",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gwtfreq.ado",
+    "size_bytes": 428,
+    "sha256": "86c81dfaac04fa1641f5d60414149369613a54ae350533bce50cb1280c137e1b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/_/_gxtile.ado",
+    "size_bytes": 2337,
+    "sha256": "dfebedc3013ca41d9d4c9cae628e84bbdf8fdb53a1ef9b8527f381bc35754450",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/b/binscatter.ado",
+    "size_bytes": 31600,
+    "sha256": "22fdea36d927459d3b0a470a088479986040ed31c63fb1b7813f9227582d0496",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/b/binscatter.sthlp",
+    "size_bytes": 17682,
+    "sha256": "be0864c580f5e40e7aeb16e3ba496b7fbdcb8ae712f6183c6f60c4ff5b58f916",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/backup.trk",
+    "size_bytes": 8997,
+    "sha256": "d0dce6cc90312b35698d1a9759cfc75a97973396cf24ebf84fc9dfdb6c7f682b",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/c/confirmdir.ado",
+    "size_bytes": 613,
+    "sha256": "fb437ec38df6ecf70d3b28b36c9a058fbf2f592acb88220f83f96f4802a84662",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/c/confirmdir.hlp",
+    "size_bytes": 1435,
+    "sha256": "395f6567a5a69acb1286440b6fdc2da9b080d124066b56b7f7e718290a3b0cbf",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/e/egenmore.sthlp",
+    "size_bytes": 57551,
+    "sha256": "c5d46b69a9e2ae564e4e462a5f7727966b3bd648d2f436fbb0b9036fb9da345c",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/e/estfe.ado",
+    "size_bytes": 4771,
+    "sha256": "a2913f84bf90792230b525de0c495cbddfc810dc78c83dd351bac4cf9e353333",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/f/fasterxtile.ado",
+    "size_bytes": 3769,
+    "sha256": "83b5363f31309a8912f5104cc78c878d14a05c1c8c6c4d4325e799da51b6255b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/f/fasterxtile.sthlp",
+    "size_bytes": 17634,
+    "sha256": "e7ececc37f085bcfd290cc03906830cbbcccbb8568d8373f6ed7665da759d7d2",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/f/fcollapse.ado",
+    "size_bytes": 7221,
+    "sha256": "bec0014c804a413e40451d1a83e5faee7766dd442d812fe9549b2f8f878a2004",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/f/fcollapse.sthlp",
+    "size_bytes": 7893,
+    "sha256": "3cfd14b325a16209b0d6c4276907f15f699bcada9168bb4ba7e4ac2026256402",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/f/fcollapse_functions.mata",
+    "size_bytes": 8443,
+    "sha256": "eb282f461a357497508d40a3d2c374e94d5ae4242b99c3b2596f736212614bd5",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/f/fcollapse_main.mata",
+    "size_bytes": 8377,
+    "sha256": "375eea05d3e412a0fa2f7406c606f0176f993109bf6e0bfcc7ef2975ba74ea11",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/f/fegen.ado",
+    "size_bytes": 1859,
+    "sha256": "c5d1638f193b142e9c7529b3f36fcf53486d68689b320d21ff7e8cdd93c50e25",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/f/fegen.sthlp",
+    "size_bytes": 2389,
+    "sha256": "9d7662d1c3015361998ab549c7d4a780345ec26268478a86b185d375928ecf7d",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/f/fegen_group.ado",
+    "size_bytes": 3175,
+    "sha256": "92ca1712b8a2d03574d14529c85d390a5561af0b7217c0f103c2b764d9d0dd6b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/f/fisid.ado",
+    "size_bytes": 1119,
+    "sha256": "a889b5fb4c3cd6b0ac90db7500278b8080f0f66b86c71eb992a4477db57232c0",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/f/fisid.sthlp",
+    "size_bytes": 1010,
+    "sha256": "97b7eaa5baee4555c0920f3a797a9019e1535fb0c655c30069e580b5ecd5f806",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/f/flevelsof.ado",
+    "size_bytes": 3133,
+    "sha256": "24cb51b023866abf04420e43d3333abeefd7db66cfcf5beb5f6595b012f53192",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/f/flevelsof.sthlp",
+    "size_bytes": 4769,
+    "sha256": "627333bda5c89f7e40aec78efbeb24ed3c625f588f4f9b6dde3aa744ae0356f2",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/f/fmerge.ado",
+    "size_bytes": 2418,
+    "sha256": "1c2d18a8d72a12f68a7f743fb14c7a8186ece35ae05b0f75093ebc0133bcd697",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/f/fmerge.sthlp",
+    "size_bytes": 2834,
+    "sha256": "db75a458e863fdb726e432419b6075e6192040aba30853df67b7afb1d49dd2a6",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/f/freshape.ado",
+    "size_bytes": 1447,
+    "sha256": "29051f47c412d0e4bde2bae86e6db4f8e6787fc47cef4dd2a2c673c8b075f22f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/f/fsort.ado",
+    "size_bytes": 1488,
+    "sha256": "a9eeb9312323c7898a715733d2baceb46578f5a1a3f698a87108b4cda053d97c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/f/fsort.sthlp",
+    "size_bytes": 1635,
+    "sha256": "6a83df419f1d3068327560eaf4ea37906c55b27151aed2c5ebd1999a0d69700e",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/f/ftab.ado",
+    "size_bytes": 4879,
+    "sha256": "7a6e5d40a7f4beb2cab3b9ff2a96edb725ae5cb1cf6b18098847a81ed3c0f531",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/f/ftools.ado",
+    "size_bytes": 1428,
+    "sha256": "ebe857588a0d5a39b28ff198114f4748a1ae916b51203101eeadaf9f3740e3f5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/f/ftools.mata",
+    "size_bytes": 1984,
+    "sha256": "4af859bca19614684d3dd45566e13e17c6cf44df951ecca538bda5a44ebd1744",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/f/ftools.sthlp",
+    "size_bytes": 21229,
+    "sha256": "68c6a91b593c35eb8c6a3e42076eab634e9bc7d5203e212f95ba8cb6eaf4f016",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/f/ftools_common.mata",
+    "size_bytes": 5263,
+    "sha256": "ce73eae9f933f0c670e1d58f7200234414c68f5a19419357622d1e0b3887bcab",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/f/ftools_experimental.mata",
+    "size_bytes": 1079,
+    "sha256": "a087387a4e44847f1c86f965839743150c494975c51bdd03a7896a755d3abfb2",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/f/ftools_hash1.mata",
+    "size_bytes": 3306,
+    "sha256": "a31bcd5cb93be191bf235cdf1e81f794be0f51cec9a9fb747d615e5c9ee8af0c",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/f/ftools_main.mata",
+    "size_bytes": 26731,
+    "sha256": "b836c7e21872691d6b9c9da84f8407b82365852911d244561ce4bdb1a26e85af",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/f/ftools_plugin.mata",
+    "size_bytes": 2036,
+    "sha256": "897146c21a1fc6e899ef19ed01a3251d19e35c7deb5158ddf3c3f0caf6450125",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/f/ftools_type_aliases.mata",
+    "size_bytes": 2223,
+    "sha256": "27338dcf0d0b5f24795b46aa7fdeab79309bf18c35bacdee2313fce5ef739885",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gcollapse.ado",
+    "size_bytes": 76241,
+    "sha256": "a9b9c3f4a93a9394d7977be7a95cab21d3bcf22a3d83c1d5050a1bcce3abb8b7",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gcollapse.sthlp",
+    "size_bytes": 16338,
+    "sha256": "1bc56dd5a45f226fab6352aecff40fa2951b32ec322d6fc46e16307cf0bd2492",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gcontract.ado",
+    "size_bytes": 12268,
+    "sha256": "2b5acd82ad00b9b655a7e559c89e2a297b6d8d590dbfe0fc8fd0d19f61915adf",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gcontract.sthlp",
+    "size_bytes": 8347,
+    "sha256": "3b2bd7c1784af72d5194c3354c50b8aed9a49e020b209963a99854d5eb53a482",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gdistinct.ado",
+    "size_bytes": 7996,
+    "sha256": "c79d77b4dfaab72da80cb354ecfc69959ac7dca871c72f5086e980f494904113",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gdistinct.sthlp",
+    "size_bytes": 6897,
+    "sha256": "8defdff3174a45053f9bcadc3fc6b23e12adc21a973662a3e499fab804434a9a",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gduplicates.ado",
+    "size_bytes": 10828,
+    "sha256": "353b82cd258071048bd499514a97fc652ab489c1abe7a607e0506aefe489ae69",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gduplicates.sthlp",
+    "size_bytes": 8828,
+    "sha256": "aa507cf547709c1c84168d356e03db82eba579df72f7e5281d9181dce8ea5e76",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gegen.ado",
+    "size_bytes": 35794,
+    "sha256": "09aa92bbab72795bba2dcd7ea4bad0879bf76299cd19ab7303dd2126b3e136da",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gegen.sthlp",
+    "size_bytes": 16491,
+    "sha256": "e2686428775efadafe3030b1fb8af04cb18cb4e457f2b3c5d2102c7970a1dcfd",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gglm.ado",
+    "size_bytes": 625,
+    "sha256": "8d73a7a54feec0f60b3190aa6446fdc524ea266c66608695e131471ea460ebf0",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gglm.sthlp",
+    "size_bytes": 9702,
+    "sha256": "44c978909325e491b03dc705306316d4bcb5b8fbff31513b9f09b36069374f7d",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gisid.ado",
+    "size_bytes": 2279,
+    "sha256": "5aaf1119722b49980d85946819c9942d855334c067c7bcdf1790bf5b51fd676b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gisid.sthlp",
+    "size_bytes": 4016,
+    "sha256": "6eb1883b54e38b066aa3018669c71db60f93ce1e9e1314b9d1c80e916907e2d9",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/givregress.ado",
+    "size_bytes": 652,
+    "sha256": "9ee0081215ce1a1fddc0967cc18386838c150cfc264e005e3f107925a27c8c1e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/givregress.sthlp",
+    "size_bytes": 9016,
+    "sha256": "ce77232e1445ce9401eaa69cecb3908f9991a138a65ddffe28db0ceed42254ec",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/glevelsof.ado",
+    "size_bytes": 8592,
+    "sha256": "be087ac17936252c95770e1035ab3ccd3b575107ec6de3791b4c75c54d5bd8fe",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/glevelsof.sthlp",
+    "size_bytes": 12479,
+    "sha256": "e4321d5286798c8384b9d1096970eb5024746b6095e5f2b661a59fdd5eb3d769",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gpoisson.ado",
+    "size_bytes": 663,
+    "sha256": "78a7385646de8888d1627fb8f6da932980e81b9f9126a9407e515657d573580a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gquantiles.ado",
+    "size_bytes": 20345,
+    "sha256": "8bf668791bdc8445811b4ce078b7673b9a183798369484fbd9d3d3a8d400c977",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gquantiles.sthlp",
+    "size_bytes": 17634,
+    "sha256": "e7ececc37f085bcfd290cc03906830cbbcccbb8568d8373f6ed7665da759d7d2",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/greg.ado",
+    "size_bytes": 557,
+    "sha256": "233c877a5a22cc281cc67f96589bd51b50ac4203a1bd1b03d5379d6e93bd3107",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/greg.sthlp",
+    "size_bytes": 9060,
+    "sha256": "e5b8a39d033b302486ee8257de3ddc363525c18cd05aa64b5964a9c24913f84b",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gregress.ado",
+    "size_bytes": 16218,
+    "sha256": "de1615bc2f6fa478781268fae658538f6a4667a57721064dda9f02a3d3d76950",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gregress.sthlp",
+    "size_bytes": 9060,
+    "sha256": "e5b8a39d033b302486ee8257de3ddc363525c18cd05aa64b5964a9c24913f84b",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/greshape.ado",
+    "size_bytes": 97878,
+    "sha256": "8480237715a6b6433b983acaacffe873b9cf39c5059ca3029df7511d57ce9702",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/greshape.sthlp",
+    "size_bytes": 11734,
+    "sha256": "b7428671757f87be41a3a6da1f644f2b466f7ce7e706b33ed1e67f38d0416249",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gstats.ado",
+    "size_bytes": 9128,
+    "sha256": "2bff86fa8036d0fdb282c0ba1437076dc2338d648cc153d384b00ee6205e7611",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gstats.sthlp",
+    "size_bytes": 2875,
+    "sha256": "5d668a6b5febda89097538036b5c082f339a92d0cbb87db2c0e70ad759cd61e6",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gstats_hdfe.sthlp",
+    "size_bytes": 9324,
+    "sha256": "101cc9299ca53f7a1aeab736f9d7a4556731d6db78a5cf37ca74dfc46993a0b7",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gstats_moving.sthlp",
+    "size_bytes": 12120,
+    "sha256": "b73d2bbe544377241cbe2d13a2118d50b669636d99ae3e5d687f091578985e31",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gstats_range.sthlp",
+    "size_bytes": 12120,
+    "sha256": "b73d2bbe544377241cbe2d13a2118d50b669636d99ae3e5d687f091578985e31",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gstats_residualize.sthlp",
+    "size_bytes": 9324,
+    "sha256": "101cc9299ca53f7a1aeab736f9d7a4556731d6db78a5cf37ca74dfc46993a0b7",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gstats_sum.sthlp",
+    "size_bytes": 13704,
+    "sha256": "57ebaf04dbc4ce4bc300e4e6f1814a0a8d30b16175766c476e502beeabe186a1",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gstats_summarize.sthlp",
+    "size_bytes": 13704,
+    "sha256": "57ebaf04dbc4ce4bc300e4e6f1814a0a8d30b16175766c476e502beeabe186a1",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gstats_tab.sthlp",
+    "size_bytes": 13704,
+    "sha256": "57ebaf04dbc4ce4bc300e4e6f1814a0a8d30b16175766c476e502beeabe186a1",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gstats_transform.sthlp",
+    "size_bytes": 12120,
+    "sha256": "b73d2bbe544377241cbe2d13a2118d50b669636d99ae3e5d687f091578985e31",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gstats_winsor.sthlp",
+    "size_bytes": 6590,
+    "sha256": "6c5d66c9c7023a8a817be709e1275af65aa2d87fcf6e72e226063905f02beac1",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gtools.ado",
+    "size_bytes": 35510,
+    "sha256": "263f37e30fd20aebd29f7dc6d68694d767e8dcdc2e237a6f37fe6027cc5c8f58",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gtools.sthlp",
+    "size_bytes": 10043,
+    "sha256": "3e13607e0845eaf6d744f467167e207f15c1fcebdc07384038f81e493023ca9e",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gtools_macosx_v2.plugin",
+    "size_bytes": 1260816,
+    "sha256": "683bdb8e39633f83f0926f96118e3e02ad6d54a11d4ad9e27bea5a84e99a442a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gtools_macosx_v3.plugin",
+    "size_bytes": 1260816,
+    "sha256": "59471e69102052c0f4c4a3402574128b653edcf22d30d64930b1f8548210c1f5",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gtools_unix_v2.plugin",
+    "size_bytes": 601904,
+    "sha256": "5f9548ae38e3a78eb13ce6b4f8b1ba49c8378ddb53391e172d3b6a80f5d14b6a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gtools_unix_v3.plugin",
+    "size_bytes": 601904,
+    "sha256": "2ebbaf07924f681b6c8eb45872d80564946abeb70874e892358c97670827d4f9",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gtools_windows_v2.plugin",
+    "size_bytes": 910061,
+    "sha256": "1f06c17030d64310e3f9ab9c89792b2aff22f57c1da1afd142fe86c480257c52",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gtools_windows_v3.plugin",
+    "size_bytes": 910573,
+    "sha256": "d621d307471ed8376caa0a5ca488c45665b5d53ffa679e103c06e5d7dd6a9d4d",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gtop.ado",
+    "size_bytes": 1021,
+    "sha256": "24d006688043dfe40d03fe7d73dd7271241a58d117719c1ca492fd13575c32c5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gtop.sthlp",
+    "size_bytes": 16318,
+    "sha256": "aaaf31dc64d3c255a59148ca16757ef440e383924a0f7341864dd368007f1e8c",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gtoplevelsof.ado",
+    "size_bytes": 14334,
+    "sha256": "685c9f6cf4f37b8854ccbe57e013ebcf857d0b3dda9599e25d0bd0c059fae9e9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gtoplevelsof.sthlp",
+    "size_bytes": 16318,
+    "sha256": "aaaf31dc64d3c255a59148ca16757ef440e383924a0f7341864dd368007f1e8c",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gunique.ado",
+    "size_bytes": 5917,
+    "sha256": "12d3435dcf8910fee5b12cf2ef90d5a20f0199b327e9c6291e62d1c463dc9156",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/g/gunique.sthlp",
+    "size_bytes": 5670,
+    "sha256": "0072ee7ecf2a20935db89fdeff4e400b7edf2ca5cd6329b76cf5c1c29e8ccf8d",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/h/hashsort.ado",
+    "size_bytes": 3413,
+    "sha256": "fd0560f278e88f09d8a22ca60b292646b5d0c8bb6cddce12568da4bbd5a21ec8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/h/hashsort.sthlp",
+    "size_bytes": 6498,
+    "sha256": "6816f4ae851bd919e2210e60c8350d599544da0fe459c0f17963561f5d472b30",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/j/join.ado",
+    "size_bytes": 18451,
+    "sha256": "34a6141b43e66a25982f9514bdb8721a167091508a525114449db1648da3b18a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/j/join.sthlp",
+    "size_bytes": 9349,
+    "sha256": "015893b534060334efeca44aa84f676128357adefeda2e0e8e6be48598eb600e",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/l/lgtools.mlib",
+    "size_bytes": 234080,
+    "sha256": "9d46cfe88bb2096c6fb90912ec2c67404625f4cbc9c50f03c38f6651163b7e2b",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/l/local_inlist.ado",
+    "size_bytes": 1680,
+    "sha256": "c4540d6ef1c85d2ea2fdc5e9eefcfaf767f9eb2a2cc40cf3e2e5e019714d71c3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/l/local_inlist.sthlp",
+    "size_bytes": 1165,
+    "sha256": "9912ba9a104be9c6130beb5a387582c6296e3b8d8bf1a3fec935d92d836af100",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/m/ms_add_comma.ado",
+    "size_bytes": 703,
+    "sha256": "62c404231453f13f968e7780823d3235e7c3695b72ac1dbe28275478f2e6e208",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/m/ms_compile_mata.ado",
+    "size_bytes": 6805,
+    "sha256": "4a316f4e00e00cef93d5cfe151308e1a128a1551fc908dd47efe6406ff00ab26",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/m/ms_expand_varlist.ado",
+    "size_bytes": 1623,
+    "sha256": "b862f7ba8f490dc1931b7dda7a37e6d6c9fd6cff9435d378b61da0e353bd91ca",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/m/ms_fvstrip.ado",
+    "size_bytes": 5209,
+    "sha256": "b272704336522f4ea707948549b542d802ab3eb257c3ad2341a1c543685a51f5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/m/ms_fvstrip.sthlp",
+    "size_bytes": 3348,
+    "sha256": "cfe5988bb044628ab33795b04816a5492a8c92917cdf5c7734779d85cbb873dd",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/m/ms_fvunab.ado",
+    "size_bytes": 1134,
+    "sha256": "a4f47474e6d4cead0cf05cf75fd4fa6c36156e997fc2a8aa6584c122bc934900",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/m/ms_get_version.ado",
+    "size_bytes": 1882,
+    "sha256": "c20215fb7583cac63083464ef18b402d8382686c7c4c8cec05caa6b5a6ca9d91",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/m/ms_parse_absvars.ado",
+    "size_bytes": 9364,
+    "sha256": "98bec7d062b656cfc6818d49b6130af151b76798c33cd7031469fc5125ffe2cc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/m/ms_parse_varlist.ado",
+    "size_bytes": 733,
+    "sha256": "bdb27378f1524d332cca571674c4e48c52a3138ee8183aa56bbebadb38cde48f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/m/ms_parse_vce.ado",
+    "size_bytes": 2295,
+    "sha256": "cfb46333fed466e2ca66acbd474e7dc58d84b1cb7fb04b4b2e443dfacbfbf935",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/r/reghdfe.ado",
+    "size_bytes": 29406,
+    "sha256": "d19841e9ee11ac3cd73525cb4fb7de5b463a19961e9fae1fbabf6696558da4ed",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/r/reghdfe.mata",
+    "size_bytes": 193276,
+    "sha256": "453c05ca0cd01c7f4601ca54407d8afc93700b93d0e2c966a9d2a8771dbddd8f",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/r/reghdfe.sthlp",
+    "size_bytes": 46099,
+    "sha256": "bf6ee427715774300e2dbc198520b9ec69eeb6ed89647979118290b46c243734",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/r/reghdfe3.ado",
+    "size_bytes": 171012,
+    "sha256": "06ae4682ad1421c08dfa520dc98609141006602192d9703ab147310c0aa1db5b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/r/reghdfe3.sthlp",
+    "size_bytes": 47324,
+    "sha256": "54bdd8cd01fd4273978d989e29e310d5158461fc72edd874272da5cfbb42d62a",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/r/reghdfe3_estat.ado",
+    "size_bytes": 762,
+    "sha256": "9e9ceaa020bdfd1f6803e671531f162a5194440f14330f4c0fe629d8a878b73a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/r/reghdfe3_footnote.ado",
+    "size_bytes": 3602,
+    "sha256": "66558aab202a6345540988cf555037794eace5e09a17ddebaacafa0890bfc4ea",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/r/reghdfe3_p.ado",
+    "size_bytes": 2727,
+    "sha256": "422280314dd7dc48b9a3b6238face0abd698f459160918ca2b0195125587b3d2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/r/reghdfe5.ado",
+    "size_bytes": 14934,
+    "sha256": "0ccc39e990efeb8aa6c603ac7feb89bec47ed73d5ace095d13504390cd1baf2a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/r/reghdfe5.sthlp",
+    "size_bytes": 42214,
+    "sha256": "0f9b33f8d36ba36de40e56738f52f7a5ee20aa8296b48d9ae9a699316f1875fa",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/r/reghdfe5_estat.ado",
+    "size_bytes": 885,
+    "sha256": "911cb9a178f13b6b68a9e3757b57880549e53b64ad9e5d3154ea5da7e191774b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/r/reghdfe5_footnote.ado",
+    "size_bytes": 1726,
+    "sha256": "a70ae8289b52d86c28e01fafddb10ef381d922e80da875d4b3907a3dc9fd8d5a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/r/reghdfe5_header.ado",
+    "size_bytes": 4975,
+    "sha256": "df5d665c5f504355ac345e87f8c3b3fe0adced08b73b5d1e51715f1eae2bfba6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/r/reghdfe5_p.ado",
+    "size_bytes": 2353,
+    "sha256": "7b04d29494f2f8d977dc94ffaca701c6b7ec28768066f4cd3b93a5437e89e003",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/r/reghdfe5_parse.ado",
+    "size_bytes": 4518,
+    "sha256": "13662b3579e740e4233700d0f966b4cf7e03f6109a08cacd44e33fcf098cb20a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/r/reghdfe_estat.ado",
+    "size_bytes": 884,
+    "sha256": "c824d5d2ca8e5bbeeb1916cc80afd05554c668467ebed96c7a5ca86b8a5a87bb",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/r/reghdfe_footnote.ado",
+    "size_bytes": 1725,
+    "sha256": "39efcab7ff05fe00ccfa24e2d6e428a216471bacc7896f97d12544aae33602ac",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/r/reghdfe_header.ado",
+    "size_bytes": 4974,
+    "sha256": "1a53b0d4175589540f24d2628f96d9fb7a017f3b531ca22cc24433d2cad107e0",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/r/reghdfe_p.ado",
+    "size_bytes": 2352,
+    "sha256": "ce736f81cfe3cecbd5d5f66c275582ce0d622ea8e67161df8bc7855dfd0b1639",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/r/reghdfe_parse.ado",
+    "size_bytes": 4522,
+    "sha256": "daf083e1222236d0b216a50f69687169e96ada27621d95b186c8f81fec13ca7e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/r/reghdfe_programming.sthlp",
+    "size_bytes": 14982,
+    "sha256": "42cac4353e7ccc2cb4cb9cd2bf8eb9922c5a738722053c586f82e10f275481b6",
+    "role": "documentation",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/_stata_packages/stata.trk",
+    "size_bytes": 10192,
+    "sha256": "58949b69d7917497d044fbafe21ec3f8125ddbf5df8bc896e75e31d973a2528f",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/MM_0_MASTER.do",
+    "size_bytes": 22808,
+    "sha256": "6856c0baafae9daca56326d064053fd9fe646be5c0140b3d487a3efd89cd9369",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/MM_10_PROJECTIONS.do",
+    "size_bytes": 10072,
+    "sha256": "74abc49653aec3899b4fd40d48c256b7e6f25cca688f7144d74e32d7c20327f6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/MM_11_SUM_STATS.do",
+    "size_bytes": 25365,
+    "sha256": "1e53949d79275e716f85a77920504743789cb9daf7d8c55c020e77d6165ecc28",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/MM_12_GAPS.do",
+    "size_bytes": 12238,
+    "sha256": "ad8665ed0621f370d603be85d365520b8f596dece83ea3e0fbb0a9900aa9753d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/MM_13_ANALYSIS_MODEL.do",
+    "size_bytes": 39054,
+    "sha256": "2b73f895e2b79b808e2fda814986b93502698c0fef9d25bebac82e8208d202b8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/MM_14_ANALYSIS_DATA.do",
+    "size_bytes": 53514,
+    "sha256": "c8e576ea5012166e1608cfc83182fabd768e7c80bb9e4a30d3da344093ae99bd",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/MM_15_FIGURES.do",
+    "size_bytes": 63271,
+    "sha256": "33043edf6cb5480ffa7a3fe1a814b74e125efa3a4f9df57bcbf0eea31a95a16e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/MM_16_TABLES.do",
+    "size_bytes": 91881,
+    "sha256": "af57a918c0c1e67ae4a5696119d562853b3c5c155ba9050302de93f05dce0588",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/MM_17_TEXT.do",
+    "size_bytes": 45541,
+    "sha256": "08b95ae952efe6dac914bbeebd00db4c54c4898f36d6c43b563e8b44774a4824",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/MM_18_SIMULATIONS.do",
+    "size_bytes": 5283,
+    "sha256": "d460c4f2819807850dcbd71c7790420707faa94071238ef161e146fd188ce93f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/MM_19_COMPILE.do",
+    "size_bytes": 28473,
+    "sha256": "b0e76a67f6a6f113a82361d18a5f415d55150b866c66990e9b819d735a47f892",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/MM_1_SELECTION.do",
+    "size_bytes": 16358,
+    "sha256": "d198fab5f7a5b58cb2a43e45a4336b084c4c403089b5d4da531ab634c011cdd0",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/MM_2_CONNECTED.do",
+    "size_bytes": 4379,
+    "sha256": "9c5e0ea8ad830f7f214509a75a3d11f98c811c849bc4b6d859b9db5221d838b2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/MM_3_AKM.do",
+    "size_bytes": 29755,
+    "sha256": "ebccb0b3cf556e76645a7ae1311cec95e8afd38cc38dec572729c317c844b9e4",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/MM_4_RANKS.do",
+    "size_bytes": 12396,
+    "sha256": "1cfe086ccf61d8fa0dc6bca969bb6c2f1fb93369871bcdb975ac1e5bcf6ddc63",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/MM_5_LAB_PARAMS.do",
+    "size_bytes": 15673,
+    "sha256": "45923dd4cae956abb372bb9d26a03ac9eb1e0b763b31e5cdba05c1ff01301072",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/MM_6_ESTIMATION.do",
+    "size_bytes": 10831,
+    "sha256": "12eafb96fe6d7e54612da3ae49fd1bf6ea7e56848ed08cf1ed7fe17a1a2db8ea",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/MM_7_FIRM_PARAMETERS.do",
+    "size_bytes": 18815,
+    "sha256": "164845f4b68f83199620811c21def8279bcf8a67863f1ab624e065d22eb42663",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/MM_8_POST_EST.do",
+    "size_bytes": 6794,
+    "sha256": "ee4d803e1adc2b2d1166efcaa27677b280658b7b920784c1a4c0bb3f23225e23",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/MM_9_COVARIATES.do",
+    "size_bytes": 9427,
+    "sha256": "b696995e37559848443b834b86b239d1f7be0a26117a874a25fa4420c18e7f01",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/MM_AKM.m",
+    "size_bytes": 29066,
+    "sha256": "9c813b903478e7491423563a83238ddcc273e6be075fe957b30f1114e438ff08",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/MM_AKM_KSS.m",
+    "size_bytes": 20630,
+    "sha256": "b39e0c7465024aff155dc88494b2e6df57bd0a78266faeb3ec8c658307f707eb",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/MM_CONNECTED.m",
+    "size_bytes": 9598,
+    "sha256": "94945b9a5ab9828eca8895f0e1b1182facca141f961861eb04c1f43246561ac4",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/MM_CONNECTED_LOO.m",
+    "size_bytes": 9581,
+    "sha256": "896988053e8ce720640f8c99b0d41d953f4092b8dddd0f2e3d4dbbb6d157835c",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/MM_FUN_ADJACENCY.m",
+    "size_bytes": 2066,
+    "sha256": "ea22dda4c3df1ade9ed68d9e9364f99f04dad8308557ad55f45f54325620b3b7",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/MM_FUN_CONNECTED.do",
+    "size_bytes": 5994,
+    "sha256": "064712213472a8406fc644cc98ee18eb121c3dcfd915e0d6e39c2aedd59796ca",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/MM_FUN_PROGRAMS.do",
+    "size_bytes": 11396,
+    "sha256": "f35d57dd625ec23ccf27f0ca5debae615ea4dfdbca1ebe0067c0b8ffa9f78352",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/MM_PAGERANKS.m",
+    "size_bytes": 8218,
+    "sha256": "8a81140d357959de78e3218f07ca9a5364a5777bec32ea3d7ef975a0d80bf582",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/paths.txt",
+    "size_bytes": 110,
+    "sha256": "8f7ebb71fe9a3cbb6831b4c923a001860eaae9dcdb69f3bd195443f54244d42d",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data/data/time_stamp.txt",
+    "size_bytes": 19,
+    "sha256": "3d6cee6e34c7034fdb0de6c7d031260f9363ad5ba7d088e59ec1cc6f54fac28e",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/data.zip",
+    "size_bytes": 14880976,
+    "sha256": "4cfe18db5e3d1964594acc1a2bd0c9e40d6bda3523d84ae3141c265f07a0b8e5",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "41294dfc2c929073e81881c492293f51532af338e39df2e74dad43b4e203fa38",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/estimation/do_estimation_men.m",
+    "size_bytes": 6360,
+    "sha256": "f47111c8dc3fb10269a60434f45dbd0285d54b1d696127073b149e08e8ac6375",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/estimation/do_estimation_women.m",
+    "size_bytes": 5999,
+    "sha256": "befd151c66b05a7752e3191ed65286898d2adf8d2913c22e023e31bf99cb0ea6",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/estimation/do_read_parameters.m",
+    "size_bytes": 4039,
+    "sha256": "95517972ab1a21beb9be54a9547b5f16b8e9fda9e572fd1b116c651a220999d2",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/estimation/do_robustness.m",
+    "size_bytes": 3867,
+    "sha256": "18062e3098e870d88631acd76969d34b4cc8bb28af0ab5f5e56df01f48554fac",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/estimation/fun_calculate_b.m",
+    "size_bytes": 2428,
+    "sha256": "f311355b8dbce4dfda31a3ea47468cb4041ed67e079050df25d811138ce3eeeb",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/estimation/fun_estimation.m",
+    "size_bytes": 9632,
+    "sha256": "9d0c4c14e89e7c75abc06a1e16054c85ac53f6b641073bdf356602b1f48a0f47",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/estimation/fun_estimation_heterogeneous_delta.m",
+    "size_bytes": 11101,
+    "sha256": "3fb933a35ef597dbef261cf9cb996a755dfead435fe13396d29bacbf899f6222",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/estimation/fun_estimation_robustness_men.m",
+    "size_bytes": 6791,
+    "sha256": "5224b731caec17b75ddf4c65bf07e57f1cae9f443e9deea3ac36831bb649419c",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/estimation/fun_estimation_robustness_women.m",
+    "size_bytes": 6008,
+    "sha256": "61a04281107bcc7d590050f18b66d366cee3a59fcf351a659987f5f965af948e",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/estimation/fun_import_data.m",
+    "size_bytes": 4307,
+    "sha256": "5ffe3cd5975186b16134363fe2f6dbe2b1ec8899a761b33459d0f007f5a33c65",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/estimation/fun_mycov.m",
+    "size_bytes": 2149,
+    "sha256": "7b791cb6f24151b2f9180c56e5f150a1bd07dffe596411442fe562b1934d938c",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/estimation/paths.txt",
+    "size_bytes": 110,
+    "sha256": "8f7ebb71fe9a3cbb6831b4c923a001860eaae9dcdb69f3bd195443f54244d42d",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/estimation/time_stamp.txt",
+    "size_bytes": 19,
+    "sha256": "3d6cee6e34c7034fdb0de6c7d031260f9363ad5ba7d088e59ec1cc6f54fac28e",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/solution/do_counterfactuals.m",
+    "size_bytes": 4215,
+    "sha256": "5073fd99deda49dfe95d01ee907cc5611bb51264ac24f6a16323d66edda33ba6",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/solution/do_simulations.m",
+    "size_bytes": 4062,
+    "sha256": "8afe92200d610a7d0d44b79325719f4609584d4d469cca31636b89276f129e8d",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/solution/fun_draw_distribution.m",
+    "size_bytes": 16200,
+    "sha256": "ab7fa386cc0dba6c9cdd827045a20437a054cae178e21cc79c42cd7d6d473ed2",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/solution/fun_golden_multi_correct.m",
+    "size_bytes": 3083,
+    "sha256": "c366d16b04838a2b188f6d4ef607ea229e51b9672f85f562345a70d1cf6d1c96",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/solution/fun_model.m",
+    "size_bytes": 42184,
+    "sha256": "c8b62fc4c2be4897eb7c3a106e22833bb3a5bfb997f9f83754eae2dfa6356da6",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/solution/fun_model_GG.m",
+    "size_bytes": 33795,
+    "sha256": "e65a5d16116fa0c206d30175e5f0a70cad6811d7d08372288a46bc330c921abb",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/solution/fun_model_helper.m",
+    "size_bytes": 11114,
+    "sha256": "e1c7ef84aaa0747444dd354213950a1e2912fea32af82da9d09367d6776fa54f",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/solution/fun_montecarlo_DGP.m",
+    "size_bytes": 19403,
+    "sha256": "be0a7171044ac2d9e5d127e7423f80168956b17a13a23d9501280877f60609b8",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/solution/fun_montecarlo_table.m",
+    "size_bytes": 19979,
+    "sha256": "2416a18179f01e7235481790ce075c6696d116e965ce4a4fff36e0face142fa2",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/solution/fun_mycov.m",
+    "size_bytes": 2121,
+    "sha256": "ee04c41c2bc31d2cfadd9b03dcc47ee7d235da9f2e759d2c88cc72945c77e722",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/solution/fun_simulate_model.m",
+    "size_bytes": 58883,
+    "sha256": "faa2915ef4bcaf0ad880e882165a9bc273449b9fcfa69de06abb906a7fc4bb3b",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/solution/fun_solve.m",
+    "size_bytes": 6989,
+    "sha256": "c242af29b6d69cb99fe8722333180eb960aa8ade72220fc618333d30e33ea192",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/solution/fun_solve_equalamenities.m",
+    "size_bytes": 41638,
+    "sha256": "64ed1261bbb51cef082ea348de241a21051434e3ea15e847f06e833f46e77be8",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/solution/fun_solve_equalhiring.m",
+    "size_bytes": 26594,
+    "sha256": "4a0ce5f78d8f832cb0536b5262f98dbae898a4c68a05f6133cbc5f220eb1f478",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/solution/fun_solve_equalpay.m",
+    "size_bytes": 43844,
+    "sha256": "bdb6837465205657f1e8bc6a1481ec30700f8b21d75d8d8ac4475c3c868dbd5f",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/solution/fun_solve_system.m",
+    "size_bytes": 7919,
+    "sha256": "19e6a50076c323bb564c88f35809278afde4d9ce4ed2a05c8eed22cc483e63fd",
+    "role": "code_matlab",
+    "language": "matlab"
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/solution/paths.txt",
+    "size_bytes": 110,
+    "sha256": "8f7ebb71fe9a3cbb6831b4c923a001860eaae9dcdb69f3bd195443f54244d42d",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/model/model/solution/time_stamp.txt",
+    "size_bytes": 19,
+    "sha256": "3d6cee6e34c7034fdb0de6c7d031260f9363ad5ba7d088e59ec1cc6f54fac28e",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/code/model.zip",
+    "size_bytes": 116715,
+    "sha256": "31cd43aa3eacf3e5d91b8ef402921d115434c977cdf39d39f629b4bd0fb8a19f",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/cpi/IPCA_IPEA_13February2019.xls",
+    "size_bytes": 38400,
+    "sha256": "f141af7462808658ca6b18a3703e3a881f462e4a12a9a3062eca8111bde71bb6",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/fx/fx_data.xls",
+    "size_bytes": 22016,
+    "sha256": "5e75f3f79eff3b4152b1507b5c1afeb652b2a1396584d45a802edda17f6b30fb",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/ind/ind07_5_to_ind95_5_official.dta",
+    "size_bytes": 8413,
+    "sha256": "9c0bc4d32d0a0e21d3a891b25b32399c3666ccaad070ffa8de9d57b682e3ee94",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/ind/ind85_2_to_ind95_5_official.dta",
+    "size_bytes": 2673,
+    "sha256": "a9b206ff4f1118c702ef81280467ec274dc4933df32f62a455fa94bdf78f6685",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/ind/ind95_5_to_ind07_5_official.dta",
+    "size_bytes": 7685,
+    "sha256": "89d6716cfe54cd7eb949a3c697c7ffa30a6c4e105a10d446492c1e5d349625f2",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/ind/ind95_5_to_ind85_2_official.dta",
+    "size_bytes": 6223,
+    "sha256": "d128b37d34123fe9c601664751834db60339b36ce0ef9b38bb01455e950076c8",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/matlab/guesses/guess_F_policy_equalamenities.mat",
+    "size_bytes": 4201,
+    "sha256": "3686c497291be2d505e0b3fdb0ced69ce8a4f498ceb23e6581c0ec08320c9185",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/matlab/guesses/guess_F_policy_equalhiring.mat",
+    "size_bytes": 4248,
+    "sha256": "53a47805e1b5f16d332f24fa07cc869455d00cf7de87dd4b85ae7f971012e501",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/matlab/guesses/guess_F_policy_equalhiring_public.mat",
+    "size_bytes": 4261,
+    "sha256": "9bd6eec87205ecd6fbff6b8e18163f76a267e75470a80202ab41b547b2ce502a",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/matlab/guesses/guess_F_policy_equalpay.mat",
+    "size_bytes": 1801,
+    "sha256": "0bf8b36ba1614f37636190407faf96a77c6d575402b6eeaea336371a4c8f9d84",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/matlab/guesses/guess_V_equalhiring.mat",
+    "size_bytes": 238,
+    "sha256": "46c8681655e3a449b8920cd469b540b4ca4124a3e66d8dfb51b9657a57435d49",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/matlab/guesses/guess_V_equalhiring_public.mat",
+    "size_bytes": 238,
+    "sha256": "49d89d90825550f3bc3637d27e06fa323b3bbdca8e3cdca0de4cd32abc417396",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/matlab/guesses/guess_V_policy_equalamenities.mat",
+    "size_bytes": 239,
+    "sha256": "0478838db917809ddd06b1e2de373447ddfd8c5da9434576b938ec0b440a22e7",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/matlab/guesses/guess_V_policy_equalpay.mat",
+    "size_bytes": 239,
+    "sha256": "8c2ee0a830a584e60bc566e37fbcc2ff2a9ee571856f863a323f16aac9cc49f8",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/matlab/results/policy_function/amenities_endo_policy.mat",
+    "size_bytes": 1639799,
+    "sha256": "f217c1683ca2a660cb3989bedb65f0b4b30c91fccc48be46466ceaba76b50258",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/matlab/results/policy_function/amenities_endo_policy_equalame.mat",
+    "size_bytes": 1742865,
+    "sha256": "ca1e7131683b3e8e0be7f5f8ce86c062753e2b8fb4a263d9450ff63cbb239120",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/matlab/results/vacancy_cost_constant/moments_baseline_amenities_equal_mean_GE.mat",
+    "size_bytes": 1303,
+    "sha256": "635fbdf5d5fbeccefbe0b822a9a8a2de26fcad7caab1873a97ac0ffa0defe706",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/matlab/results/vacancy_cost_constant/moments_baseline_equal_amenities_GE.mat",
+    "size_bytes": 1305,
+    "sha256": "7eb81e87ec7d227d00ad1ac1baa903615cfeacb6d765fe8ecd9ca7bf3a882c91",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/matlab/results/vacancy_cost_constant/moments_baseline_equal_lab_params_GE.mat",
+    "size_bytes": 1351,
+    "sha256": "67612feacb0bab22326debd452d224f1a498dbac8154653403e2388e85dcbd5f",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/matlab/results/vacancy_cost_constant/moments_baseline_equalhiring_GE.mat",
+    "size_bytes": 1349,
+    "sha256": "cf69bf03809768ec42fa988b5ed7c0b44c02a8e42f623eeb204dba1dc9aadb26",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/matlab/results/vacancy_cost_constant/moments_baseline_equalhiring_public_GE.mat",
+    "size_bytes": 1351,
+    "sha256": "13f14810201370f207af070b201c3de127a3992013930a6aced909c4eb82f01b",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/matlab/results/vacancy_cost_constant/moments_baseline_equalpay_GE.mat",
+    "size_bytes": 1293,
+    "sha256": "67b82a18dc79bfb401436395d23d02db9fd96fd1f18de6bea5b8357b612f1aca",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/matlab/results/vacancy_cost_constant/moments_baseline_GE.mat",
+    "size_bytes": 1376,
+    "sha256": "04fa9aa843a58d78f94e2dedb55eb4c49b25323304d64df2a42ec045e4830aec",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/matlab/results/vacancy_cost_constant/moments_baseline_nodifference_all_GE.mat",
+    "size_bytes": 1332,
+    "sha256": "841b1b4c03bbb96db07c5cde65e4e7857dcb278beb4b54ea0826e1737c8d5c48",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/matlab/results/vacancy_cost_constant/moments_baseline_noz_GE.mat",
+    "size_bytes": 1318,
+    "sha256": "f2fd2554394c94b2784d449f7f35e91b23c95b50fc9812ca1d68d7f147ff450f",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/matlab/results/vacancy_cost_reset/moments_baseline_equal_lab_params_GE.mat",
+    "size_bytes": 1340,
+    "sha256": "8a93701b8f69bee009eef6b7df0046ac4d852ede9383e093f09a2a97370d2fa0",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/matlab/results/vacancy_cost_reset/moments_baseline_GE.mat",
+    "size_bytes": 1376,
+    "sha256": "779bf26f73dc88922c9d69d61f7636ef01f22b3a87dd6bbea4d8a0d8e5aa40b7",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/matlab/results/vacancy_cost_reset/moments_baseline_nodifference_all_GE.mat",
+    "size_bytes": 983,
+    "sha256": "3615d84bb545dc35f0c86cc95ecb0e4c284a082d5c5d86695cf6efaba1d92ccc",
+    "role": "data_matlab",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/mw/minwage_nominal_IPEA_13February2019.xls",
+    "size_bytes": 88064,
+    "sha256": "6b4da10ab730df47409f24cb7819b7dffe61fba8dd393f151b13530597d4e9e0",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/occ/occ02_6_to_occ94_5_official.dta",
+    "size_bytes": 16019,
+    "sha256": "f36dc9e7e78052d2e5d4a045f60edc43cde8402c8f42301dedf1c947d1b4aefb",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/occ/occ94_5_to_occ02_6_official.dta",
+    "size_bytes": 20387,
+    "sha256": "1868c9e0ff39fb450c20a03d06451bed6db2589880564393ff4555b2a8e2f9ff",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/occ/occ_bra_to_occ_us.dta",
+    "size_bytes": 371358,
+    "sha256": "049a18b2fb0bb8b7888c129eb28f2d203ccfd99fc8a891f4c21f20c14f3597d3",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/occ/occ_us_to_skill_tasks_contents.dta",
+    "size_bytes": 74180,
+    "sha256": "1ce8cac59ae412941e003c007b4688d0aaa25adbc4512690d1d30784765cdc42",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/inputs/orbis/bvd_orbis_historical_bra_sim.dta",
+    "size_bytes": 9648331,
+    "sha256": "870d2f68f0406b4ccc58e9054324be22ad757c8bf7395458d913be9ecb7190a8",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/LICENSE",
+    "size_bytes": 1068,
+    "sha256": "5ee267aa1291f1b1c18e395422d3ddfc6553c0821280619d9547a357e5f7cf7f",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/paper/0_abstract.tex",
+    "size_bytes": 740,
+    "sha256": "bca66760fe005284ad593305fed889cb5cbf6102a914f763cdbb3550482e9fe0",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/paper/1_introduction.tex",
+    "size_bytes": 16432,
+    "sha256": "31255a8edfe0e791ab1c14e77ed3968001cd1afa031e762340f942f796808ce7",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/paper/2_data.tex",
+    "size_bytes": 5953,
+    "sha256": "1f3768d984391afc432ec872cbdf193e88a47e8c45176fd11a865f5149d522b1",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/paper/3_gaps.tex",
+    "size_bytes": 16047,
+    "sha256": "599284b5af2f819fc9fb9991662b2c777d8b6ac6fa5195ceeea563689aeff209",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/paper/4_model.tex",
+    "size_bytes": 30422,
+    "sha256": "2b1802c016a5289c1dd0bae7500cc12805e023770b2fd4c143935d3209dabccd",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/paper/5_identification.tex",
+    "size_bytes": 29394,
+    "sha256": "240acdb5d851d5548e5b86a314d4d05f28be53ba9845a320bce504589c60dea8",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/paper/6_estimation.tex",
+    "size_bytes": 18934,
+    "sha256": "3e7ebb2d2eafdb89368ba8e5a89e7300cfd860c824c9cffcab9f5b26db80de3d",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/paper/7_structure.tex",
+    "size_bytes": 19384,
+    "sha256": "7979eadf9476e6ec233d28e715e8422844a3a3a848dfb7bb192775e558632b81",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/paper/8_counterfactuals.tex",
+    "size_bytes": 11407,
+    "sha256": "3822b5d714aa6ddbf86e796485ef8c4f83d4fc7e09ce36bd01e071560acf4a3d",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/paper/9_conclusion.tex",
+    "size_bytes": 2872,
+    "sha256": "50186ec130e29de313b8da47aca4c32baface46b31e6e63380b7edee7ac6bf9c",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/paper/A_appendix_data.tex",
+    "size_bytes": 4235,
+    "sha256": "da76c1462fae7c3caa31501199db164d15ffb6793737462d8bfc2810e11bda1e",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/paper/aea.bst",
+    "size_bytes": 23105,
+    "sha256": "5f9a77e159c26a73e093e945f9d92d1e9a130e91e75e6aef88b511d513aba180",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/paper/AEA.cls",
+    "size_bytes": 43335,
+    "sha256": "388e8fcef75fc9dbde983e6f3c3b4302ee12223fb032a70982030be6bc0f4fcf",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/paper/B_appendix_gaps.tex",
+    "size_bytes": 9125,
+    "sha256": "1324ac070cd30c642baeb51cc6580011ef7aac86540b1c17be134e70a6e56d3d",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/paper/C_appendix_model.tex",
+    "size_bytes": 53337,
+    "sha256": "88eca03c9e0f6c8cbba50d2ea49310ee27fea1596a03e25a12ed46d0f0816d14",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/paper/D_appendix_identification.tex",
+    "size_bytes": 90768,
+    "sha256": "2d457a4970dd48edc0538e6221fc7b5b8ea68860e48698a8bdfa64ece1f2ae12",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/paper/E_appendix_estimation.tex",
+    "size_bytes": 48557,
+    "sha256": "94092b315918402e4266d8a72426404a8481200a7eaeabc4c44fdd68c899716d",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/paper/F_appendix_structure.tex",
+    "size_bytes": 17323,
+    "sha256": "78243f36c2e9cfdd5f2f297b1d7ac782ac188dc18ac0ab8c705b638929d2844b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/paper/G_appendix_counterfactuals.tex",
+    "size_bytes": 18323,
+    "sha256": "bdcfed5b21c23c8c897d45bc749900ffc312ee99ce641fede07eddc42d17d83f",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/paper/MM2025.bib",
+    "size_bytes": 43044,
+    "sha256": "e42ceff31d9f8f167fa3009a70ff317a3a8e780e8080a4cead449c670a052c0b",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/paper/MM2025.tex",
+    "size_bytes": 10787,
+    "sha256": "47f9021216a17b25e6dbb0a22430326c2fbcf0a975a19e37263afee5474e4d59",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/paper/multicol.sty",
+    "size_bytes": 25075,
+    "sha256": "4e0f90452dd6b447f90fb2b5aa7cb108d39f1cf213d0bc7c962f97086733b135",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/paper/setspace.sty",
+    "size_bytes": 21972,
+    "sha256": "780a631839fd0503fde899d07c30fda47b6c6542f2a495500f7114c41a721cf4",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "MM2026-main/README.md",
+    "size_bytes": 134174,
+    "sha256": "2a97fb876afd5a35f7f849eb0e8af44a39f031697030141a999b6ef83300308e",
+    "role": "documentation",
+    "language": null
+  }
+]

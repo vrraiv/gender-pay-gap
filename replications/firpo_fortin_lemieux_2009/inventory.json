@@ -1,0 +1,170 @@
+[
+  {
+    "relative_path": "autounion_conqt_boot.do",
+    "size_bytes": 1562,
+    "sha256": "5aaeb05aff6eb7420b34ea9ad2230a9fa3435c936773fcbcdfbce7f114a343f9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "autounion_riflogit.do",
+    "size_bytes": 7772,
+    "sha256": "fe38561be2c234c5e37ee78e49585564260e9e2d5f724436b449b81104a4e21e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "autounion_uqr_boot.do",
+    "size_bytes": 3993,
+    "sha256": "6b47bc3ddb55070eedfe0ecbc8ee40d5a8e1501f4d6fd9c0b019542f3e3448af",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "men8385.dta",
+    "size_bytes": 22428599,
+    "sha256": "3d78a7a61b27714ab815e2c99d314d0a1e2dc6470dde88a6c98d9f78cf16282c",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "npmen8385_05.do",
+    "size_bytes": 3605,
+    "sha256": "3688b13fa41898caa9b3ee24b327620fff3c11879b00a6c607e3e45e05bd186a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "npmen8385_10.do",
+    "size_bytes": 3296,
+    "sha256": "5fc56ae72ffd39ff4ce31e57656fb3cf07d496bdac8f5f89ec08f44a8a1a025f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "npmen8385_15.do",
+    "size_bytes": 3261,
+    "sha256": "febfbf3eeb198a1c161dc81421448b88429e1827bf9fe03f8d73568db6f2a1c3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "npmen8385_20.do",
+    "size_bytes": 3180,
+    "sha256": "afca5039593f03c8a670b58100373c9e20ee1c1a228cc3d7b31dfae9095eaf92",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "npmen8385_25.do",
+    "size_bytes": 3064,
+    "sha256": "0b41660400948c64c174f06e90341159d9b0a0955df08c27af1a9e550f0bc941",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "npmen8385_30.do",
+    "size_bytes": 3030,
+    "sha256": "487d2821c7a4bee140564964718fba4a21dc0005e84777a26258112f686748a6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "npmen8385_35.do",
+    "size_bytes": 3030,
+    "sha256": "e76964ed979ae77c722b5a18735a157b031c62207c1e5791beeb0562eb857cd0",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "npmen8385_40.do",
+    "size_bytes": 3048,
+    "sha256": "b9bf46d6e2259c2b4e4abfb7c89156dc4b3d220a85c684b12987358bcfa5c396",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "npmen8385_45.do",
+    "size_bytes": 2968,
+    "sha256": "49e8f2bbae53f24e9cb561f9d90fe62def2cc0a00255e0e6009d61b0b34c956e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "npmen8385_50.do",
+    "size_bytes": 2986,
+    "sha256": "5c05bbb8b75d2a26aa0699b293dcf17b31ff760b6ad3a0bdfaceb5d32f4e07be",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "npmen8385_55.do",
+    "size_bytes": 2852,
+    "sha256": "064808619603eb6265ce9b9cfcb9dce1c81755cc17157d6366e7520a947d38fa",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "npmen8385_60.do",
+    "size_bytes": 2928,
+    "sha256": "6d85df0cc5531ed5e2a9cc97fdbd1b9ce13a6d39ca903fb36137fb5f7e6865f6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "npmen8385_65.do",
+    "size_bytes": 2938,
+    "sha256": "8f08883bf99a0f1dd57573ca62c2301f28779c2bec545b11823af8b2ecf963f1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "npmen8385_70.do",
+    "size_bytes": 2952,
+    "sha256": "01061f6ece2c1b29354d5143d89e0963f7b0e105065cd08c3e68e1b0f5acd2bc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "npmen8385_75.do",
+    "size_bytes": 3009,
+    "sha256": "3f62ab1e4f71fc23fa424a39846c95de4ad1872c6875fb07f20c57dfcb0d4ae1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "npmen8385_80.do",
+    "size_bytes": 3023,
+    "sha256": "11dcfd701ca1b0ffe48320303b4a323e2cbfe9d9abfda2f018226bf3e6a6f60f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "npmen8385_85.do",
+    "size_bytes": 3049,
+    "sha256": "d1315903723aa9fbff91d4cbacc9378a9470874b536478cdccfd40b5306d9b86",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "npmen8385_90.do",
+    "size_bytes": 3133,
+    "sha256": "4b51e35bf71d977c7d6e35ab98ff7756eb4bc7e3a8495aa9dae0d8308a81941a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "npmen8385_95.do",
+    "size_bytes": 3518,
+    "sha256": "e2363c12cedf71809d80e5bda4a69273f9238508fcf1028b6ebccf6b8607ec53",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "readme.txt",
+    "size_bytes": 1903,
+    "sha256": "298bc44f5c95c2810b61a13c290d859319efa700a9dfeba563fdf8df7a96ed19",
+    "role": "documentation",
+    "language": null
+  }
+]

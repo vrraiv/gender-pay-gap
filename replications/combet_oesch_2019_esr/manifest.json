@@ -1,0 +1,44 @@
+{
+  "study_id": "combet_oesch_2019_esr",
+  "title": "The Gender Wage Gap Opens Long before Motherhood: Panel Evidence on Early Careers in Switzerland",
+  "authors": [
+    "Benita Combet",
+    "Daniel Oesch"
+  ],
+  "year": 2019,
+  "venue": "European Sociological Review",
+  "doi": "10.1093/esr/jcz009",
+  "archive_source": "OSF",
+  "archive_url": "https://files.osf.io/v1/resources/cnb4f/providers/osfstorage/?zip=",
+  "archive_doi": null,
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier3_code_audit_restricted_data",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "CombetOesch2019_AddFiles/CombetOesch2019_AddFiles/Do-Files/0-Master.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "coefplot",
+      "estout",
+      "esttab",
+      "oaxaca"
+    ]
+  },
+  "required_datasets": [
+    "swiss_tree_shp_panels"
+  ],
+  "retrieved_at": "2026-12-31T23:20:25Z",
+  "archive_filenames": [
+    "combet_oesch_2019_osf.zip"
+  ],
+  "archive_sha256": {
+    "combet_oesch_2019_osf.zip": "42a57143beb540e6b2af74f171c4685fc81aad6e3ef773c58ad550d5bad8ea15"
+  },
+  "total_files": 51,
+  "total_bytes": 19481196,
+  "notes": "OSF replication package (osf.io/cnb4f) containing 19 Stata .do files (Oaxaca-Blinder and coarsened exact matching) and Swiss educational credential coding crosswalks; TREE and SHP microdata require FORS researcher registration."
+}

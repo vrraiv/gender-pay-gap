@@ -1,0 +1,50 @@
+{
+  "study_id": "gonzalez_zoabi_2026_restud",
+  "title": "Does Paternity Leave Promote Gender Equality within Households?",
+  "authors": [
+    "Libertad Gonz\u00e1lez",
+    "Hosny Zoabi"
+  ],
+  "year": 2026,
+  "venue": "Review of Economic Studies",
+  "doi": null,
+  "archive_source": "Zenodo",
+  "archive_url": "https://zenodo.org/records/23685216",
+  "archive_doi": "10.5281/zenodo.23685216",
+  "license": "cc-by-4.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "replication_Gonzalez_Zoabi_1/codes/0_setup.do",
+    "replication_Gonzalez_Zoabi_1/codes/1_data prep.do",
+    "replication_Gonzalez_Zoabi_1/codes/2_analysis.do",
+    "replication_Gonzalez_Zoabi_1/codes/3_appendix.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "coefplot",
+      "estout",
+      "ftools",
+      "outreg2",
+      "rdrobust",
+      "reghdfe",
+      "require"
+    ]
+  },
+  "required_datasets": [
+    "spanish_ine_birth_ecv_timeuse"
+  ],
+  "retrieved_at": "2026-12-31T23:19:55Z",
+  "archive_filenames": [
+    "replication_Gonzalez_Zoabi_1.zip"
+  ],
+  "archive_sha256": {
+    "replication_Gonzalez_Zoabi_1.zip": "c7e152104f0fdd1f97e363307279ad6d1ca8b23eee5bd8e797979fe66419c638"
+  },
+  "total_files": 73,
+  "total_bytes": 559163502,
+  "notes": "End-to-end push-button Zenodo replication bundle (record 23685216; 73 files, 559.2 MB unpacked) containing 37 Stata .dta and tabular extracts from Spanish INE Vital Statistics, ECV, and Time Use surveys alongside master Stata scripts."
+}

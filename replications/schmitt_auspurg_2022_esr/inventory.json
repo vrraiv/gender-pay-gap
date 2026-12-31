@@ -1,0 +1,30 @@
+[
+  {
+    "relative_path": "PT-GWG-0-ESR.do",
+    "size_bytes": 10256,
+    "sha256": "8e254fb51f3d76d1ce68c729051df3a0f824c2702f636dfa2b2432ce318df8f7",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "PT-GWG-1-ESR.do",
+    "size_bytes": 42247,
+    "sha256": "3eb009a9ed81fcaa77f0d90b007bd2dc0e9bb1ba58945ce5297a1de1855de793",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "PT-GWG-2-ESR.do",
+    "size_bytes": 92622,
+    "sha256": "39455525e8a06c8be8c8aaf5d7b7ef9e560538fe53142102404d4b924bd140d9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "PT-GWG-README.txt",
+    "size_bytes": 2108,
+    "sha256": "27d1ff7025341069f89fb8d807d18c8ab383f803cc7a51aa5fba32a4a1254701",
+    "role": "documentation",
+    "language": null
+  }
+]

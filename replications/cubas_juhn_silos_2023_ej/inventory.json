@@ -1,0 +1,1682 @@
+[
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/appendix/.Rhistory",
+    "size_bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/appendix/data_for_tableA7.csv",
+    "size_bytes": 29292,
+    "sha256": "aba27fd6c645295558cdd70657f0b7387987b32cbe60614aef784106b4cc04ed",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/appendix/tabA5-A6.do",
+    "size_bytes": 4587,
+    "sha256": "2b0dd22fb7a88ec3bc4cbb209c31314d360ee168fb7739c51c2b104eff8f8a48",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/appendix/tabA7.do",
+    "size_bytes": 828,
+    "sha256": "f118750bbce690dbc154e9d0c4d08efc5da22c81498576085f13779ef18d3c4a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/appendix/tabA8.do",
+    "size_bytes": 5996,
+    "sha256": "7f5c03cd17bad0031a3ade16d221fb6fdfeadf4f0aed93cc1361d704ea8ad945",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/appendix/tabA9.do",
+    "size_bytes": 6100,
+    "sha256": "103136652624e884ad704078a87d8a9e43dbc3a0b49c0395ab9f7643219b279d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/appendix/tableA2.tex",
+    "size_bytes": 4340,
+    "sha256": "bd1b57ad5d0635086b2d099dec39de30a52b4b6025ba42bfa3074a7bdc82863c",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/appendix/tableA4.tex",
+    "size_bytes": 3241,
+    "sha256": "734244d67f480e2f44ec37361922eb770ad418eb84584def93bf3539d5e553c9",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/appendix/tableA5.tex",
+    "size_bytes": 1861,
+    "sha256": "815172294ed007c3e347fc45f58d269e6925a4b0e4220fa59341a587d5b3ce2b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/appendix/tableA6.tex",
+    "size_bytes": 1861,
+    "sha256": "b7d225024cf1de35845404b312bab26c58cbb781f15ebba7ea218baf27ddbab5",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/appendix/tableA8.tex",
+    "size_bytes": 4083,
+    "sha256": "c8af1cb60fd9d5faafcbea9c3c9a7bc8f586375ffdd8772dda205ac4b9712bc0",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/appendix/tableA9.tex",
+    "size_bytes": 4083,
+    "sha256": "38293f43a58d221306605e4bc79f8a8fbd210a31beece4957eafbcbd3d3c0b61",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/document_data_new/document_dta/2_1_atus_extracts_raw_0314.do",
+    "size_bytes": 671,
+    "sha256": "147edf385c5086420a15a17745440b2f2bdc8cc75fe98fd3cd11335763ad1283",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/document_data_new/document_dta/2_2_atus_data_1_merge.do",
+    "size_bytes": 264,
+    "sha256": "d0c1a414613b61aa39471f14e8ac4bf4f15ea9abe0fac901532bf3cfd3ab0dd1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/document_data_new/document_dta/2_3_atus_data_1_occs.do",
+    "size_bytes": 207,
+    "sha256": "c2aa48f42764f042eda031960e7f4b8f5724058377a6bab00450f70278d9480a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/document_data_new/document_dta/2_4_data_2.do",
+    "size_bytes": 1199,
+    "sha256": "19d8c92685a5aa3327886b554436cfd0b170f0aa37a60f9728f13e1b0c349266",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/document_data_new/document_dta/3_br_cr/3a_br94.do",
+    "size_bytes": 2657,
+    "sha256": "1e0c8d650293154409c42bf32370398d23b3427250b8798b7fcdbede33452f94",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/document_data_new/document_dta/3_br_cr/3b_br563.do",
+    "size_bytes": 2727,
+    "sha256": "ca67fe54ed47cc5eedfdcdcd778a63db832a25bd4ecffc802478df2bbfd36611",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/document_data_new/document_dta/3_br_cr/3c_cr94.do",
+    "size_bytes": 1366,
+    "sha256": "af9641fb82043a2ad58953a0715043396cdcc5869293a1006d62bf1a6fcc54f6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/document_data_new/document_dta/3_br_cr/3d_cr563.do",
+    "size_bytes": 1321,
+    "sha256": "24001e649f0e3e7e8bf2156dd6127c08a0558c1600a8b6e1f9486cd95c8adab6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/document_data_new/document_dta/3_br_cr/3i_br22.do",
+    "size_bytes": 2677,
+    "sha256": "3d7f8205d2edb83902dfa80bfb2bb3dd136359cc5ba6d58a3a06a81c58ad4097",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/document_data_new/document_dta/3_br_cr/3j_cr22.do",
+    "size_bytes": 1353,
+    "sha256": "d471439e48247aa2be944ab3ddbe34fae1d9d584eee20d3c7f1667092ccb5f9c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/document_data_new/document_dta/4_spouse.do",
+    "size_bytes": 1387,
+    "sha256": "d15a212fda0758c534b19a5e698d56a397c0571af47b5e963618822f57f2d214",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/document_data_new/document_dta/5_data_5.do",
+    "size_bytes": 303,
+    "sha256": "6c19072a7cc51f4a1d845842d5916d54816d63602bafaa628a752a66bf415764",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/document_data_new/document_dta/6_regression data/6.2_ratios/ratios_94_563_22.do",
+    "size_bytes": 1156,
+    "sha256": "2061a06685afa74c19db7d9cd96831282db663fe740da00e84056cfc678d8e4d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/document_data_new/document_dta/6_regression data/6.4_avgeduc/6.4_avg_educ.do",
+    "size_bytes": 873,
+    "sha256": "81271f75c4781c4e2a9fc7595e3eac49c3234b6e1e08b021c39854a55c97cb3a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/document_data_new/document_dta/6_regression data/6.5_male_overwork/6.5_male_overwork.do",
+    "size_bytes": 1762,
+    "sha256": "523ba3b763913a3a86987f4724b2a86af98a70cd73b0b54fb7952c989ad7b3ac",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/document_data_new/document_dta/6_regression data/6_a.do",
+    "size_bytes": 544,
+    "sha256": "a1f6cf57d220e65d5fe8c138ea898e0b91bec1dd344ab6fbc8e47c838f7493f6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/document_data_new/document_dta/6_regression data/6_b_reg.do",
+    "size_bytes": 903,
+    "sha256": "0116f6231e22010514d566e86aa97561d7dd4b492db8e62df25eb64d39475e30",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/document_data_new/hcare_detail/f1.do",
+    "size_bytes": 1417,
+    "sha256": "e1ed3747d78d2167fa1f29a17904f846372f6bd21aa2129a3ab9bb7115555d2d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/document_data_new/hcare_detail/f2.do",
+    "size_bytes": 340,
+    "sha256": "67848a9c6d502c71e9c6996f505c9ab0784b7c7116192965e8807a85d247f6da",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/document_data_new/hcare_detail/f3_a.do",
+    "size_bytes": 1017,
+    "sha256": "58ca6889e4ca0be5f8cddaa52419868ea1ca4034a98ddc2011151158a1259286",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/document_data_new/hcare_detail/f3_b.do",
+    "size_bytes": 1474,
+    "sha256": "55956c6291f229f61738b5abf97470193e511d544f5cd7cde77959ca7c7065b2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/document_data_new/hcare_detail/f3_c.do",
+    "size_bytes": 1120,
+    "sha256": "4911d408982ef4f7839b2325ae29a82a6c0f664925f2c945d9843c309548e0d2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/document_data_new/hcare_detail/f4.do",
+    "size_bytes": 243,
+    "sha256": "4e4dd489902f0918c95127581be43814ba0cde505763967dc2f38c3877619ff7",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/document_data_new/hcare_detail/f5_matrix.do",
+    "size_bytes": 650,
+    "sha256": "b4561a4f8c4782ca3ca18db767612f71f747545b56a085d9a35811c2fb1ffe2c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/document_data_new/hcare_detail/f6_hcaredetail_matrix_0316.do",
+    "size_bytes": 666,
+    "sha256": "6dfe7947ade5a0876a0576c4fb885a6630593f1b14bd2ae671caa3a0d7a5d1e9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/fig1-4/1.fig1-3.do",
+    "size_bytes": 4292,
+    "sha256": "afae96a6ce060218a9f22e9d3c8afb83218f9820c0eece6f56e8779b0ff0da22",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/fig1-4/2.fig4_563.do",
+    "size_bytes": 5415,
+    "sha256": "c02206dd65968fd9a6431750d408fbecc10b1e66a83e20370b6e62f5ab0ac918",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/fig1-4/fig1.eps",
+    "size_bytes": 15829,
+    "sha256": "645fae8e38fc6dfd31f052c4f031f4da959770fad6b79f77c819550e4d5ece69",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/fig1-4/fig1.gph",
+    "size_bytes": 6202,
+    "sha256": "038147f34895dc05c66d60ca68c5081b6a34e6a5c95c3362b6ef8b5390449755",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/fig1-4/fig1.xls",
+    "size_bytes": 6656,
+    "sha256": "d36d5c264d5dda9c5c23f2ab3b6a4153bd424078a59ba872790d14c7bbf18d66",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/fig1-4/fig2.eps",
+    "size_bytes": 27035,
+    "sha256": "6a9353b427f83f45c9821c7f078c544d67fefb5d8957370d80b338ba7a3ae02e",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/fig1-4/fig2.gph",
+    "size_bytes": 16481,
+    "sha256": "d0f81a25fd67a17422539f326db09e5322a8df7a4a534a932ce13e448015ed6e",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/fig1-4/fig2_3.xls",
+    "size_bytes": 9728,
+    "sha256": "4fb5f4d491d5e64cb7768b9a28795c08c80389950f34f2669d78d81472d8d853",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/fig1-4/fig2_a.gph",
+    "size_bytes": 7239,
+    "sha256": "439d32b30be57386e2f4ae3dedc207d8b2f89bfa3f2800b33e13a0f04d072085",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/fig1-4/fig2_b.gph",
+    "size_bytes": 7247,
+    "sha256": "b2b747aa390645d3f7927344217d6317b4efc7ff2c506d07d79769e34dc43c98",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/fig1-4/fig3.eps",
+    "size_bytes": 27934,
+    "sha256": "a53554d6f42eefe6072b5bd1b9493c90cc9d6376a00a1aea8015800ec7b98667",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/fig1-4/fig3.gph",
+    "size_bytes": 16617,
+    "sha256": "aa0bfd6128e4ce2e7f856f0d747047464f3748c4daa9b4310e5f59c07a65a39c",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/fig1-4/fig3_a.gph",
+    "size_bytes": 7324,
+    "sha256": "15b60e6a87d55ae8b1f90beb5c892d5b5d85df589cb46618b556dece7c3ec3e7",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/fig1-4/fig3_b.gph",
+    "size_bytes": 7327,
+    "sha256": "df539126227bea5c6870fb5c03f58393b2071a88172ebaa94006fc0841f979c2",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/fig1-4/fig4.eps",
+    "size_bytes": 102311,
+    "sha256": "33dc5bd013cfa91f0036110d711196de22e7641bd1b73447cf6b02c0fcb4eb89",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/fig1-4/fig4.gph",
+    "size_bytes": 85399,
+    "sha256": "e67ecfd709a8b8ca69583db34031d6d507325195bcb64aaf2904886c51c4a847",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/fig1-4/fig4_a.gph",
+    "size_bytes": 9768,
+    "sha256": "98b23244cf49928809c7af0abacd6a76e22d0cc5f0ebb268ee48ee1b0eedc174",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/fig1-4/fig4_b.gph",
+    "size_bytes": 9768,
+    "sha256": "89b9cfe76832ee4cfb558b235838580a537f65d09982b203a861ac07d45ca05e",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/fig1-4/fig4_c.gph",
+    "size_bytes": 9803,
+    "sha256": "2184429c4dc823ede769d2d2cbb6fba34a63200f3472e7e0eee0e3e68f6613a1",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/fig1-4/fig4_d.gph",
+    "size_bytes": 9816,
+    "sha256": "b25837d526ee6157d1ce1f03e5e5d301f3f8ad0540ec6e278ebd3da83f9a5e0d",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/fig1-4/fig4_e.gph",
+    "size_bytes": 9870,
+    "sha256": "94696b99bc6216a9b5a0e1117098d27402b502095cc30a2e08d5fb3db9d7f7a7",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/fig1-4/fig4_f.gph",
+    "size_bytes": 9771,
+    "sha256": "9fcca9e3268b47ea4de4a8fd40ac06f62495104868e38da6f44ce465accac593",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/fig1-4/fig4_g.gph",
+    "size_bytes": 9864,
+    "sha256": "f92917eb53eaf6c28888e40224b4097e6c3dc2f70175128e0c786dd5f8865be1",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/fig1-4/fig4_h.gph",
+    "size_bytes": 9802,
+    "sha256": "f3f0bb5583aed037a47fad18df836ab6dfacb8f876f1fb4458b314285753209b",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/fig1-4/fig4_i.gph",
+    "size_bytes": 9887,
+    "sha256": "6bc6ca814e6620e0112d67e4cf296dc6b833265dd2ab45f667b62c682c241e83",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/table1-2/.Rhistory",
+    "size_bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/table1-2/3.tab1-2.do",
+    "size_bytes": 4860,
+    "sha256": "3a6905032c8b8a000beed5391ef71795de508fd449623e6f77516ba894f88c5c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/table1-2/table1.tex",
+    "size_bytes": 1393,
+    "sha256": "5c2be947fbdca5e8ba573f375f291b959cd66e105210a5982c2e7fe739b6f626",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/table1-2/table2.tex",
+    "size_bytes": 1398,
+    "sha256": "b7af567e82d5f3aea048d4f2981097f185826acd57c27b672da1e2231b77e312",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/table3/.Rhistory",
+    "size_bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/table3/4.tab3_hhcare_detail_reg2.do",
+    "size_bytes": 8602,
+    "sha256": "a0fb1de6c02d973b3f58f70cc6e6a778eca13036fc335b264010dfd7981f454c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/table3/table3reg.tex",
+    "size_bytes": 2940,
+    "sha256": "83eca001867974b9bdd4deeb968bb3b86b06fec0cf51a0c3f130c88012d7384d",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/table4/5.tab4.do",
+    "size_bytes": 3175,
+    "sha256": "155bf1a11af466b1b2bc16bac5f9fcef9a59a659b3e0d1c6db1127551e4a0911",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/table4/generalizing_soc.do",
+    "size_bytes": 321,
+    "sha256": "83dbe4751df7a2c10427e2566f17da7da97e05e8de85a6f164b819ce06ef5309",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/table4/main_code_to_2002.do",
+    "size_bytes": 10387,
+    "sha256": "14dbe7591e3ec3e4ae746e11cea792b0b2087ebe1040110a2460a6f08d94885a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/table4/table4_corr_vals.smcl",
+    "size_bytes": 2494,
+    "sha256": "d2846cbfc81eee107084ac493a19c67e0bc05c0e86f8f0ad4b7310010ee68a61",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/table6-7/.Rhistory",
+    "size_bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/table6-7/6.tab6.do",
+    "size_bytes": 7272,
+    "sha256": "f8ade91cbd9790e089285735dd7b73ba6db100e853f46c41d340efa03ce6741e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/table6-7/7.tab7.do",
+    "size_bytes": 5207,
+    "sha256": "e903ecff925a2b6af95c2489e1c0372014f1f597a4535eb5b1e4a11710d600d8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/table6-7/regs_ONET_563.do",
+    "size_bytes": 1153,
+    "sha256": "fba8bffa3f312652618db835d2c58a040ef4a5d315ce0ef9e99a15d6894d1cba",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/table6-7/table6.tex",
+    "size_bytes": 4083,
+    "sha256": "c19743b34995daa1b34820edd3eae0ee40c0679e4718977303fe073b00580266",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate/table6-7/table7.tex",
+    "size_bytes": 1835,
+    "sha256": "38e96ce2e8ea938eda0598c230592a7f86153692a229cecb5c924acedcb8f5fe",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_atus/1_matrix.do",
+    "size_bytes": 5978,
+    "sha256": "7803c20d54072a925af8207fcc05a34483eb92fce3382501df4708797696cd91",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_atus/3_matrix.do",
+    "size_bytes": 1896,
+    "sha256": "91c4fcd1360c5bbd569accf30c5573c0ba67c6e6ad2da1c00b81d9954955c4f3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_atus/5_matrix.do",
+    "size_bytes": 189,
+    "sha256": "b63c0eee091c8cccabc5b7bb226b1a85f79398abb2cc8c7eb2df7041f4878492",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_atus/6_matrix.do",
+    "size_bytes": 265,
+    "sha256": "36541c5fac35dbf0d5dc3cf5a38e484da99823bc09bed3a3cc07d260a8fd5574",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/.RData",
+    "size_bytes": 46217,
+    "sha256": "07e53d791e5c14275dfb68e2677167bfd8236dc6dbb5ce14c1e0adab3b203044",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/.RData",
+    "size_bytes": 1254,
+    "sha256": "23f2ac0b62e344b90df8067359ea7a10b2646d36af11abc2af1192fa9c04ffde",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/.Rhistory",
+    "size_bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/fig1.eps",
+    "size_bytes": 15829,
+    "sha256": "645fae8e38fc6dfd31f052c4f031f4da959770fad6b79f77c819550e4d5ece69",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/fig1.pdf",
+    "size_bytes": 6023,
+    "sha256": "9d758277c81cab21d67aeb66163910af7d2261d69350af2a0716b33f11506b45",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/fig2.eps",
+    "size_bytes": 27035,
+    "sha256": "6a9353b427f83f45c9821c7f078c544d67fefb5d8957370d80b338ba7a3ae02e",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/fig2.pdf",
+    "size_bytes": 8067,
+    "sha256": "05660f09949a0c9faf822faa33ca5e5f9b6aa6870b3d7c5a2164c7aa58f88477",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/fig3.pdf",
+    "size_bytes": 8049,
+    "sha256": "ecead1d179aadcfba8e0bc2f8b28355523aa1f8fc8284c5b80b0ffef3cf04bed",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/fig4.pdf",
+    "size_bytes": 20248,
+    "sha256": "2f7acbaaa97ecbcfb15cb81068a2a5f66218f18b076fa569b26753ff873397d0",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/figure5.pdf",
+    "size_bytes": 5201,
+    "sha256": "0b3239459a505ce19b7964b1ed617efc5bcb269366f4185443221922f2f07385",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/figure6.pdf",
+    "size_bytes": 5747,
+    "sha256": "9a93d47db532f07661ac68c32ce693178afc902b8f0e07bb7e3e19bf9c3eebc4",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/final_model_tables.aux",
+    "size_bytes": 8846,
+    "sha256": "78a4e24cf6c7f711b08079fcb59511a5e34486b4b132537ac3e5c7a217073837",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/final_model_tables.fdb_latexmk",
+    "size_bytes": 17366,
+    "sha256": "045968123a6892af943dc21bbd88c5bc6d449990e7c60cfe207a7ecda64ad50e",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/final_model_tables.fls",
+    "size_bytes": 72322,
+    "sha256": "47c1329ae0955910748f507a8fedb195a566d5d32fbfcc8327b0588b9983a540",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/final_model_tables.out",
+    "size_bytes": 52,
+    "sha256": "ec037b90b101cf0a896428631e1e9ef0deaa59c7c06d9eb811ca8aadbbe99341",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/final_model_tables.pdf",
+    "size_bytes": 177917,
+    "sha256": "fda5a54597f07dab4958cf6392d0fcb4b59065072fb5130ed40d86ea00f84162",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/final_model_tables.tex",
+    "size_bytes": 4118,
+    "sha256": "19ccc9cde9e09cb92d146a2a61a2434429fbcbbe492d1ecb3bafdfc8dde5d0ca",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/fix_tables.R",
+    "size_bytes": 10668,
+    "sha256": "9c7fd8d76b19288feb57f77284d7b6110b5c0d688fa9c980a4d82366a9a7dba7",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/generate_figures.R",
+    "size_bytes": 2564,
+    "sha256": "638dfce7ee46a3e3e96b06f48f2d670a50e9410895b5a01df112b98c654a037a",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/generate_tables.R",
+    "size_bytes": 48903,
+    "sha256": "bafd105f0921a4f7dede60a87b2ecfb61c28678d79d8d5100433cd973656235a",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/get_numbers_table_4.R",
+    "size_bytes": 1022,
+    "sha256": "e5b4cfbcdee8c321c6078c250369a85970a5a9d797694332864dde90ce167e49",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/psid_penalty.pdf",
+    "size_bytes": 5643,
+    "sha256": "de2e47cbecca12f1bcc97af11e85d8e140f3bb51f18fe477f147cc551bbe4e26",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/table10.tex",
+    "size_bytes": 3824,
+    "sha256": "35e281e162f7fc0d99d791186a1617e284057135143feb377d8b99560a7c1eb4",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/table11.tex",
+    "size_bytes": 1082,
+    "sha256": "4da2c984cb94266c017846dbad8c1d1ae1227607a36d5a0e15dbbfdc418ce79b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/table12.tex",
+    "size_bytes": 700,
+    "sha256": "667186abb36e76907c3d913203cb6fafb519b197fc97da893aa818253bfa3b48",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/table1_fixed.tex",
+    "size_bytes": 2069,
+    "sha256": "61b6bf7af0a7662f329f80ed402f9c9bce78ef8f7b88c83da3f89930e724ee2c",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/table2_fixed.tex",
+    "size_bytes": 2074,
+    "sha256": "742f1df58c8c31ebe91273cdd26442d91acfac7017b72d14989bc4afab443be8",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/table3_fixed.tex",
+    "size_bytes": 3785,
+    "sha256": "21d0247b9104fe804c2f851fa5c4c955c2b648afbd3aae5a42c2475eb4c51fa2",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/table4.tex",
+    "size_bytes": 1819,
+    "sha256": "0786cb2c5c5ec6fb4b06a0f03967b05d2144c973ab434c4b8f11e5b37afdfb8e",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/table5.tex",
+    "size_bytes": 1562,
+    "sha256": "e1c2edc7bb6a2d66c0a3a0589e983180119442af2a7baa5280606d7f9086d84b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/table6_fixed.tex",
+    "size_bytes": 4235,
+    "sha256": "b51924513f7a9e9634ed9ee5036625e1f5ca878e7903b0e199277e8e4cf424cd",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/table7_fixed.tex",
+    "size_bytes": 1999,
+    "sha256": "7d6784613c88504f87ec7f7c33d3b787e939c50dd406cdf16a2b096d31031f84",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/table8.tex",
+    "size_bytes": 2903,
+    "sha256": "3a5c864f9296e2191f335cf626874ab83131062d08d5bf57c16abf1889d30ad5",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/table9.tex",
+    "size_bytes": 2462,
+    "sha256": "2dcd42fde395e5b3551e5c5b4bf7ef1062c32095bf7ab76ed4e87f3bf971db66",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/table_4_numbers.csv",
+    "size_bytes": 169,
+    "sha256": "d9d441db130b3c44eb79f031dd23b0c74c9a9bb2e67e3ec030adbf1fe34c9255",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/tableA1.tex",
+    "size_bytes": 1653,
+    "sha256": "e6c4871423f51df31ed066a73f6bffab2e446122cea50446586f923264ee5444",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/tableA10.tex",
+    "size_bytes": 1121,
+    "sha256": "cadb226c7b27f1264375296cfed6d86f40e0f03c8378a206d3aa4fc4a841c6ed",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/tableA11.tex",
+    "size_bytes": 565,
+    "sha256": "e224e72d4061274295307c82f40f1c2c2ed9a03c1783c87e77b840fc0ac1c38c",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/tableA12.tex",
+    "size_bytes": 1132,
+    "sha256": "ee2a675ce6abb8e490efe80621a2ada7763cbfe938748fbe682eef7d6e01826d",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/tableA13.tex",
+    "size_bytes": 711,
+    "sha256": "34c0b4d66362b67fcdf47902c73e2d812d2fb0d84789b691676d033ed740ed73",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/tableA3.tex",
+    "size_bytes": 1346,
+    "sha256": "c187bdc3a00e8f4d8297433677bf3452b2508662d39e0c3e039d0864efe8a1b4",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/tableA5_fixed.tex",
+    "size_bytes": 2488,
+    "sha256": "45fe569905a973f473c0c851c6956bba29797695112fbf6b5ecaa6b4b577db1c",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/tableA6_fixed.tex",
+    "size_bytes": 2498,
+    "sha256": "2e58ceff5e52532d87c070a9f68d4283324b3e1d4a022265dc59f7ae831fbe93",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/tableA7_fixed.tex",
+    "size_bytes": 38861,
+    "sha256": "596b8d1524299435d2a98d29b9d129778f2f91d3bd269e7cd4468098bc8d7dc8",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/tableA8_fixed.tex",
+    "size_bytes": 4214,
+    "sha256": "c54f4a72d131d9a624e4dc0da9b1e6439111cc66782d9d5fc87689c0d128d806",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/latex_tables/tableA9_fixed.tex",
+    "size_bytes": 4130,
+    "sha256": "3ba95c6231dbfa2f472e31deb3a6ac5e2b14d2ec95bcfe7777df694b5ccc7bb4",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/Quantitative_Analysis/compute_emp_moments/.RData",
+    "size_bytes": 60553916,
+    "sha256": "ed442802e771d804877abffce6526eb48a5cf7388e72fb69250ac90f1e320fcf",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/Quantitative_Analysis/compute_emp_moments/.Rhistory",
+    "size_bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/Quantitative_Analysis/compute_emp_moments/compute_br_22occs.R",
+    "size_bytes": 4739,
+    "sha256": "67b00ec0038be10e7d7df4e13d5122ef1fc3919869db5f27418a7dd43dfef5c5",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/Quantitative_Analysis/compute_emp_moments/decomp_gender_gap.R",
+    "size_bytes": 1048,
+    "sha256": "fcca03f1fbcd6a8d1a47b5ec4a8f584087e37eea0be9f46248216a6166c22967",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/Quantitative_Analysis/compute_emp_moments/get_data.do",
+    "size_bytes": 537,
+    "sha256": "7e9352d593db9b75ad3e17f9cf9bb31f21f4e9f1719a03a31ef4edc7f077beda",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/Quantitative_Analysis/compute_emp_moments/moments_byoccs_def.R",
+    "size_bytes": 15965,
+    "sha256": "8fad467b4cf1c9ec50b0b67c013d059d2f95dee0feca33f60bae4ac0da28d900",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/Quantitative_Analysis/compute_emp_moments/reg_data_22occs.R",
+    "size_bytes": 2424,
+    "sha256": "6d86191c366242fb931aedac4cfba1af4c3477faf39cc319da7de9bc898afefd",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/Quantitative_Analysis/model_files/ces_param",
+    "size_bytes": 932,
+    "sha256": "de02aa8cdfc69196fd6a9808b050d3cda6dc3469c14c09e9b2435600f2e06e74",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/Quantitative_Analysis/model_files/main_ge.R",
+    "size_bytes": 10168,
+    "sha256": "f261d02a34ae83f27e9209da0356944f39b6c84585830a938baad245b2c10794",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/Quantitative_Analysis/model_files/new_funs.R",
+    "size_bytes": 3492,
+    "sha256": "ea0eb752c9cda46bc74ab942d77e55f020fa3217dab189f491b4e02dd18e3a1a",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/Quantitative_Analysis/model_files/new_one.R",
+    "size_bytes": 13015,
+    "sha256": "cb2fa322ff0f2351e373a22b18bb4126b255e1e92947d7695919e16b6ed25010",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/Sect_4_Simple_Case_code/results_simple_case_gender_diff_nu.txt",
+    "size_bytes": 403,
+    "sha256": "4d2ad6b91d3e89e4f7fddaaadbae4061522d3b5959766133eb9f9b7659bb59b2",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/Sect_4_Simple_Case_code/results_simple_case_no_gender.txt",
+    "size_bytes": 270,
+    "sha256": "d0422bc9db4fa29e6df82b5d67a6bd73ba332a0f24db0a79a2e5df1f88fc4083",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/Sect_4_Simple_Case_code/results_simple_case_tastes.txt",
+    "size_bytes": 411,
+    "sha256": "bc8d99f5470899d3d661905d4109d79ed716932b88ffba9bf7e38eb203ec093a",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/Sect_4_Simple_Case_code/simple_cases.R",
+    "size_bytes": 2569,
+    "sha256": "d5c96e96a146f6c283d8bd65ba40b3de659b2d788841c9b37285e9dcaaf54717",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/Sect_4_Simple_Case_code/simple_cases_funs.R",
+    "size_bytes": 15887,
+    "sha256": "9fd6c3ca9a3ee69c9a785d0a5fcb5c44e5804a7981a7772e19728024f188fe8b",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/Sect_4_Simple_Case_code/two-earner-households/main_code_ge.R",
+    "size_bytes": 2403,
+    "sha256": "dc41a002caab943a90ba6a763d0b22c57154c1bbd58d17e95d91cee43541f1d3",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/Sect_4_Simple_Case_code/two-earner-households/new_funs.R",
+    "size_bytes": 3821,
+    "sha256": "1cae2d7840c38dc06c6412ee6121514e562666b3a0484ee06c0288079949186c",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/Sect_4_Simple_Case_code/two-earner-households/new_one.R",
+    "size_bytes": 8274,
+    "sha256": "13c6e520afd3962391f2cefd48ff9dfab603e839b935f64d1b33d30058415c33",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/Sect_4_Simple_Case_code/two-earner-households/results_two_earner.txt",
+    "size_bytes": 412,
+    "sha256": "4f93a42582199b73db2e35edf8e3c63a9bedad6fba4bc2c289d44fa5c6e1dd81",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/Sect_4_Simple_Case_code/two-earner-households/results_two_earner_negative.txt",
+    "size_bytes": 413,
+    "sha256": "083eee6b246914520c1345b3a7af5ea4a9180d035366a6e6da6ba4add2adb4c0",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/EJ_replicate_model/Sect_4_Simple_Case_code/two-earner-households/results_two_earner_positive.txt",
+    "size_bytes": 413,
+    "sha256": "ff5a6c6c1f120ce47d2f142a3270169ad52aaf80516dec21e615050ddfcfb414",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Penalty_Appendix/.RData",
+    "size_bytes": 73759,
+    "sha256": "322e4ac8d480e5c957bcae04f5b2e649547d7d095a536fa6d1b26f58d961ebd3",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Penalty_Appendix/graph_table.R",
+    "size_bytes": 5124,
+    "sha256": "33730654d4a6cb6ff4ea263b6dbf398ac9814c0a4ade1f461544b4649f5ed10e",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Penalty_Appendix/penalty_regression_final.R",
+    "size_bytes": 3144,
+    "sha256": "b0ae5e6abd924080fb13a31f3be768e66fff7cccbf1618e4740c66e51f4a6f73",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/Get_ACS_Raw_Data/get_acs.do",
+    "size_bytes": 52280,
+    "sha256": "f7c2ffc8e3ab5770b4ee6d7797c8b369d7f5de4995a91dee3d5205b85edcb64b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/Get_ACS_Raw_Data/get_acs.log",
+    "size_bytes": 56981,
+    "sha256": "5ec1806c1609b25a1d20d1276281a2c0bd083bbf7ca7ef0892f6a3b739af416e",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/Get_ACS_Raw_Data/usa_00001.dat",
+    "size_bytes": 286093971,
+    "sha256": "51ace722383b7b7191d629e5d27f2a354ea492151b61fc98d5d68be6d1d8ae50",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/Get_Atus_Raw_Data/.Rhistory",
+    "size_bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/Get_Atus_Raw_Data/atus_00005.dat",
+    "size_bytes": 2538647,
+    "sha256": "699e29edd12e977b12acdf04922347bb841679d5bbd42b1ab278b01284ace9e8",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/Get_Atus_Raw_Data/atus_weights.do",
+    "size_bytes": 2443,
+    "sha256": "b3afe1746f6052ebcc1ea67d7b43432e9b4ba3f3b59bd9ece314c5089455626d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/Get_Atus_Raw_Data/atus_weights.log",
+    "size_bytes": 3555,
+    "sha256": "933d5d5630d88e0422eda3a070a36164b8e95ec970b6aed02c3215f9f49aff78",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/Get_Atus_Raw_Data/atusact_0314.dat",
+    "size_bytes": 354431421,
+    "sha256": "0127c2a4e27a66c4d3c68b83f966f848e388cac7e780378b539866b775206072",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/Get_Atus_Raw_Data/atusact_raw_0314.do",
+    "size_bytes": 5876,
+    "sha256": "9f2faba638695ffdeb245643485cadceabb806c7dcf57c3768031e6e45c17657",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/Get_Atus_Raw_Data/atusact_raw_0314.log",
+    "size_bytes": 7722,
+    "sha256": "8a29f5585bb2d07a4fb110cf8a66117f55754990d15225464e55b47f2451dab2",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/Get_Atus_Raw_Data/atuscps_0314.dat",
+    "size_bytes": 612249451,
+    "sha256": "93777c9df29aadbbdfdda356bc639dd7259ab16c2277e5f0c8200c9b611f0086",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/Get_Atus_Raw_Data/atuscps_raw_0314.do",
+    "size_bytes": 82082,
+    "sha256": "eb3aeafc59f7347ff03ae22d911839a825ac37994c2e20c60d4c0d10dbaffbaf",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/Get_Atus_Raw_Data/atuscps_raw_0314.log",
+    "size_bytes": 88337,
+    "sha256": "2a1f94e53712801e7bea936838fd984ffcd744d8fb682f26fd5d2511a4cf9d23",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/Get_Atus_Raw_Data/atusresp_0314.dat",
+    "size_bytes": 63895134,
+    "sha256": "5cc9685c8db7252388b996c5c1b500867e60ad0c1c4b1f9eee1f4402f4fcbc31",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/Get_Atus_Raw_Data/atusresp_raw_0314.do",
+    "size_bytes": 33987,
+    "sha256": "4f5bd655b88447d4f326f96be2ae9ad4bf27adc7e11bfac54e7a977c1b871ebe",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/Get_Atus_Raw_Data/atusresp_raw_0314.log",
+    "size_bytes": 38208,
+    "sha256": "eebbc0d0f8b6152b804c61680597e62619dec9fa20f053921623e2e880774f20",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/Get_Atus_Raw_Data/atusrost_0314.dat",
+    "size_bytes": 11569608,
+    "sha256": "f9564c58a814e9eef502ad1f6e24e4715c438989277a5094894be11d475fa416",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/Get_Atus_Raw_Data/atusrost_raw_0314.do",
+    "size_bytes": 1059,
+    "sha256": "d4dd44899ce589fad42ab7484bb4ad55491706e92c7a888351050a5f2d46df13",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/Get_Atus_Raw_Data/atusrost_raw_0314.log",
+    "size_bytes": 2244,
+    "sha256": "3ec7dbfda44d8d80dcac608bf2d6a3b1a9ae18928fe0549a3b314f3d5a668058",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/Get_Atus_Raw_Data/get_weights.do",
+    "size_bytes": 398,
+    "sha256": "0c40048ae6379ee1dedb7f1660bd545f4e5c4ee03c8b1c2f3e386267bda6cd0c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/Get_Atus_Raw_Data/get_weights.log",
+    "size_bytes": 1466,
+    "sha256": "a0a179c1ba455d164656f4b925bdd2a200bc87b06f201fbd348a1b65f6c6a299",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/Get_Atus_Raw_Data/Resp0314_info.txt",
+    "size_bytes": 1044,
+    "sha256": "c2f3a66aac67e14c0801a6eb9bcaae21c9f4f342a125a42d3c67238cbe290259",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/Get_Atus_Raw_Data/Rost0314_info.txt",
+    "size_bytes": 1018,
+    "sha256": "3054c636783d4504d5aba47311ef50bac1f2c05988a36d610718f6b73df46cd5",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/Get_Atus_Raw_Data/Shiftwork_Supplement/setup_shiftwork_raw_data.do",
+    "size_bytes": 189580,
+    "sha256": "df15cf3e7637df114a9cac9e16ee4b322ddad1fad963ed8c236f43ba4cae219a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/Get_Atus_Raw_Data/Shiftwork_Supplement/setup_shiftwork_raw_data.log",
+    "size_bytes": 221198,
+    "sha256": "0e7682053fac7512ecbd650ff7a9d49e9b4a7bdfeb817e0cf9b44a1b3b8eb1d8",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/occ_labels/import_occs_to_stata.do",
+    "size_bytes": 253,
+    "sha256": "f6e4d9b8272cdbb1c648412d7efbf3513b1459f39c991fe4656b875fccc5a5da",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/occ_labels/import_occs_to_stata.log",
+    "size_bytes": 1262,
+    "sha256": "b09cb787fc384f5732219cd21af12e825aa8471e157ab31b7fbdb7bfede8688a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/occ_labels/occs_labels.txt",
+    "size_bytes": 81648,
+    "sha256": "0ed7afabe518a4ce72d5161f570d5b13be4775d01996a75179a941fc642b1230",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/occ_labels_22",
+    "size_bytes": 1000,
+    "sha256": "8adc43ff8b4b35a0e95ab250695049072ac8816cf130a9298e4e2a5a3e4a403a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/10_18_crosswalk.txt",
+    "size_bytes": 44592,
+    "sha256": "aa3779b15b5b6ddcbec3a274df37d951cbe4965be5f4f218b3924d25d8677b2a",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/8_onet_characteristics/1.txt",
+    "size_bytes": 10436,
+    "sha256": "2204ff92777a29d6f6607e239567044e566e6e0ac0a956bc9d40d291eca11522",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/8_onet_characteristics/10.txt",
+    "size_bytes": 10431,
+    "sha256": "ed6fe64550c50b9e4e3e8a873f0df9976b3b0bb8fb02819d15f068973d20ada6",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/8_onet_characteristics/2.txt",
+    "size_bytes": 10434,
+    "sha256": "39efa6755da5fd6ac7042b10297d387f4d1ba93a56190e82b66e8edd3c933095",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/8_onet_characteristics/3.txt",
+    "size_bytes": 10434,
+    "sha256": "69ede42130f5dffc49df9f41ef642d59543d2b18bc97480f6c179cd3d60260de",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/8_onet_characteristics/4.txt",
+    "size_bytes": 10436,
+    "sha256": "5f0f233ae4be27e1b49b85dfc0a9aa1286611d01d392ca2e73917089e28fad60",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/8_onet_characteristics/5.txt",
+    "size_bytes": 10431,
+    "sha256": "b42bbcf250f8113c30b6b4c594055be77c63ff59231d6c1a7d42071faa2bd9da",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/8_onet_characteristics/6.txt",
+    "size_bytes": 10435,
+    "sha256": "6b404b1cb138886448a466123411d4ec42b3b265ee579cd39abc6f87c396c2a1",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/8_onet_characteristics/7.txt",
+    "size_bytes": 10471,
+    "sha256": "5e5bf66739c881be7dc5a533197d6f826948ff12963d99b876deaba03d702c1d",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/8_onet_characteristics/8.txt",
+    "size_bytes": 10431,
+    "sha256": "908fe836baf116ecf3456c6e19d3eab36aec501cb87a3fc159768ebd9d4b7d45",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/8_onet_characteristics/9.txt",
+    "size_bytes": 10430,
+    "sha256": "0df843a48610a52963384e65baf580c407ea19471bd48242e171f7085895d3da",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/8_onet_characteristics/do_10.do",
+    "size_bytes": 748,
+    "sha256": "275c872f39ed70fecda4addcf065e0c3d339a27589d64915df20de44a3a0bf86",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/8_onet_characteristics/do_10.log",
+    "size_bytes": 6257,
+    "sha256": "33e4f8f82e6745a2b918af17fef1d6fb1997d4461a6b659d51bedf30d83523c7",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/additional Onet characteristics/10.txt",
+    "size_bytes": 12599,
+    "sha256": "41720e117ba9443983eef04cb6e70747381c25ba62db5bbaec5d9f99357fdc19",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/additional Onet characteristics/11.txt",
+    "size_bytes": 12599,
+    "sha256": "18a6ca5018dfe817284d62aa046978d78e570f6034f2f7eda4224fb5e266d804",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/additional Onet characteristics/12.txt",
+    "size_bytes": 12598,
+    "sha256": "2a2242e11e4731cd295935e831f03ce59fa7c8c3f127a0755e680c44fb938d66",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/additional Onet characteristics/13.txt",
+    "size_bytes": 12599,
+    "sha256": "ebf0eaa8c15358e5ebb2c63d0597976309bf95d2aacbeea65f0b40386e36892b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/additional Onet characteristics/14.txt",
+    "size_bytes": 12455,
+    "sha256": "646b5142b747714c45dfb2d0134ae96124cc971a997fda2a53583c57c8211e54",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/additional Onet characteristics/15.txt",
+    "size_bytes": 12428,
+    "sha256": "1f30830048fe8b6de06ef7dfa439db859e38ef83498812f05e9a6c6bb0e83526",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/additional Onet characteristics/16.txt",
+    "size_bytes": 12130,
+    "sha256": "84b6da533d6bfce1b6d882a09be49108966fd6dbb074738c0fde68f481a148cb",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/additional Onet characteristics/17.txt",
+    "size_bytes": 12549,
+    "sha256": "83e31f918955495b145e24bd401d0fa3bf5234b8603190156c16b00f907d073a",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/additional Onet characteristics/18.txt",
+    "size_bytes": 12596,
+    "sha256": "82fa569cc63f16be6275636d54e71bc7bd3670878b369d6945ebe75ba3718e03",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/additional Onet characteristics/19.txt",
+    "size_bytes": 12239,
+    "sha256": "c3cc23e89a2c63f3e51ffe57487945e2e985a8600769845131f01b49468fb5f8",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/additional Onet characteristics/20.txt",
+    "size_bytes": 12607,
+    "sha256": "d0ccfb4f86f1c718ba2b907e098c4183cabb2bde814a8a0b9d13349d36aed515",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/additional Onet characteristics/21.txt",
+    "size_bytes": 12599,
+    "sha256": "6544ae7c78192f987065d49b174a39511cdaeecedf98e1ff9004ca09c10b849a",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/additional Onet characteristics/6.txt",
+    "size_bytes": 12598,
+    "sha256": "f520d04462e96ec8886304c99127b06f5216f22312829c08891b7e2dcefef53f",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/additional Onet characteristics/7.txt",
+    "size_bytes": 12598,
+    "sha256": "9e8cf57fdfeee27d79b37c46adb0fbdff1f6f9769d162eef1285b36992005c5d",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/additional Onet characteristics/8.txt",
+    "size_bytes": 12598,
+    "sha256": "9bbab09074c6c323d0d67732051a887db7919fe7ead8097de83c0c61935204c4",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/additional Onet characteristics/9.txt",
+    "size_bytes": 12597,
+    "sha256": "079b305936b4334cd305a1672f6e152d41eb00111630a7ecdc35e15205b4533c",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/additional Onet characteristics/do_additional_onet.do",
+    "size_bytes": 508,
+    "sha256": "2b9dea9ad882af8ce85c6606a12fe307ea59b208975acdeb483e456eb9204026",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/additional Onet characteristics/do_additional_onet.log",
+    "size_bytes": 8108,
+    "sha256": "167ea69ce83cd4e35114facab3c032f659f7e6795cd257908136e47521e0d0ab",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/Basic_5/.Rhistory",
+    "size_bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/Basic_5/1-5.txt",
+    "size_bytes": 12603,
+    "sha256": "cc84ef584c3c10ae6d9a1328b0bfc5c534830652583aec39da4f5924dce4ddfc",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/Basic_5/2-5.txt",
+    "size_bytes": 12586,
+    "sha256": "9ef0c247f0cbdb41a2e05d3274d8f4726498bc00fb660aa1654021f8e8abba75",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/Basic_5/3-5.txt",
+    "size_bytes": 12576,
+    "sha256": "5470c9c22c7354c7631d1317a1a0dd03b90e20f5fd31367e9919d83468b3b7e0",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/Basic_5/4-5.txt",
+    "size_bytes": 12574,
+    "sha256": "5afc17ee1d3c029edb58926b74ee221e913378c4de04f26a3aa05df15b092612",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/Basic_5/5-5.txt",
+    "size_bytes": 12573,
+    "sha256": "005f9eab39fdc1bef96d567147cb6f3b3622cdb8426d12c4a88370415f37ee4f",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/Basic_5/basic_five_merge.do",
+    "size_bytes": 489,
+    "sha256": "f968381e0230768255eafc5ae015acecfbb372ea0e82aa40a3bcba7a1f63e105",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/Basic_5/basic_five_merge.log",
+    "size_bytes": 3710,
+    "sha256": "8ac471d8df4c4db5674292b2ffb8a7176db719bc24fbfba94016cf71db4614c4",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/for_1018_crosswalk.txt",
+    "size_bytes": 32396,
+    "sha256": "2838c6d82f6e4a42f0faf6d9516ea354aecff0d6a810f209f9133a7fa3367bfe",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/nonroutine_and_routine_onet/22.txt",
+    "size_bytes": 13560,
+    "sha256": "02022694bf3f1cb49e916a49036411cf1f5bd0c9fbdd40520aaabd9f6817d089",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/nonroutine_and_routine_onet/23.txt",
+    "size_bytes": 13568,
+    "sha256": "6e2942bc1ec375ab17ba5d9f9455b7b5200c0692a50a3bbbce1eba524c2f8229",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/nonroutine_and_routine_onet/24.txt",
+    "size_bytes": 13560,
+    "sha256": "1a724d883022da8a6582420aa3d940df51422cf33f1b2580af02a126a5127a78",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/nonroutine_and_routine_onet/25.txt",
+    "size_bytes": 13520,
+    "sha256": "60f8b3267411ef60026418e02ab2e747ef889d81f0d52f457a89e06a0c88066f",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/nonroutine_and_routine_onet/26.txt",
+    "size_bytes": 13567,
+    "sha256": "e6491639985bd874f01282e38428f81919c9aef908c528394b5269c1be7d300b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/nonroutine_and_routine_onet/dofile_rout.do",
+    "size_bytes": 387,
+    "sha256": "9189519b169221ddda94b8114b3a8e888f68f3630281b605a04ecfc605970020",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/ONET/nonroutine_and_routine_onet/dofile_rout.log",
+    "size_bytes": 2965,
+    "sha256": "531f29d2363b1d3dcf83e35d5d5c31fbbf182680164cfc052b68b7969f8bd157",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/psid/.RData",
+    "size_bytes": 51963535,
+    "sha256": "47a01ac887aec4afc87802476dfea1ae988bb9389c60e593e1117bcac5417817",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/psid/.RDataTmp",
+    "size_bytes": 18186240,
+    "sha256": "56d42adcc1785c4c5229e5f37eda98af2a08ffcb3a96ec08c1774ef338a8abb3",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/psid/.Rhistory",
+    "size_bytes": 19151,
+    "sha256": "4cc2beb0e4ff105a56be41dd05aa26f58d8cc2418cac010160377a3a6ffd3e7e",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/psid/clean_psid_data.csv",
+    "size_bytes": 4771683,
+    "sha256": "a70a0159ef91c5b75c3408e58ed59c6c40f9c54a38a9912ef5dd05ac246bf2ca",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/psid/clean_psid_penalty.R",
+    "size_bytes": 16375,
+    "sha256": "a6ba915a6dd50b50935045f76b69792536edde3829481beb7ce78b48537a2bb6",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/psid/cpius.csv",
+    "size_bytes": 476,
+    "sha256": "9562e269baeee7229fe78ecf44c6688f2c4f36a441a8bc42c4c4049c0f821cc3",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/psid/dat_psid.R",
+    "size_bytes": 37216,
+    "sha256": "b9dd44f76c9c35b11f894476b3c59704dc38fa38c55cbd064e318057e50e25a9",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/Raw_Data/psid/tableA2.tex",
+    "size_bytes": 3933,
+    "sha256": "a7d14be0c37a58c9e37d6351184fde3c4e72f280d5473d7e6083da780ea93cd5",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/ReadMe.pdf",
+    "size_bytes": 192589,
+    "sha256": "286943fd170510258a4169689311911396ee768b85da8ab920073a06f636d2f8",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3 Replication package/Codes_CubasJuhnSilos/run_EJ_replicate_CubasJuhnSilos.sh",
+    "size_bytes": 6262,
+    "sha256": "992477c42e5b98a0bdcdb72033bb35dbb1457bc415e3ab3f3d220f272f0bed04",
+    "role": "code_shell",
+    "language": "shell"
+  }
+]

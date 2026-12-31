@@ -1,0 +1,45 @@
+{
+  "study_id": "tobgye_feeny_srivastava_2026_wp",
+  "title": "Gender Wage Inequality in Bhutan: Regional and Distributional Decompositions",
+  "authors": [
+    "Sonam Tobgye",
+    "Simon Feeny",
+    "Preety Srivastava"
+  ],
+  "year": 2026,
+  "venue": "Working Paper (Zenodo / GitHub)",
+  "doi": "10.5281/zenodo.21580784",
+  "archive_source": "GitHub",
+  "archive_url": "https://github.com/stobgye3-stack/gender-wage-gap-bhutan",
+  "archive_doi": null,
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier3_code_audit_restricted_data",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "gender-wage-gap-bhutan-main/00_master.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "estout",
+      "esttab",
+      "heckman",
+      "jmpierce",
+      "oaxaca",
+      "outreg2"
+    ]
+  },
+  "required_datasets": [],
+  "retrieved_at": "2026-12-31T23:20:52Z",
+  "archive_filenames": [
+    "stobgye3-stack_gender-wage-gap-bhutan_main.zip"
+  ],
+  "archive_sha256": {
+    "stobgye3-stack_gender-wage-gap-bhutan_main.zip": "0ecbf0021076af56aa2b668096f6e89a59e6704e01ebbe5d10c041875fe0c238"
+  },
+  "total_files": 14,
+  "total_bytes": 92804,
+  "notes": "Dual-archived on GitHub (stobgye3-stack/gender-wage-gap-bhutan) and Zenodo (21580784) with 9 modular Stata scripts (00_master.do through 08_robustness_checks.do) using oaxaca, heckman, and RIF quantile regressions."
+}

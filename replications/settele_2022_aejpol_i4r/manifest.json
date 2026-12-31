@@ -1,0 +1,39 @@
+{
+  "study_id": "settele_2022_aejpol_i4r",
+  "title": "How Do Beliefs about the Gender Wage Gap Affect the Demand for Public Policy?",
+  "authors": [
+    "Sonja Settele"
+  ],
+  "year": 2022,
+  "venue": "American Economic Journal: Economic Policy",
+  "doi": "10.1257/pol.20200559",
+  "archive_source": "OSF",
+  "archive_url": "https://files.osf.io/v1/resources/j2ubt/providers/osfstorage/?zip=",
+  "archive_doi": null,
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier2_public_microdata_rebuild",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "Beliefs_Wage_Gap_DoFiles/Master_Do_File.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "binscatter",
+      "esttab"
+    ]
+  },
+  "required_datasets": [],
+  "retrieved_at": "2026-12-31T23:20:46Z",
+  "archive_filenames": [
+    "settele_2022_i4r_osf.zip"
+  ],
+  "archive_sha256": {
+    "settele_2022_i4r_osf.zip": "a22e394d765420258158d67acb125e38a31a1d8d1e491d52625f49c8a131eefc"
+  },
+  "total_files": 17,
+  "total_bytes": 202525,
+  "notes": "OSF Institute for Replication (I4R) Stata reproduction and robustness package by Engel, Huber, and Nuess (osf.io/j2ubt, 16 .do files) verifying Settele (2022 AEJ:Policy); upstream survey dataset resides on openICPSR 149882."
+}

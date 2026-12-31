@@ -1,0 +1,1094 @@
+[
+  {
+    "relative_path": "3-Replication-Package/.DS_Store",
+    "size_bytes": 14340,
+    "sha256": "6f3f4d4f495d35b8bd27cdfa97ef361c5a45ec049d62ba447251fbcc9b52f6c7",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/.DS_Store",
+    "size_bytes": 10244,
+    "sha256": "a340bbdd7aaebc1e32f232627495ea2c1ae1ea7a7c7fa0fdcdbde1c7a7152403",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Crosswalks/.DS_Store",
+    "size_bytes": 8196,
+    "sha256": "0dc7b7cfdc093394f579920e970a4fab97ba68f866adcd61ed1ca0933513eb07",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Crosswalks/Cen00toSoc00.csv",
+    "size_bytes": 26328,
+    "sha256": "98fb0baa65066f2d2f1c928561ec97827547a8cba84089617ca3c1e0f1107241",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Crosswalks/Cen00toSoc00.dta",
+    "size_bytes": 61793,
+    "sha256": "4058ad58bac7080a6eb06adb460177894869d0dba5eee44c570db9b8b9dbf06c",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Crosswalks/Cen00toSoc00.xls",
+    "size_bytes": 79360,
+    "sha256": "a8566b73386f1ee4da8a4f0b00c81c2dc63906fdf54a009f55247f2eb95cbb26",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Crosswalks/occ2000_soc2010_socweight.csv",
+    "size_bytes": 162088,
+    "sha256": "7a72ea1a70da4b830b5627b91b084d93e6395a24c5e2f442b5e835729b32525b",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Crosswalks/occ2000_soc2010_socweight.dta",
+    "size_bytes": 226761,
+    "sha256": "a96dbffe2ff4bd1a3db19a802eb5928efd475e4141708b87026f3f35ebc0339d",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Crosswalks/occ2000_soc2010_socweight.xls",
+    "size_bytes": 249344,
+    "sha256": "9dba19805d5e5d0008da90e77e47a7f0511a2c451ec984aca2c4f1d15a0dd09b",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Crosswalks/SOC00toSOC10.csv",
+    "size_bytes": 12918,
+    "sha256": "58a1e0b45c9bcc73cc0c14d82b7044f42186c7dc7b7dd1802adff78d0b442aff",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Crosswalks/SOC00toSOC10.dta",
+    "size_bytes": 7394,
+    "sha256": "72f1b1d70ea447093477e62ff5a8b850c6fd5f4530c9150d8e12b90e7f4f3650",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Crosswalks/SOC00toSOC10.xls",
+    "size_bytes": 62464,
+    "sha256": "c6d3172d8c3e1b8ceb78319047d8c817f5c36111dbb9648002b4f091ed636f29",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Crosswalks/STYRKtoCEN00.csv",
+    "size_bytes": 5056,
+    "sha256": "5cbf1a897a0d35a93127555c72c9b78b777d69d4d8ddb55f71c1647ef0bd35c3",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Crosswalks/STYRKtoCEN00.dta",
+    "size_bytes": 3883,
+    "sha256": "f49178cb099b74902db7de558da625cfad725d53a4d74accbdf082c85c394180",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Crosswalks/STYRKtoCEN00.xls",
+    "size_bytes": 47104,
+    "sha256": "a9ba2343593d367e629406485511320181984e63157d297cfc9af704ba871c0e",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/EarnbySTYRK08.csv",
+    "size_bytes": 5433,
+    "sha256": "7e1c1f81a2e1b230c4837eff2e98a8fb76b282bf22f20d1e0458497fd7ccf11d",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/EarnbySTYRK08.dta",
+    "size_bytes": 4331,
+    "sha256": "e712b41a1d77f162d3e92233ef415dd10bb305bfbaa304a8e994f76aa6b1158a",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/EarnbySTYRK08.xls",
+    "size_bytes": 46080,
+    "sha256": "3089a7065487e8542d5be576208e2ad6a703629d915b0d8145cec334fda2f73d",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/industry crosswalk.csv",
+    "size_bytes": 570,
+    "sha256": "2c2c6260882b8926269d7d367347c119bfd4fbad5dd2c57213d314bc9e416617",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/industry crosswalk.dta",
+    "size_bytes": 2531,
+    "sha256": "09d4959827cfc47c9cc208a9c7ed92c257e1f92e95c02485155eaf2c2facf9ca",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/industry crosswalk.xls",
+    "size_bytes": 28160,
+    "sha256": "cbb947df263bbd5694338bbcd2f34f3c59a2d92dd3fe1da80dc927f39e2b3b61",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Local Labor Markets/LLM Division (2013).csv",
+    "size_bytes": 35530,
+    "sha256": "dc88e94ccb05e14f486fb42b4f0cf0e7a07615e629155f8d988eb1782c4f94d1",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Local Labor Markets/LLM Division (2013).xlsx",
+    "size_bytes": 67260,
+    "sha256": "cc04dc1dfd36c1b8d9eb980e55a171783128a4a9ea06925085edbb6e19c1e4fc",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Local Labor Markets/LLM Report 2013.pdf",
+    "size_bytes": 2473175,
+    "sha256": "e68804e045d5459f02b0d018bf30b9321884dc3bcba0b485ab3edf770e14f6a7",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/municstollm.csv",
+    "size_bytes": 3757,
+    "sha256": "2cf916298464026245e63dbbf080cf4b753832c962c730026e0c4c59a879c1fd",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/municstollm.dta",
+    "size_bytes": 4155,
+    "sha256": "65da3b00700a7b64c92a889017c3c52fb43f0b0927691bbd0ed34262cfced0cd",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/municstollm.xls",
+    "size_bytes": 43520,
+    "sha256": "4d3450e21414d6c9454c5813b9ba817e1acbc0b8dd01447a6103cd603e206a43",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/.DS_Store",
+    "size_bytes": 10244,
+    "sha256": "d071dffb5902df32d5e030c091d25541193fd17b9dd142b3a3e9f583295cb347",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Abilities.txt",
+    "size_bytes": 7642686,
+    "sha256": "0f6999323edac6868901fc52ba34b3308155d5ae78c48db1b86573631067a452",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Archive/Abilities.csv",
+    "size_bytes": 12385466,
+    "sha256": "d013d8a69eab94f27cf1cec2c2a6f7225a4f193132600ad4a558201f69dbf30b",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Archive/Abilities.xlsx",
+    "size_bytes": 5363710,
+    "sha256": "f8d9bcffe594717178c487d92636dbfb19cc0b081c6a8081d477ac86f204cf6b",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Archive/Knowledge.csv",
+    "size_bytes": 8103900,
+    "sha256": "27bb2f170465f2968c286bfbf38c4520f68c87fa828ed934ca6ce9231158ddee",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Archive/Knowledge.xlsx",
+    "size_bytes": 3473346,
+    "sha256": "65d9716f681da45cff124ef23d8110d885b850464990f4b8bc98b093e21d41f9",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Archive/Skills.csv",
+    "size_bytes": 8261434,
+    "sha256": "b1e69adb964bf5c1f8e61f8f8b9e91e0e1d030b97e8ab3f3edb5231831c2f31e",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Archive/Skills.xlsx",
+    "size_bytes": 3667275,
+    "sha256": "64bfec8e4193defb73470d7c7b1658abebd51946f2d86c2d08a93dba12c6ebe1",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Archive/Task Ratings.csv",
+    "size_bytes": 40267094,
+    "sha256": "f3e36df676be5305894d58481d41db8c7e4fc751ff1f59927e29b4f4f1f9c073",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Archive/Task Ratings.xlsx",
+    "size_bytes": 10402705,
+    "sha256": "2139c0491093ecf1429bbb37182d0ebb22288af28d05f7447deeeb552f260c2d",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Archive/Work Activities.csv",
+    "size_bytes": 12078019,
+    "sha256": "5a6b41492221a664d3af16afd628815be86e08dabfbefe587a8c27210b91fee7",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Archive/Work Activities.xlsx",
+    "size_bytes": 4333635,
+    "sha256": "89a2d1bbaad6c5facbbaa7f32206018c4a4e420fed92ab4453323dc74e741c6a",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Archive/Work Context.csv",
+    "size_bytes": 53157647,
+    "sha256": "9682de3bdacc6b1a4efbfdacb215c5d9980cbc69ba1e49740b4d6f2e98b5e7a5",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Archive/Work Context.xlsx",
+    "size_bytes": 17349727,
+    "sha256": "74b3db620ab43041b003efdacce19f92571a981ba6fb20dcfaa243ade46473cc",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Abilities.txt",
+    "size_bytes": 8644758,
+    "sha256": "ae1b884635b95d5ea13037cfccc371dbb625567b52eca519f959b82a186fd9c0",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Alternate Titles.txt",
+    "size_bytes": 2492746,
+    "sha256": "f2e4bd70f706cd7eae04071cf434d45ddde3a5c595492e664d953f8a4ae3c190",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Career Changers Matrix.txt",
+    "size_bytes": 209527,
+    "sha256": "f1fc252738f55f77e1f1f739fec22fe99356cbfcb88860d07debbedc735c8d72",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Career Starters Matrix.txt",
+    "size_bytes": 215403,
+    "sha256": "ffbddd7f1b70026edaacdbdd8ae15485b67bd41107bfe6762c4ba21b554690ea",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Content Model Reference.txt",
+    "size_bytes": 83192,
+    "sha256": "ea53e8e3e6fb41eb765aaab404ae11e42433fd32c859bef382dacb2e8b691c1c",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/DWA Reference.txt",
+    "size_bytes": 185855,
+    "sha256": "0be98bdaa38fd9593e397508158eb2ebe99ada6021e5e2507f78638f55643a27",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Education, Training, and Experience Categories.txt",
+    "size_bytes": 3928,
+    "sha256": "9276926ce21572ba39b8ec04aba1c884770aa514e2e0e50b9e375461aed35b52",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Education, Training, and Experience.txt",
+    "size_bytes": 3716729,
+    "sha256": "6aaf08dc32594983fc671bd954c95332260f9d388d7c4030620b8325d643f333",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Emerging Tasks.txt",
+    "size_bytes": 50803,
+    "sha256": "57a5067d238e763c1095125bcf830bd19ed5c31850eb702d735ba31085770983",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Green DWA Reference.txt",
+    "size_bytes": 13066,
+    "sha256": "7e986b1a478ccf5f0b1b2356104c544264b03cfbf574a9a83f0168aabd37c498",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Green Occupations.txt",
+    "size_bytes": 6966,
+    "sha256": "c9f30c3ca94db9f909ae8175aeb8a5a0ac31b4c7bebab9d5a6874142ffef4ebd",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Green Task Statements.txt",
+    "size_bytes": 234535,
+    "sha256": "2b275f40070a080f3639ad317fca9998cc95621d1968a30503abbe56705d8e50",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Interests.txt",
+    "size_bytes": 527013,
+    "sha256": "ceff0899da343e49244ce7da449f323bcbae6c316640c7639647e0f0e0305944",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/IWA Reference.txt",
+    "size_bytes": 22956,
+    "sha256": "21aea17a4ac775fc2a4e3cae359a681f001f1696692af80c993dffcb764503cf",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Job Zone Reference.txt",
+    "size_bytes": 4194,
+    "sha256": "59223f50c1ba72fe73b2b7f0df627781ab60f8a95082070b1d0350e0b69ad5dc",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Job Zones.txt",
+    "size_bytes": 29054,
+    "sha256": "122e7fd348d5ce862b6f2c971781dd22a350feef8cc1f1e7042d78cf79f810f5",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Knowledge.txt",
+    "size_bytes": 5748396,
+    "sha256": "b4b0764e1631ceb293ce8ccc0b12fd1ae474e8164ef2fec315b78a4f873dfd1d",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Level Scale Anchors.txt",
+    "size_bytes": 42965,
+    "sha256": "051565e8e30fecdb3fa399f2784729cc10063188decb0ff40ad961818116cf41",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Occupation Data.txt",
+    "size_bytes": 277090,
+    "sha256": "0386321fbd5c630640bcb224e1c839fd4d0e4592d8b52770676348bb07b57e44",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Occupation Level Metadata.txt",
+    "size_bytes": 2784902,
+    "sha256": "501e35c024daa8968127a3fec416aa04b604d25570e541eac05e924ec51bfd1c",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Read Me.txt",
+    "size_bytes": 512,
+    "sha256": "4f58e26d7d377ba2837fee70f138e853f22bc9d97bb28728ddd4a0c59608710f",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Sample of Reported Titles.txt",
+    "size_bytes": 336550,
+    "sha256": "713cc251126f1c4586ab8694e21da67428fd4e9d2d25156cadeb2847d0581ef9",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Scales Reference.txt",
+    "size_bytes": 861,
+    "sha256": "d7cc3862ee6b90d413f4c13458aa91f63a8a967fea1932774622de1383c78d2c",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Skills.txt",
+    "size_bytes": 5692390,
+    "sha256": "6ff1c2d62928b11763f273d76ee7a38dfc792e5fa4698b326aa658813d35d995",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Survey Booklet Locations.txt",
+    "size_bytes": 11338,
+    "sha256": "9823f4fac477a52f3e03b1caa5b022f23381df74bec5356191155de14f5d319d",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Task Categories.txt",
+    "size_bytes": 190,
+    "sha256": "809617e3686a71d00357b957ce6238e3b542a008d6f61b1a724b27e7be091aca",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Task Ratings.txt",
+    "size_bytes": 12048313,
+    "sha256": "3987db1965d43b5e7db0e43ecded36011b02eba2d4f936a5b12d168ec13943cd",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Task Statements.txt",
+    "size_bytes": 2896259,
+    "sha256": "70ecf4bf1612699f02605758302a1d1773f7c74009a2eae52433ccf4a11e7769",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Tasks to DWAs.txt",
+    "size_bytes": 1177760,
+    "sha256": "d9223bcfa79fd2027dd2b26a7c4a0c62411f495d0234ffdc8422f23b2bb7c2dd",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Tasks to Green DWAs.txt",
+    "size_bytes": 62880,
+    "sha256": "0ad2f6cce064ccbac348d22c9aee709ad6fbcdf29258687d493d4797daba3bf1",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Tools and Technology.txt",
+    "size_bytes": 5238888,
+    "sha256": "49531ed07afee8832badcdabb4a6ca2bfce916e507d9627b00bfb4322617a479",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/UNSPSC Reference.txt",
+    "size_bytes": 826795,
+    "sha256": "428e3d03840ec9c09d79b7af9a9219141f77f4196e22513e7f746396f94264da",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Work Activities.txt",
+    "size_bytes": 9069838,
+    "sha256": "c53ca3e86f9183bcc588b80f651fb4164cd883e110f34b7f688f8be64333f748",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Work Context Categories.txt",
+    "size_bytes": 22054,
+    "sha256": "68a59c513a1f6764441576b016dbee15604809bbcb6a974ec2de029cbc9b23fe",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Work Context.txt",
+    "size_bytes": 37540082,
+    "sha256": "575a4cc9925adcce6075f6b7648959998fd841664e2a4d2b733c6ab8b78dd9ec",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Work Styles.txt",
+    "size_bytes": 1286393,
+    "sha256": "fdc53078d0d5064c817d74433cfb820d34be2b79ea12d2010d6e485ceeeb1536",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/db_22_0_text/Work Values.txt",
+    "size_bytes": 544545,
+    "sha256": "844971276d558ecc45274a1b5381219ab2b8c40be8af7707a568cf0df766ecf0",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/occ2000_soc2010_socweight.csv",
+    "size_bytes": 149928,
+    "sha256": "3e66d74ff645eddf65ee843841f0942bcd99c4a106c6aca5f5fbd24ddd932676",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/occ2000_soc2010_socweight.dta",
+    "size_bytes": 226761,
+    "sha256": "a96dbffe2ff4bd1a3db19a802eb5928efd475e4141708b87026f3f35ebc0339d",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/occ2000_soc2010_socweight.xlsx",
+    "size_bytes": 90776,
+    "sha256": "5a51b76a5b5d4e95856abd4da616e5c19365f4c3ffbc8ecb529640d5f1318c2f",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Principal Component Skills/onet-soc-census-2000-SD_PC.csv",
+    "size_bytes": 478236,
+    "sha256": "8d027d6f0af95fa7ed7bcdefc5b65e6da22a6559d152846b20a20e409bbde9cd",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Principal Component Skills/onet-soc-census-2000-SD_PC.dta",
+    "size_bytes": 430848,
+    "sha256": "94d52b46c36895bbcbda6426559bdd777298f70b3fc8a3bbc42c04f2ac25c81a",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Principal Component Skills/onet-soc-census-2000-SD_PC.xlsx",
+    "size_bytes": 546675,
+    "sha256": "a058f71b15814911c86b9645f0c27b0c82df545dc7072db599f8800391de7658",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Principal Component Skills/onet-soc_PC.csv",
+    "size_bytes": 33550,
+    "sha256": "a86f5c0128de1815aa7bb251821c2898e827ff12a4f2c588d3fe8ddc649c36ef",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Principal Component Skills/onet-soc_PC.dta",
+    "size_bytes": 25200,
+    "sha256": "60172f7e129edc1fed7395e4dd71af556e4e8bec19494d35fd0dd2295e506cce",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Principal Component Skills/onet-soc_PC.xlsx",
+    "size_bytes": 44604,
+    "sha256": "4b857fcd4414954e51f923f6f7b82fceba942a8fdb2e9e642f63791340fed1c9",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Principal Component Skills/soc_ONET_PCA_multiple_components.do",
+    "size_bytes": 6746,
+    "sha256": "c017d37ef4cd1784663eb8c48c8f5d32a292f10d6bb778c7707de43157456206",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Principal Component Skills/soc_ONET_PCA_skill_components.do",
+    "size_bytes": 6867,
+    "sha256": "a68d96a64d369c0299e50482273005c2d2ac8a15153d2df5a91618f509fff47b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Principal Component Skills/soc_PCA_multiple_components.csv",
+    "size_bytes": 866341,
+    "sha256": "cdba8a247c6987f55b04d08c6f37289a2459f76b8571f37a010cbba551054281",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Principal Component Skills/soc_PCA_multiple_components.dta",
+    "size_bytes": 786037,
+    "sha256": "10649fb9455a190ea13508e64ca86de84b6d036805e3622fdfe618768fc7baf1",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Principal Component Skills/soc_PCA_multiple_components.xlsx",
+    "size_bytes": 995173,
+    "sha256": "9a0fa7eb646f09b385fc9d3b049086f21b468570458ac132041128e078a8479d",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Principal Component Skills/soc_PCA_skill_components.csv",
+    "size_bytes": 1412223,
+    "sha256": "4a80c6de96f87b3d889af6391a8971e422615eb1c6458aea133fc5c0dae8e7a3",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Principal Component Skills/soc_PCA_skill_components.dta",
+    "size_bytes": 1284175,
+    "sha256": "8f1003e61e0aff32db90d180ee451c38f15ac8c7ee6d889dc1359242d7cfceb5",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Principal Component Skills/soc_PCA_skill_components.xlsx",
+    "size_bytes": 1664514,
+    "sha256": "621ac72e7586354191c0dce576c7e42648ba235d3ac20f39bb6c64a971d39862",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Skills.txt",
+    "size_bytes": 5032556,
+    "sha256": "d100902470beaf8dc8cbbb7440621a4a0257499f7385eea0739b3ba1e7bb2b52",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Work Activities.txt",
+    "size_bytes": 7977764,
+    "sha256": "4601b3518966c243b728e29278d72ef799bf60f7e35745bf0271a50f14859ddb",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/ONET/Work Context.txt",
+    "size_bytes": 33060112,
+    "sha256": "6ac1d0b74fd1fdd6c8ddf3b4b2405ba4439a959b8d798c0fee621cb5998ff81b",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-soc-SD.csv",
+    "size_bytes": 1599763,
+    "sha256": "4cfc3d5bcfec60aaaae2b301447a9c8e0d45d03d48b5b5c65df11866fdc94d53",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-soc-SD.dta",
+    "size_bytes": 1018082,
+    "sha256": "1eebed099540161d84cd017aed29ce15c4f871da523406df58da6b446bb6e793",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-soc-SD.xls",
+    "size_bytes": 2895360,
+    "sha256": "71e85c81b0279dc12f1643beccd46b529e038594af5da8fab77f3a390f2c0122",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-soc.csv",
+    "size_bytes": 1605555,
+    "sha256": "537275bde93e1efa5e72391f54d0ae252f6ae5c8222dc9d8baa2b8721d3b01cc",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-soc.dta",
+    "size_bytes": 1014202,
+    "sha256": "8cd439fe152b51c2e1dcc8fd06e04739fa4de00709071211b711a40eb44885f9",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-soc.xlsx",
+    "size_bytes": 1456442,
+    "sha256": "71bcdff8cdf1969753e8730829e3f4fbaac7031e10407c76b7b6dac61b90a719",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-soc_PC.dta",
+    "size_bytes": 934633,
+    "sha256": "198e73cc5557defb63669783166d492ce75fcba5f9175e0d149caa27c10e1f0e",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-soc_PCA.csv",
+    "size_bytes": 864686,
+    "sha256": "d3011e562ecf5f2938d542ef456953d03ce049df1d617ca18a9d703cb8506b05",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-soc_PCA.xlsx",
+    "size_bytes": 921233,
+    "sha256": "7d0228f418c6554588b838da83ca66da1adbb379b6230e4e3c95a9af83c08568",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-sTYRK-HAC-wEarnings.csv",
+    "size_bytes": 22789,
+    "sha256": "341bb196b7ed09f3d85937d0bb0778b322182beba35d306e4938790ce78d4eb2",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-styrk-HAC-wEarnings.dta",
+    "size_bytes": 21418,
+    "sha256": "7693a9751ef5b0e7f737f5c297c8ba8ce72418d0c4752f43c3dc72c386d0df2c",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-sTYRK-HAC-wEarnings.xls",
+    "size_bytes": 82432,
+    "sha256": "3759432d119a369061dabc433fd288c333536b2b25333a1f0c8c0ad025b9fa78",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-styrk-HAC.csv",
+    "size_bytes": 28612,
+    "sha256": "ac4ec8b0442655fc8d08e932ff634c1f68938ccbad70ba580c4c436b879d904f",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-styrk-HAC.dta",
+    "size_bytes": 123813,
+    "sha256": "db6de21246d4a73f30411abe6bc6c37c81bcd795361fd87b1c94dc3c1fd7f6c0",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-styrk-HAC.xlsx",
+    "size_bytes": 40976,
+    "sha256": "d1f5850b02c4dfca83d70ce0943ad905c37b8ee4c201385ad7ae7e83257e3d45",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-styrk-HAC_clustersens.csv",
+    "size_bytes": 40712,
+    "sha256": "5b1d5f0c545591cc8a853b8e0d2f3527ede0ffdce8a7466cbfe5719c03ca5910",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-styrk-HAC_clustersens.dta",
+    "size_bytes": 96892,
+    "sha256": "91f7460a020b8a8052195dbc732be154b30dd47d92ba6c1fc501c71c29a2803c",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-styrk-HAC_clustersens.xlsx",
+    "size_bytes": 62228,
+    "sha256": "153e89a13a337ad29f2ad20de0c385e333e7003115c32ac87c5a76e1e207b2c8",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-styrk-HAC_PC.csv",
+    "size_bytes": 30222,
+    "sha256": "729b5a29d48f2ac13b6952ba7637e34dc98df9589b5aeb0d274f93e170def72b",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-styrk-HAC_PC.dta",
+    "size_bytes": 123892,
+    "sha256": "3eb3eda5f1038d510fefd5913d1aad5e3b436fdce53a3c018d632e130facfa28",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-styrk-HAC_PC.xlsx",
+    "size_bytes": 43149,
+    "sha256": "70e3598819012029ebbaa2fa5a031d7d3877dbcea1c06c82a9183bbb082251d3",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-styrk-HACcluster.csv",
+    "size_bytes": 106951,
+    "sha256": "c2aa27d430bf2d310af73b87001ec32d1ce5e6cb80ad08895958549c72b44dbf",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-styrk-HACcluster.dta",
+    "size_bytes": 209876,
+    "sha256": "2a9dae847f9da8754402456908d0b07134ad993f77a6251a21183c28336835b4",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-styrk-HACcluster.xlsx",
+    "size_bytes": 152775,
+    "sha256": "75ecdc74a8593b219e572357a3563937760f274ee15009d20b2449690f05b721",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-styrk.csv",
+    "size_bytes": 21481,
+    "sha256": "b9a84270f3095d6815e3f23c1937bbbd531c2ab64648b653f24c0462522cd900",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-styrk.dta",
+    "size_bytes": 17790,
+    "sha256": "1348363a7912691c411f7ad7c4fd43f9ed32f0a6397bf956ef7047fac8775333",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-styrk.xlsx",
+    "size_bytes": 30869,
+    "sha256": "207b369e0e8ed691ee49773c6df89e78f84cc866a7885913549b0f233dad5b68",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-styrk_PC.csv",
+    "size_bytes": 175335,
+    "sha256": "27f2c82d73d0bea315157cdf6fb05be56af6a2c687fcae0b3c35ad7f2698fdcf",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-styrk_PC.dta",
+    "size_bytes": 17790,
+    "sha256": "0aa9484b9f9dc3ab7f1536386f0f7a3f91365a0f58e345de3c23ee09f21714f1",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet-styrk_PC.xlsx",
+    "size_bytes": 31814,
+    "sha256": "98d180912292d00dc0cbc40d8c224c4054306b1b357891aec995298553bc73d4",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet_cluster_validation.csv",
+    "size_bytes": 181428,
+    "sha256": "0d78858376414e0161624ce95046896ce090b0c7512d3d29cb6ecf734a97d085",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet_cluster_validation.dta",
+    "size_bytes": 1226316,
+    "sha256": "37fc724a67bf44fdae5cf5ebcda0b8a22901a89f5394c7a097a8a32511fae9a3",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/onet_cluster_validation.xlsx",
+    "size_bytes": 214380,
+    "sha256": "ad7f37c4f506677f0c32c6a727c8a416fa3cbe831989c8126c4bfe34834b7062",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/soc-PCA_multiple_components.csv",
+    "size_bytes": 866341,
+    "sha256": "cdba8a247c6987f55b04d08c6f37289a2459f76b8571f37a010cbba551054281",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/soc-PCA_multiple_components.xlsx",
+    "size_bytes": 995170,
+    "sha256": "49c19dbedce5db6de580b9a4d606d768835d616b319d5b502a365a97a8769983",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/soc-PCA_skill_components.csv",
+    "size_bytes": 1412223,
+    "sha256": "4a80c6de96f87b3d889af6391a8971e422615eb1c6458aea133fc5c0dae8e7a3",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/soc-PCA_skill_components.xlsx",
+    "size_bytes": 1664497,
+    "sha256": "6fc8756c3d9e9f968373f949239978cb11e985effa772bb141f12bae218b9abe",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/soc_PCA_multiple_components.dta",
+    "size_bytes": 786037,
+    "sha256": "7f1a03422b372468e5a8c16dfe77cc6ef37be48d6007d1d22982580a89eba0a9",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ExternalData/Temp/soc_PCA_skill_components.dta",
+    "size_bytes": 1284175,
+    "sha256": "47145297892d2b8f31102c38388a31e3c7464cf3811bbd782d92e3d51276cc9b",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/Programs/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/Programs/.Rapp.history",
+    "size_bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/Programs/Appendix Analysis File November 2023.do",
+    "size_bytes": 41608,
+    "sha256": "e911e8a00302a55f83694b8220d5171e0e44155d4b488f5b8eaa017827c35b3b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3-Replication-Package/Programs/Cluster Validation Construct (Fig B1 B2).do",
+    "size_bytes": 57008,
+    "sha256": "2857f8155eb8166c3a19e733863e69abfb2aaed53ddcd7d0d870ade70e9e5afa",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3-Replication-Package/Programs/Constructing Firm Closures and Reductions November 2023.do",
+    "size_bytes": 2554,
+    "sha256": "4f2dcdd55b91e6eecfb17fa1912b579a0139653e3e4852fc1ab6e53c09981c35",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3-Replication-Package/Programs/Constructing HHI Index November 2023.do",
+    "size_bytes": 6678,
+    "sha256": "9bcad14aab78d58b44cff060463d36b33aa493e09787150ab540ecb7a7fb6304",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3-Replication-Package/Programs/Constructing HHI Index PCA November 2023.do",
+    "size_bytes": 4980,
+    "sha256": "09e891659e561761eb8fd2cd932c7a8416e9aae7e2eec3bcd8a39503c9bf41e7",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3-Replication-Package/Programs/Constructing Skill Measures PCA.do",
+    "size_bytes": 4365,
+    "sha256": "a45a3777b810a02af0361c65262c31932a658b2224de803183961af85ff4dce2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3-Replication-Package/Programs/Constructing Skills Measures November 2023.do",
+    "size_bytes": 9283,
+    "sha256": "c44f38b4a9072e6fd30ef6d97c3600929a5ea21d4dcf66b437e148a2664c1e2c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3-Replication-Package/Programs/Construction File PCA November 2023.do",
+    "size_bytes": 4622,
+    "sha256": "14aac7998404abbd8f03d9d5ae5fa642c5f796a802d24776d6c2035ad462e56d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3-Replication-Package/Programs/Main Analysis File November 2023.do",
+    "size_bytes": 34175,
+    "sha256": "03a48828fe3ada963f7c9927f2dc6e7f40417a42d41f5ab288290fa531df06cf",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3-Replication-Package/Programs/Main Construction File November 2023.do",
+    "size_bytes": 14038,
+    "sha256": "f8e031a781662650444a1e53384bafd207c04eba09c58a1e33047da196fc1414",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3-Replication-Package/Programs/MasterDoFile November 2023.do",
+    "size_bytes": 2108,
+    "sha256": "47705034c40d5bb0ca31dbba8c8a2468d36468f70c5232e9d4545bab2110f42c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3-Replication-Package/Programs/soc_ONET_cluster_validation.R",
+    "size_bytes": 2904,
+    "sha256": "9d9258176acea9a9187d240500201a70d64b1b2dffd84d62faf763b925879736",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "3-Replication-Package/Programs/soc_ONET_PCA_multiple_components.do",
+    "size_bytes": 64047,
+    "sha256": "0d7d6b7aec5c8014c0a94ffcde24550de689ab6de245c921225eda5b54caa2b9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3-Replication-Package/Programs/soc_ONET_principal_components_compare.R",
+    "size_bytes": 1840,
+    "sha256": "48366aed4969651c27bd59cc9d97360579c24db331f6b5e7d902c7d45eb2e8f7",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "3-Replication-Package/Programs/TPM Boot November 2023.do",
+    "size_bytes": 3264,
+    "sha256": "bebd5a29729a7e46996b3b48c83bdfb669c8d62d2507ca92c536260af80829f4",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3-Replication-Package/ReadMe.docx",
+    "size_bytes": 27285,
+    "sha256": "d79fd7c4362b61465766f63f7a643d2f4733812ba3491b54eb1e2f020b6bb1e3",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-Replication-Package/ReadMe.pdf",
+    "size_bytes": 147333,
+    "sha256": "bbf650b3601a25bc59a42fc4029e291c6ca146cdd83d1db60870b1ae8f14a2c4",
+    "role": "documentation",
+    "language": null
+  }
+]

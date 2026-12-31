@@ -1,0 +1,35 @@
+{
+  "study_id": "papenfuss_schmidt_2026_jmg",
+  "title": "Gender pay gap among executive directors: Theoretical insights and perspectives from the critical organizational context of nonlisted government-owned enterprises",
+  "authors": [
+    "Ulf Papenfu\u00df",
+    "Christian Arno Schmidt"
+  ],
+  "year": 2026,
+  "venue": "Journal of Management and Governance",
+  "doi": "10.1007/s10997-026-09807-w",
+  "archive_source": "OSF",
+  "archive_url": "https://files.osf.io/v1/resources/2ntdw/providers/osfstorage/?zip=",
+  "archive_doi": null,
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "03_Code/03_analysis_code.do"
+  ],
+  "detected_dependencies": {},
+  "required_datasets": [],
+  "retrieved_at": "2026-12-31T23:22:27Z",
+  "archive_filenames": [
+    "papenfuss_schmidt_2026_osf.zip"
+  ],
+  "archive_sha256": {
+    "papenfuss_schmidt_2026_osf.zip": "a80dfd8cd75353ee3d234725118ee4fcbf9021565fab89aec685e299ec8d22ae"
+  },
+  "total_files": 6,
+  "total_bytes": 1363515,
+  "notes": "End-to-end push-button OSF replication bundle (osf.io/2ntdw) providing complete executive compensation data (01a_analysis_dataset.xlsx and 01b_analysis_dataset.csv), codebook, and Stata 03_analysis_code.do."
+}

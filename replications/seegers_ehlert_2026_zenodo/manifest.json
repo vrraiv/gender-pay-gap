@@ -1,0 +1,41 @@
+{
+  "study_id": "seegers_ehlert_2026_zenodo",
+  "title": "Gendered Returns to Further Training: Can Non-Formal Training Help Close the Gender Pay Gap?",
+  "authors": [
+    "Marco Seegers",
+    "Martin Ehlert"
+  ],
+  "year": 2026,
+  "venue": "Working Paper (Zenodo)",
+  "doi": "10.5281/zenodo.25492207",
+  "archive_source": "Zenodo",
+  "archive_url": "https://zenodo.org/records/25492207",
+  "archive_doi": "10.5281/zenodo.25492207",
+  "license": "mit-license",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier3_code_audit_restricted_data",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [],
+  "detected_dependencies": {
+    "stata": [
+      "coefplot",
+      "esttab",
+      "outreg2"
+    ]
+  },
+  "required_datasets": [
+    "german_neps_sc6"
+  ],
+  "retrieved_at": "2026-12-31T23:23:26Z",
+  "archive_filenames": [
+    "replication-package-gendered-training-returns-v1.0.0.zip"
+  ],
+  "archive_sha256": {
+    "replication-package-gendered-training-returns-v1.0.0.zip": "815543d4496779ae0aba239b46a8f8ba179cac871f1db0d510e617c2c992ce9b"
+  },
+  "total_files": 10,
+  "total_bytes": 172388,
+  "notes": "Zenodo/GitHub replication code archive (record 25492207) with Stata master and panel fixed-effects estimation scripts operating on scientific-use German NEPS-SC6 longitudinal data."
+}

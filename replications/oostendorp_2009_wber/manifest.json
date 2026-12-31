@@ -1,0 +1,32 @@
+{
+  "study_id": "oostendorp_2009_wber",
+  "title": "Globalization and the Gender Wage Gap (OWW Database)",
+  "authors": [
+    "Remco H. Oostendorp"
+  ],
+  "year": 2009,
+  "venue": "The World Bank Economic Review",
+  "doi": "10.1093/wber/lhn022",
+  "archive_source": "NBER Data Archive (OWW)",
+  "archive_url": "https://www.nber.org/data/oww5308/oww3.zip",
+  "archive_doi": null,
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier4_reproduction_from_text",
+  "languages": [],
+  "entrypoint_scripts": [],
+  "detected_dependencies": {},
+  "required_datasets": [
+    "oww_global"
+  ],
+  "retrieved_at": "2026-12-31T23:11:02Z",
+  "archive_filenames": [
+    "oww3.zip"
+  ],
+  "archive_sha256": {
+    "oww3.zip": "6cbbfb290ae9f41bf86e050a144494f7e3c55f909ffafde9e3ac9aa60e93ac40"
+  },
+  "total_files": 1,
+  "total_bytes": 71685316,
+  "notes": "Contains the full open NBER Occupational Wages around the World (OWW3, 1953-2008) Stata dataset (oww3.dta, 71.7 MB) constructed by Freeman and Oostendorp from the ILO October Inquiry, enabling direct specification reproduction of Oostendorp's (2009) cross-country occupational gender wage gap regressions."
+}
