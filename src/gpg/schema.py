@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import re
-from typing import Literal
+from typing import Any, Literal
 
 from pydantic import BaseModel, Field, field_validator
 
@@ -194,6 +194,10 @@ class EstimateRecord(BaseModel):
 
     estimate_id: str
     study_id: str
+    study_citation: str = ""
+    publication_status: Literal["peer_reviewed", "working_paper", "harmonized_replication"] = (
+        "peer_reviewed"
+    )
     estimand_family: str = "log_wage_gap"
     effect_size: float
     std_error: float | None = None
@@ -218,3 +222,4 @@ class EstimateRecord(BaseModel):
     source_type: Literal["published", "replicated_original", "replicated_harmonized"] = "published"
     table_ref: str = ""
     notes: str = ""
+    provenance: dict[str, Any] | None = None

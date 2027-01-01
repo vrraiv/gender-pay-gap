@@ -4,17 +4,26 @@ How much of the observed earnings difference between men and women reflects diff
 
 This repository houses a large-scale replication archive and meta-analysis of empirical research on the gender pay gap. There are three core components to the project. First, we assemble a structured bibliography and replication catalogue covering observational decompositions, matched employer-employee models, parenthood event studies, hiring correspondence experiments, and evaluations of pay-transparency laws. Second, we collect and audit the available replication programs and public-use microdata so that primary specifications can be re-run under original and harmonized control sets without requiring a proprietary Stata licence or restricted data-centre access. Third, we pool both published and re-estimated effect sizes in a hierarchical meta-regression framework that separates substantive economic moderators from specification choices and publication selection.
 
-## Wave 1 archive status
+## Wave 1 and Wave 2 archive status
 
-The table below summarizes the holdings in `catalog/`, `replications/`, and `data/raw/` following the multi-archive collection pass.
+The table below summarizes the holdings in `catalog/`, `replications/`, `data/`, and `REPORTS/` as of January 1, 2027.
 
 | Registry or holding | Count | Tracked location | Scope and contents |
 |---|---:|---|---|
 | Empirical and methodological studies | 293 | `catalog/studies.jsonl`, `.csv` | DOI-verified bibliography across six substantive strands (1973–2026) |
+| Specification-level meta-analysis estimates | 1,197 | `catalog/estimates.jsonl`, `.csv` | 749 Python/R replicated estimates + 448 source-grounded published estimates across 148 studies |
 | Replication packages catalogued | 172 | `catalog/replication_packages.jsonl`, `.csv` | Deposits across openICPSR, Zenodo, Harvard Dataverse, Borealis, OSF, and GitHub |
-| Open replication packages downloaded | 67 | `replications/<study_id>/` | 4,739 inventoried files (3.88 GB local): 29 Tier 1, 11 Tier 2, 26 Tier 3, 1 Tier 4 |
+| Open replication packages downloaded | 67 | `replications/<study_id>/` | 4,739 inventoried files (3.88 GB local + R2): 29 Tier 1, 11 Tier 2, 26 Tier 3, 1 Tier 4 |
 | Microdata and benchmark datasets | 93 | `catalog/datasets.jsonl`, `.csv` | 28 open direct, 18 free registration, 19 scientific-use application, 28 restricted RDC |
-| Public microdata staged locally | 4+ series | `data/raw/*/manifest.json` | NBER CPS MORG (1979–2023 waves), UK GPG employer census (2017–2025), Child Penalty Atlas, World Bank |
+| Public microdata mirrored to R2 | 5 series | `r2://gender-pay-gap` (`2.59 GB`) | NBER CPS MORG (1979–2023), Canadian LFS (1976–2017), UK GPG (2017–2025), Child Penalty Atlas, World Bank |
+
+## Headline Wave 2 findings
+
+Full meta-regression tables, FAT-PET-PEESE publication-bias tests, and Stata-free replication diagnostics appear in [REPORTS/WAVE2_META_ANALYSIS.md](REPORTS/WAVE2_META_ANALYSIS.md):
+
+- **Log wage-gap specification meta-regression:** Across `k = 449` level estimates with weighted `R^2 = 0.743`, observable control variables and sample decade explain nearly three-quarters of cross-estimate variance. Conditioning on actual work experience shrinks the estimated female log wage penalty by `8.76` log points with a standard error of `0.0314`, more than double the `+3.77` shift from potential experience. Hours controls shrink the penalty by `4.15` log points, and occupation plus industry controls absorb `5.03` log points, whereas schooling controls widen modern adjusted gaps by `-5.24` log points following women's educational overtaking.
+- **Hiring-audit funnel asymmetry:** Across `k = 113` primary correspondence audits from `102` study clusters, a naive random-effects mean shows a slight `+0.0600` log callback ratio favouring female applicants. Yet the FAT slope test detects significant small-study asymmetry at `p = 0.010`, while precision-adjusted PET at `-0.0051` and PEESE at `+0.0206` sit at overall parity beneath sharp occupational sorting of `+0.30` log odds in female-typed roles against `-0.03` in male-typed roles.
+- **Parenthood and pay-transparency benchmarks:** Long-run event-study child penalties average `-27.3%` globally across `k = 196` estimates, ranging from `-15.6%` in Nordic countries and `-24.7%` in universal-childcare Quebec to `-28.9%` across Anglo-Saxon economies and `-37.9%` in Alberta. Enforced pay-transparency mandates compress firm gender wage gaps by `+1.79` log points across `k = 15` estimates with `tau^2 = 0.0`, while continuing UK employers narrowed their mean hourly gap by `3.71` percentage points within-firm from 2017/18 to 2025/26.
 
 ## Repository layout
 

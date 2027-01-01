@@ -5,6 +5,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 
 import numpy as np
+import pandas as pd
 from numpy.typing import ArrayLike
 from scipy import stats
 
@@ -185,4 +186,86 @@ def fat_pet_peese(
         peese_intercept=float(b_peese[0]),
         peese_se=float(se_peese[0]),
         peese_pvalue=p_peese0,
+    )
+
+
+@dataclass(frozen=True)
+class MetaRegressionCoef:
+    """Single regressor row from a random-effects study-clustered meta-regression."""
+
+    term: str
+    coef: float
+    std_error: float
+    t_stat: float
+    p_value: float
+
+
+@dataclass(frozen=True)
+class MetaRegressionResult:
+    """Random-effects WLS meta-regression with study-clustered CR1 standard errors."""
+
+    k: int
+    n_clusters: int
+    tau2: float
+    r2_weighted: float
+    coefficients: list[MetaRegressionCoef]
+
+
+def meta_regression_clustered(
+    df: pd.DataFrame,
+    *,
+    effect_col: str = "effect_size",
+    se_col: str = "std_error",
+    moderators: list[str],
+    cluster_col: str = "study_id",
+) -> MetaRegressionResult:
+    """Fit DerSimonian-Laird random-effects meta-regression with CR1 clustered SEs."""
+    cols = list(dict.fromkeys([effect_col, se_col, cluster_col, *moderators]))
+    sub = df[cols].dropna().copy()
+    # Drop zero-variance moderator columns automatically
+    kept_mods = [m for m in moderators if float(np.nanstd(sub[m].to_numpy(dtype=float))) > 1e-10]
+
+    y = sub[effect_col].to_numpy(dtype=float)
+    se = sub[se_col].to_numpy(dtype=float)
+    if len(y) < len(kept_mods) + 3:
+        raise ValueError(f"Insufficient rows ({len(y)}) for {len(kept_mods)} moderators")
+    if np.any(se <= 0):
+        raise ValueError("std_error must be strictly positive")
+
+    re_base = random_effects_dl(y, se)
+    tau2 = re_base.tau2
+    weights = 1.0 / (se**2 + tau2)
+
+    x_cols = [np.ones(len(y))] + [sub[m].to_numpy(dtype=float) for m in kept_mods]
+    x = np.column_stack(x_cols)
+    clusters = sub[cluster_col].astype(str).to_numpy()
+
+    beta, se_vec, df_t = _wls_clustered(y, x, weights, clusters)
+    yhat = x @ beta
+    ybar_w = float(np.sum(weights * y) / np.sum(weights))
+    tss_w = float(np.sum(weights * ((y - ybar_w) ** 2)))
+    rss_w = float(np.sum(weights * ((y - yhat) ** 2)))
+    r2_w = max(0.0, 1.0 - rss_w / tss_w) if tss_w > 0 else 0.0
+
+    names = ["_intercept", *kept_mods]
+    coefs: list[MetaRegressionCoef] = []
+    for nm, b_i, s_i in zip(names, beta, se_vec, strict=True):
+        t_i = float(b_i / s_i) if s_i > 0 else 0.0
+        p_i = float(2.0 * (1.0 - stats.t.cdf(abs(t_i), df=df_t)))
+        coefs.append(
+            MetaRegressionCoef(
+                term=nm,
+                coef=float(b_i),
+                std_error=float(s_i),
+                t_stat=t_i,
+                p_value=p_i,
+            )
+        )
+
+    return MetaRegressionResult(
+        k=len(y),
+        n_clusters=len(np.unique(clusters)),
+        tau2=tau2,
+        r2_weighted=r2_w,
+        coefficients=coefs,
     )

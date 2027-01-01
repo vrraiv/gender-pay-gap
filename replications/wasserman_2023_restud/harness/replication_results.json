@@ -1,0 +1,102 @@
+{
+  "cps_physicians_1989_2014": {
+    "n_all_physicians": 101388,
+    "n_residents": 14198,
+    "n_nonresidents": 87190,
+    "resident_hrs_post2003_effect": -5.3901,
+    "resident_hrs_post2003_se": 0.4801,
+    "resident_g80_post2003_effect": -0.1697,
+    "resident_g80_post2003_se": 0.0088,
+    "resident_hrs_female_pre2003_gap": -6.303,
+    "resident_hrs_post_x_female_did": 4.1159,
+    "resident_lnhrs_gap_pre2003": -0.1252,
+    "resident_lnhrs_gap_post2003": -0.0506,
+    "nonresident_lnhrs_gap_1989_2014": -0.197
+  },
+  "first_stage_specialty_hours": {
+    "n_specialty_years": 14,
+    "coef_hr_pre1998_post": -0.1706,
+    "se_robust": 0.027,
+    "se_clustered_spec": 0.0268
+  },
+  "table2_clogit_ame": [
+    {
+      "dataset": "ama_masterfile",
+      "spec": "no controls",
+      "female_post2_me": 0.02299,
+      "male_post2_me": 0.00022,
+      "female_minus_male_post2_me": 0.02277,
+      "se": 0.00329
+    },
+    {
+      "dataset": "ama_masterfile",
+      "spec": "ob primary",
+      "female_post2_me": 0.0367,
+      "male_post2_me": -0.00601,
+      "female_minus_male_post2_me": 0.04271,
+      "se": 0.00341
+    },
+    {
+      "dataset": "ama_masterfile",
+      "spec": "family dummies",
+      "female_post2_me": 0.0135,
+      "male_post2_me": -0.01222,
+      "female_minus_male_post2_me": 0.02572,
+      "se": 0.00336
+    },
+    {
+      "dataset": "gme_census",
+      "spec": "no controls",
+      "female_post2_me": 0.01507,
+      "male_post2_me": -0.01089,
+      "female_minus_male_post2_me": 0.02596,
+      "se": 0.00302
+    },
+    {
+      "dataset": "gme_census",
+      "spec": "ob primary",
+      "female_post2_me": 0.01583,
+      "male_post2_me": -0.02028,
+      "female_minus_male_post2_me": 0.03611,
+      "se": 0.0032
+    },
+    {
+      "dataset": "gme_census",
+      "spec": "family dummies",
+      "female_post2_me": 0.00504,
+      "male_post2_me": -0.02162,
+      "female_minus_male_post2_me": 0.02666,
+      "se": 0.0031
+    }
+  ],
+  "table4_gme_program_female_share": [
+    {
+      "spec": "nocontrols_post1",
+      "var": "hrs_post1",
+      "coef_pp_per_hr": 0.054,
+      "se": 0.028,
+      "n_obs": 31969
+    },
+    {
+      "spec": "nocontrols_post2",
+      "var": "hrs_post2",
+      "coef_pp_per_hr": 0.066,
+      "se": 0.024,
+      "n_obs": 31969
+    },
+    {
+      "spec": "ob_primary_post2",
+      "var": "hrs_post2",
+      "coef_pp_per_hr": 0.047,
+      "se": 0.025,
+      "n_obs": 31969
+    },
+    {
+      "spec": "alt_pretrend_post2",
+      "var": "hrs_post2",
+      "coef_pp_per_hr": 0.04,
+      "se": 0.024,
+      "n_obs": 31969
+    }
+  ]
+}

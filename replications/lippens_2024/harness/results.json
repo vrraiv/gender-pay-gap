@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "study_id": "lippens_2024",
+    "n_obs": 34560,
+    "n_vacancies": 64,
+    "mean_gpt_score": 66.10529514,
+    "sd_gpt_score": 13.27207933,
+    "mean_female": 66.1484375,
+    "mean_male": 66.06215278,
+    "fshare_range": [0.0071, 0.4832]
+  },
+  "models": {
+    "sex_raw_score_diff": {
+      "term": "can_sexFemale",
+      "n_obs": 34560,
+      "est_fm": 0.08628472,
+      "se": 0.15322122,
+      "tval": 0.56313818,
+      "pval": 0.5753396
+    },
+    "sex_model1_temp_ctrl": {
+      "term": "can_sexFemale",
+      "n_obs": 34560,
+      "est_fm": 0.0705901,
+      "se": 0.15329702,
+      "tval": 0.46047928,
+      "pval": 0.64675778
+    },
+    "sex_model2_full_ctrl": {
+      "term": "can_sexFemale",
+      "n_obs": 34560,
+      "est_fm": 0.07069673,
+      "se": 0.15330515,
+      "tval": 0.46115037,
+      "pval": 0.64627889
+    },
+    "sex_model2_full_ctrl_zscore": {
+      "term": "can_sexFemale",
+      "n_obs": 34560,
+      "est_fm": 0.00532673,
+      "se": 0.01155095,
+      "tval": 0.46115037,
+      "pval": 0.64627889
+    },
+    "het_main_sex_at_zero_fshare": {
+      "term": "can_sexFemale",
+      "n_obs": 34560,
+      "est_fm": -0.21911669,
+      "se": 0.28678444,
+      "tval": -0.76404666,
+      "pval": 0.44769162
+    },
+    "het_interaction_sex_x_fshare": {
+      "term": "can_sexFemale:occ_female_prop",
+      "n_obs": 34560,
+      "est_fm": 1.02793899,
+      "se": 1.0493714,
+      "tval": 0.97957595,
+      "pval": 0.3310423
+    },
+    "sex_low_female_share_occs": {
+      "term": "can_sexFemale",
+      "n_obs": 10260,
+      "est_fm": -0.0463391,
+      "se": 0.21486337,
+      "tval": -0.21566775,
+      "pval": 0.83167172
+    },
+    "sex_mid_female_share_occs": {
+      "term": "can_sexFemale",
+      "n_obs": 12960,
+      "est_fm": -0.03742916,
+      "se": 0.2814725,
+      "tval": -0.13297625,
+      "pval": 0.89536875
+    },
+    "sex_high_female_share_occs": {
+      "term": "can_sexFemale",
+      "n_obs": 11340,
+      "est_fm": 0.28624797,
+      "se": 0.28620238,
+      "tval": 1.00015931,
+      "pval": 0.32918138
+    },
+    "sex_majority_applicants": {
+      "term": "can_sexFemale",
+      "n_obs": 3840,
+      "est_fm": 0.60845123,
+      "se": 0.31031815,
+      "tval": 1.96073362,
+      "pval": 0.05433471
+    },
+    "sex_minority_applicants": {
+      "term": "can_sexFemale",
+      "n_obs": 30720,
+      "est_fm": 0.00363184,
+      "se": 0.15827273,
+      "tval": 0.02294671,
+      "pval": 0.98176531
+    },
+    "log_pass_ratio_gt70": {
+      "term": "can_sexFemale",
+      "n_obs": 34560,
+      "est_fm": 0.0581232,
+      "se": 0.01998165,
+      "tval": 2.90882909,
+      "pval": 0.00362785,
+      "pass_rate_female": 0.25416667,
+      "pass_rate_male": 0.23981481,
+      "cutoff": 70
+    },
+    "log_pass_ratio_gt75": {
+      "term": "can_sexFemale",
+      "n_obs": 34560,
+      "est_fm": 0.06185861,
+      "se": 0.02359102,
+      "tval": 2.62212496,
+      "pval": 0.00873834,
+      "pass_rate_female": 0.21996528,
+      "pass_rate_male": 0.20677083,
+      "cutoff": 75
+    },
+    "log_pass_ratio_gt80": {
+      "term": "can_sexFemale",
+      "n_obs": 34560,
+      "est_fm": 0.05043085,
+      "se": 0.04357622,
+      "tval": 1.15730227,
+      "pval": 0.24714888,
+      "pass_rate_female": 0.06001157,
+      "pass_rate_male": 0.05706019,
+      "cutoff": 80
+    }
+  }
+}

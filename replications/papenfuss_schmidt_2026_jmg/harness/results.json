@@ -1,0 +1,84 @@
+{
+  "sample_summary": {
+    "total_rows": 4187,
+    "year_start": 2006,
+    "year_end": 2020,
+    "n_enterprises": 307,
+    "n_executives": 740,
+    "female_ed_share": 0.1521375686649152
+  },
+  "r_multilevel_lme": {
+    "r_lme_model2": {
+      "coef": -0.090935,
+      "se": 0.030935,
+      "n": 4187
+    },
+    "r_lme_model3": {
+      "coef": -0.081307,
+      "se": 0.029393,
+      "n": 4042
+    },
+    "r_lme_model4": {
+      "coef": -0.053304,
+      "se": 0.028427,
+      "n": 4042
+    },
+    "r_lme_model5_male_chair": {
+      "coef": -0.062707,
+      "se": 0.02875,
+      "n": 4042
+    },
+    "r_lme_model5_interaction": {
+      "coef": 0.030986,
+      "se": 0.015042,
+      "n": 4042
+    },
+    "r_lme_model9_f_succ_m_pred": {
+      "coef": -0.081249,
+      "se": 0.01992,
+      "n": 3603
+    },
+    "r_lme_model9_m_succ_f_pred": {
+      "coef": 0.051133,
+      "se": 0.026348,
+      "n": 3603
+    }
+  },
+  "pyfixest_feols": {
+    "step0_raw_ols": {
+      "coef": -0.1767452380158623,
+      "se": 0.06705100366828125,
+      "n": 4187
+    },
+    "model2_city_year_fe": {
+      "coef": -0.23559399290827418,
+      "se": 0.058995538238780044,
+      "n": 4187
+    },
+    "model3_human_capital_fe": {
+      "coef": -0.23759872428292644,
+      "se": 0.060690166667434486,
+      "n": 4042
+    },
+    "model4_full_controls_fe": {
+      "coef": -0.053916468557211814,
+      "se": 0.034334137022460555,
+      "n": 4042
+    },
+    "within_enterprise_goe_fe": {
+      "coef": -0.050364970889631,
+      "se": 0.024705141097804348,
+      "n": 4039
+    },
+    "model5_male_chair_fe": {
+      "coef": -0.06622356161390235,
+      "se": 0.04036583443515978,
+      "n": 4042
+    },
+    "model5_female_chair_interaction_fe": {
+      "coef": 0.039398964190158765,
+      "se": 0.06439984841092003,
+      "n": 4042
+    }
+  }
+}

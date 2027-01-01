@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from collections.abc import Iterable
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from typing import Any
 
@@ -96,20 +97,37 @@ def push_to_r2(
         }
 
     remote = list_r2_objects(prefix=prefix_filter, settings=cfg)
-    s3 = None if dry_run else get_s3_client(cfg)
-    uploaded = 0
+    to_upload: list[tuple[Path, str, int]] = []
     skipped = 0
-    uploaded_bytes = 0
-
     for local_path, key in candidates:
         fsize = local_path.stat().st_size
         if not overwrite and key in remote and remote[key] == fsize:
             skipped += 1
             continue
-        if not dry_run and s3 is not None:
-            s3.upload_file(str(local_path), cfg.r2.bucket, key)
-        uploaded += 1
-        uploaded_bytes += fsize
+        to_upload.append((local_path, key, fsize))
+
+    if dry_run:
+        return {
+            "candidates": len(candidates),
+            "uploaded": len(to_upload),
+            "skipped_same_size": skipped,
+            "bytes_uploaded": sum(sz for _, _, sz in to_upload),
+        }
+
+    s3 = get_s3_client(cfg)
+    uploaded = 0
+    uploaded_bytes = 0
+
+    def _upload_one(item: tuple[Path, str, int]) -> int:
+        lpath, okey, sz = item
+        s3.upload_file(str(lpath), cfg.r2.bucket, okey)
+        return sz
+
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        futures = [pool.submit(_upload_one, it) for it in to_upload]
+        for fut in as_completed(futures):
+            uploaded_bytes += fut.result()
+            uploaded += 1
 
     return {
         "candidates": len(candidates),

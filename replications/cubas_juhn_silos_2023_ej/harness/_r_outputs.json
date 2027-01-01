@@ -1,0 +1,101 @@
+{
+  "cps": {
+    "all_weekly": {
+      "n": 263311,
+      "female_coef": -0.22698299644,
+      "female_se_cluster": 0.026409955309,
+      "female_se_wls": 0.0021236717008,
+      "br_coef": 0.097336930473,
+      "br_se_cluster": 0.02994686049,
+      "inter_coef": -0.0088367261913,
+      "inter_se_cluster": 0.024782507268,
+      "inter_se_wls": 0.0023247734939
+    },
+    "single_nokids_weekly": {
+      "n": 73555,
+      "female_coef": -0.1399305079,
+      "female_se_cluster": 0.02154928692,
+      "female_se_wls": 0.003993659646,
+      "br_coef": 0.085519600485,
+      "br_se_cluster": 0.028672132599,
+      "inter_coef": 0.015382822332,
+      "inter_se_cluster": 0.019883717657,
+      "inter_se_wls": 0.0041832206278
+    },
+    "married_kids_weekly": {
+      "n": 110256,
+      "female_coef": -0.27496203915,
+      "female_se_cluster": 0.03089834472,
+      "female_se_wls": 0.0034720827115,
+      "br_coef": 0.096647989575,
+      "br_se_cluster": 0.031258909775,
+      "inter_coef": -0.018821255273,
+      "inter_se_cluster": 0.031873098883,
+      "inter_se_wls": 0.003829070189
+    },
+    "all_hourly": {
+      "n": 263311,
+      "female_coef": -0.22963052861,
+      "female_se_cluster": 0.02729042771,
+      "female_se_wls": 0.0020890455495,
+      "br_coef": 0.097326954467,
+      "br_se_cluster": 0.030024565591,
+      "inter_coef": -0.0088079685354,
+      "inter_se_cluster": 0.024647898939,
+      "inter_se_wls": 0.0023249763984
+    },
+    "single_nokids_hourly": {
+      "n": 73555,
+      "female_coef": -0.14228951725,
+      "female_se_cluster": 0.021766197741,
+      "female_se_wls": 0.0039666367492,
+      "br_coef": 0.085477645485,
+      "br_se_cluster": 0.028921965708,
+      "inter_coef": 0.015631205509,
+      "inter_se_cluster": 0.019895974607,
+      "inter_se_wls": 0.0041836189885
+    },
+    "married_kids_hourly": {
+      "n": 110256,
+      "female_coef": -0.27570032983,
+      "female_se_cluster": 0.032543590036,
+      "female_se_wls": 0.0033902595675,
+      "br_coef": 0.096643445875,
+      "br_se_cluster": 0.03126071764,
+      "inter_coef": -0.018833940486,
+      "inter_se_cluster": 0.031793762325,
+      "inter_se_wls": 0.0038290480355
+    }
+  },
+  "decomp": {
+    "total_female_minus_male": -0.088309847624,
+    "across_occ_female_minus_male": -0.015617118209,
+    "within_occ_female_minus_male": -0.072692729414,
+    "n_cps_full": 263313
+  },
+  "psid": {
+    "all_mothers": {
+      "n_obs": 3609,
+      "mean_pre_earnh": 7.4917886984,
+      "periods": [2, 3, 4, 5, 6],
+      "coef_scaled": [-0.0021733919161, -0.18432845528, -0.21028078316, -0.25115056419, -0.24707287749],
+      "se_scaled": [0.046801477828, 0.056493675139, 0.06101201139, 0.067385209923, 0.065383800666]
+    },
+    "high_coord_mothers": {
+      "n_obs": 1410,
+      "mean_pre_earnh": 7.3468587403,
+      "periods": [2, 3, 4, 5, 6],
+      "coef_scaled": [0.096710490967, -0.16771308643, -0.30948514656, -0.2574402064, -0.31108430797],
+      "se_scaled": [0.07974976231, 0.093030014073, 0.10158963986, 0.11075291827, 0.10687040591]
+    },
+    "low_coord_mothers": {
+      "n_obs": 912,
+      "mean_pre_earnh": 6.2152283971,
+      "periods": [2, 3, 4, 5, 6],
+      "coef_scaled": [-0.061271024443, -0.079282219439, 0.0046456510978, 0.072783317359, 0.23928328122],
+      "se_scaled": [0.054317172177, 0.063993882563, 0.067142539914, 0.075479843885, 0.073695622685]
+    },
+    "min_year": 1976,
+    "max_year": 2005
+  }
+}

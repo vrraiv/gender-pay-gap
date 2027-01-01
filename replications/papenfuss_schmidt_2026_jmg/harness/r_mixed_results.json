@@ -1,0 +1,10 @@
+{
+  "r_lme_model2": {"coef": -0.090935, "se": 0.030935, "n": 4187},
+  "r_lme_model3": {"coef": -0.081307, "se": 0.029393, "n": 4042},
+  "r_lme_model4": {"coef": -0.053304, "se": 0.028427, "n": 4042},
+  "r_lme_model5_male_chair": {"coef": -0.062707, "se": 0.028750, "n": 4042},
+  "r_lme_model5_interaction": {"coef": 0.030986, "se": 0.015042, "n": 4042},
+  "r_lme_model9_f_succ_m_pred": {"coef": -0.081249, "se": 0.019920, "n": 3603},
+  "r_lme_model9_m_succ_f_pred": {"coef": 0.051133, "se": 0.026348, "n": 3603}
+}
+

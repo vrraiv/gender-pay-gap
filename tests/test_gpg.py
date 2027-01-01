@@ -10,7 +10,12 @@ import pytest
 
 from gpg.config import R2Settings
 from gpg.ingest import build_inventory, classify_file, detect_entrypoints, scan_dependencies
-from gpg.meta import fat_pet_peese, fixed_effects_meta, random_effects_dl
+from gpg.meta import (
+    fat_pet_peese,
+    fixed_effects_meta,
+    meta_regression_clustered,
+    random_effects_dl,
+)
 from gpg.schema import StudyRecord, slugify_id
 from gpg.stata_tools import oaxaca_blinder, parse_do_file, rif_quantile
 
@@ -151,3 +156,19 @@ def test_meta_estimators_and_fat_pet_peese() -> None:
     assert res.pet_intercept == pytest.approx(-0.10, abs=0.015)
     assert res.fat_slope == pytest.approx(-2.0, abs=0.35)
     assert res.n_clusters == 10
+
+    # Clustered random-effects meta-regression with a binary covariate moderator
+    occ_ctrl = np.tile([0.0, 1.0], 10)
+    y_mr = -0.20 + 0.08 * occ_ctrl + rng.normal(0.0, 0.005, size=20)
+    df_mr = pd.DataFrame(
+        {
+            "effect_size": y_mr,
+            "std_error": np.full(20, 0.01),
+            "study_id": [f"s{i}" for i in clusters],
+            "controls_occupation": occ_ctrl,
+        }
+    )
+    mr = meta_regression_clustered(df_mr, moderators=["controls_occupation"])
+    coef_map = {c.term: c.coef for c in mr.coefficients}
+    assert coef_map["_intercept"] == pytest.approx(-0.20, abs=0.01)
+    assert coef_map["controls_occupation"] == pytest.approx(0.08, abs=0.01)

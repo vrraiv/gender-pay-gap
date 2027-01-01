@@ -1,0 +1,178 @@
+{
+  "table1_ffl_men8385_validation": {
+    "n_obs": 266956,
+    "ols_covered": 0.1772,
+    "ols_covered_se": 0.0021,
+    "ols_ed4_college": 0.4234,
+    "uqr_p10_covered": 0.2013,
+    "uqr_p10_covered_se": 0.0026,
+    "uqr_p10_ed4_college": 0.2063,
+    "uqr_p50_covered": 0.3418,
+    "uqr_p50_covered_se": 0.0036,
+    "uqr_p50_ed4_college": 0.4917,
+    "uqr_p90_covered": -0.1522,
+    "uqr_p90_covered_se": 0.0044,
+    "uqr_p90_ed4_college": 0.6184
+  },
+  "table2_and_gender_decompositions": [
+    {
+      "year": 1973,
+      "n_female": 13442,
+      "n_male": 19502,
+      "n_total": 32324,
+      "raw_gap": -0.3744,
+      "humcap_ols_gap": -0.3462,
+      "oaxaca_pooled_unexplained": -0.3462,
+      "oaxaca_male_ref_unexplained": -0.341,
+      "quantiles": {
+        "p10": {
+          "pooled_rif_raw": -0.2706,
+          "pooled_rif_adj": -0.2563,
+          "ffl_oaxaca_raw_quantile_diff": -0.2683,
+          "ffl_oaxaca_unexplained": -0.2452,
+          "ffl_oaxaca_unexplained_se": 0.0082
+        },
+        "p50": {
+          "pooled_rif_raw": -0.4398,
+          "pooled_rif_adj": -0.4105,
+          "ffl_oaxaca_raw_quantile_diff": -0.4063,
+          "ffl_oaxaca_unexplained": -0.3793,
+          "ffl_oaxaca_unexplained_se": 0.0063
+        },
+        "p90": {
+          "pooled_rif_raw": -0.3489,
+          "pooled_rif_adj": -0.309,
+          "ffl_oaxaca_raw_quantile_diff": -0.4166,
+          "ffl_oaxaca_unexplained": -0.3769,
+          "ffl_oaxaca_unexplained_se": 0.0088
+        }
+      },
+      "within_gender_table2": {
+        "female": {
+          "ols_col_grad": 0.4165,
+          "uqr_p10_col_grad": 0.1752,
+          "uqr_p10_post_col": 0.1621,
+          "uqr_p50_col_grad": 0.5611,
+          "uqr_p50_post_col": 0.5614,
+          "uqr_p90_col_grad": 0.4066,
+          "uqr_p90_post_col": 0.9349
+        },
+        "male": {
+          "ols_col_grad": 0.253,
+          "uqr_p10_col_grad": 0.2986,
+          "uqr_p10_post_col": 0.2705,
+          "uqr_p50_col_grad": 0.2943,
+          "uqr_p50_post_col": 0.4491,
+          "uqr_p90_col_grad": 0.1096,
+          "uqr_p90_post_col": 0.3701
+        }
+      }
+    },
+    {
+      "year": 1989,
+      "n_female": 61618,
+      "n_male": 66529,
+      "n_total": 124306,
+      "raw_gap": -0.2575,
+      "humcap_ols_gap": -0.2475,
+      "oaxaca_pooled_unexplained": -0.2475,
+      "oaxaca_male_ref_unexplained": -0.2449,
+      "quantiles": {
+        "p10": {
+          "pooled_rif_raw": -0.1945,
+          "pooled_rif_adj": -0.1962,
+          "ffl_oaxaca_raw_quantile_diff": -0.123,
+          "ffl_oaxaca_unexplained": -0.1249,
+          "ffl_oaxaca_unexplained_se": 0.0046
+        },
+        "p50": {
+          "pooled_rif_raw": -0.3122,
+          "pooled_rif_adj": -0.3049,
+          "ffl_oaxaca_raw_quantile_diff": -0.2549,
+          "ffl_oaxaca_unexplained": -0.2498,
+          "ffl_oaxaca_unexplained_se": 0.0041
+        },
+        "p90": {
+          "pooled_rif_raw": -0.2819,
+          "pooled_rif_adj": -0.2517,
+          "ffl_oaxaca_raw_quantile_diff": -0.279,
+          "ffl_oaxaca_unexplained": -0.2498,
+          "ffl_oaxaca_unexplained_se": 0.0056
+        }
+      },
+      "within_gender_table2": {
+        "female": {
+          "ols_col_grad": 0.5674,
+          "uqr_p10_col_grad": 0.4211,
+          "uqr_p10_post_col": 0.3823,
+          "uqr_p50_col_grad": 0.7147,
+          "uqr_p50_post_col": 0.7864,
+          "uqr_p90_col_grad": 0.3744,
+          "uqr_p90_post_col": 0.7566
+        },
+        "male": {
+          "ols_col_grad": 0.4598,
+          "uqr_p10_col_grad": 0.5501,
+          "uqr_p10_post_col": 0.4733,
+          "uqr_p50_col_grad": 0.5925,
+          "uqr_p50_post_col": 0.6955,
+          "uqr_p90_col_grad": 0.0989,
+          "uqr_p90_post_col": 0.4614
+        }
+      }
+    },
+    {
+      "year": 2005,
+      "n_female": 51465,
+      "n_male": 52785,
+      "n_total": 102091,
+      "raw_gap": -0.1628,
+      "humcap_ols_gap": -0.1894,
+      "oaxaca_pooled_unexplained": -0.1894,
+      "oaxaca_male_ref_unexplained": -0.1865,
+      "quantiles": {
+        "p10": {
+          "pooled_rif_raw": -0.105,
+          "pooled_rif_adj": -0.1273,
+          "ffl_oaxaca_raw_quantile_diff": -0.0802,
+          "ffl_oaxaca_unexplained": -0.1056,
+          "ffl_oaxaca_unexplained_se": 0.005
+        },
+        "p50": {
+          "pooled_rif_raw": -0.172,
+          "pooled_rif_adj": -0.2057,
+          "ffl_oaxaca_raw_quantile_diff": -0.1663,
+          "ffl_oaxaca_unexplained": -0.2021,
+          "ffl_oaxaca_unexplained_se": 0.005
+        },
+        "p90": {
+          "pooled_rif_raw": -0.211,
+          "pooled_rif_adj": -0.2274,
+          "ffl_oaxaca_raw_quantile_diff": -0.2316,
+          "ffl_oaxaca_unexplained": -0.2455,
+          "ffl_oaxaca_unexplained_se": 0.0076
+        }
+      },
+      "within_gender_table2": {
+        "female": {
+          "ols_col_grad": 0.6066,
+          "uqr_p10_col_grad": 0.5494,
+          "uqr_p10_post_col": 0.5685,
+          "uqr_p50_col_grad": 0.8389,
+          "uqr_p50_post_col": 1.0316,
+          "uqr_p90_col_grad": 0.304,
+          "uqr_p90_post_col": 0.7034
+        },
+        "male": {
+          "ols_col_grad": 0.539,
+          "uqr_p10_col_grad": 0.5269,
+          "uqr_p10_post_col": 0.5205,
+          "uqr_p50_col_grad": 0.7302,
+          "uqr_p50_post_col": 0.9961,
+          "uqr_p90_col_grad": 0.2454,
+          "uqr_p90_post_col": 0.7887
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "meta": {
+    "study_id": "ahmed_granberg_khanna_2021",
+    "n_total": 3254,
+    "n_study3_2019": 1071,
+    "years": [
+      2016,
+      2019
+    ]
+  },
+  "ratios": {
+    "combined_all": {
+      "n_obs": 3254,
+      "n_female": 1606,
+      "n_male": 1648,
+      "callbacks_female": 537,
+      "callbacks_male": 473,
+      "rate_female": 0.3343711083437111,
+      "rate_male": 0.28701456310679613,
+      "diff_fm": 0.04735654523691496,
+      "log_rr_fm": 0.15271852197964175,
+      "se_rr": 0.052410887943772945,
+      "rr_fm": 1.1649970117345367,
+      "log_or_fm": 0.2214472215701459,
+      "se_or": 0.07591363397055603
+    },
+    "combined_male_dom": {
+      "n_obs": 845,
+      "n_female": 412,
+      "n_male": 433,
+      "callbacks_female": 125,
+      "callbacks_male": 146,
+      "rate_female": 0.30339805825242716,
+      "rate_male": 0.3371824480369515,
+      "diff_fm": -0.03378438978452436,
+      "log_rr_fm": -0.10557850575307202,
+      "se_rr": 0.10056173119185466,
+      "rr_fm": 0.8998038302965818,
+      "log_or_fm": -0.15529288440603548,
+      "se_or": 0.1477090253961339
+    },
+    "combined_neutral_dom": {
+      "n_obs": 1211,
+      "n_female": 573,
+      "n_male": 638,
+      "callbacks_female": 177,
+      "callbacks_male": 187,
+      "rate_female": 0.3089005235602094,
+      "rate_male": 0.29310344827586204,
+      "diff_fm": 0.015797075284347373,
+      "log_rr_fm": 0.05249368234929282,
+      "se_rr": 0.08766249072328175,
+      "rr_fm": 1.0538959039113027,
+      "log_or_fm": 0.07509424396744044,
+      "se_or": 0.12545859286029892
+    },
+    "combined_female_dom": {
+      "n_obs": 1198,
+      "n_female": 621,
+      "n_male": 577,
+      "callbacks_female": 235,
+      "callbacks_male": 140,
+      "rate_female": 0.3784219001610306,
+      "rate_male": 0.24263431542461006,
+      "diff_fm": 0.13578758473642055,
+      "log_rr_fm": 0.4444542761094755,
+      "se_rr": 0.08974835976567115,
+      "rr_fm": 1.5596388313779619,
+      "log_or_fm": 0.642038917165614,
+      "se_or": 0.12758204962444225
+    },
+    "study3_2019_all": {
+      "n_obs": 1071,
+      "n_female": 521,
+      "n_male": 550,
+      "callbacks_female": 219,
+      "callbacks_male": 213,
+      "rate_female": 0.42034548944337813,
+      "rate_male": 0.38727272727272727,
+      "diff_fm": 0.03307276217065086,
+      "log_rr_fm": 0.08194780058022538,
+      "se_rr": 0.07432010570287391,
+      "rr_fm": 1.085399151144873,
+      "log_or_fm": 0.13743547708456794,
+      "se_or": 0.12465818486968304
+    },
+    "ci_low": {
+      "n_obs": 1066,
+      "n_female": 513,
+      "n_male": 553,
+      "callbacks_female": 137,
+      "callbacks_male": 155,
+      "rate_female": 0.26705653021442494,
+      "rate_male": 0.28028933092224234,
+      "diff_fm": -0.013232800707817405,
+      "log_rr_fm": -0.048362034739556616,
+      "se_rr": 0.09996622916471651,
+      "rr_fm": 0.9527887819908192,
+      "log_or_fm": -0.06658132919657865,
+      "se_or": 0.13756096924045705
+    },
+    "ci_high": {
+      "n_obs": 2188,
+      "n_female": 1093,
+      "n_male": 1095,
+      "callbacks_female": 400,
+      "callbacks_male": 318,
+      "rate_female": 0.36596523330283626,
+      "rate_male": 0.29041095890410956,
+      "diff_fm": 0.0755542743987267,
+      "log_rr_fm": 0.23124131840186804,
+      "se_rr": 0.06177781960915102,
+      "rr_fm": 1.2601633033541062,
+      "log_or_fm": 0.3438235155055493,
+      "se_or": 0.0915131510661339
+    }
+  },
+  "regressions": {
+    "table2_col1_unadjusted": {
+      "formula": "pos_resp ~ female_ind",
+      "n_obs": 3254,
+      "est_fm": 0.04735654523691493,
+      "se": 0.01621478906175652,
+      "tval": 2.920577323365123,
+      "pval": 0.003517868869968188
+    },
+    "table2_col2_skills": {
+      "formula": "pos_resp ~ female_ind + experience + sq_exp + computer + language + active",
+      "n_obs": 3254,
+      "est_fm": 0.04736640560645829,
+      "se": 0.015998242099644604,
+      "tval": 2.9607256416947534,
+      "pval": 0.0030913768149662957
+    },
+    "table2_col3_occ_fe": {
+      "formula": "pos_resp ~ female_ind + occ1 + occ2 + occ3 + occ4 + occ5 + occ6 + occ7 + occ8 + occ10 + occ11 + occ12 + occ13 + occ14 + occ15",
+      "n_obs": 3254,
+      "est_fm": 0.04805514004935524,
+      "se": 0.015919087877866132,
+      "tval": 3.0187119022171496,
+      "pval": 0.00255830658144518
+    },
+    "table2_col4_vacancy": {
+      "formula": "pos_resp ~ female_ind + fulltime + stable + urban",
+      "n_obs": 3252,
+      "est_fm": 0.04961513648947281,
+      "se": 0.01617712955349047,
+      "tval": 3.066992591325793,
+      "pval": 0.002180058037291044
+    },
+    "table2_col5_study_ctrls": {
+      "formula": "pos_resp ~ female_ind + criminal_control + victim_control",
+      "n_obs": 3254,
+      "est_fm": 0.04921438816127808,
+      "se": 0.01607141353309881,
+      "tval": 3.0622314620877535,
+      "pval": 0.0022149170908776217
+    },
+    "table2_col6_full_spec": {
+      "formula": "pos_resp ~ female_ind + experience + sq_exp + computer + language + active + occ1 + occ2 + occ3 + occ4 + occ5 + occ6 + occ7 + occ8 + occ10 + occ11 + occ12 + occ13 + occ14 + occ15 + fulltime + stable + urban + criminal_control + victim_control",
+      "n_obs": 3252,
+      "est_fm": 0.04950581174217159,
+      "se": 0.01563100723581407,
+      "tval": 3.167154297564581,
+      "pval": 0.0015537566980792228
+    },
+    "table3_combined_all": {
+      "formula": "pos_resp ~ female_ind + experience + sq_exp + computer + language + active + occ1 + occ2 + occ3 + occ4 + occ5 + occ6 + occ7 + occ8 + occ10 + occ11 + occ12 + occ13 + occ14 + occ15 + fulltime + stable + urban + criminal_control + victim_control",
+      "n_obs": 3252,
+      "est_fm": 0.04950581174217159,
+      "se": 0.01563100723581407,
+      "tval": 3.167154297564581,
+      "pval": 0.0015537566980792228
+    },
+    "table3_combined_male_dom": {
+      "formula": "pos_resp ~ female_ind + experience + sq_exp + computer + language + active + occ2 + occ8 + occ11 + occ12 + occ13 + fulltime + stable + urban + criminal_control + victim_control",
+      "n_obs": 844,
+      "est_fm": -0.039910387616020004,
+      "se": 0.031031791189891814,
+      "tval": -1.286112921158746,
+      "pval": 0.19876317676231392
+    },
+    "table3_combined_neutral_dom": {
+      "formula": "pos_resp ~ female_ind + experience + sq_exp + computer + language + active + occ1 + occ6 + occ7 + occ14 + fulltime + stable + urban + criminal_control + victim_control",
+      "n_obs": 1210,
+      "est_fm": 0.016866737035888535,
+      "se": 0.02548859587119876,
+      "tval": 0.661736610408868,
+      "pval": 0.5082677208022772
+    },
+    "table3_combined_female_dom": {
+      "formula": "pos_resp ~ female_ind + experience + sq_exp + computer + language + active + occ3 + occ4 + occ5 + occ8 + occ10 + occ15 + fulltime + stable + urban + criminal_control + victim_control",
+      "n_obs": 1198,
+      "est_fm": 0.14300523137555837,
+      "se": 0.025678893708307473,
+      "tval": 5.568979450594253,
+      "pval": 3.170316831280218e-08
+    },
+    "table3_study3_all": {
+      "formula": "pos_resp ~ female_ind + experience + sq_exp + computer + language + active + occ1 + occ2 + occ3 + occ4 + occ5 + occ6 + occ7 + occ8 + occ10 + occ11 + occ12 + fulltime + stable + urban",
+      "n_obs": 1071,
+      "est_fm": 0.0341001737763799,
+      "se": 0.029175132925011227,
+      "tval": 1.1688095428400445,
+      "pval": 0.2427456587927448
+    },
+    "table3_study3_male_dom": {
+      "formula": "pos_resp ~ female_ind + experience + sq_exp + computer + language + active + occ2 + occ8 + occ11 + occ12 + fulltime + stable + urban",
+      "n_obs": 303,
+      "est_fm": -0.05984994521946592,
+      "se": 0.054072959206385454,
+      "tval": -1.1068368755449631,
+      "pval": 0.2692817213899861
+    },
+    "table3_study3_neutral_dom": {
+      "formula": "pos_resp ~ female_ind + experience + sq_exp + computer + language + active + occ1 + occ6 + occ7 + fulltime + stable + urban",
+      "n_obs": 456,
+      "est_fm": -0.012490658888505092,
+      "se": 0.0449324036790103,
+      "tval": -0.2779877742071469,
+      "pval": 0.7811514374317203
+    },
+    "table3_study3_female_dom": {
+      "formula": "pos_resp ~ female_ind + experience + sq_exp + computer + language + active + occ3 + occ4 + occ5 + occ10 + fulltime + stable + urban",
+      "n_obs": 312,
+      "est_fm": 0.20361490877144575,
+      "se": 0.05500374262339785,
+      "tval": 3.7018373488794327,
+      "pval": 0.00025479065526146094
+    },
+    "tableA4_broad_resp_all": {
+      "formula": "broad_resp ~ female_ind + experience + sq_exp + computer + language + active + occ1 + occ2 + occ3 + occ4 + occ5 + occ6 + occ7 + occ8 + occ10 + occ11 + occ12 + occ13 + occ14 + occ15 + fulltime + stable + urban + criminal_control + victim_control",
+      "n_obs": 3252,
+      "est_fm": 0.05238855771218789,
+      "se": 0.01589374897404512,
+      "tval": 3.296173721992192,
+      "pval": 0.000990721832400121
+    }
+  }
+}

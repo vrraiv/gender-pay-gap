@@ -1,0 +1,787 @@
+{
+  "panel_summary": {
+    "n_raw_filings": 94224,
+    "n_dedup_employer_years": 94220,
+    "n_unique_employers": 15733,
+    "trimmed_mean_hourly_gt100": 36,
+    "trimmed_median_hourly_gt100": 29
+  },
+  "estimates": [
+    {
+      "id": "pooled_mean_hourly_2017_2025",
+      "label": "Pooled mean hourly gap (2017/18-2025/26)",
+      "coef": -0.13281888060675306,
+      "se": 0.00108317454970522,
+      "n": 94184,
+      "year_start": 2017,
+      "year_end": 2025
+    },
+    {
+      "id": "pooled_median_hourly_2017_2025",
+      "label": "Pooled median hourly gap (2017/18-2025/26)",
+      "coef": -0.11868213615743176,
+      "se": 0.0011996596360458573,
+      "n": 94191,
+      "year_start": 2017,
+      "year_end": 2025
+    },
+    {
+      "id": "pooled_mean_bonus_2017_2025",
+      "label": "Pooled mean bonus gap among bonus-paying employers (2017/18-2025/26)",
+      "coef": -0.30661173046764617,
+      "se": 0.0026517947760408803,
+      "n": 69267,
+      "year_start": 2017,
+      "year_end": 2025
+    },
+    {
+      "id": "pooled_top_quartile_fem_deficit",
+      "label": "Female top-quartile share minus overall female workforce share",
+      "coef": -0.07188296432128914,
+      "se": 0.0006332724280892617,
+      "n": 93821,
+      "year_start": 2017,
+      "year_end": 2025
+    },
+    {
+      "id": "pooled_galanakis_gosling_fbias",
+      "label": "Galanakis-Gosling internal female quartile progression index (FBias)",
+      "coef": 0.0039893575109188105,
+      "se": 0.004073494230959595,
+      "n": 93821,
+      "year_start": 2017,
+      "year_end": 2025
+    },
+    {
+      "id": "cs_mean_hourly_2017_2018",
+      "wave": "2017_2018",
+      "year": 2017,
+      "measure": "mean",
+      "coef": -0.14395570279223852,
+      "se": 0.0013721670060908824,
+      "n": 10565,
+      "fem_top_q_mean": 0.39205130146710837,
+      "fem_low_q_mean": 0.5369643161381922
+    },
+    {
+      "id": "cs_median_hourly_2017_2018",
+      "wave": "2017_2018",
+      "year": 2017,
+      "measure": "median",
+      "coef": -0.11847216963271488,
+      "se": 0.0015080560903554647,
+      "n": 10564,
+      "fem_top_q_mean": 0.3920096554335479,
+      "fem_low_q_mean": 0.5369101666035593
+    },
+    {
+      "id": "cs_mean_hourly_2018_2019",
+      "wave": "2018_2019",
+      "year": 2018,
+      "measure": "mean",
+      "coef": -0.14218324414098543,
+      "se": 0.0013754006570075835,
+      "n": 10838,
+      "fem_top_q_mean": 0.3977135080273113,
+      "fem_low_q_mean": 0.5396292673925078
+    },
+    {
+      "id": "cs_median_hourly_2018_2019",
+      "wave": "2018_2019",
+      "year": 2018,
+      "measure": "median",
+      "coef": -0.11911386787230115,
+      "se": 0.0014903836552745732,
+      "n": 10838,
+      "fem_top_q_mean": 0.3977135080273113,
+      "fem_low_q_mean": 0.5396292673925078
+    },
+    {
+      "id": "cs_mean_hourly_2019_2020",
+      "wave": "2019_2020",
+      "year": 2019,
+      "measure": "mean",
+      "coef": -0.14427207488299534,
+      "se": 0.0016183830705150584,
+      "n": 7051,
+      "fem_top_q_mean": 0.40115572259254006,
+      "fem_low_q_mean": 0.5491639058289605
+    },
+    {
+      "id": "cs_median_hourly_2019_2020",
+      "wave": "2019_2020",
+      "year": 2019,
+      "measure": "median",
+      "coef": -0.12814217243335224,
+      "se": 0.0018117705459875057,
+      "n": 7052,
+      "fem_top_q_mean": 0.40111939875212704,
+      "fem_low_q_mean": 0.5491112733976177
+    },
+    {
+      "id": "cs_mean_hourly_2020_2021",
+      "wave": "2020_2021",
+      "year": 2020,
+      "measure": "mean",
+      "coef": -0.1403112718676123,
+      "se": 0.0014440299953237055,
+      "n": 10575,
+      "fem_top_q_mean": 0.4022867373493976,
+      "fem_low_q_mean": 0.5460438168674699
+    },
+    {
+      "id": "cs_median_hourly_2020_2021",
+      "wave": "2020_2021",
+      "year": 2020,
+      "measure": "median",
+      "coef": -0.1256420425531915,
+      "se": 0.001612729969966266,
+      "n": 10575,
+      "fem_top_q_mean": 0.4025082313253012,
+      "fem_low_q_mean": 0.5461549493975904
+    },
+    {
+      "id": "cs_mean_hourly_2021_2022",
+      "wave": "2021_2022",
+      "year": 2021,
+      "measure": "mean",
+      "coef": -0.136853224737191,
+      "se": 0.001388511628642795,
+      "n": 10559,
+      "fem_top_q_mean": 0.40520369619764524,
+      "fem_low_q_mean": 0.5464262497587338
+    },
+    {
+      "id": "cs_median_hourly_2021_2022",
+      "wave": "2021_2022",
+      "year": 2021,
+      "measure": "median",
+      "coef": -0.1228605661806476,
+      "se": 0.0015405940556111257,
+      "n": 10562,
+      "fem_top_q_mean": 0.4051822190062711,
+      "fem_low_q_mean": 0.5464994500723589
+    },
+    {
+      "id": "cs_mean_hourly_2022_2023",
+      "wave": "2022_2023",
+      "year": 2022,
+      "measure": "mean",
+      "coef": -0.13148985879753577,
+      "se": 0.0013506211300364016,
+      "n": 10908,
+      "fem_top_q_mean": 0.410542823818271,
+      "fem_low_q_mean": 0.5487976258976439
+    },
+    {
+      "id": "cs_median_hourly_2022_2023",
+      "wave": "2022_2023",
+      "year": 2022,
+      "measure": "median",
+      "coef": -0.11985378307857983,
+      "se": 0.0014427034072190589,
+      "n": 10907,
+      "fem_top_q_mean": 0.41052765400290636,
+      "fem_low_q_mean": 0.5488999269543872
+    },
+    {
+      "id": "cs_mean_hourly_2023_2024",
+      "wave": "2023_2024",
+      "year": 2023,
+      "measure": "mean",
+      "coef": -0.12547499758472802,
+      "se": 0.0012812690204025276,
+      "n": 11165,
+      "fem_top_q_mean": 0.41468187344027113,
+      "fem_low_q_mean": 0.5487669864846454
+    },
+    {
+      "id": "cs_median_hourly_2023_2024",
+      "wave": "2023_2024",
+      "year": 2023,
+      "measure": "median",
+      "coef": -0.11573710950481678,
+      "se": 0.0013986281519766301,
+      "n": 11166,
+      "fem_top_q_mean": 0.41462388652701293,
+      "fem_low_q_mean": 0.5488167476357753
+    },
+    {
+      "id": "cs_mean_hourly_2024_2025",
+      "wave": "2024_2025",
+      "year": 2024,
+      "measure": "mean",
+      "coef": -0.12039701444345294,
+      "se": 0.0012575048782870507,
+      "n": 11315,
+      "fem_top_q_mean": 0.4176065856287002,
+      "fem_low_q_mean": 0.5469872012817211
+    },
+    {
+      "id": "cs_median_hourly_2024_2025",
+      "wave": "2024_2025",
+      "year": 2024,
+      "measure": "median",
+      "coef": -0.11222447568220571,
+      "se": 0.0013836950668361693,
+      "n": 11317,
+      "fem_top_q_mean": 0.41753653056364237,
+      "fem_low_q_mean": 0.5469693896352985
+    },
+    {
+      "id": "cs_mean_hourly_2025_2026",
+      "wave": "2025_2026",
+      "year": 2025,
+      "measure": "mean",
+      "coef": -0.11634013248052731,
+      "se": 0.0012572391789324666,
+      "n": 11208,
+      "fem_top_q_mean": 0.4195744397251517,
+      "fem_low_q_mean": 0.5475167101773376
+    },
+    {
+      "id": "cs_median_hourly_2025_2026",
+      "wave": "2025_2026",
+      "year": 2025,
+      "measure": "median",
+      "coef": -0.1103217055076075,
+      "se": 0.001381338867168813,
+      "n": 11210,
+      "fem_top_q_mean": 0.41959526498122207,
+      "fem_low_q_mean": 0.547554566250455
+    }
+  ],
+  "annual_cross_section": [
+    {
+      "id": "cs_mean_hourly_2017_2018",
+      "wave": "2017_2018",
+      "year": 2017,
+      "measure": "mean",
+      "coef": -0.14395570279223852,
+      "se": 0.0013721670060908824,
+      "n": 10565,
+      "fem_top_q_mean": 0.39205130146710837,
+      "fem_low_q_mean": 0.5369643161381922
+    },
+    {
+      "id": "cs_median_hourly_2017_2018",
+      "wave": "2017_2018",
+      "year": 2017,
+      "measure": "median",
+      "coef": -0.11847216963271488,
+      "se": 0.0015080560903554647,
+      "n": 10564,
+      "fem_top_q_mean": 0.3920096554335479,
+      "fem_low_q_mean": 0.5369101666035593
+    },
+    {
+      "id": "cs_mean_hourly_2018_2019",
+      "wave": "2018_2019",
+      "year": 2018,
+      "measure": "mean",
+      "coef": -0.14218324414098543,
+      "se": 0.0013754006570075835,
+      "n": 10838,
+      "fem_top_q_mean": 0.3977135080273113,
+      "fem_low_q_mean": 0.5396292673925078
+    },
+    {
+      "id": "cs_median_hourly_2018_2019",
+      "wave": "2018_2019",
+      "year": 2018,
+      "measure": "median",
+      "coef": -0.11911386787230115,
+      "se": 0.0014903836552745732,
+      "n": 10838,
+      "fem_top_q_mean": 0.3977135080273113,
+      "fem_low_q_mean": 0.5396292673925078
+    },
+    {
+      "id": "cs_mean_hourly_2019_2020",
+      "wave": "2019_2020",
+      "year": 2019,
+      "measure": "mean",
+      "coef": -0.14427207488299534,
+      "se": 0.0016183830705150584,
+      "n": 7051,
+      "fem_top_q_mean": 0.40115572259254006,
+      "fem_low_q_mean": 0.5491639058289605
+    },
+    {
+      "id": "cs_median_hourly_2019_2020",
+      "wave": "2019_2020",
+      "year": 2019,
+      "measure": "median",
+      "coef": -0.12814217243335224,
+      "se": 0.0018117705459875057,
+      "n": 7052,
+      "fem_top_q_mean": 0.40111939875212704,
+      "fem_low_q_mean": 0.5491112733976177
+    },
+    {
+      "id": "cs_mean_hourly_2020_2021",
+      "wave": "2020_2021",
+      "year": 2020,
+      "measure": "mean",
+      "coef": -0.1403112718676123,
+      "se": 0.0014440299953237055,
+      "n": 10575,
+      "fem_top_q_mean": 0.4022867373493976,
+      "fem_low_q_mean": 0.5460438168674699
+    },
+    {
+      "id": "cs_median_hourly_2020_2021",
+      "wave": "2020_2021",
+      "year": 2020,
+      "measure": "median",
+      "coef": -0.1256420425531915,
+      "se": 0.001612729969966266,
+      "n": 10575,
+      "fem_top_q_mean": 0.4025082313253012,
+      "fem_low_q_mean": 0.5461549493975904
+    },
+    {
+      "id": "cs_mean_hourly_2021_2022",
+      "wave": "2021_2022",
+      "year": 2021,
+      "measure": "mean",
+      "coef": -0.136853224737191,
+      "se": 0.001388511628642795,
+      "n": 10559,
+      "fem_top_q_mean": 0.40520369619764524,
+      "fem_low_q_mean": 0.5464262497587338
+    },
+    {
+      "id": "cs_median_hourly_2021_2022",
+      "wave": "2021_2022",
+      "year": 2021,
+      "measure": "median",
+      "coef": -0.1228605661806476,
+      "se": 0.0015405940556111257,
+      "n": 10562,
+      "fem_top_q_mean": 0.4051822190062711,
+      "fem_low_q_mean": 0.5464994500723589
+    },
+    {
+      "id": "cs_mean_hourly_2022_2023",
+      "wave": "2022_2023",
+      "year": 2022,
+      "measure": "mean",
+      "coef": -0.13148985879753577,
+      "se": 0.0013506211300364016,
+      "n": 10908,
+      "fem_top_q_mean": 0.410542823818271,
+      "fem_low_q_mean": 0.5487976258976439
+    },
+    {
+      "id": "cs_median_hourly_2022_2023",
+      "wave": "2022_2023",
+      "year": 2022,
+      "measure": "median",
+      "coef": -0.11985378307857983,
+      "se": 0.0014427034072190589,
+      "n": 10907,
+      "fem_top_q_mean": 0.41052765400290636,
+      "fem_low_q_mean": 0.5488999269543872
+    },
+    {
+      "id": "cs_mean_hourly_2023_2024",
+      "wave": "2023_2024",
+      "year": 2023,
+      "measure": "mean",
+      "coef": -0.12547499758472802,
+      "se": 0.0012812690204025276,
+      "n": 11165,
+      "fem_top_q_mean": 0.41468187344027113,
+      "fem_low_q_mean": 0.5487669864846454
+    },
+    {
+      "id": "cs_median_hourly_2023_2024",
+      "wave": "2023_2024",
+      "year": 2023,
+      "measure": "median",
+      "coef": -0.11573710950481678,
+      "se": 0.0013986281519766301,
+      "n": 11166,
+      "fem_top_q_mean": 0.41462388652701293,
+      "fem_low_q_mean": 0.5488167476357753
+    },
+    {
+      "id": "cs_mean_hourly_2024_2025",
+      "wave": "2024_2025",
+      "year": 2024,
+      "measure": "mean",
+      "coef": -0.12039701444345294,
+      "se": 0.0012575048782870507,
+      "n": 11315,
+      "fem_top_q_mean": 0.4176065856287002,
+      "fem_low_q_mean": 0.5469872012817211
+    },
+    {
+      "id": "cs_median_hourly_2024_2025",
+      "wave": "2024_2025",
+      "year": 2024,
+      "measure": "median",
+      "coef": -0.11222447568220571,
+      "se": 0.0013836950668361693,
+      "n": 11317,
+      "fem_top_q_mean": 0.41753653056364237,
+      "fem_low_q_mean": 0.5469693896352985
+    },
+    {
+      "id": "cs_mean_hourly_2025_2026",
+      "wave": "2025_2026",
+      "year": 2025,
+      "measure": "mean",
+      "coef": -0.11634013248052731,
+      "se": 0.0012572391789324666,
+      "n": 11208,
+      "fem_top_q_mean": 0.4195744397251517,
+      "fem_low_q_mean": 0.5475167101773376
+    },
+    {
+      "id": "cs_median_hourly_2025_2026",
+      "wave": "2025_2026",
+      "year": 2025,
+      "measure": "median",
+      "coef": -0.1103217055076075,
+      "se": 0.001381338867168813,
+      "n": 11210,
+      "fem_top_q_mean": 0.41959526498122207,
+      "fem_low_q_mean": 0.547554566250455
+    }
+  ],
+  "within_employer_fe_trajectory": [
+    {
+      "id": "fe_change_mean_hourly_2018_2019_vs_2017",
+      "wave": "2018_2019",
+      "year": 2018,
+      "measure": "mean",
+      "coef_change_vs_2017": 0.0025780117773532224,
+      "implied_fe_level": -0.1413776910148853,
+      "se": 0.0006903894231892731,
+      "n": 92566
+    },
+    {
+      "id": "fe_change_mean_hourly_2019_2020_vs_2017",
+      "wave": "2019_2020",
+      "year": 2019,
+      "measure": "mean",
+      "coef_change_vs_2017": 0.0040691417846284855,
+      "implied_fe_level": -0.13988656100761004,
+      "se": 0.0009034923024698994,
+      "n": 92566
+    },
+    {
+      "id": "fe_change_mean_hourly_2020_2021_vs_2017",
+      "wave": "2020_2021",
+      "year": 2020,
+      "measure": "mean",
+      "coef_change_vs_2017": 0.007936953462426259,
+      "implied_fe_level": -0.13601874932981226,
+      "se": 0.0011017433677143506,
+      "n": 92566
+    },
+    {
+      "id": "fe_change_mean_hourly_2021_2022_vs_2017",
+      "wave": "2021_2022",
+      "year": 2021,
+      "measure": "mean",
+      "coef_change_vs_2017": 0.011911062854161696,
+      "implied_fe_level": -0.13204463993807683,
+      "se": 0.001057151253817651,
+      "n": 92566
+    },
+    {
+      "id": "fe_change_mean_hourly_2022_2023_vs_2017",
+      "wave": "2022_2023",
+      "year": 2022,
+      "measure": "mean",
+      "coef_change_vs_2017": 0.018919748706845953,
+      "implied_fe_level": -0.12503595408539256,
+      "se": 0.0010648070194440023,
+      "n": 92566
+    },
+    {
+      "id": "fe_change_mean_hourly_2023_2024_vs_2017",
+      "wave": "2023_2024",
+      "year": 2023,
+      "measure": "mean",
+      "coef_change_vs_2017": 0.025571170958060014,
+      "implied_fe_level": -0.1183845318341785,
+      "se": 0.001068914923828581,
+      "n": 92566
+    },
+    {
+      "id": "fe_change_mean_hourly_2024_2025_vs_2017",
+      "wave": "2024_2025",
+      "year": 2024,
+      "measure": "mean",
+      "coef_change_vs_2017": 0.031529917418671616,
+      "implied_fe_level": -0.1124257853735669,
+      "se": 0.0010839969662843807,
+      "n": 92566
+    },
+    {
+      "id": "fe_change_mean_hourly_2025_2026_vs_2017",
+      "wave": "2025_2026",
+      "year": 2025,
+      "measure": "mean",
+      "coef_change_vs_2017": 0.037065746205162835,
+      "implied_fe_level": -0.10688995658707567,
+      "se": 0.0011245226104144729,
+      "n": 92566
+    },
+    {
+      "id": "fe_change_median_hourly_2018_2019_vs_2017",
+      "wave": "2018_2019",
+      "year": 2018,
+      "measure": "median",
+      "coef_change_vs_2017": 0.0010580559212017896,
+      "implied_fe_level": -0.1174141137115131,
+      "se": 0.000772338119715101,
+      "n": 92572
+    },
+    {
+      "id": "fe_change_median_hourly_2019_2020_vs_2017",
+      "wave": "2019_2020",
+      "year": 2019,
+      "measure": "median",
+      "coef_change_vs_2017": 0.0011727322373083656,
+      "implied_fe_level": -0.11729943739540652,
+      "se": 0.0010002479426168753,
+      "n": 92572
+    },
+    {
+      "id": "fe_change_median_hourly_2020_2021_vs_2017",
+      "wave": "2020_2021",
+      "year": 2020,
+      "measure": "median",
+      "coef_change_vs_2017": -2.923885714595059e-05,
+      "implied_fe_level": -0.11850140848986083,
+      "se": 0.0012514783926511816,
+      "n": 92572
+    },
+    {
+      "id": "fe_change_median_hourly_2021_2022_vs_2017",
+      "wave": "2021_2022",
+      "year": 2021,
+      "measure": "median",
+      "coef_change_vs_2017": 0.004425195996345753,
+      "implied_fe_level": -0.11404697363636913,
+      "se": 0.0011757398578674993,
+      "n": 92572
+    },
+    {
+      "id": "fe_change_median_hourly_2022_2023_vs_2017",
+      "wave": "2022_2023",
+      "year": 2022,
+      "measure": "median",
+      "coef_change_vs_2017": 0.00898988776734694,
+      "implied_fe_level": -0.10948228186536794,
+      "se": 0.0011317535607439802,
+      "n": 92572
+    },
+    {
+      "id": "fe_change_median_hourly_2023_2024_vs_2017",
+      "wave": "2023_2024",
+      "year": 2023,
+      "measure": "median",
+      "coef_change_vs_2017": 0.013454513823909322,
+      "implied_fe_level": -0.10501765580880557,
+      "se": 0.0011630471674317177,
+      "n": 92572
+    },
+    {
+      "id": "fe_change_median_hourly_2024_2025_vs_2017",
+      "wave": "2024_2025",
+      "year": 2024,
+      "measure": "median",
+      "coef_change_vs_2017": 0.017856113316553335,
+      "implied_fe_level": -0.10061605631616155,
+      "se": 0.0011964187056789212,
+      "n": 92572
+    },
+    {
+      "id": "fe_change_median_hourly_2025_2026_vs_2017",
+      "wave": "2025_2026",
+      "year": 2025,
+      "measure": "median",
+      "coef_change_vs_2017": 0.021805251077275066,
+      "implied_fe_level": -0.09666691855543982,
+      "se": 0.001232761540308297,
+      "n": 92572
+    }
+  ],
+  "heterogeneity_by_size": [
+    {
+      "size_band": "250_499",
+      "label": "250-499 employees (just above disclosure threshold)",
+      "mean_hourly_gap": -0.13523958998614102,
+      "mean_hourly_se": 0.001479827888502465,
+      "median_hourly_gap": -0.12310876179241045,
+      "median_hourly_se": 0.0017080049038593168,
+      "n_filings": 41060,
+      "within_emp_change_2017_to_2025": 0.04026982494164719,
+      "within_emp_change_se": 0.0021362426945527755,
+      "n_2017_2025_pair_obs": 5998
+    },
+    {
+      "size_band": "500_999",
+      "label": "500-999 employees",
+      "mean_hourly_gap": -0.13403952822116655,
+      "mean_hourly_se": 0.0019225743413764618,
+      "median_hourly_gap": -0.12369031498728668,
+      "median_hourly_se": 0.0021806296049640232,
+      "n_filings": 23445,
+      "within_emp_change_2017_to_2025": 0.037190010209933455,
+      "within_emp_change_se": 0.002411443949603511,
+      "n_2017_2025_pair_obs": 3906
+    },
+    {
+      "size_band": "1000_4999",
+      "label": "1,000-4,999 employees",
+      "mean_hourly_gap": -0.1278198381517633,
+      "mean_hourly_se": 0.0021249656409630014,
+      "median_hourly_gap": -0.11067003185113328,
+      "median_hourly_se": 0.0022802107979596714,
+      "n_filings": 20161,
+      "within_emp_change_2017_to_2025": 0.03662745398080178,
+      "within_emp_change_se": 0.0020748322752917195,
+      "n_2017_2025_pair_obs": 3542
+    },
+    {
+      "size_band": "5000_plus",
+      "label": "5,000+ employees",
+      "mean_hourly_gap": -0.13478333335106396,
+      "mean_hourly_se": 0.0038349848368297444,
+      "median_hourly_gap": -0.09689427002248259,
+      "median_hourly_se": 0.0033530048682185887,
+      "n_filings": 4961,
+      "within_emp_change_2017_to_2025": 0.041917041284403676,
+      "within_emp_change_se": 0.0034034139496579765,
+      "n_2017_2025_pair_obs": 872
+    },
+    {
+      "size_band": "lt_250",
+      "label": "<250 employees (voluntary/below-threshold filers)",
+      "mean_hourly_gap": -0.12339267392147973,
+      "mean_hourly_se": 0.00453552863658468,
+      "median_hourly_gap": -0.10762410100100687,
+      "median_hourly_se": 0.004777601385092544,
+      "n_filings": 3771,
+      "within_emp_change_2017_to_2025": 0.034673195876288664,
+      "within_emp_change_se": 0.013065795319552327,
+      "n_2017_2025_pair_obs": 194
+    }
+  ],
+  "heterogeneity_by_sector": [
+    {
+      "sector": "Finance_Insurance",
+      "mean_hourly_gap": -0.24588816649899392,
+      "mean_hourly_se": 0.004908356602887998,
+      "median_hourly_gap": -0.21682789235412478,
+      "median_hourly_se": 0.005342528108581881,
+      "n_filings": 3976,
+      "fem_top_q_mean": 0.3101564921992955,
+      "fem_share_mean": 0.4513777679919476
+    },
+    {
+      "sector": "Construction",
+      "mean_hourly_gap": -0.2082843576826196,
+      "mean_hourly_se": 0.006117776020563256,
+      "median_hourly_gap": -0.22196513134220938,
+      "median_hourly_se": 0.006962827780615599,
+      "n_filings": 2779,
+      "fem_top_q_mean": 0.13883565499819558,
+      "fem_share_mean": 0.21995977986286538
+    },
+    {
+      "sector": "Info_Comm",
+      "mean_hourly_gap": -0.16962061966710473,
+      "mean_hourly_se": 0.0038036049119281705,
+      "median_hourly_gap": -0.15869070037231714,
+      "median_hourly_se": 0.004265258220767664,
+      "n_filings": 4566,
+      "fem_top_q_mean": 0.2627194893476828,
+      "fem_share_mean": 0.3506475874698001
+    },
+    {
+      "sector": "Prof_Sci_Tech",
+      "mean_hourly_gap": -0.17440689703808174,
+      "mean_hourly_se": 0.0039270865337400224,
+      "median_hourly_gap": -0.1512144632502742,
+      "median_hourly_se": 0.004306422571145186,
+      "n_filings": 6381,
+      "fem_top_q_mean": 0.3518196762533396,
+      "fem_share_mean": 0.4494079600817224
+    },
+    {
+      "sector": "Manufacturing",
+      "mean_hourly_gap": -0.11012463459105018,
+      "mean_hourly_se": 0.00266783762915483,
+      "median_hourly_gap": -0.08874429886123014,
+      "median_hourly_se": 0.002730016836995423,
+      "n_filings": 11722,
+      "fem_top_q_mean": 0.21104914153529816,
+      "fem_share_mean": 0.26563036655885885
+    },
+    {
+      "sector": "Wholesale_Retail",
+      "mean_hourly_gap": -0.1385681998312643,
+      "mean_hourly_se": 0.0034320526254149743,
+      "median_hourly_gap": -0.08329445445341692,
+      "median_hourly_se": 0.003265351991318555,
+      "n_filings": 8297,
+      "fem_top_q_mean": 0.3561968278619019,
+      "fem_share_mean": 0.42785787480314963
+    },
+    {
+      "sector": "Education",
+      "mean_hourly_gap": -0.1577898720704866,
+      "mean_hourly_se": 0.00291039676242546,
+      "median_hourly_gap": -0.2296668130602433,
+      "median_hourly_se": 0.005190811594853007,
+      "n_filings": 7234,
+      "fem_top_q_mean": 0.6511197483474072,
+      "fem_share_mean": 0.7323712070483084
+    },
+    {
+      "sector": "Public_Sector",
+      "mean_hourly_gap": -0.11872501254444837,
+      "mean_hourly_se": 0.0023471401684034424,
+      "median_hourly_gap": -0.12093616096835276,
+      "median_hourly_se": 0.00293446845971361,
+      "n_filings": 10961,
+      "fem_top_q_mean": 0.5599525193109121,
+      "fem_share_mean": 0.6330675590271432
+    },
+    {
+      "sector": "Health_Social",
+      "mean_hourly_gap": -0.06742090787350759,
+      "mean_hourly_se": 0.003632412732103381,
+      "median_hourly_gap": -0.031188817082929976,
+      "median_hourly_se": 0.00329533271185245,
+      "n_filings": 6198,
+      "fem_top_q_mean": 0.73611367825384,
+      "fem_share_mean": 0.7601751980598221
+    }
+  ],
+  "galanakis_gosling_upper_tier_models": {
+    "cs_median_on_fem_top_q": {
+      "coef": 0.8801938702655742,
+      "se": 0.012082090542792656,
+      "n": 93766
+    },
+    "firm_fe_median_on_fem_top_q": {
+      "coef": 0.41058508282052286,
+      "se": 0.012263811302275758,
+      "n": 92146
+    },
+    "firm_fe_mean_on_fem_top_q": {
+      "coef": 0.47320986927630926,
+      "se": 0.012018635888025939,
+      "n": 92146
+    }
+  }
+}

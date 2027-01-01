@@ -1,0 +1,92 @@
+{
+  "first_gen_departmental_panel_1901_1946": {
+    "prewar_balance_flfp_on_deathrate": {
+      "coef": -0.024314242709012064,
+      "se": 0.03845821078485607,
+      "n": 87
+    },
+    "did_flfp_1901_1946_dep_year_fe": {
+      "coef": 0.6689321552640337,
+      "se": 0.12105909827918328,
+      "n": 696,
+      "n_departments": 87
+    },
+    "did_flfp_1901_1946_dep_regyear_fe": {
+      "coef": 0.41344082027636714,
+      "se": 0.14649656229021543,
+      "n": 696,
+      "n_departments": 87
+    }
+  },
+  "second_gen_bundled_tables": {
+    "table_3_daughter_employed": {
+      "file": "gay_2023_table_3.tex",
+      "coefs": [
+        1.05,
+        0.93,
+        1.11,
+        1.25,
+        0.83
+      ],
+      "ses": [
+        0.36,
+        0.38,
+        0.4,
+        0.34,
+        0.37
+      ],
+      "nobs": [
+        15091,
+        15091,
+        15091,
+        15091,
+        32081
+      ]
+    },
+    "table_4_daughter_in_law_employed": {
+      "file": "gay_2023_table_4.tex",
+      "coefs": [
+        1.32,
+        1.24,
+        1.5,
+        1.64
+      ],
+      "ses": [
+        0.77,
+        0.64,
+        0.68,
+        0.68
+      ],
+      "nobs": [
+        13387,
+        13387,
+        13387,
+        13387
+      ]
+    },
+    "table_A2_daughter_active": {
+      "file": "gay_2023_table_A2.tex",
+      "coefs": [
+        0.98,
+        0.77,
+        1.01,
+        1.14,
+        0.9
+      ],
+      "ses": [
+        0.4,
+        0.41,
+        0.44,
+        0.43,
+        0.33
+      ],
+      "nobs": [
+        15091,
+        15091,
+        15091,
+        15091,
+        32081
+      ]
+    }
+  }
+}

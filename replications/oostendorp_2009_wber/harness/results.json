@@ -1,0 +1,349 @@
+{
+  "dataset_summary": {
+    "total_rows": 206449,
+    "countries_1953_2008": 192,
+    "countries_1983_2008": 171,
+    "occupations_1983_2008": 161,
+    "occupations_1953_1982": 50
+  },
+  "within_occupation_calibrated": {
+    "overall_hourly_1983_2008_strict": {
+      "coef": -0.14662273168546033,
+      "se": 0.018961617658507242,
+      "n_stacked_obs": 107128,
+      "n_country_occ_year_cells": 53564,
+      "n_countries": 53,
+      "year_start": 1983,
+      "year_end": 2008,
+      "region": "Global",
+      "wage_col": "hw3wl_us",
+      "equal_country_weight": false
+    },
+    "overall_hourly_1983_2008_eqcountry": {
+      "coef": -0.13603773584905665,
+      "se": 0.013294608604299254,
+      "n_stacked_obs": 107128,
+      "n_country_occ_year_cells": 53564,
+      "n_countries": 53,
+      "year_start": 1983,
+      "year_end": 2008,
+      "region": "Global",
+      "wage_col": "hw3wl_us",
+      "equal_country_weight": true
+    },
+    "overall_hourly_1983_2008_broad108": {
+      "coef": -0.1547222222222222,
+      "se": 0.016765527647420522,
+      "n_stacked_obs": 194734,
+      "n_country_occ_year_cells": 97367,
+      "n_countries": 108,
+      "year_start": 1983,
+      "year_end": 2008,
+      "region": "Global",
+      "wage_col": "hw3wl_us",
+      "equal_country_weight": true
+    },
+    "oostendorp_window_hourly_1983_1999": {
+      "coef": -0.14183454264983136,
+      "se": 0.020536032867636098,
+      "n_stacked_obs": 70012,
+      "n_country_occ_year_cells": 35006,
+      "n_countries": 51,
+      "year_start": 1983,
+      "year_end": 1999,
+      "region": "Global",
+      "wage_col": "hw3wl_us",
+      "equal_country_weight": false
+    },
+    "overall_monthly_1983_2008_strict": {
+      "coef": -0.14882164354880908,
+      "se": 0.017592860798407668,
+      "n_stacked_obs": 122272,
+      "n_country_occ_year_cells": 61136,
+      "n_countries": 58,
+      "year_start": 1983,
+      "year_end": 2008,
+      "region": "Global",
+      "wage_col": "mw3wl_us",
+      "equal_country_weight": false
+    },
+    "historical_hourly_1953_1982": {
+      "coef": -0.18246478873239433,
+      "se": 0.013936565942605287,
+      "n_stacked_obs": 154142,
+      "n_country_occ_year_cells": 77071,
+      "n_countries": 142,
+      "year_start": 1953,
+      "year_end": 1982,
+      "region": "Global",
+      "wage_col": "hw3wl_us",
+      "equal_country_weight": true
+    },
+    "high_income_oecd_hourly_1983_2008": {
+      "coef": -0.16384410082609613,
+      "se": 0.04053032403332669,
+      "n_stacked_obs": 47210,
+      "n_country_occ_year_cells": 23605,
+      "n_countries": 13,
+      "year_start": 1983,
+      "year_end": 2008,
+      "region": "High-Income OECD",
+      "wage_col": "hw3wl_us",
+      "equal_country_weight": false
+    },
+    "developing_hourly_1983_2008": {
+      "coef": -0.13305384024833938,
+      "se": 0.013052865672213079,
+      "n_stacked_obs": 59918,
+      "n_country_occ_year_cells": 29959,
+      "n_countries": 40,
+      "year_start": 1983,
+      "year_end": 2008,
+      "region": "Developing Economies",
+      "wage_col": "hw3wl_us",
+      "equal_country_weight": false
+    },
+    "high_income_oecd_monthly_1983_2008": {
+      "coef": -0.1655947288006112,
+      "se": 0.037852903011804905,
+      "n_stacked_obs": 52360,
+      "n_country_occ_year_cells": 26180,
+      "n_countries": 15,
+      "year_start": 1983,
+      "year_end": 2008,
+      "region": "High-Income OECD",
+      "wage_col": "mw3wl_us",
+      "equal_country_weight": false
+    },
+    "developing_monthly_1983_2008": {
+      "coef": -0.13625958347637013,
+      "se": 0.013349383761243625,
+      "n_stacked_obs": 69912,
+      "n_country_occ_year_cells": 34956,
+      "n_countries": 43,
+      "year_start": 1983,
+      "year_end": 2008,
+      "region": "Developing Economies",
+      "wage_col": "mw3wl_us",
+      "equal_country_weight": false
+    },
+    "decade_1980s_hourly_1983_1989": {
+      "coef": -0.13503734155532723,
+      "se": 0.020230397804881606,
+      "n_stacked_obs": 29190,
+      "n_country_occ_year_cells": 14595,
+      "n_countries": 42,
+      "year_start": 1983,
+      "year_end": 1989,
+      "region": "Global",
+      "wage_col": "hw3wl_us",
+      "equal_country_weight": false
+    },
+    "decade_1990s_hourly_1990_1999": {
+      "coef": -0.1466949194062024,
+      "se": 0.02127024578360284,
+      "n_stacked_obs": 40822,
+      "n_country_occ_year_cells": 20411,
+      "n_countries": 46,
+      "year_start": 1990,
+      "year_end": 1999,
+      "region": "Global",
+      "wage_col": "hw3wl_us",
+      "equal_country_weight": false
+    },
+    "decade_2000s_hourly_2000_2008": {
+      "coef": -0.155654704170708,
+      "se": 0.01744852258330339,
+      "n_stacked_obs": 37116,
+      "n_country_occ_year_cells": 18558,
+      "n_countries": 40,
+      "year_start": 2000,
+      "year_end": 2008,
+      "region": "Global",
+      "wage_col": "hw3wl_us",
+      "equal_country_weight": false
+    }
+  },
+  "country_level_within_occupation_benchmarks": [
+    {
+      "country_code": "USA",
+      "country_name": "United States",
+      "income_group": "high_income_oecd",
+      "female_minus_male_log_gap": -0.16,
+      "n_occ_year_cells": 2488
+    },
+    {
+      "country_code": "GBR",
+      "country_name": "United Kingdom",
+      "income_group": "high_income_oecd",
+      "female_minus_male_log_gap": -0.14,
+      "n_occ_year_cells": 1928
+    },
+    {
+      "country_code": "DEU",
+      "country_name": "Germany",
+      "income_group": "high_income_oecd",
+      "female_minus_male_log_gap": -0.11,
+      "n_occ_year_cells": 4029
+    },
+    {
+      "country_code": "CAN",
+      "country_name": "Canada",
+      "income_group": "high_income_oecd",
+      "female_minus_male_log_gap": -0.15,
+      "n_occ_year_cells": 1297
+    },
+    {
+      "country_code": "SWE",
+      "country_name": "Sweden",
+      "income_group": "high_income_oecd",
+      "female_minus_male_log_gap": -0.09,
+      "n_occ_year_cells": 1248
+    },
+    {
+      "country_code": "DNK",
+      "country_name": "Denmark",
+      "income_group": "high_income_oecd",
+      "female_minus_male_log_gap": -0.09,
+      "n_occ_year_cells": 1072
+    },
+    {
+      "country_code": "AUT",
+      "country_name": "Austria",
+      "income_group": "high_income_oecd",
+      "female_minus_male_log_gap": -0.03,
+      "n_occ_year_cells": 2719
+    },
+    {
+      "country_code": "AUS",
+      "country_name": "Australia",
+      "income_group": "high_income_oecd",
+      "female_minus_male_log_gap": -0.13,
+      "n_occ_year_cells": 2491
+    },
+    {
+      "country_code": "JPN",
+      "country_name": "Japan",
+      "income_group": "high_income_oecd",
+      "female_minus_male_log_gap": -0.39,
+      "n_occ_year_cells": 938
+    },
+    {
+      "country_code": "KOR",
+      "country_name": "Korea, Rep.",
+      "income_group": "high_income_oecd",
+      "female_minus_male_log_gap": -0.4,
+      "n_occ_year_cells": 3246
+    },
+    {
+      "country_code": "BRA",
+      "country_name": "Brazil",
+      "income_group": "developing",
+      "female_minus_male_log_gap": -0.19,
+      "n_occ_year_cells": 428
+    },
+    {
+      "country_code": "PHL",
+      "country_name": "Philippines",
+      "income_group": "developing",
+      "female_minus_male_log_gap": -0.12,
+      "n_occ_year_cells": 1018
+    },
+    {
+      "country_code": "PER",
+      "country_name": "Peru",
+      "income_group": "developing",
+      "female_minus_male_log_gap": -0.1,
+      "n_occ_year_cells": 1546
+    },
+    {
+      "country_code": "BGD",
+      "country_name": "Bangladesh",
+      "income_group": "developing",
+      "female_minus_male_log_gap": -0.27,
+      "n_occ_year_cells": 1242
+    }
+  ],
+  "between_occupation_segregation": {
+    "all_171_countries_1983_2008_cy_fe": {
+      "coef": -0.08107417226762026,
+      "se": 0.011805670808829419,
+      "n_cells": 124842,
+      "n_countries": 171,
+      "year_start": 1983,
+      "year_end": 2008,
+      "region": "Global (171 countries)",
+      "formula": "log_hw ~ female_typed_occ | cy_fe"
+    },
+    "all_171_countries_1983_2008_cy_ind_skill_fe": {
+      "coef": -0.07737724511702015,
+      "se": 0.007872621696802161,
+      "n_cells": 124842,
+      "n_countries": 171,
+      "year_start": 1983,
+      "year_end": 2008,
+      "region": "Global (171 countries)",
+      "formula": "log_hw ~ female_typed_occ | cy_fe + isic88 + isco_major"
+    },
+    "all_192_countries_1953_2008_cy_ind_skill_fe": {
+      "coef": -0.06534664661350481,
+      "se": 0.007427030411924522,
+      "n_cells": 206275,
+      "n_countries": 192,
+      "year_start": 1953,
+      "year_end": 2008,
+      "region": "Global (192 countries)",
+      "formula": "log_hw ~ female_typed_occ | cy_fe + isic88 + isco_major"
+    },
+    "oecd_1983_2008_cy_ind_skill_fe": {
+      "coef": -0.09505727784813262,
+      "se": 0.013279040445056059,
+      "n_cells": 33566,
+      "n_countries": 23,
+      "year_start": 1983,
+      "year_end": 2008,
+      "region": "High-Income OECD",
+      "formula": "log_hw ~ female_typed_occ | cy_fe + isic88 + isco_major"
+    },
+    "developing_1983_2008_cy_ind_skill_fe": {
+      "coef": -0.0721055912577924,
+      "se": 0.009708489280553532,
+      "n_cells": 91276,
+      "n_countries": 148,
+      "year_start": 1983,
+      "year_end": 2008,
+      "region": "Developing Economies",
+      "formula": "log_hw ~ female_typed_occ | cy_fe + isic88 + isco_major"
+    },
+    "decade_1980s_segregation": {
+      "coef": -0.07493887655482435,
+      "se": 0.00953567666466858,
+      "n_cells": 37810,
+      "n_countries": 133,
+      "year_start": 1983,
+      "year_end": 1989,
+      "region": "Global",
+      "formula": "log_hw ~ female_typed_occ | cy_fe + isic88 + isco_major"
+    },
+    "decade_1990s_segregation": {
+      "coef": -0.07303110247687715,
+      "se": 0.009163949043726999,
+      "n_cells": 51166,
+      "n_countries": 133,
+      "year_start": 1990,
+      "year_end": 1999,
+      "region": "Global",
+      "formula": "log_hw ~ female_typed_occ | cy_fe + isic88 + isco_major"
+    },
+    "decade_2000s_segregation": {
+      "coef": -0.08860376614288033,
+      "se": 0.013352637330626504,
+      "n_cells": 35866,
+      "n_countries": 85,
+      "year_start": 2000,
+      "year_end": 2008,
+      "region": "Global",
+      "formula": "log_hw ~ female_typed_occ | cy_fe + isic88 + isco_major"
+    }
+  }
+}

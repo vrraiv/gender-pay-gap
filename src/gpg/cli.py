@@ -11,7 +11,12 @@ from pathlib import Path
 
 import typer
 
-from gpg.catalog import build_master_catalog, load_local_manifests, read_jsonl
+from gpg.catalog import (
+    build_master_catalog,
+    build_master_estimates,
+    load_local_manifests,
+    read_jsonl,
+)
 from gpg.config import get_settings
 from gpg.ingest import (
     GatedArchiveError,
@@ -54,6 +59,13 @@ app = typer.Typer(
 def cmd_build_catalog() -> None:
     """Merge shard JSONLs, sync replications/*/manifest.json, and write master CSV/JSONL files."""
     counts = build_master_catalog()
+    typer.echo(json.dumps(counts, indent=2))
+
+
+@app.command("build-estimates")
+def cmd_build_estimates() -> None:
+    """Merge catalog/estimate_shards/*.jsonl into catalog/estimates.{jsonl,csv} and meta_estimates.json."""
+    counts = build_master_estimates()
     typer.echo(json.dumps(counts, indent=2))
 
 

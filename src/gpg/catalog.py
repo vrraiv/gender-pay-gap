@@ -12,6 +12,7 @@ from pydantic import BaseModel
 from gpg.paths import CATALOG_DIR, DATA_DIR, REPLICATIONS_DIR, REPO_ROOT, SHARDS_DIR, ensure_dirs
 from gpg.schema import (
     DatasetRecord,
+    EstimateRecord,
     ManualRetrievalItem,
     PackageManifest,
     ReplicationPackageRecord,
@@ -534,3 +535,55 @@ def render_manual_retrieval_markdown(items: list[ManualRetrievalItem]) -> None:
         )
 
     out_path.write_text("\n".join(lines), encoding="utf-8")
+
+
+def build_master_estimates() -> dict[str, int]:
+    """Merge catalog/estimate_shards/*.jsonl into catalog/estimates.{jsonl,csv} and data/processed/meta_estimates.json."""
+    ensure_dirs()
+    est_shards_dir = CATALOG_DIR / "estimate_shards"
+    est_shards_dir.mkdir(parents=True, exist_ok=True)
+    by_id: dict[str, EstimateRecord] = {}
+
+    shard_files = sorted(est_shards_dir.glob("*.jsonl"))
+    sources = (
+        shard_files
+        if shard_files
+        else (
+            [CATALOG_DIR / "estimates.jsonl"] if (CATALOG_DIR / "estimates.jsonl").exists() else []
+        )
+    )
+    for spath in sources:
+        for rec in read_jsonl(spath, EstimateRecord):
+            by_id[rec.estimate_id] = rec
+
+    ordered = sorted(
+        by_id.values(),
+        key=lambda e: (e.estimand_family, e.study_id, e.estimate_id),
+    )
+
+    # Write JSONL (full records including provenance)
+    jsonl_path = CATALOG_DIR / "estimates.jsonl"
+    lines = [json.dumps(r.model_dump(), ensure_ascii=False) for r in ordered]
+    jsonl_path.write_text("\n".join(lines) + ("\n" if lines else ""), encoding="utf-8")
+
+    # Write CSV (omitting nested provenance dict for clean tabular CSV)
+    csv_rows = []
+    for r in ordered:
+        d = r.model_dump()
+        d.pop("provenance", None)
+        csv_rows.append(d)
+    pd.DataFrame(csv_rows).to_csv(CATALOG_DIR / "estimates.csv", index=False, encoding="utf-8")
+
+    # Write Curated Dataset Viewer JSON array to data/processed/meta_estimates.json
+    proc_path = DATA_DIR / "processed" / "meta_estimates.json"
+    proc_path.parent.mkdir(parents=True, exist_ok=True)
+    proc_path.write_text(
+        json.dumps([r.model_dump() for r in ordered], indent=2, ensure_ascii=False),
+        encoding="utf-8",
+    )
+
+    return {
+        "estimates_total": len(ordered),
+        "unique_studies_with_estimates": len({r.study_id for r in ordered}),
+        "shards_merged": len(shard_files),
+    }

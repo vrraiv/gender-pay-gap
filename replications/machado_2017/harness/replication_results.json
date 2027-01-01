@@ -1,0 +1,427 @@
+{
+  "table4a": [
+    {
+      "education": "lt_hs",
+      "period": "1976_1980",
+      "sample": "employed",
+      "n_obs": 13298,
+      "measured_gap": -0.5823,
+      "measured_se": 0.0121,
+      "local_gap": -0.6202,
+      "local_se": 0.0252
+    },
+    {
+      "education": "lt_hs",
+      "period": "1976_1980",
+      "sample": "ft",
+      "n_obs": 7231,
+      "measured_gap": -0.5074,
+      "measured_se": 0.015,
+      "local_gap": -0.5384,
+      "local_se": 0.0366
+    },
+    {
+      "education": "lt_hs",
+      "period": "2001_2005",
+      "sample": "employed",
+      "n_obs": 7249,
+      "measured_gap": -0.3366,
+      "measured_se": 0.0195,
+      "local_gap": -0.3845,
+      "local_se": 0.0369
+    },
+    {
+      "education": "lt_hs",
+      "period": "2001_2005",
+      "sample": "ft",
+      "n_obs": 4665,
+      "measured_gap": -0.312,
+      "measured_se": 0.0204,
+      "local_gap": -0.3492,
+      "local_se": 0.0459
+    },
+    {
+      "education": "hs_grad",
+      "period": "1976_1980",
+      "sample": "employed",
+      "n_obs": 40811,
+      "measured_gap": -0.5815,
+      "measured_se": 0.0061,
+      "local_gap": -0.6388,
+      "local_se": 0.0106
+    },
+    {
+      "education": "hs_grad",
+      "period": "1976_1980",
+      "sample": "ft",
+      "n_obs": 25420,
+      "measured_gap": -0.4746,
+      "measured_se": 0.0066,
+      "local_gap": -0.5573,
+      "local_se": 0.0137
+    },
+    {
+      "education": "hs_grad",
+      "period": "2001_2005",
+      "sample": "employed",
+      "n_obs": 45127,
+      "measured_gap": -0.3083,
+      "measured_se": 0.007,
+      "local_gap": -0.3369,
+      "local_se": 0.0125
+    },
+    {
+      "education": "hs_grad",
+      "period": "2001_2005",
+      "sample": "ft",
+      "n_obs": 33161,
+      "measured_gap": -0.2688,
+      "measured_se": 0.0073,
+      "local_gap": -0.301,
+      "local_se": 0.0154
+    },
+    {
+      "education": "some_col",
+      "period": "1976_1980",
+      "sample": "employed",
+      "n_obs": 20405,
+      "measured_gap": -0.453,
+      "measured_se": 0.0094,
+      "local_gap": -0.5287,
+      "local_se": 0.0195
+    },
+    {
+      "education": "some_col",
+      "period": "1976_1980",
+      "sample": "ft",
+      "n_obs": 13356,
+      "measured_gap": -0.407,
+      "measured_se": 0.0101,
+      "local_gap": -0.5282,
+      "local_se": 0.0274
+    },
+    {
+      "education": "some_col",
+      "period": "2001_2005",
+      "sample": "employed",
+      "n_obs": 45847,
+      "measured_gap": -0.281,
+      "measured_se": 0.0068,
+      "local_gap": -0.2905,
+      "local_se": 0.0111
+    },
+    {
+      "education": "some_col",
+      "period": "2001_2005",
+      "sample": "ft",
+      "n_obs": 33278,
+      "measured_gap": -0.2609,
+      "measured_se": 0.0071,
+      "local_gap": -0.2823,
+      "local_se": 0.0119
+    },
+    {
+      "education": "col_plus",
+      "period": "1976_1980",
+      "sample": "employed",
+      "n_obs": 26844,
+      "measured_gap": -0.3776,
+      "measured_se": 0.0079,
+      "local_gap": -0.416,
+      "local_se": 0.0149
+    },
+    {
+      "education": "col_plus",
+      "period": "1976_1980",
+      "sample": "ft",
+      "n_obs": 19287,
+      "measured_gap": -0.3674,
+      "measured_se": 0.0082,
+      "local_gap": -0.4094,
+      "local_se": 0.0203
+    },
+    {
+      "education": "col_plus",
+      "period": "2001_2005",
+      "sample": "employed",
+      "n_obs": 52170,
+      "measured_gap": -0.2501,
+      "measured_se": 0.0071,
+      "local_gap": -0.1727,
+      "local_se": 0.0103
+    },
+    {
+      "education": "col_plus",
+      "period": "2001_2005",
+      "sample": "ft",
+      "n_obs": 39848,
+      "measured_gap": -0.2594,
+      "measured_se": 0.0073,
+      "local_gap": -0.2019,
+      "local_se": 0.0114
+    }
+  ],
+  "table5": [
+    {
+      "panel": "panel_ab_edu",
+      "sample": "employed",
+      "period": "1976_1980",
+      "n_obs": 101358,
+      "local_gap": -0.5732,
+      "local_se": 0.0079,
+      "measured_gap": -0.5193,
+      "measured_se": 0.0041
+    },
+    {
+      "panel": "panel_ab_edu",
+      "sample": "employed",
+      "period": "2001_2005",
+      "n_obs": 150393,
+      "local_gap": -0.2671,
+      "local_se": 0.0065,
+      "measured_gap": -0.2809,
+      "measured_se": 0.004
+    },
+    {
+      "panel": "panel_ab_edu",
+      "sample": "ft",
+      "period": "1976_1980",
+      "n_obs": 65294,
+      "local_gap": -0.5207,
+      "local_se": 0.0108,
+      "measured_gap": -0.4472,
+      "measured_se": 0.0046
+    },
+    {
+      "panel": "panel_ab_edu",
+      "sample": "ft",
+      "period": "2001_2005",
+      "n_obs": 110952,
+      "local_gap": -0.2628,
+      "local_se": 0.0074,
+      "measured_gap": -0.2654,
+      "measured_se": 0.0041
+    },
+    {
+      "panel": "panel_cd_edumar",
+      "sample": "employed",
+      "period": "1976_1980",
+      "n_obs": 101358,
+      "local_gap": -0.5816,
+      "local_se": 0.0097,
+      "measured_gap": -0.5336,
+      "measured_se": 0.0042
+    },
+    {
+      "panel": "panel_cd_edumar",
+      "sample": "employed",
+      "period": "2001_2005",
+      "n_obs": 150393,
+      "local_gap": -0.3098,
+      "local_se": 0.0075,
+      "measured_gap": -0.2948,
+      "measured_se": 0.0039
+    },
+    {
+      "panel": "panel_cd_edumar",
+      "sample": "ft",
+      "period": "1976_1980",
+      "n_obs": 65294,
+      "local_gap": -0.5161,
+      "local_se": 0.0124,
+      "measured_gap": -0.4569,
+      "measured_se": 0.0048
+    },
+    {
+      "panel": "panel_cd_edumar",
+      "sample": "ft",
+      "period": "2001_2005",
+      "n_obs": 110952,
+      "local_gap": -0.2887,
+      "local_se": 0.0081,
+      "measured_gap": -0.2668,
+      "measured_se": 0.0041
+    }
+  ],
+  "figure2": [
+    {
+      "period": "1976-1980",
+      "n_ft": 65294,
+      "local": -0.5207,
+      "local_se": 0.0108,
+      "observed": -0.4472,
+      "observed_se": 0.0046,
+      "heckman_parametric": -0.2922,
+      "heckman_se": 0.0189
+    },
+    {
+      "period": "1981-1985",
+      "n_ft": 77696,
+      "local": -0.4357,
+      "local_se": 0.0106,
+      "observed": -0.3903,
+      "observed_se": 0.005,
+      "heckman_parametric": -0.3007,
+      "heckman_se": 0.0193
+    },
+    {
+      "period": "1986-1990",
+      "n_ft": 91842,
+      "local": -0.3434,
+      "local_se": 0.0072,
+      "observed": -0.3242,
+      "observed_se": 0.0044,
+      "heckman_parametric": -0.2867,
+      "heckman_se": 0.0139
+    },
+    {
+      "period": "1991-1995",
+      "n_ft": 98381,
+      "local": -0.2543,
+      "local_se": 0.007,
+      "observed": -0.2558,
+      "observed_se": 0.0038,
+      "heckman_parametric": -0.2649,
+      "heckman_se": 0.0138
+    },
+    {
+      "period": "1996-2000",
+      "n_ft": 81358,
+      "local": -0.2533,
+      "local_se": 0.0076,
+      "observed": -0.2687,
+      "observed_se": 0.0043,
+      "heckman_parametric": -0.3108,
+      "heckman_se": 0.016
+    },
+    {
+      "period": "2001-2005",
+      "n_ft": 110952,
+      "local": -0.2628,
+      "local_se": 0.0074,
+      "observed": -0.2654,
+      "observed_se": 0.0041,
+      "heckman_parametric": -0.2856,
+      "heckman_se": 0.0143
+    }
+  ],
+  "table2_nlsy79": [
+    {
+      "subgroup": "count",
+      "description": "All NLSY79 respondents",
+      "n_obs": 2692,
+      "iq_afqtrank": {
+        "diff_f_minus_m": -0.0258,
+        "se": 0.0111
+      },
+      "managers": {
+        "diff_f_minus_m": -0.0287,
+        "se": 0.015
+      },
+      "hiprof": {
+        "diff_f_minus_m": -0.0429,
+        "se": 0.0119
+      },
+      "cumul_numhours44": {
+        "diff_f_minus_m": -14027.9465,
+        "se": 478.0662
+      },
+      "pct_ftfy": {
+        "diff_f_minus_m": -0.2735,
+        "se": 0.011
+      }
+    },
+    {
+      "subgroup": "c_childunder6",
+      "description": "Ever had child under 6",
+      "n_obs": 2427,
+      "iq_afqtrank": {
+        "diff_f_minus_m": -0.03,
+        "se": 0.0118
+      },
+      "managers": {
+        "diff_f_minus_m": -0.0351,
+        "se": 0.0159
+      },
+      "hiprof": {
+        "diff_f_minus_m": -0.049,
+        "se": 0.0126
+      },
+      "cumul_numhours44": {
+        "diff_f_minus_m": -15765.3312,
+        "se": 495.6575
+      },
+      "pct_ftfy": {
+        "diff_f_minus_m": -0.3127,
+        "se": 0.0113
+      }
+    },
+    {
+      "subgroup": "e11v3_ftfy",
+      "description": "Worked FTFY all years with child under 6 (always-employed)",
+      "n_obs": 1957,
+      "iq_afqtrank": {
+        "diff_f_minus_m": -0.0022,
+        "se": 0.014
+      },
+      "managers": {
+        "diff_f_minus_m": -0.0038,
+        "se": 0.0194
+      },
+      "hiprof": {
+        "diff_f_minus_m": -0.0454,
+        "se": 0.0154
+      },
+      "cumul_numhours44": {
+        "diff_f_minus_m": -9286.4184,
+        "se": 532.5001
+      },
+      "pct_ftfy": {
+        "diff_f_minus_m": -0.155,
+        "se": 0.0126
+      }
+    }
+  ],
+  "figureA5_june_cps": [
+    {
+      "period": "1979-1982",
+      "n_ft": 15300,
+      "local_gap": -0.3844,
+      "se": 0.015
+    },
+    {
+      "period": "1983-1987",
+      "n_ft": 20388,
+      "local_gap": -0.3304,
+      "se": 0.0155
+    },
+    {
+      "period": "1988-1992",
+      "n_ft": 13663,
+      "local_gap": -0.2256,
+      "se": 0.0157
+    },
+    {
+      "period": "1994-2002",
+      "n_ft": 17084,
+      "local_gap": -0.2025,
+      "se": 0.0153
+    }
+  ],
+  "tableA3_matched_cps": {
+    "ft": {
+      "n_obs": 230854,
+      "gap_1979": -0.4158,
+      "se_1979": 0.016,
+      "gap_2005": -0.2455,
+      "se_2005": 0.02
+    },
+    "employed": {
+      "n_obs": 351314,
+      "gap_1979": -0.5186,
+      "se_1979": 0.015,
+      "gap_2005": -0.2662,
+      "se_2005": 0.0184
+    }
+  }
+}

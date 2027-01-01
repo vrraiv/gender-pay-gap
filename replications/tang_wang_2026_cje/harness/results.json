@@ -1,0 +1,122 @@
+{
+  "urban_mincer_log_gap_by_year": [
+    {
+      "year": 1990,
+      "n_prefectures": 78,
+      "weighted_coef": -0.06997960626450042,
+      "weighted_se": 0.00727663093669655,
+      "unweighted_coef": -0.07149122968668309,
+      "unweighted_se": 0.007996547456385587
+    },
+    {
+      "year": 1995,
+      "n_prefectures": 78,
+      "weighted_coef": -0.10888505869602924,
+      "weighted_se": 0.01206209333083919,
+      "unweighted_coef": -0.10634192656009243,
+      "unweighted_se": 0.011823009187553902
+    },
+    {
+      "year": 2000,
+      "n_prefectures": 78,
+      "weighted_coef": -0.21231786325185092,
+      "weighted_se": 0.025933486902949957,
+      "unweighted_coef": -0.2150147157551076,
+      "unweighted_se": 0.02182710232936766
+    }
+  ],
+  "table_A9_relative_income": {
+    "col1_prov_year_fe": {
+      "n": 156,
+      "d_export_female_c": {
+        "coef": 0.02718278696188798,
+        "se": 0.16609367589041646
+      },
+      "d_export_male_c": {
+        "coef": -0.025734471961894316,
+        "se": 0.2101553654062838
+      }
+    },
+    "col2_controls_prov_year_fe": {
+      "n": 156,
+      "d_export_female_c": {
+        "coef": 0.0817902382376661,
+        "se": 0.16108453102486145
+      },
+      "d_export_male_c": {
+        "coef": -0.08193777697655387,
+        "se": 0.19962177133145464
+      }
+    },
+    "col3_controls_prov_x_year_fe": {
+      "n": 156,
+      "d_export_female_c": {
+        "coef": 0.02873702895568442,
+        "se": 0.2011077404381237
+      },
+      "d_export_male_c": {
+        "coef": -0.019612475773607783,
+        "se": 0.25265611345011796
+      }
+    }
+  },
+  "table_6_female_lfp": {
+    "col1_baseline": {
+      "n": 78,
+      "d_export_female_c": {
+        "coef": 0.09282104118814066,
+        "se": 0.0468786623100609
+      },
+      "d_export_male_c": {
+        "coef": -0.2593712030051503,
+        "se": 0.052076962377874576
+      }
+    },
+    "col2_soe_reform_controls": {
+      "n": 78,
+      "d_export_female_c": {
+        "coef": 0.2271696502298111,
+        "se": 0.07990404253994311
+      },
+      "d_export_male_c": {
+        "coef": -0.30476818874206957,
+        "se": 0.059203624697822824
+      }
+    },
+    "col3_import_shock_controls": {
+      "n": 78,
+      "d_export_female_c": {
+        "coef": 0.1246532451215518,
+        "se": 0.06406005892886364
+      },
+      "d_export_male_c": {
+        "coef": -0.18558840262175166,
+        "se": 0.06626156973508143
+      }
+    }
+  },
+  "table_3_expenditure_shares": {
+    "col3_female_favoured_exp_share": {
+      "n": 156,
+      "d_export_female_c": {
+        "coef": 0.047368545392378676,
+        "se": 0.023754458346224985
+      },
+      "d_export_male_c": {
+        "coef": -0.055119027905930096,
+        "se": 0.02044241760247186
+      }
+    },
+    "col6_male_favoured_exp_share": {
+      "n": 156,
+      "d_export_female_c": {
+        "coef": 0.01330884748865602,
+        "se": 0.009881993504197235
+      },
+      "d_export_male_c": {
+        "coef": -0.008836323641625704,
+        "se": 0.011978135460820332
+      }
+    }
+  }
+}

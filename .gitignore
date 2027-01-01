@@ -3,6 +3,7 @@
 # while manifest.json, inventory.json, NOTES.md, and harness/ stay tracked in git.
 data/raw/
 data/interim/
+data/processed/
 data/external/
 data/cache/
 literature/pdfs/
@@ -49,6 +50,7 @@ build/
 
 # Notebooks & OS
 .ipynb_checkpoints/
+.licenses/
 .DS_Store
 Thumbs.db
 .vscode/
