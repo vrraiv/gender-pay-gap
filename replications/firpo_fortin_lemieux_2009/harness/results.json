@@ -1,0 +1,136 @@
+{
+  "men8385_table1_certification": {
+    "n_obs": 266956,
+    "ols_covered_coef": 0.179058,
+    "ols_covered_se": 0.001912,
+    "quantiles": {
+      "p10": {
+        "q_lwage": 0.99937,
+        "density_h06": 0.37484,
+        "rif_ols_covered": 0.195198,
+        "rif_ols_hc1_se": 0.002347,
+        "rif_logit_covered": 0.225222
+      },
+      "p25": {
+        "q_lwage": 1.36683,
+        "density_h06": 0.46392,
+        "rif_ols_covered": 0.374826,
+        "rif_ols_hc1_se": 0.003113,
+        "rif_logit_covered": 0.38309
+      },
+      "p50": {
+        "q_lwage": 1.80483,
+        "density_h06": 0.62639,
+        "rif_ols_covered": 0.336543,
+        "rif_ols_hc1_se": 0.00323,
+        "rif_logit_covered": 0.321225
+      },
+      "p75": {
+        "q_lwage": 2.16501,
+        "density_h06": 0.67155,
+        "rif_ols_covered": 0.076588,
+        "rif_ols_hc1_se": 0.002893,
+        "rif_logit_covered": 0.085287
+      },
+      "p90": {
+        "q_lwage": 2.47975,
+        "density_h06": 0.30254,
+        "rif_ols_covered": -0.134764,
+        "rif_ols_hc1_se": 0.00408,
+        "rif_logit_covered": -0.102391
+      }
+    }
+  },
+  "cps_morg_rif_oaxaca": {
+    "1985": {
+      "n_obs": 138783,
+      "quantiles": {
+        "p10": {
+          "q_female": 1.31219,
+          "q_male": 1.60944,
+          "t1_raw_diff": -0.3359,
+          "t2_unexplained": -0.34089,
+          "t3_unexplained": -0.26459,
+          "t4_unexplained": -0.21562
+        },
+        "p25": {
+          "q_female": 1.60944,
+          "q_male": 1.94591,
+          "t1_raw_diff": -0.35736,
+          "t2_unexplained": -0.35781,
+          "t3_unexplained": -0.28658,
+          "t4_unexplained": -0.21583
+        },
+        "p50": {
+          "q_female": 1.91545,
+          "q_male": 2.30259,
+          "t1_raw_diff": -0.44012,
+          "t2_unexplained": -0.4329,
+          "t3_unexplained": -0.37475,
+          "t4_unexplained": -0.28728
+        },
+        "p75": {
+          "q_female": 2.26955,
+          "q_male": 2.63906,
+          "t1_raw_diff": -0.37216,
+          "t2_unexplained": -0.35596,
+          "t3_unexplained": -0.32944,
+          "t4_unexplained": -0.23184
+        },
+        "p90": {
+          "q_female": 2.52573,
+          "q_male": 2.94694,
+          "t1_raw_diff": -0.38722,
+          "t2_unexplained": -0.36364,
+          "t3_unexplained": -0.35053,
+          "t4_unexplained": -0.26511
+        }
+      }
+    },
+    "2019": {
+      "n_obs": 124979,
+      "quantiles": {
+        "p10": {
+          "q_female": 2.38547,
+          "q_male": 2.48491,
+          "t1_raw_diff": -0.14528,
+          "t2_unexplained": -0.1696,
+          "t3_unexplained": -0.11573,
+          "t4_unexplained": -0.09455
+        },
+        "p25": {
+          "q_female": 2.63906,
+          "q_male": 2.77259,
+          "t1_raw_diff": -0.13503,
+          "t2_unexplained": -0.17415,
+          "t3_unexplained": -0.12147,
+          "t4_unexplained": -0.09524
+        },
+        "p50": {
+          "q_female": 2.9689,
+          "q_male": 3.13883,
+          "t1_raw_diff": -0.17115,
+          "t2_unexplained": -0.22924,
+          "t3_unexplained": -0.189,
+          "t4_unexplained": -0.15521
+        },
+        "p75": {
+          "q_female": 3.4012,
+          "q_male": 3.59836,
+          "t1_raw_diff": -0.18379,
+          "t2_unexplained": -0.24819,
+          "t3_unexplained": -0.22557,
+          "t4_unexplained": -0.18676
+        },
+        "p90": {
+          "q_female": 3.82268,
+          "q_male": 4.05512,
+          "t1_raw_diff": -0.23453,
+          "t2_unexplained": -0.29783,
+          "t3_unexplained": -0.28688,
+          "t4_unexplained": -0.24357
+        }
+      }
+    }
+  }
+}

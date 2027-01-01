@@ -315,9 +315,48 @@ def run_all_meta_models() -> dict[str, Any]:
             ),
         }
 
+    # --- Arm 6: Salary-History Ban Difference-in-Differences (`salary_history_ban_did_log_gap`) ---
+    shb_df = _clean_valid_se(
+        df[df["estimand_family"] == "salary_history_ban_did_log_gap"], max_abs_effect=0.5
+    )
+    if len(shb_df) >= 3:
+        results["arms"]["salary_history_ban_did"] = {
+            "k": len(shb_df),
+            "n_studies": int(shb_df["study_id"].nunique()),
+            "random_effects_dl": asdict(
+                random_effects_dl(shb_df["effect_size"], shb_df["std_error"])
+            ),
+            "fat_pet_peese": asdict(
+                fat_pet_peese(shb_df["effect_size"], shb_df["std_error"], shb_df["study_id"])
+            ),
+        }
+
+    # --- Arm 7: Matched Employer-Employee AKM Sorting & Bargaining (`firm_sorting_log_pts`, `firm_bargaining_log_pts`) ---
+    akm_sort = df[df["estimand_family"] == "firm_sorting_log_pts"].copy()
+    akm_barg = df[df["estimand_family"] == "firm_bargaining_log_pts"].copy()
+    if len(akm_sort) >= 2:
+        results["arms"]["akm_firm_decomposition"] = {
+            "sorting_k": len(akm_sort),
+            "sorting_n_studies": int(akm_sort["study_id"].nunique()),
+            "sorting_mean_log_pts": float(akm_sort["effect_size"].mean()),
+            "sorting_median_log_pts": float(akm_sort["effect_size"].median()),
+            "sorting_min_log_pts": float(akm_sort["effect_size"].min()),
+            "sorting_max_log_pts": float(akm_sort["effect_size"].max()),
+            "bargaining_k": len(akm_barg),
+            "bargaining_n_studies": int(akm_barg["study_id"].nunique()),
+            "bargaining_mean_log_pts": float(akm_barg["effect_size"].mean())
+            if len(akm_barg)
+            else None,
+            "bargaining_median_log_pts": float(akm_barg["effect_size"].median())
+            if len(akm_barg)
+            else None,
+        }
+
     out_path = DATA_DIR / "processed" / "wave2_meta_results.json"
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    out_path.write_text(json.dumps(results, indent=2), encoding="utf-8")
+    payload = json.dumps(results, indent=2)
+    out_path.write_text(payload, encoding="utf-8")
+    (DATA_DIR / "processed" / "wave3_meta_results.json").write_text(payload, encoding="utf-8")
     return results
 
 

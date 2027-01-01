@@ -1,0 +1,54 @@
+{
+  "probit_first_stage": {
+    "n_female_total": 888,
+    "n_female_lfp": 683,
+    "pseudo_r2": 0.3062136561909513
+  },
+  "benchmarks_male_minus_female": {
+    "raw_unweighted": {
+      "replicated": 0.1734607,
+      "jann_published": 0.1734607,
+      "abs_diff": 4.2360773694349874e-08
+    },
+    "t3_pooled_explained": {
+      "replicated": 0.089347,
+      "jann_published": 0.089347,
+      "abs_diff": 4.5404423179573605e-08
+    },
+    "t3_pooled_unexplained": {
+      "replicated": 0.0841137,
+      "jann_published": 0.0841137,
+      "abs_diff": 3.04364107528432e-09
+    },
+    "raw_svy_weighted": {
+      "replicated": 0.2118488,
+      "jann_published": 0.2118488,
+      "abs_diff": 3.174291879348701e-08
+    },
+    "t3_svy_pooled_unexplained": {
+      "replicated": 0.1010875,
+      "jann_published": 0.1010875,
+      "abs_diff": 2.694609010922555e-08
+    },
+    "t4_isco_pooled_explained": {
+      "replicated": 0.0738838,
+      "jann_published": 0.0738838,
+      "abs_diff": 1.3748026050919293e-09
+    },
+    "t4_isco_pooled_unexplained": {
+      "replicated": 0.0995769,
+      "jann_published": 0.0995769,
+      "abs_diff": 4.0985848659413904e-08
+    },
+    "heckman_twostep_adjusted_total_diff": {
+      "replicated": 0.164579,
+      "jann_published": 0.164579,
+      "abs_diff": 2.4084004818236693e-08
+    },
+    "heckman_twostep_3fold_coefficients": {
+      "replicated": 0.0736812,
+      "jann_published": 0.0736812,
+      "abs_diff": 4.223529062596931e-08
+    }
+  }
+}

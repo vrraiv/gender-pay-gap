@@ -1,0 +1,138 @@
+{
+  "sample_demographics": {
+    "n_women": 600,
+    "nonwhite_share": 0.2966666666666667,
+    "conservative_share": 0.21333333333333335,
+    "n_states": 50,
+    "male_colleagues_share": 0.245,
+    "manager_share": 0.35833333333333334
+  },
+  "table1_2019_verification": {
+    "Never": {
+      "obvious_pct": 35.83,
+      "ambiguous_pct": 25.83
+    },
+    "One time": {
+      "obvious_pct": 12.17,
+      "ambiguous_pct": 12.17
+    },
+    "A few times": {
+      "obvious_pct": 41.5,
+      "ambiguous_pct": 39.17
+    },
+    "Often": {
+      "obvious_pct": 8.33,
+      "ambiguous_pct": 16.33
+    },
+    "Very often": {
+      "obvious_pct": 2.17,
+      "ambiguous_pct": 6.5
+    }
+  },
+  "means_by_year_and_type": {
+    "2019_obvious_any": 0.6416666666666667,
+    "2019_ambiguous_any": 0.7416666666666667,
+    "2019_obvious_frequent": 0.105,
+    "2019_ambiguous_frequent": 0.22833333333333333,
+    "2019_obvious_likert": 1.2883333333333333,
+    "2019_ambiguous_likert": 1.655,
+    "2020_obvious_any": 0.44166666666666665,
+    "2020_ambiguous_any": 0.5966666666666667
+  },
+  "within_woman_2019_ambiguous_minus_obvious": {
+    "any_incident": {
+      "coef": 0.1,
+      "se": 0.017018011617098726,
+      "pval": 6.972512345271298e-09,
+      "n_obs": 1200,
+      "n_women": 600
+    },
+    "frequent_incident": {
+      "coef": 0.12333333333333334,
+      "se": 0.01625414860214438,
+      "pval": 1.2501111257279263e-13,
+      "n_obs": 1200,
+      "n_women": 600
+    },
+    "likert_score_0to4": {
+      "coef": 0.36666666666666664,
+      "se": 0.03728957430002107,
+      "pval": 0.0,
+      "n_obs": 1200,
+      "n_women": 600
+    },
+    "any_incident_male_colleagues_subsample": {
+      "coef": 0.09523809523809523,
+      "se": 0.03108440126453129,
+      "pval": 0.002602882006265128,
+      "n_obs": 294,
+      "n_women": 147
+    },
+    "any_incident_nonwhite_subsample": {
+      "coef": 0.016853932584269662,
+      "se": 0.02582272687140598,
+      "pval": 0.5148105075149929,
+      "n_obs": 356,
+      "n_women": 178
+    },
+    "any_incident_managers_subsample": {
+      "coef": 0.09767441860465116,
+      "se": 0.028371417373891903,
+      "pval": 0.000692659453504163,
+      "n_obs": 430,
+      "n_women": 215
+    }
+  },
+  "within_woman_2020_pandemic_shifts": {
+    "2020_ambiguous_minus_obvious_any": {
+      "coef": 0.155,
+      "se": 0.01754851039449044,
+      "pval": 0.0,
+      "n_obs": 1200,
+      "n_women": 600
+    },
+    "obvious_2020_minus_2019_any": {
+      "coef": -0.2,
+      "se": 0.017660425274947197,
+      "pval": 0.0,
+      "n_obs": 1200,
+      "n_women": 600
+    },
+    "ambiguous_2020_minus_2019_any": {
+      "coef": -0.145,
+      "se": 0.016039575779009607,
+      "pval": 0.0,
+      "n_obs": 1200,
+      "n_women": 600
+    },
+    "did_ambiguous_x_2020_any": {
+      "coef": 0.05500000000000003,
+      "se": 0.019117221432048012,
+      "pval": 0.004157898713145869,
+      "n_obs": 2400,
+      "n_women": 600
+    }
+  },
+  "male_dominated_workplace_gradients_2019": {
+    "ambiguous_any_raw": {
+      "coef": 0.04482587737081582,
+      "se": 0.04030050824380702,
+      "n_obs": 600
+    },
+    "ambiguous_any_controlled": {
+      "coef": 0.042949564933952036,
+      "se": 0.040033439047494054,
+      "n_obs": 600
+    },
+    "obvious_any_raw": {
+      "coef": 0.05113303599585527,
+      "se": 0.0447363205311306,
+      "n_obs": 600
+    },
+    "obvious_any_controlled": {
+      "coef": 0.043727348057032954,
+      "se": 0.04424427895355204,
+      "n_obs": 600
+    }
+  }
+}

@@ -1,0 +1,41 @@
+# Wave 2 Provenance Verification Part 1: Landmark Studies A through C
+
+Can every published point estimate, standard error, and sample size extracted from our open-access landmark manuscripts be traced back to an exact character span and bounding box on its local PDF page? Wave 2 Shard F assembled specification ladders from twenty-one flagship studies whose underlying administrative registers or gated survey archives cannot be rerun directly from public microdata. Before those published estimates enter the master meta-analysis catalogue, each row requires cell-level geometric verification so that downstream sidecar viewers highlight the exact printed numbers rather than relying on unverified page citations.
+
+This report covers the first eleven studies in alphabetical order from `catalog/estimate_shards/w2f_landmark_papers.jsonl`, spanning `baker_et_al_2023_aejapp` through `cortes_pan_2023_jel`. For each study, we enriched every record with per-field provenance entries for `effect_size`, `std_error`, and `sample_size`, attached canonical DOIs from `catalog/studies.jsonl`, wrote raw candidate manifests under `literature/pdfs/verified/v2a/<study_id>.raw.json`, and ran `verify_provenance.py` against `literature/pdfs/downloads/<study_id>/main.pdf`. The verified records were then written to `catalog/estimate_shards/w2f_verified_part1.jsonl` without modifying `w2f_landmark_papers.jsonl` ahead of coordinator merge.
+
+## Verification Totals and Per-Study Breakdown
+
+Across all eleven studies, deterministic verification processed `total_input_records = 77`, produced `verified_records = 77`, and left `rejected_records = 0`. Every populated numeric measurement across the shard received a verified `[0, 1]` page-fraction bounding box – 206 field-level boxes in total, comprising 77 `effect_size` boxes, 58 `std_error` boxes, and 71 `sample_size` boxes. All 77 enriched rows in `catalog/estimate_shards/w2f_verified_part1.jsonl` passed `gpg.catalog.read_jsonl` validation against `EstimateRecord` with zero drift in any substantive field.
+
+The table below shows the record counts, PDF pages verified, field-level bounding boxes, and repair rounds for each of the eleven assigned studies.
+
+| Study ID | Citation | Verified PDF Pages | `total_input_records` | `verified_records` | `rejected_records` | Field Boxes | Repair Rounds |
+|---|---|---|---|---|---|---|---|
+| `baker_et_al_2023_aejapp` | Baker et al. (2023 *AEJ:App*) | 38, 39, 40 | 6 | 6 | 0 | 18 | 0 |
+| `bennedsen_simintzi_tsoutsoura_wolfenzon_2022_jf` | Bennedsen et al. (2022 *JF*) | 37, 38 | 5 | 5 | 0 | 15 | 0 |
+| `bertrand_goldin_katz_2010_aejapp` | Bertrand, Goldin & Katz (2010 *AEJ:App*) | 35, 37 | 12 | 12 | 0 | 33 | 0 |
+| `biasi_sarsons_2022_qje` | Biasi & Sarsons (2022 *QJE*) | 39, 40 | 5 | 5 | 0 | 15 | 0 |
+| `blau_kahn_2017` | Blau & Kahn (2017 *JEL*) | 71, 74, 76 | 10 | 10 | 0 | 24 | 1 |
+| `blau_kahn_boboshko_comey_2024` | Blau et al. (2024 *JOLE*) | 56, 58, 59, 60, 61 | 9 | 9 | 0 | 27 | 0 |
+| `blundell_duchini_simion_turrell_2025_aejpol` | Blundell et al. (2025 *AEJ:Pol*) | 39, 40, 42 | 4 | 4 | 0 | 12 | 0 |
+| `bolotnyy_emanuel_2022_jole` | Bolotnyy & Emanuel (2022 *JOLE*) | 25, 39 | 5 | 5 | 0 | 15 | 0 |
+| `caldwell_danieli_2024_restud` | Caldwell & Danieli (2024 *REStud*) | 25, 26, 39 | 9 | 9 | 0 | 25 | 1 |
+| `card_cardoso_kline_2016_qje` | Card, Cardoso & Kline (2016 *QJE*) | 47, 49, 51 | 11 | 11 | 0 | 21 | 0 |
+| `cortes_pan_2023_jel` | Cortés & Pan (2023 *JEL*) | 46 | 1 | 1 | 0 | 1 | 0 |
+| Total | 11 studies | 26 distinct pages | 77 | 77 | 0 | 206 | max 1 |
+
+## Numeric Audit and Locator Repairs
+
+Checking every cell of the eleven manuscripts against the extracted rows turned up zero numeric discrepancies in `effect_size`, `std_error`, or `sample_size`. Sign conversions under `female_minus_male_sign` and percentage-to-proportion scaling in Cortés and Pan were all recorded accurately through `normalized` values alongside verbatim printed strings. A useful precision check arises in the first two rows of `card_cardoso_kline_2016_qje`. On page 47, `Table I` prints two-decimal log hourly wage means (`1.59` and `1.41` overall; `1.62` and `1.43` on the largest connected sets), whereas the archived MATLAB log `AKM_portugal_table2.log` supplies four-decimal precision (`1.5908` minus `1.4051` for `-0.1857`; `1.6197` minus `1.4279` for `-0.1918`). We anchored the bounding boxes directly to the printed wage and person-year cells on page 47 and stored the exact four-decimal differences in `normalized`.
+
+Preparing the `.raw.json` inputs and inspecting the initial verifier diagnostics required four quote or locator repairs, none of which altered any numeric estimate:
+
+1. **Paraphrased landscape quotes in Biasi and Sarsons:** During Wave 2 extraction, the five rows of `biasi_sarsons_2022_qje` on pages 39 and 40 had been transcribed from upright rendered PNG images into summary strings rather than verbatim PDF text. Inspecting the underlying PDF text stream confirmed that `pypdfium2` reads both 90-degree rotated tables in full reading order, encoding LaTeX significance stars and interaction symbols as `⇤` and `⇥`. Replacing the summary strings with verbatim cell tokens allowed `verify_provenance.py` to box every coefficient, standard error, and sample-size cell directly on `main.pdf`.
+2. **Ellipsis abbreviations in wide tables:** Three Table 7 rows in `bertrand_goldin_katz_2010_aejapp` on page 37 and two `Table I` rows in `card_cardoso_kline_2016_qje` on page 47 originally used `...` to skip intermediate columns in `target_text`. Row 1 of Table V on page 51 of `card_cardoso_kline_2016_qje` similarly concatenated a multi-line row stub ahead of `47,477 0.156 0.137 0.879`. Replacing those abbreviated quotes with contiguous verbatim row text and column-specific `row_anchor` crosshairs produced clean single-cell highlights on the first pass.
+3. **Interaction spacing in Blundell et al.:** All four records in `blundell_duchini_simion_turrell_2025_aejpol` omitted the space between `Treated` and `firm*post*fem` and used pipe-separated composite strings at the record level. Restoring the verbatim `Treated firm*post*fem` row string and Unicode math asterisks (`0.030∗∗`, `0.032∗∗`, `0.052∗∗`) yielded 4 of 4 verified records on the first run.
+4. **Cross-page sample-size anchor inheritance:** On the initial verifier run, 70 of 77 records passed immediately, while six Table 4 rows in `blau_kahn_2017` and one Section 6.2 prose row in `caldwell_danieli_2024_restud` were rejected on `sample_size`. In both papers, `sample_size` cited a different page from `effect_size`: Table 1 on page 71 of `blau_kahn_2017`, where PSID male and female counts `2282 1491` and `2368 2456` appear without commas, and Table 5 on page 39 of `caldwell_danieli_2024_restud`. Because `_inherit_field_defaults` prepended the record-level `row_anchor` (`Total Pay Gap` or `6.2 Decomposing Wage Gaps`), the combined anchor failed on the companion page. Allowing unanchored fallback on the unique `blau_kahn_2017` sample-count pairs and omitting the section-title `row_anchor` on the two prose rows of `caldwell_danieli_2024_restud` resolved all seven records in Round 1.
+
+## Geometry and Rotated Table Caveats
+
+We would note two geometric properties of the verified bounding boxes for downstream viewer inspection. First, five of the eleven PDFs contain landscape tables, either through `/Rotate 90` page metadata (`bennedsen_simintzi_tsoutsoura_wolfenzon_2022_jf`, `bertrand_goldin_katz_2010_aejapp`, and `card_cardoso_kline_2016_qje`) or through 90-degree rotated text objects placed on unrotated portrait pages (`biasi_sarsons_2022_qje` and page 39 of `caldwell_danieli_2024_restud`). In all five manuscripts, `pdf_provenance.py` mapped character coordinates onto the displayed page without requiring fallback to static PNG images. Second, every field-level bounding box across the 77 records spans less than 35 per cent of page width and height except for `effect_size` on `cd2024_sec63_commute_equalization_gain`, where the prose phrase `0.05 log units` breaks across the right margin of one line and the left margin of the next on page 26; its `rects` array properly splits that match into two tight per-line highlight rectangles.
