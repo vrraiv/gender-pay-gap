@@ -1,15 +1,18 @@
-"""Unit tests for gpg schemas, ingestion inventory, and meta-analysis estimators."""
+"""Unit tests for gpg schemas, ingestion inventory, Stata conversion tools, R2 config, and meta-analysis."""
 
 from __future__ import annotations
 
 from pathlib import Path
 
 import numpy as np
+import pandas as pd
 import pytest
 
+from gpg.config import R2Settings
 from gpg.ingest import build_inventory, classify_file, detect_entrypoints, scan_dependencies
 from gpg.meta import fat_pet_peese, fixed_effects_meta, random_effects_dl
 from gpg.schema import StudyRecord, slugify_id
+from gpg.stata_tools import oaxaca_blinder, parse_do_file, rif_quantile
 
 
 def test_slugify_and_doi_normalization() -> None:
@@ -26,13 +29,30 @@ def test_slugify_and_doi_normalization() -> None:
     assert rec.doi == "10.1257/jel.20160995"
 
 
+def test_r2_endpoint_normalization() -> None:
+    r2 = R2Settings(
+        account_id="https://2e3653ecb355bf0867a103c975912300.r2.cloudflarestorage.com",
+        access_key_id="ak",
+        secret_access_key="sk",
+        bucket="gender-pay-gap",
+    )
+    assert r2.account_id == "2e3653ecb355bf0867a103c975912300"
+    assert r2.configured is True
+    assert r2.endpoint_url == "https://2e3653ecb355bf0867a103c975912300.r2.cloudflarestorage.com"
+
+
 def test_inventory_and_dependency_detection(tmp_path: Path) -> None:
     extracted = tmp_path / "extracted"
     (extracted / "code").mkdir(parents=True)
     (extracted / "data").mkdir(parents=True)
     (extracted / "README.md").write_text("Replication instructions", encoding="utf-8")
-    (extracted / "code" / "00_master.do").write_text(
-        "ssc install oaxaca\nreghdfe lnwage female educ, absorb(occ firm_id)\noaxaca lnwage educ, by(female)\n",
+    do_file = extracted / "code" / "00_master.do"
+    do_file.write_text(
+        "global controls educ exp\n"
+        "keep if age >= 25 & age <= 54\n"
+        "ssc install oaxaca\n"
+        "quietly: reghdfe lnwage female $controls, absorb(occ firm_id) vce(cluster state)\n"
+        "oaxaca lnwage $controls, by(female) pooled\n",
         encoding="utf-8",
     )
     (extracted / "code" / "figures.R").write_text(
@@ -55,13 +75,58 @@ def test_inventory_and_dependency_detection(tmp_path: Path) -> None:
     assert "oaxaca" in deps["stata"]
     assert "reghdfe" in deps["stata"]
     assert "fixest" in deps["r"]
-
-    # Also check zip classification
     assert classify_file("Makefile") == ("code_build", "make")
+
+    hits = parse_do_file(do_file)
+    cmds = [h.command for h in hits]
+    assert cmds == ["global", "keep", "reghdfe", "oaxaca"]
+    reghdfe_hit = next(h for h in hits if h.command == "reghdfe")
+    assert "occ + firm_id" in reghdfe_hit.pyfixest_hint
+    assert "state" in reghdfe_hit.pyfixest_hint
+
+
+def test_oaxaca_blinder_and_rif_quantile() -> None:
+    rng = np.random.default_rng(123)
+    n = 2000
+    female = rng.integers(0, 2, size=n)
+    # Men (female=0) have mean educ=14, exp=12; women (female=1) have mean educ=13, exp=10
+    educ = 14.0 - 1.0 * female + rng.normal(0.0, 2.0, size=n)
+    exp = 12.0 - 2.0 * female + rng.normal(0.0, 3.0, size=n)
+    # True DGP: lnw = 2.0 + 0.08*educ + 0.03*exp - 0.15*female + eps
+    # True explained (male - female) = 0.08*(1.0) + 0.03*(2.0) = 0.14; true unexplained = 0.15
+    lnw = 2.0 + 0.08 * educ + 0.03 * exp - 0.15 * female + rng.normal(0.0, 0.2, size=n)
+    df = pd.DataFrame({"lnw": lnw, "female": female, "educ": educ, "exp": exp})
+
+    for ref in ("pooled", "omega", "group_a", "group_b", "midpoint"):
+        res = oaxaca_blinder(
+            df,
+            outcome="lnw",
+            group_col="female",
+            covariates=["educ", "exp"],
+            group_a_val=0,
+            group_b_val=1,
+            reference=ref,
+        )
+        assert res.explained + res.unexplained == pytest.approx(res.raw_diff, abs=1e-10)
+        assert sum(res.covariate_explained.values()) == pytest.approx(res.explained, abs=1e-10)
+    pooled_res = oaxaca_blinder(
+        df,
+        outcome="lnw",
+        group_col="female",
+        covariates=["educ", "exp"],
+        group_a_val=0,
+        group_b_val=1,
+        reference="pooled",
+    )
+    assert pooled_res.unexplained == pytest.approx(0.15, abs=0.025)
+    assert pooled_res.explained == pytest.approx(0.14, abs=0.025)
+
+    # Mean of RIF at any quantile tau equals the sample quantile q_tau
+    rif_med = rif_quantile(df["lnw"], 0.5)
+    assert float(np.mean(rif_med)) == pytest.approx(float(np.quantile(df["lnw"], 0.5)), abs=1e-3)
 
 
 def test_meta_estimators_and_fat_pet_peese() -> None:
-    # Homogeneous sample: tau2 should be 0 and FE == RE
     y = np.array([-0.15, -0.15, -0.15, -0.15])
     se = np.array([0.02, 0.03, 0.025, 0.04])
     fe = fixed_effects_meta(y, se)
@@ -70,7 +135,6 @@ def test_meta_estimators_and_fat_pet_peese() -> None:
     assert re.tau2 == pytest.approx(0.0, abs=1e-8)
     assert re.estimate == pytest.approx(fe.estimate, abs=1e-8)
 
-    # Heterogeneous sample: tau2 > 0 and RE SE > FE SE
     y_het = np.array([-0.05, -0.12, -0.22, -0.31, -0.08, -0.19])
     se_het = np.array([0.015, 0.02, 0.018, 0.025, 0.012, 0.022])
     fe_het = fixed_effects_meta(y_het, se_het)
@@ -79,7 +143,6 @@ def test_meta_estimators_and_fat_pet_peese() -> None:
     assert re_het.std_error > fe_het.std_error
     assert re_het.i2_pct > 50.0
 
-    # Synthetic publication selection: y_i = -0.10 - 2.0 * se_i
     rng = np.random.default_rng(42)
     se_sim = np.linspace(0.01, 0.08, 20)
     y_sim = -0.10 - 2.0 * se_sim + rng.normal(0.0, 0.002, size=20)

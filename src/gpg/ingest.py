@@ -15,6 +15,7 @@ from urllib.parse import quote
 
 import httpx
 
+from gpg.config import get_settings
 from gpg.paths import REPLICATIONS_DIR
 from gpg.schema import FileInventoryEntry, PackageManifest, ReplicationTier, slugify_id
 
@@ -528,7 +529,9 @@ def fetch_dataverse_package(
     base = server_url.rstrip("/")
     meta_url = f"{base}/api/datasets/:persistentId/?persistentId={quote(pid, safe=':/')}"
     headers = {"User-Agent": "gender-pay-gap-meta-analysis/0.1 (academic research)"}
-    dv_token = os.environ.get("DATAVERSE_API_TOKEN", "").strip()
+    dv_token = (
+        os.environ.get("DATAVERSE_API_TOKEN") or get_settings().dataverse_api_token or ""
+    ).strip()
     if dv_token and "dataverse.harvard.edu" in base:
         headers["X-Dataverse-key"] = dv_token
 

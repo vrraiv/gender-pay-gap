@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import re
+import subprocess
 import time
 from collections import Counter
 from pathlib import Path
@@ -11,6 +12,7 @@ from pathlib import Path
 import typer
 
 from gpg.catalog import build_master_catalog, load_local_manifests, read_jsonl
+from gpg.config import get_settings
 from gpg.ingest import (
     GatedArchiveError,
     fetch_dataverse_package,
@@ -19,13 +21,26 @@ from gpg.ingest import (
     fetch_zenodo_package,
     ingest_files_into_study,
 )
-from gpg.paths import CATALOG_DIR, REPLICATIONS_DIR, ensure_dirs
+from gpg.paths import CATALOG_DIR, DATA_DIR, REPLICATIONS_DIR, ensure_dirs
+from gpg.public_data import (
+    fetch_nber_cps_morg,
+    fetch_uk_gpg_employer_panel,
+    fetch_world_bank_and_oecd_benchmarks,
+)
 from gpg.schema import (
     DatasetRecord,
     FileInventoryEntry,
     ManualRetrievalItem,
     ReplicationPackageRecord,
     StudyRecord,
+)
+from gpg.stata_tools import audit_study_stata_scripts
+from gpg.storage import (
+    R2NotConfiguredError,
+    iter_syncable_local_files,
+    list_r2_objects,
+    pull_from_r2,
+    push_to_r2,
 )
 
 app = typer.Typer(
@@ -44,13 +59,14 @@ def cmd_build_catalog() -> None:
 
 @app.command("status")
 def cmd_status() -> None:
-    """Display summary statistics across the study catalogue and local replication folders."""
+    """Display summary statistics across the study catalogue, local replication folders, and raw data."""
     ensure_dirs()
     studies = read_jsonl(CATALOG_DIR / "studies.jsonl", StudyRecord)
     packages = read_jsonl(CATALOG_DIR / "replication_packages.jsonl", ReplicationPackageRecord)
     datasets = read_jsonl(CATALOG_DIR / "datasets.jsonl", DatasetRecord)
     manual = read_jsonl(CATALOG_DIR / "manual_retrieval.jsonl", ManualRetrievalItem)
     manifests = load_local_manifests()
+    cfg = get_settings()
 
     lang_counts: Counter[str] = Counter()
     total_files = 0
@@ -61,6 +77,11 @@ def cmd_status() -> None:
         for lang in man.languages:
             lang_counts[lang] += 1
 
+    raw_manifests = (
+        sorted((DATA_DIR / "raw").glob("*/manifest.json")) if (DATA_DIR / "raw").exists() else []
+    )
+    rscript = cfg.resolve_rscript()
+
     summary = {
         "studies_catalogued": len(studies),
         "replication_packages_catalogued": len(packages),
@@ -69,7 +90,11 @@ def cmd_status() -> None:
         "downloaded_bytes": total_bytes,
         "packages_by_language": dict(lang_counts.most_common()),
         "datasets_catalogued": len(datasets),
+        "local_public_microdata_series": len(raw_manifests),
         "manual_retrieval_queue": len(manual),
+        "rscript_detected": str(rscript) if rscript else None,
+        "r2_configured": cfg.r2.configured,
+        "r2_bucket": cfg.r2.bucket,
     }
     typer.echo(json.dumps(summary, indent=2))
 
@@ -98,6 +123,106 @@ def cmd_validate() -> None:
         f"{len(datasets)} datasets, {len(manual)} manual queue items, "
         f"and {inv_count} local replication inventories."
     )
+
+
+@app.command("audit-stata")
+def cmd_audit_stata(
+    study: str = typer.Argument(..., help="Study ID under replications/<study_id>"),
+) -> None:
+    """Extract Stata regression specifications, sample filters, and Python pyfixest hints."""
+    study_dir = REPLICATIONS_DIR / study
+    if not study_dir.exists():
+        raise typer.BadParameter(f"Study directory not found: {study_dir}")
+    report = audit_study_stata_scripts(study_dir)
+    typer.echo(json.dumps(report, indent=2))
+
+
+@app.command("r-check")
+def cmd_r_check() -> None:
+    """Verify the local R installation and econometric packages for Stata-free replications."""
+    rscript = get_settings().resolve_rscript()
+    if not rscript:
+        typer.secho("No local Rscript binary detected.", err=True)
+        raise typer.Exit(code=1)
+    code = (
+        "pkgs <- c('haven','fixest','oaxaca','metafor','sandwich','lmtest','quantreg','data.table'); "
+        "cat('R version:', R.version.string, '\\n'); "
+        "print(sapply(pkgs, requireNamespace, quietly=TRUE))"
+    )
+    proc = subprocess.run([str(rscript), "-e", code], check=False, capture_output=True, text=True)
+    typer.echo(proc.stdout)
+    if proc.returncode != 0:
+        typer.secho(proc.stderr, err=True)
+        raise typer.Exit(code=proc.returncode)
+
+
+@app.command("fetch-public-microdata")
+def cmd_fetch_public_microdata(
+    all_cps_years: bool = typer.Option(
+        False,
+        "--all-cps-years",
+        help="Download every annual NBER CPS MORG wave 1979-2023 (~1.2 GB).",
+    ),
+) -> None:
+    """Download openly accessible public microdata (NBER CPS MORG, UK GPG census, WB/Atlas)."""
+    uk_res = fetch_uk_gpg_employer_panel()
+    typer.echo(f"UK GPG employer panel: {json.dumps(uk_res)}")
+    wb_res = fetch_world_bank_and_oecd_benchmarks()
+    typer.echo(f"Cross-national benchmarks: {json.dumps(wb_res)}")
+    years = list(range(1979, 2024)) if all_cps_years else None
+    cps_res = fetch_nber_cps_morg(years=years)
+    typer.echo(f"NBER CPS MORG microdata: {json.dumps(cps_res)}")
+
+
+@app.command("r2-status")
+def cmd_r2_status() -> None:
+    """Inspect local syncable archive/microdata counts and Cloudflare R2 bucket status."""
+    cfg = get_settings()
+    local_items = list(iter_syncable_local_files("all"))
+    local_bytes = sum(p.stat().st_size for p, _ in local_items)
+    info: dict[str, object] = {
+        "bucket": cfg.r2.bucket,
+        "account_id": cfg.r2.account_id,
+        "configured": cfg.r2.configured,
+        "local_syncable_files": len(local_items),
+        "local_syncable_bytes": local_bytes,
+    }
+    if cfg.r2.configured:
+        remote = list_r2_objects(settings=cfg)
+        info["remote_objects"] = len(remote)
+        info["remote_bytes"] = sum(remote.values())
+    typer.echo(json.dumps(info, indent=2))
+
+
+@app.command("r2-push")
+def cmd_r2_push(
+    scope: str = typer.Option("all", "--scope", help="all, replications, or data"),
+    prefix: str = typer.Option("", "--prefix", help="Optional object key prefix filter"),
+    overwrite: bool = typer.Option(False, "--overwrite"),
+    dry_run: bool = typer.Option(False, "--dry-run"),
+) -> None:
+    """Upload gitignored replication archives and public microdata to Cloudflare R2."""
+    try:
+        res = push_to_r2(scope=scope, prefix_filter=prefix, overwrite=overwrite, dry_run=dry_run)
+        typer.echo(json.dumps(res, indent=2))
+    except R2NotConfiguredError as exc:
+        typer.secho(str(exc), err=True)
+        raise typer.Exit(code=2) from exc
+
+
+@app.command("r2-pull")
+def cmd_r2_pull(
+    prefix: str = typer.Option("", "--prefix", help="Optional object key prefix filter"),
+    overwrite: bool = typer.Option(False, "--overwrite"),
+    dry_run: bool = typer.Option(False, "--dry-run"),
+) -> None:
+    """Download replication archives and public microdata from Cloudflare R2."""
+    try:
+        res = pull_from_r2(prefix=prefix, overwrite=overwrite, dry_run=dry_run)
+        typer.echo(json.dumps(res, indent=2))
+    except R2NotConfiguredError as exc:
+        typer.secho(str(exc), err=True)
+        raise typer.Exit(code=2) from exc
 
 
 @app.command("ingest")

@@ -9,7 +9,7 @@ from pathlib import Path
 import pandas as pd
 from pydantic import BaseModel
 
-from gpg.paths import CATALOG_DIR, REPLICATIONS_DIR, REPO_ROOT, SHARDS_DIR, ensure_dirs
+from gpg.paths import CATALOG_DIR, DATA_DIR, REPLICATIONS_DIR, REPO_ROOT, SHARDS_DIR, ensure_dirs
 from gpg.schema import (
     DatasetRecord,
     ManualRetrievalItem,
@@ -354,7 +354,15 @@ def build_master_catalog() -> dict[str, int]:
             else:
                 datasets_by_id[cid] = drec
 
-    # 4. Manual retrieval queue (deduplicate by archive key / dataset_id and drop already-downloaded packages)
+    # 4. Manual retrieval queue (deduplicate by archive key / dataset_id, drop downloaded & RDC-only items)
+    rdc_dataset_ids = {
+        cid for cid, drec in datasets_by_id.items() if drec.access_tier == "restricted_rdc"
+    }
+    downloaded_raw_datasets = {
+        m.parent.name
+        for m in (DATA_DIR / "raw").glob("*/manifest.json")
+        if (DATA_DIR / "raw").exists()
+    }
     manual_by_key: dict[str, ManualRetrievalItem] = {}
     shard_man_files = sorted(SHARDS_DIR.glob("*_manual.jsonl"))
     man_sources = (
@@ -373,6 +381,27 @@ def build_master_catalog() -> dict[str, int]:
             if item.dataset_id:
                 item.dataset_id = DATASET_ALIASES.get(item.dataset_id, item.dataset_id)
             item.source_portal = _normalize_archive_source(item.source_portal)
+
+            # Owner policy: public data only (no RDC applications); skip RDC datasets and already-fetched raw series
+            if item.kind == "dataset":
+                if item.dataset_id and item.dataset_id in rdc_dataset_ids:
+                    continue
+                if item.dataset_id and item.dataset_id in downloaded_raw_datasets:
+                    continue
+                low_block = item.blocker_reason.lower()
+                if any(
+                    tok in low_block
+                    for tok in (
+                        "research data cent",
+                        "rdc ",
+                        "secure enclave",
+                        "swedish mona",
+                        "casd",
+                        "visitinps",
+                        "on-site",
+                    )
+                ):
+                    continue
 
             akey = _canonical_archive_key(item.url, item.doi)
             is_deferred_large = any(
