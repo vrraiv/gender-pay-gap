@@ -1,0 +1,72 @@
+{
+  "study_id": "aneja_farina_xu_2026_restud",
+  "title": "Replication package for: Closing Gender Gaps Through Workplace Diversity: The Intergenerational Effects of World War I",
+  "authors": [
+    "Aneja, Abhay",
+    "Farina, Silvia",
+    "Xu, Guo"
+  ],
+  "year": null,
+  "venue": "",
+  "doi": null,
+  "archive_source": "Zenodo",
+  "archive_url": "https://zenodo.org/records/17863029",
+  "archive_doi": "10.5281/zenodo.17863029",
+  "license": "cc-by-4.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "main_text/F1.do",
+    "main_text/F2.do",
+    "main_text/F3.do",
+    "main_text/F4.do",
+    "main_text/F5.do",
+    "main_text/F6.do",
+    "main_text/F7.do",
+    "main_text/F8.do",
+    "main_text/T1.do",
+    "main_text/T2.do",
+    "main_text/T3.do",
+    "main_text/T4.do",
+    "main_text/T5.do",
+    "main_text/T6.do",
+    "main_text/T7.do",
+    "main_text/T8.do",
+    "master_replication.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "center",
+      "coefplot",
+      "distinct",
+      "estout",
+      "esttab",
+      "ftools",
+      "ivreg2",
+      "ivreghdfe",
+      "mif2dta",
+      "outreg2",
+      "postfile",
+      "ranktest",
+      "reghdfe",
+      "require",
+      "shp2dta",
+      "spmap",
+      "stripplot"
+    ]
+  },
+  "required_datasets": [],
+  "retrieved_at": "2027-01-01T22:02:10Z",
+  "archive_filenames": [
+    "AFX_Replication RESTUD_04062026.zip"
+  ],
+  "archive_sha256": {
+    "AFX_Replication RESTUD_04062026.zip": "3e428513927f75a59963cb81b29f7316b5314de6423688416592c799b667b217"
+  },
+  "total_files": 77,
+  "total_bytes": 4937079964,
+  "notes": ""
+}

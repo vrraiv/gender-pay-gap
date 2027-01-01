@@ -13,7 +13,7 @@ The table below summarizes the holdings in `catalog/`, `replications/`, `data/`,
 | Empirical and methodological studies | 293 | `catalog/studies.jsonl`, `.csv` | DOI-verified bibliography across six substantive strands (1963–2026) |
 | Specification-level meta-analysis estimates | 2,363 | `catalog/estimates.jsonl`, `.csv` | 1,038 Python/R replicated estimates + 1,325 bounding-box-verified published estimates across 231 studies |
 | Replication packages catalogued | 172 | `catalog/replication_packages.jsonl`, `.csv` | Deposits across openICPSR, Zenodo, Harvard Dataverse, Borealis, OSF, and GitHub |
-| Open replication packages downloaded | 67 | `replications/<study_id>/` | 4,739 inventoried files (3.88 GB local + R2): 29 Tier 1, 11 Tier 2, 26 Tier 3, 1 Tier 4 |
+| Open replication packages downloaded | 69 | `replications/<study_id>/` | 5,071 inventoried files (9.98 GB local + R2): 31 Tier 1, 11 Tier 2, 26 Tier 3, 1 Tier 4 |
 | Microdata and benchmark datasets | 93 | `catalog/datasets.jsonl`, `.csv` | 28 open direct, 18 free registration, 19 scientific-use application, 28 restricted RDC |
 | Public microdata mirrored to R2 | 5 series | `r2://gender-pay-gap` (`2.59 GB`) | NBER CPS MORG (1979–2023), Canadian LFS (1976–2017), UK GPG (2017–2025), Child Penalty Atlas, World Bank |
 

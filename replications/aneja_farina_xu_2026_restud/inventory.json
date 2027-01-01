@@ -1,0 +1,541 @@
+[
+  {
+    "relative_path": "appendix/FA1.do",
+    "size_bytes": 748,
+    "sha256": "9c02c8ccfcdb28a5d526544b7899e2a618ddb827184c508109d694a8a6379e26",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/FA10.do",
+    "size_bytes": 2211,
+    "sha256": "1d18b7fa9e4c46422461d82df6fb0b9bd52dfff2f195e7b55e871d003b19f163",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/FA11.do",
+    "size_bytes": 3150,
+    "sha256": "b087cfd86e3ee48776f995e1c6050f9a7b38c5fa8b4af358ee51747cc8ff3a6b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/FA12.do",
+    "size_bytes": 3181,
+    "sha256": "ba1390d95e6d364f4285c774733ccadf0767f568f2f113e365a73f96c9e73add",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/FA13.do",
+    "size_bytes": 1184,
+    "sha256": "d594b5e815646730290273fad2f9fbb7c81ebf145d76f746cbfa4abe8b77715d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/FA14.do",
+    "size_bytes": 3047,
+    "sha256": "43ff72a974c5d8621a67d0a1c1f53af0fe206acb32cfeaad8030e9b7edc29b5d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/FA15.do",
+    "size_bytes": 2816,
+    "sha256": "819ca19c505a00f99f9f860d324345cce2299e2f9624420e67a17924cd585754",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/FA16.do",
+    "size_bytes": 860,
+    "sha256": "b5d971aef813f5071ce26210aef3ca45e3ba7cfeb711fb080d5f62478d6ffbe2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/FA17.do",
+    "size_bytes": 1722,
+    "sha256": "4bf62bcce383dada57245376b6402f9f5a3c90e1eb178050037853fc276e634b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/FA3.do",
+    "size_bytes": 898,
+    "sha256": "108d341f846a2db6755c43f36e4f05f45dd0da6afb1965b3c37a830213e8073c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/FA4.do",
+    "size_bytes": 976,
+    "sha256": "d845be4476fa6de33eb03c7b7bd879d4bea940b397313c0531c4d0ebffa924ed",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/FA5.do",
+    "size_bytes": 2449,
+    "sha256": "fab7f26e239d150897d6e1ea433ec0152317a2a7a13c8485367f532553fc97bb",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/FA6.do",
+    "size_bytes": 1057,
+    "sha256": "3610c4f491560ab3f724f811f5724f73daaa4166c7efae252ddc450edc811a5b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/FA7.do",
+    "size_bytes": 1277,
+    "sha256": "4a21824b28fbd0f218e64b3651b37be4902a070bbcdd8dffeedb34bd20d4846d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/FA8.do",
+    "size_bytes": 1664,
+    "sha256": "0f803f4c500a9c67f4e280f0803ed9665edad44c445e24e14994b21e3d44d934",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/FA9.do",
+    "size_bytes": 1406,
+    "sha256": "b943c827ef81670eb05e8d99e406205b2b37378d9452a83268ea72c2efa45629",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TA1.do",
+    "size_bytes": 860,
+    "sha256": "a98a8d2900d7e99475e1555b9a5ae57fc808b24eca27c10a78fe0343bc021c45",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TA10.do",
+    "size_bytes": 3159,
+    "sha256": "62351ede11ef7bbb4352f1c773dbd7802b2a14178bda47ddd584c0d7321176ac",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TA11.do",
+    "size_bytes": 1876,
+    "sha256": "9df47c56f66c37a3f3c279fa32877bfc50ecd0c67f6f8147a9333d0c4671cd2c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TA12.do",
+    "size_bytes": 3095,
+    "sha256": "52e5cd99bf6d35eb50ee031c8e89c7d7305689c4f4015d07717fbd46c6871df6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TA13.do",
+    "size_bytes": 2193,
+    "sha256": "c3fc5858463bd1405944f5d86f041b570f51e6fd620cdfcf17ba70f69da01f9a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TA14.do",
+    "size_bytes": 4340,
+    "sha256": "305fb73c1eb9b22846122ed17168b1978f13fafc51994727323da3e5cf84d490",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TA15.do",
+    "size_bytes": 3529,
+    "sha256": "fab8ea8b6c95454051171fafe6f1248a682fc84fd4177e600e1910f005f2c292",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TA16.do",
+    "size_bytes": 4326,
+    "sha256": "69079b4f170f78513b5e41a36160299ca909fb502fc0b537069a95651234a2b8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TA17.do",
+    "size_bytes": 2530,
+    "sha256": "b75f91d9b5a54f24e93639fd646734fb2f4a28aacdd23087a10b175c339d393b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TA18.do",
+    "size_bytes": 1553,
+    "sha256": "008b53e9cc54271c3ea75761835d8937d1a74a19feea7e4b119a6973a24d324d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TA19.do",
+    "size_bytes": 2586,
+    "sha256": "d7c61699d43252cfec9f6af4969c09145684c82da58ac62a8843e0f78b63a0b7",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TA2.do",
+    "size_bytes": 1472,
+    "sha256": "6e1d038b7edf012b7ccad9cc11730c4da438e7eef79082e27f6ac865509940c8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TA20.do",
+    "size_bytes": 2465,
+    "sha256": "9199e056460a7929e5476ceb4d870d405fbb51d59e50a85978e49a691737d14c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TA21.do",
+    "size_bytes": 2920,
+    "sha256": "631566bb3c374e832df952e1afdb6ef2d8a94ef48c4308bc8a92c0806d30f9be",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TA22.do",
+    "size_bytes": 4372,
+    "sha256": "df3ed04a0022c7f6bf0aa22b61b651560ceb63631f10e315a560ab2e11804649",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TA23.do",
+    "size_bytes": 1840,
+    "sha256": "fbd9e6fb0b79496d19654e9d06a3121ff29b99ada34459a46dcf2c13f3548cab",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TA24.do",
+    "size_bytes": 2021,
+    "sha256": "a7771442c96338ceb4c75ec9d3642b1b5a75bb5d02688e07e33b2c185a91e515",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TA25.do",
+    "size_bytes": 2245,
+    "sha256": "15f6123290c923df7be885dc6d9463c84759fa27103295685179cbf799bfdb9d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TA26.do",
+    "size_bytes": 1683,
+    "sha256": "4f28c271f406b23ce10edf832224e36a8d42735bf32675d38f42d2797b08a47a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TA27.do",
+    "size_bytes": 1414,
+    "sha256": "45a49ac5e7e83d92744e9c69c57ed2a86548411c5a84fc5ce19066d9a61a831d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TA3.do",
+    "size_bytes": 1278,
+    "sha256": "358e88a05eb87b7218edb58577b0ce19e3140cd027e6465a5b03034520de79c5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TA4.do",
+    "size_bytes": 4940,
+    "sha256": "12b7a3abddb3345a7635a7754a9e95a1c8477416194b674bae28970262a95199",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TA5.do",
+    "size_bytes": 10704,
+    "sha256": "876d69a0f7d8302aa86c3dd5907ec8a50a12a1663de9019632f7d425ed1b649b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TA6.do",
+    "size_bytes": 2101,
+    "sha256": "681a36ed16055c63e281dbed15cd08a51498594d8a00d6f8dc12dc997524ac6c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TA7.do",
+    "size_bytes": 3090,
+    "sha256": "c2808dc08e194758d8e4387e403c6735499d026f5bc766045a5cc2586178b625",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TA8.do",
+    "size_bytes": 2961,
+    "sha256": "a1ea5c4d12bdda749efbcc007783511128428c52f58f08475591a9c895cc78ef",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TA9.do",
+    "size_bytes": 2456,
+    "sha256": "8331e6d3b5ed24384a0b7c3350981cf43947b53a60918dc5704e25d21040a172",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TB1.do",
+    "size_bytes": 7516,
+    "sha256": "1a99257948de0f261199db1cb2d7bda23b8456c6c14085545bec94f783abb4b6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TB2.do",
+    "size_bytes": 2355,
+    "sha256": "a2e2e47505c701e0010d1e393f8c70a7b233bbcbbfdca413ff88ef54dd81f180",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "appendix/TC2.do",
+    "size_bytes": 2164,
+    "sha256": "71b651979d462e56d235a73f5c489758cce2f4d155f0dd95a311fba30d9ed30b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "data/citylevel.dta",
+    "size_bytes": 96157,
+    "sha256": "079bc2068172fda2019a17e456bd008692efc64159e20717e6d7a43e5a1247a5",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "data/deptcity_191519.dta",
+    "size_bytes": 164589,
+    "sha256": "12d4e1a416c84c39dfb7342a9ad11329aed63abcc46466e399282ac8dffa71f4",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "data/EDlevel.dta",
+    "size_bytes": 4800392305,
+    "sha256": "d4a2cf80af815068989af5b0610e8b1e22151af662d71c6470f8396ec5fdd368",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "data/fedgovt_aggregates.dta",
+    "size_bytes": 66634,
+    "sha256": "f764f6b90b3b8fbb3e497af17fe517ccd1d529da04f9709ea1effe032b474fd3",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "data/fedgovt_entrants.dta",
+    "size_bytes": 64186577,
+    "sha256": "457983f11bab6a29067f8a7fe052aa79c100f1a95aa35aeded2a97f9d2112ccc",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "data/main1940_LR.dta",
+    "size_bytes": 20684446,
+    "sha256": "0d534e57374dc79f288b830dbd53feffe582c4decdbf71908a94c6d1274a60f8",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "data/main_spouses.dta",
+    "size_bytes": 7603990,
+    "sha256": "a339b4762b8387a7321f1e6d0b4aa045f4ef500b688af183422de904d42976d5",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "data/map/map_us1910_wgs_db.dta",
+    "size_bytes": 7766,
+    "sha256": "c506648414927a1c6e02001f235c37432f3f80d851fdb7f0fb190efd89ea69e2",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "data/map/map_us1910_wgs_xy.dta",
+    "size_bytes": 35919157,
+    "sha256": "f92f05443a412d8bf6ddf4a2668908411684ee48ba2a7ca3c1423490964fb2bd",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "data/matcher_children.dta",
+    "size_bytes": 2584235,
+    "sha256": "80115b016ee29d03165b711e96e308236bcecd0a79e5d1e008ef11a9b3892ed7",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "data/matcher_spouses.dta",
+    "size_bytes": 1987357,
+    "sha256": "55921b2e988d828879fa9a37021766c812305cd88d8e58900a24b1ac490b3deb",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "data/names.dta",
+    "size_bytes": 2413078,
+    "sha256": "b0bcf05b1301d529a7245ed92b84618757565722ca4d155fdddf49fe287681d1",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "data/WVSdata.dta",
+    "size_bytes": 160250,
+    "sha256": "66f57f5bf1199838379dca98f7f3a2a94d0a0da61ac5c515625e8df6baa8b1c6",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "main_text/F1.do",
+    "size_bytes": 1957,
+    "sha256": "b280c489fbf50feb48716c491b470278cb6ef3e952025723eb4144033b7b1a35",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "main_text/F2.do",
+    "size_bytes": 1896,
+    "sha256": "d273f976834a4ef319491de9d6669921efca1810cbc4ec832bc33fc5236c8742",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "main_text/F3.do",
+    "size_bytes": 1001,
+    "sha256": "e4d90c63f4cc8352378b09452d8b83465bbab65eec78d7b41b7a2660aedbda32",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "main_text/F4.do",
+    "size_bytes": 1815,
+    "sha256": "46e35bd8cb9637e0641d795d5cc6e0491163a9d2055592026b1c156296d3cbb4",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "main_text/F5.do",
+    "size_bytes": 1838,
+    "sha256": "809a93f939b76be311a7aea096f7134dd5ba5250f931536fa50c1091b0b9cb7a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "main_text/F6.do",
+    "size_bytes": 1639,
+    "sha256": "6174b33423b7da190e9d79835a43df4df74c0f13a8701754e27bdd33fa045a26",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "main_text/F7.do",
+    "size_bytes": 4829,
+    "sha256": "b7c6ec898074120d366835ddc91404b5a076b7f7440d8f6fdab8319c3e14e128",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "main_text/F8.do",
+    "size_bytes": 2607,
+    "sha256": "2006b040831e1dfde30061499e7690d68daea3bf48b903f1b3859a561167a04d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "main_text/T1.do",
+    "size_bytes": 1507,
+    "sha256": "682b597c0c44b02881aa8b2de16185b43a8d767bed540ebcf6dfc1849140b934",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "main_text/T2.do",
+    "size_bytes": 2518,
+    "sha256": "f617788692e01f8e61a797c012a4a8bac88f66e35f62b1649947a013bdc0f25d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "main_text/T3.do",
+    "size_bytes": 2993,
+    "sha256": "b9812f5bc3abc19bc6ab137a37598ca7bbfcb6dd16ccaa9ec3a82769be1f9ce4",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "main_text/T4.do",
+    "size_bytes": 2633,
+    "sha256": "36b6e618916a862f3bde4b4106a1b1b0c59d5ee5464cfe9e2035f29e39a6e3f0",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "main_text/T5.do",
+    "size_bytes": 2698,
+    "sha256": "60c8f1be3a7a6eaecb2d700fcff4ea3b9100d38c027d76321158e247f0f34d1a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "main_text/T6.do",
+    "size_bytes": 3983,
+    "sha256": "f2697c1055942c706b6b7e12994605fd20890a7d4f3b65b3a440569680367b2c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "main_text/T7.do",
+    "size_bytes": 2268,
+    "sha256": "47f21544b1b8c08bd1296514fa46931a1dbb9890701e48a0b0daa600620feb3b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "main_text/T8.do",
+    "size_bytes": 2422,
+    "sha256": "a0b4ffb166136b98f6eda01b9f3eeb069b6e7befc4202fc90f7b63baa8692df6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "master_replication.do",
+    "size_bytes": 4358,
+    "sha256": "389a962d3af11289e9c106f0dc63766998e6dded06a29f70c747d8309495ef26",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Readme.pdf",
+    "size_bytes": 651771,
+    "sha256": "5f3fac276cdb4532bd4bc11886a72a3f110fe10db23788eeffd7b16ddaf532af",
+    "role": "documentation",
+    "language": null
+  }
+]

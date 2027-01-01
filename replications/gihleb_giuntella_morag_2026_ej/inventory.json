@@ -1,0 +1,1787 @@
+[
+  {
+    "relative_path": "3-replication-package/code/construct_prices.py",
+    "size_bytes": 11409,
+    "sha256": "afe9fae03b93c05921e6216d9119059368fc92469e940fcb4fada7706b80b842",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "3-replication-package/code/export_stata.py",
+    "size_bytes": 3695,
+    "sha256": "14eff0eb0a5bb20428cc92eaeff3e822a8ad7482a20c697982530d1dc1c7ebe8",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "3-replication-package/code/generate_synthetic_data.py",
+    "size_bytes": 11377,
+    "sha256": "744e221a641446c1ea07f8bf984cc23d0532337750cdcf95cbf2b910ab6c983f",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "3-replication-package/code/product_model_purchases.py",
+    "size_bytes": 6982,
+    "sha256": "3369b11fff01524fba6802d204b23291736c7ac0e245874e86b09d1b56c8db9b",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "3-replication-package/code/product_model_purchases_children.py",
+    "size_bytes": 5381,
+    "sha256": "5477db0a253d087fe1fb3a31c4d4acdd796b49e2723d6d048286d313ab2954db",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "3-replication-package/code/product_model_purchases_race.py",
+    "size_bytes": 8849,
+    "sha256": "d0dfa5ea77c9aebfafc5ca55802c45212b21da2119c8d0f2a021e5233c1f2056",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "3-replication-package/code/product_model_purchases_sons.py",
+    "size_bytes": 6305,
+    "sha256": "48c6883b0e6bae9b3c9d6897ad89c3fb7d1016502681aae49296c2b5379650da",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "3-replication-package/code/products_model.py",
+    "size_bytes": 3234,
+    "sha256": "2d13b485f969de47bfac1157d5de3d659b23224ecafc35bf51b41d456de5e760",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "3-replication-package/code/products_model_children.py",
+    "size_bytes": 2637,
+    "sha256": "396d67d0f62f9f6f18533399e9f98aacce62dd0f763ff89387c7de03c35c7555",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "3-replication-package/code/products_model_race.py",
+    "size_bytes": 14283,
+    "sha256": "ad1b9196c08233df9e1aa878f8c84f9e2c6b6188df7ec8059ea78e19ff9d3989",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "3-replication-package/code/products_model_sons.py",
+    "size_bytes": 2777,
+    "sha256": "d07ccae31f84d07a7cdeb6a1d3af2d872fd2272fb5311acf105e0199b32b3436",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "3-replication-package/code/products_text.py",
+    "size_bytes": 7042,
+    "sha256": "94b41fb46aed6ef3d152ee24b8ec8d62e4b957fa36f86663043699a33e49cc0d",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "3-replication-package/code/purchases.py",
+    "size_bytes": 8485,
+    "sha256": "9c764e274fc0505455b3a331a3f5755bea3c65bba2ec2d906cce6cc7f99a8ee0",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "3-replication-package/code/purchases_children.py",
+    "size_bytes": 4827,
+    "sha256": "f916d003b86160d965a394cb857df163e3b5c1b6a1d071479c8dc237c4cbad2f",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "3-replication-package/code/purchases_race.py",
+    "size_bytes": 10224,
+    "sha256": "65263878e7a8069da6ae0493cd1a4e3e29c56777f11b9dad371390518af37ecd",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "3-replication-package/code/purchases_sons.py",
+    "size_bytes": 5921,
+    "sha256": "21dae40aa760923abc1523b3156d47dd04a7db0c9540795c13c964c7417874d2",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "3-replication-package/code/run_replication.py",
+    "size_bytes": 10604,
+    "sha256": "6add8f316076f7c867f23d567772d4c50a963a9c73cdf1da914c33953ce6c398",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "3-replication-package/code/utilities/dta_to_csv.py",
+    "size_bytes": 2030,
+    "sha256": "18969a5803bcb18924e03bed33c1f5e27e9937af2206cbb5a99652133b999bb3",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "3-replication-package/code/utilities/render_readme_pdf.py",
+    "size_bytes": 2229,
+    "sha256": "c776949a71c920838e47a82a842c746d45d4629a5bbffd4154af7a8eb2e11f90",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/build_synthetic_robot_exposure.py",
+    "size_bytes": 9905,
+    "sha256": "1fc5eadba19ef1c065f498214e27841291c199a67082c5fd2b776f9fd3203d3e",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/cbp90us.csv",
+    "size_bytes": 235839,
+    "sha256": "21e9123328d989d4091907a8942787ec15ddcf6d241f0784c8d3c1dad4314c53",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/cbp90us.dta",
+    "size_bytes": 225988,
+    "sha256": "e5777ab978873d52411cd6fcb9a482dfeafd67d9d6f374b7a4dda3b26d5f9466",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/construct_political.do",
+    "size_bytes": 2819,
+    "sha256": "cee900956bd04b92b2d815cb37ea3439ea68a511bace933e4d1b02c541acdbf5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/construct_robot_exposure.do",
+    "size_bytes": 15172,
+    "sha256": "f21d6f2018ffe07191fd6bace97df7b29259683459a2bc9ed7c7212e834b9fa1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/cw_ctygrp1970_czone_corr.csv",
+    "size_bytes": 43530,
+    "sha256": "d10580765d2f9b71bb92eaf3bb726b3d225c52599982a92fd3f2b319e0099988",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/cw_ctygrp1970_czone_corr.dta",
+    "size_bytes": 27855,
+    "sha256": "657286cf945ad3ab21b947693aa77d4bd9c559d7b9b16bdc0337f81321f46be4",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/cw_ifr_sic87.csv",
+    "size_bytes": 2805,
+    "sha256": "2d488835212313bcdb17ffbb879e0a17eabfab2a96cf2fd963e5c4bf0914fe4d",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/cw_ifr_sic87.dta",
+    "size_bytes": 12305,
+    "sha256": "a899fa324bb7fd28fd9008415cf52e621ce48e8733ea8f42d62cff60f943c422",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/cw_puma1990_czone.csv",
+    "size_bytes": 69143,
+    "sha256": "e713b8769627fcb2cd3168abe54933ddf5ff4a94a17d6319c843ae73e84d5a33",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/cw_puma1990_czone.dta",
+    "size_bytes": 43147,
+    "sha256": "88e15187768b7a25ede7348e787a2586418cb71aa8173d7c5c834392e9668359",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/Europe_emp_by_IFRcategory1990.csv",
+    "size_bytes": 2195,
+    "sha256": "b4ace8c0409e1d43eb7724859142559ff7178e0dc07f954d1d0de2e2a7636965",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/Europe_emp_by_IFRcategory1990.dta",
+    "size_bytes": 18466,
+    "sha256": "8c87210bba070a22833121d26dac8b41c7e0d597eb13d818d2ea8560fb62b936",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/exp_czone_2004_2021_EU.csv",
+    "size_bytes": 675474,
+    "sha256": "d77c0fbe24974332f627235c46b2f5585e681ae20bc1d088e15c14a729726ae4",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/exp_czone_2004_2021_EU.dta",
+    "size_bytes": 323227,
+    "sha256": "17830b7fdb7aafdd1472a625749bf5ba5a33de412b07fc4477c24a2a8a85fb29",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/fracking_simnewvalue.csv",
+    "size_bytes": 490565,
+    "sha256": "11c6d37fb42c43c0ea3f47072c77e3cc622c91bffbedd1e6144b8ab709bbeba8",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/fracking_simnewvalue.dta",
+    "size_bytes": 316425,
+    "sha256": "8adefce041a98ff59c9dfeb9570e382ce478305a6ccd8edc8271b946dbb66daf",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/intermediate/annual/exp_czone_IV_EU_2004.dta",
+    "size_bytes": 15055,
+    "sha256": "05ebad9a8ae3d44f509dd487cd42c3c36e2e6339936c1b916d389ee1109581f6",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/intermediate/annual/exp_czone_IV_EU_2005.dta",
+    "size_bytes": 15055,
+    "sha256": "0ca37cc1a2be2fbabe2d6236cc393b7caa03d4a1257b3a0b01b4f78a90a0fad4",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/intermediate/annual/exp_czone_IV_EU_2006.dta",
+    "size_bytes": 15055,
+    "sha256": "2d5eb4ec4d47b5f4574e827cbabff74db89cf193b0ae8716acb125dd1c33de0f",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/intermediate/annual/exp_czone_IV_EU_2007.dta",
+    "size_bytes": 15055,
+    "sha256": "05bee7c1ee5ece16a7a61ba3ed1e39c3575c2c1f518aba78c850a96cd7536529",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/intermediate/annual/exp_czone_IV_EU_2008.dta",
+    "size_bytes": 15055,
+    "sha256": "ac06385a6d389244f37812f28c97313e19280084894b6b36d5de5324af2dfa40",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/intermediate/annual/exp_czone_IV_EU_2009.dta",
+    "size_bytes": 15055,
+    "sha256": "643e4faf32f3810337976b7fc94a81a9c8d816dcd81f1b587c472e0bf27ab4cf",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/intermediate/annual/exp_czone_IV_EU_2010.dta",
+    "size_bytes": 15055,
+    "sha256": "567ce18f3c36c5da6c16bdd53a5525875922e87a5007b3d7dc084f774395c95d",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/intermediate/annual/exp_czone_IV_EU_2011.dta",
+    "size_bytes": 15055,
+    "sha256": "1314f6a0fd02ec7309306d35a2f829217f549c8e7f31c2587a0938a2214d7fab",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/intermediate/annual/exp_czone_IV_EU_2012.dta",
+    "size_bytes": 15055,
+    "sha256": "52f7516bffe11bd90e34b2ed7c7a0dbbcd830a23b8f2b9e337260a437bda51eb",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/intermediate/annual/exp_czone_IV_EU_2013.dta",
+    "size_bytes": 15055,
+    "sha256": "002b6d09c6dd8ea372e18e73b44a3cb61047635d35116c4479840e0be9b7bbf3",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/intermediate/annual/exp_czone_IV_EU_2014.dta",
+    "size_bytes": 15055,
+    "sha256": "379ea1423833d9701bd97c6a1debf53e41a06738221888dea78ac2bd6c31f41e",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/intermediate/annual/exp_czone_IV_EU_2015.dta",
+    "size_bytes": 15055,
+    "sha256": "8c7694993ea14819b1e6b8ef94471c02aaa41deaa03c316155cbbfd046c5b0fb",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/intermediate/annual/exp_czone_IV_EU_2016.dta",
+    "size_bytes": 15055,
+    "sha256": "18cb2702638d184ba772950bc773bd0561298e1e728742dc38671d3f1288973b",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/intermediate/annual/exp_czone_IV_EU_2017.dta",
+    "size_bytes": 15055,
+    "sha256": "ea7b38b5e80d3b0d50379746243d077fba2957ee650046f7b55d048b616a824b",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/intermediate/annual/exp_czone_IV_EU_2018.dta",
+    "size_bytes": 15055,
+    "sha256": "6746afcd4f5a415795ad27236bc7da3028465b93dbb9a89f1865cd9281fc51a2",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/intermediate/annual/exp_czone_IV_EU_2019.dta",
+    "size_bytes": 15055,
+    "sha256": "d165a6160ad4a788b6abd2b15c7f56ebeddca77d0c8e4e88559b8df6a8ae7c2b",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/intermediate/annual/exp_czone_IV_EU_2020.dta",
+    "size_bytes": 15055,
+    "sha256": "d7d90a42e0282f756363722f88d1ce16012c706dbf1958a2dffa214ded2b7591",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/intermediate/annual/exp_czone_IV_EU_2021.dta",
+    "size_bytes": 15055,
+    "sha256": "f3cbb40b0c4992af71d246850b05a8c7bdd9aeb0cbf50a2de463bef076a16411",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/intermediate/empshare_by_IFRcategory_CZ_1990.dta",
+    "size_bytes": 78361,
+    "sha256": "ea5d6e645baecb6c93f9a3ea36cfd1ea222e94b62b3a2478b24580d25d588da7",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/intermediate/empshare_CZ_1990_EU.dta",
+    "size_bytes": 81325,
+    "sha256": "c4e16718cee2cd7802c63cbb1df0f0e3c9231c91665c79d5301a7de32221c3d0",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/intermediate/europe_IFR_93_21_imp.dta",
+    "size_bytes": 36702,
+    "sha256": "472c1d1921dbca0c2c42732e8f882bddb40e20f9e325a540830da0832d47cadc",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/intermediate/exp_czone_US2004_2021.dta",
+    "size_bytes": 176758,
+    "sha256": "bff2c3aa22b12e143beac99f8168f32e7cbccd31ec8b6de1924bddd5a86a9b5c",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/intermediate/ifr_us_2004_2021_change.dta",
+    "size_bytes": 27678,
+    "sha256": "2179dc2fc91f843e3d3a1070662a73ae9433d6591e45574a93426b232ca3b4c3",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/intermediate/ifr_us_clean.dta",
+    "size_bytes": 16431,
+    "sha256": "22eb074948408502e4083caffd926c235ce50f2f77602ba5802010d85eab96e7",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/intermediate/us_adoption_2004_2021.dta",
+    "size_bytes": 28306,
+    "sha256": "c7dc433a21b25a46a7a4ad96d20b2bdff79c9cb9c812eb3d2e224976622b22ab",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/intermediate/US_emp90_byIFRsector.dta",
+    "size_bytes": 16612,
+    "sha256": "05c88313512c0fea344616ff377a6de9e8aff9957446bc96e4b7eb62ed2f8570",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/political.csv",
+    "size_bytes": 166980,
+    "sha256": "7ae080aac4a42f8be9041b6b19af215472f68b0ffa6911210da96708a8341eab",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/political.dta",
+    "size_bytes": 143315,
+    "sha256": "b6eb728bdf94d7480459e68eda07f584c98f02c491ecfff445b2853bedaa01f3",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/trends_sectors.csv",
+    "size_bytes": 12511,
+    "sha256": "1223495d7b9ac84111fe520015d5df1090568ab7d70fd7747abd75cde79ecfae",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/preparatory_files/trends_sectors.dta",
+    "size_bytes": 18575,
+    "sha256": "4e4b4ac202168f13a4be486ba5a24110b8e703a6c87befdad1d76db8a7f996d7",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/countypres_2000-2024.tab",
+    "size_bytes": 9845506,
+    "sha256": "aac3d9acf9c5b1bd152a3e9b331f4f18dedfac5907cd617886d4f43308d927d1",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/Issues/Latest_Flavor_2010.csv",
+    "size_bytes": 11256,
+    "sha256": "291b04ac5dff9fcd67f707e64c3e7ba27ce79824ad8f2d0c9861f4dae528fee9",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/Master_Files/products.tsv",
+    "size_bytes": 226246,
+    "sha256": "cdb7cc8cdec0fef7fb96fda28a05130e7fa4a43508411b1f05551c05c06f3a79",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/panelists_2004.tsv",
+    "size_bytes": 992244,
+    "sha256": "3adba177b70d9fb706bb055ef50e18c3dd3e1e276eb33fad55459b33d580c41d",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/panelists_2005.tsv",
+    "size_bytes": 992244,
+    "sha256": "67a7e000f3fbda4ad99d3f0c716afe5dc9c1e66f04365dd29050d0cd7ac7ce26",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/panelists_2006.tsv",
+    "size_bytes": 992244,
+    "sha256": "64efcb1ccfb3779cb6fef601651d0137523ffe40984b452b2b049faed572680c",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/panelists_2007.tsv",
+    "size_bytes": 992244,
+    "sha256": "fe49e06b75961b678ff5a0b26eaa55fc70c64cfeb65c2f8ede92c4f0dcab975f",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/panelists_2008.tsv",
+    "size_bytes": 992244,
+    "sha256": "89bdb9892e0e03d1094a7820f83b540275b0321074d76e2f7a5dfac36d65da6a",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/panelists_2009.tsv",
+    "size_bytes": 992244,
+    "sha256": "6890b99c30cac9fe08410d24190f2f0b99c6e1f3b7953b5a61494ad490191eea",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/panelists_2010.tsv",
+    "size_bytes": 992244,
+    "sha256": "a725ffe1e084edcb12e93b42d891218177b163a20f68b9483980f666ccbc26a7",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/panelists_2011.tsv",
+    "size_bytes": 992244,
+    "sha256": "e8da2f48b7b225d6c9fac8d8edf8b5ed57904d1a66db5a4353f993984437f4ca",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/panelists_2012.tsv",
+    "size_bytes": 992244,
+    "sha256": "a3d1b1b6d30631c134e8b59a891670995845862ce0cfb1922b20d3347c32bb1c",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/panelists_2013.tsv",
+    "size_bytes": 992244,
+    "sha256": "81e14ea959cbd5d4448072b3806639fe6f13eeae339854c83aa8564bdd292f38",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/panelists_2014.tsv",
+    "size_bytes": 992244,
+    "sha256": "c1d806240ab55327cb500dacccae18b86705371cce736f1d7d8c76656a4b6e90",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/panelists_2015.tsv",
+    "size_bytes": 992244,
+    "sha256": "6951c00b0abb54a856ac59c9a6d14b464a9739fea11afd0fe2344aad718aa5ea",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/panelists_2016.tsv",
+    "size_bytes": 992244,
+    "sha256": "66c5a7762603ba47ab5a0b905d27287f114822f1e98aba14026c890a799014c3",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/panelists_2017.tsv",
+    "size_bytes": 992244,
+    "sha256": "62107c568276b58ee426a9486bd92d8480d5a53ec43863fe561f8df07ee49c1f",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/panelists_2018.tsv",
+    "size_bytes": 992244,
+    "sha256": "be41abe1a877a7b5fed218b2aa1e6a1c1521f1934a1fc8fb5614150520be418f",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/panelists_2019.tsv",
+    "size_bytes": 992244,
+    "sha256": "ab97cb70bd88ddad095b6118d2712d8261dc247096caa73ae74d336ac02e7621",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/panelists_2020.tsv",
+    "size_bytes": 992244,
+    "sha256": "1f624fe31d20fed9e0a7ac1ce1cc9e804eee4708f7fe0be53b0762fb6b329c7a",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/products_extra_2004.tsv",
+    "size_bytes": 209197,
+    "sha256": "2b052632b58ce79f832d7b3f17a5348dc3f5a30e8488dc2c19430467ac9f7456",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/products_extra_2005.tsv",
+    "size_bytes": 207739,
+    "sha256": "2d94693776b6fa4b6b598c8c9aaa8d86be8d8c9e497461ca4fbea8a80b557c8e",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/products_extra_2006.tsv",
+    "size_bytes": 207421,
+    "sha256": "c2250dacb54696332c7153434f03ea0e61cbbb1bdf53e1f48fbc0f359d49110f",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/products_extra_2007.tsv",
+    "size_bytes": 208022,
+    "sha256": "20c19d9c016810e7317ad7c121f353c0b3e32569854f36ada061e8bb11ff9d36",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/products_extra_2008.tsv",
+    "size_bytes": 207981,
+    "sha256": "cf1f3afc960dc57061435ed2ecc410d7de24762c70691f4d5ea1d2417def42e7",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/products_extra_2009.tsv",
+    "size_bytes": 208401,
+    "sha256": "546f967c9a0c23ff210380ca706c41d357d66f95c96ea71b391482a8e6415da1",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/products_extra_2010.tsv",
+    "size_bytes": 207435,
+    "sha256": "a158b1b9e1c5d2e3ccd31e9911a09d294191cfd65bdc0c98f7f8c8a9287ee089",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/products_extra_2011.tsv",
+    "size_bytes": 208002,
+    "sha256": "4cb9c9b60fcd0715694f19b1ca0448cede790e091c00a440cbd5ea0ed02d8864",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/products_extra_2012.tsv",
+    "size_bytes": 208083,
+    "sha256": "8458e372c58faa78bbdd1a5a77b24337637ad1bca0412be6ba419a53a8a1963d",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/products_extra_2013.tsv",
+    "size_bytes": 206505,
+    "sha256": "5c70258e27c18382de6e6aa26dbbffde4d85468084f91150604a93f547c74701",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/products_extra_2014.tsv",
+    "size_bytes": 207764,
+    "sha256": "8d5537d9da4a93914408bd1d1f7b69e4d14499805889bee61feaaac5c7e3f0a2",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/products_extra_2015.tsv",
+    "size_bytes": 207525,
+    "sha256": "c812a044eeb186f9eb6154f9759117873ca3c87bf1316e584c3b60bdcda5a3ed",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/products_extra_2016.tsv",
+    "size_bytes": 208025,
+    "sha256": "366c78f81b1c2310241f9ddd3cdb8ccff16a2a9b5a4df806b1d1f9b3c88c9cf2",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/products_extra_2017.tsv",
+    "size_bytes": 208608,
+    "sha256": "ed88c0512588574c24af86c08c746bb2c5a4c5e306d2e2f8d76436d49415cde1",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/products_extra_2018.tsv",
+    "size_bytes": 207506,
+    "sha256": "1fbb4cccc34fa3405750898b2b7bea90d1594ffe1eb38b9793d78a3533cc7a14",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/products_extra_2019.tsv",
+    "size_bytes": 208046,
+    "sha256": "1e03b25273aed7b04a2a5a2acf840c8f91accc695939dc263b80402536f214d0",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/products_extra_2020.tsv",
+    "size_bytes": 207947,
+    "sha256": "6b530bf48b91dbfe31ea61ea457cd88566579cc2fe5b25b123f3beacdfb959ef",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/purchases_2004.tsv",
+    "size_bytes": 6228414,
+    "sha256": "b866ae74fa55a820ada2179216dd83e109b0301f906a67f6c14c3b620fa80dc2",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/purchases_2005.tsv",
+    "size_bytes": 6228595,
+    "sha256": "8ef611320818037681606430cbadd7699a8750c7c2d0752e827876de224d02b8",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/purchases_2006.tsv",
+    "size_bytes": 6228513,
+    "sha256": "36898f1317762e7ada2051084c0a43a02fe5bf23b77347ef28aff361a68e3daa",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/purchases_2007.tsv",
+    "size_bytes": 6228191,
+    "sha256": "bcc70b191d7d59e375121d653c64ccb29b24dac109f3f387f6db6699f1630f01",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/purchases_2008.tsv",
+    "size_bytes": 6228382,
+    "sha256": "91aaa89daa5d8da6b7552189fdd584e8bedff1c57d4a88ae8d57a67399ec6e9c",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/purchases_2009.tsv",
+    "size_bytes": 6228715,
+    "sha256": "94cf011e39315c7d067b72d44b38932ac5893dbd782e7cf0844986089ce9df40",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/purchases_2010.tsv",
+    "size_bytes": 6228773,
+    "sha256": "a8fae7801f1289ee0f6e51bc3cc5370199c58c611b49b4488b0fe47d167a53d2",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/purchases_2011.tsv",
+    "size_bytes": 6228134,
+    "sha256": "37171d5b5c1dcf32d5ab263ff60f0f2721fb03f4b75561679d7f3efd1f56af9a",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/purchases_2012.tsv",
+    "size_bytes": 6229167,
+    "sha256": "e38afc440c197ada2b1771a66604680dd2dace615a12ab04ac7e8478afae1f0b",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/purchases_2013.tsv",
+    "size_bytes": 6228193,
+    "sha256": "eaecbc48a9c0fa660b36ca23d54ab6b7cc8efd5142c918ad2c1d34300db2c166",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/purchases_2014.tsv",
+    "size_bytes": 6228766,
+    "sha256": "c2478ba96d11b25f51a00e9245b6dc6e60a2fa001c18ca96c4fda9a4d8a54004",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/purchases_2015.tsv",
+    "size_bytes": 6228774,
+    "sha256": "5ca28c25151b583edd2a16d3a1483444aa7ec235b70f9a19a6e0dacb7884f3ee",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/purchases_2016.tsv",
+    "size_bytes": 6228815,
+    "sha256": "2c0e705376631aad2bc913dd57d26aea5a71d3489b3d91e1fd75b9fb32e00464",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/purchases_2017.tsv",
+    "size_bytes": 6228178,
+    "sha256": "069e95e85e60cc710033fe7f5f2449653f32f58240363f1cef5e1c021914e91b",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/purchases_2018.tsv",
+    "size_bytes": 6228395,
+    "sha256": "f49bc43619f4486b7113b7d59617a52407fe6aea524ae1c48475b15c26f8f4b8",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/purchases_2019.tsv",
+    "size_bytes": 6227964,
+    "sha256": "0fc36200609712ada268fb699913dd773ab39fafec994c7b922b0895e39d32f1",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/purchases_2020.tsv",
+    "size_bytes": 6227796,
+    "sha256": "1854b2fb19c86c03cf8ef88f694673527bf66f3718aebc5ef4c59131c66286c7",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/trips_2004.tsv",
+    "size_bytes": 1375016,
+    "sha256": "b6f6730ef890c134c247fdd7365326e0b4c530a205c01acd9888fdd37e1f7e39",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/trips_2005.tsv",
+    "size_bytes": 1375094,
+    "sha256": "065010628dad4736053fa76c70275ab836da5cdfd065f07bbd787fc4ca77d57b",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/trips_2006.tsv",
+    "size_bytes": 1375082,
+    "sha256": "e644cb06f8e7e75ddd3ba7f9d45c135d4d86f3732d2d3e3553adcd81e4a15e2c",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/trips_2007.tsv",
+    "size_bytes": 1374987,
+    "sha256": "bf89e581f3ec22d140e1595226142ee3229b806b9789d84800c59aa71ea4f861",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/trips_2008.tsv",
+    "size_bytes": 1375154,
+    "sha256": "ecc882c9fae336071f79148f2a754c7efb19bce81d22a4fc4bf53ad1355f2e7f",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/trips_2009.tsv",
+    "size_bytes": 1375051,
+    "sha256": "bd78e5f853244cda7ae360a4166d456948948a148482eeb3b3bcb883d463f7b2",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/trips_2010.tsv",
+    "size_bytes": 1375048,
+    "sha256": "09f938de5d5d1f0be762bc8d156c35fd9a5869bc0a67c0ee89c78633efbc0793",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/trips_2011.tsv",
+    "size_bytes": 1375021,
+    "sha256": "677f2dcf4a7df8695f58c49dcb665eebd6b833eeeebcb696916171e85d251b5f",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/trips_2012.tsv",
+    "size_bytes": 1375238,
+    "sha256": "03485d3c16976b3898596df4d09c5db305e846a04d357f57120e0bbd744f1fb8",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/trips_2013.tsv",
+    "size_bytes": 1375003,
+    "sha256": "194f495e232d4040644409d09baf35c93da14c007c2fa890b170be2a3ea26f00",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/trips_2014.tsv",
+    "size_bytes": 1375110,
+    "sha256": "a31031a92d62cea91f27937d8b0e18da5fa9c7a94a8266a79f346381584052ed",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/trips_2015.tsv",
+    "size_bytes": 1374957,
+    "sha256": "894a833de7e11ca5b454ad25c3bbeae49dd3f9ca85b9f15c59a418e1844cc53f",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/trips_2016.tsv",
+    "size_bytes": 1375070,
+    "sha256": "319af5c8e5bdd0f807cc99ed26df2e6d61ba401b9ae62d718a789fc40dbc06d8",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/trips_2017.tsv",
+    "size_bytes": 1375268,
+    "sha256": "a442b76d803ca560069f00b7258e9ebabecc2b75cc3a48d23bc75710176bb991",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/trips_2018.tsv",
+    "size_bytes": 1375126,
+    "sha256": "d313148b5eed3ef0961207f2624262341a6bb1c39bec0c947e37ed9377c20bbe",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/trips_2019.tsv",
+    "size_bytes": 1374938,
+    "sha256": "c58aeb4faa8f0bbc0411d4de4d550c1080c431c1d23e9a050947ea56ed6a7405",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/data/raw/trips_2020.tsv",
+    "size_bytes": 1374897,
+    "sha256": "3da33c8c957e22b1e0bf8efb8b52019f2a159101d866c3cbbf95287cd7101fae",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/appendix_tables_replication.log",
+    "size_bytes": 595908,
+    "sha256": "b684bb043228465bbf49c0b5006043b0cfb462bf948a32ce2051c8ffca430f78",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/figures/figure1A.png",
+    "size_bytes": 52573,
+    "sha256": "b2a498af51e80b43258b516567b04e0d8aaf62024231336d013e665d1e8dbc5d",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/figures/figure1B.png",
+    "size_bytes": 55726,
+    "sha256": "bbf816491a5736ed229b1161d0df0a1ae4da154b9151f71dedb42056d1888eea",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/figures/figure3A.png",
+    "size_bytes": 53741,
+    "sha256": "98887502cc99ca7cbc3c9770e4d157596f1dac30f7d3d4074ee50c91b98fe60e",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/figures/figure3B.png",
+    "size_bytes": 80017,
+    "sha256": "9cc13be56d5f1dd7c9de6f97d6b0ed0b2ee32e6e3b821b7aaf7e493f7e7bccd4",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/figures/figure3C.png",
+    "size_bytes": 62349,
+    "sha256": "0061335c1ac5014c57130f1ab2212e2e428eb7b0a37b7b99b7b522abc92822e3",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/figures/figure3D.png",
+    "size_bytes": 61443,
+    "sha256": "629d38aac0e48b69ef1a7e782f77161773ff411441eec151778990134404bb12",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/figures/figure3E.png",
+    "size_bytes": 58016,
+    "sha256": "6dc87de3752e74b482bc90636b27ce4652aeb669a801be0845a943dd74ed1c43",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/figures/figure3F.png",
+    "size_bytes": 62274,
+    "sha256": "703674073d79e9e97d7ac13b3bf6996dbe3169dd9cefa6864f6a40a30a94c2e8",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/figures/figure4A.png",
+    "size_bytes": 50123,
+    "sha256": "b82a67a6c06f90f2bb5fb5989b61e12b9f36510417e6a0eca48a90d884390da4",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/figures/figure4B.png",
+    "size_bytes": 51976,
+    "sha256": "4eee132805d149a61f426e27d2ed4e384e57fbfb824e7f4501c4573361bd306b",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/figures/figure4C.png",
+    "size_bytes": 54930,
+    "sha256": "b7bf4c5b89a24d50b505dce9c687fe812357b6237d67cfd9ef38a9b756d58aec",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/figures/figure4D.png",
+    "size_bytes": 55642,
+    "sha256": "3a581ede25960cbc11830abd12db6ee743cd2ca42d1a26c6bda29d9416650654",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/figures/figure5A.png",
+    "size_bytes": 49894,
+    "sha256": "5899588bd5fa45522af77fcb841e64a84ff405f033b928bbea698b5e1afd4d2e",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/figures/figure5B.png",
+    "size_bytes": 51866,
+    "sha256": "b1dd10550dd3bffd2bb5ee65ea4a9d93c901b7698cfdc8bf7a6e1210b94d6908",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/table1.txt",
+    "size_bytes": 536,
+    "sha256": "0ae3507ddb3c5ecbc747326619e4b9e392b00b5f7a433553dbf50686ebf594fe",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/table1.xml",
+    "size_bytes": 7638,
+    "sha256": "a3e7e2653bce066fcc4af9337038d2f98fd34fe5f8723590c061c9fac1819b7e",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/table2A.txt",
+    "size_bytes": 533,
+    "sha256": "75375f9bcfd016806433f99339ea73902ee69fb565bd8d71abd2ecdbd8529c2f",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/table2A.xml",
+    "size_bytes": 7635,
+    "sha256": "8b2b3cb9235c605eb7f4176946b9b1d485932d1ec70899503368bf04b4f243e9",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/table2B.txt",
+    "size_bytes": 531,
+    "sha256": "1130475b246ea02006d1ae1d59d264a39be10f87231c6ca11a705af3b500df39",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/table2B.xml",
+    "size_bytes": 7633,
+    "sha256": "e36deed8517af3a44e10913a24efbea52153da0b35d19da3acd51188cc2b7346",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/table3.txt",
+    "size_bytes": 412,
+    "sha256": "930127672ccdd7f7361ac034b63d3dfc151d202225fae3b58b5679b669d02c65",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/table3.xml",
+    "size_bytes": 6252,
+    "sha256": "9c5214302bc0fbdff826e5474ab9c80b1651585e1dc1d3ce861b4d99865875bd",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/table4.txt",
+    "size_bytes": 411,
+    "sha256": "0bedc6ce0eaa51780bb16501e37a4ad922281f0f539348744b5c8e8b92e329ef",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/table4.xml",
+    "size_bytes": 6251,
+    "sha256": "e71fe12db42f64af7a9e33c95cdce6e776f0eb027d0b6c7e13ea6bcca268c55c",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/table5.txt",
+    "size_bytes": 1220,
+    "sha256": "c51184c81dac6b996342e2069e832c5224f2821f64d9a7d76396fe1202f89585",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/table5.xml",
+    "size_bytes": 15895,
+    "sha256": "7ffa7223df4c00f23d09ea1957e82a0518e21326d6fc31f45f8427f075f668e2",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/table6.txt",
+    "size_bytes": 1236,
+    "sha256": "7443f0bf18170b99a5a1fa260ee699a37310bf3d13688bdf81a4d3291adfdf1d",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/table6.xml",
+    "size_bytes": 15911,
+    "sha256": "f22ec4844c5e583c4ea63f1bca4e852a6f7ed20923db350b8821a700ac116686",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA1.txt",
+    "size_bytes": 532,
+    "sha256": "8261eecf1657255b4b384df4d06a8d4485c000719e2d8cf4f57ca3fae03dae83",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA1.xml",
+    "size_bytes": 7634,
+    "sha256": "61e096400c6cceb5bda484bdecc1c1969a2df69db703c6c4aeacc98fbedad2ba",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA10A.txt",
+    "size_bytes": 470,
+    "sha256": "43da8085407d85190d17fdf218fdad5c7398c89959db26320dd6cc9d9d2e5dda",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA10A.xml",
+    "size_bytes": 6941,
+    "sha256": "c37f7421ee9bbe017198101aec002b7cda3a8ab200cf67056a378fc9577e83a6",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA10B.txt",
+    "size_bytes": 466,
+    "sha256": "471141d81b3e084b16fc17ca0bbb81be141125659ab1348d228a498866ee30bf",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA10B.xml",
+    "size_bytes": 6937,
+    "sha256": "e655b391bdac7224c60b115b15162d02a262a5496d7e71669d8824189157932a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA10C.txt",
+    "size_bytes": 465,
+    "sha256": "967da8680d1fb2c03b45aa0955261fee83b2bbc295efe059354e2156870b5196",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA10C.xml",
+    "size_bytes": 6936,
+    "sha256": "831c6a5cf29e4e088301312de7c113467b2fb4caba0ee2ac40e362760af90a25",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA11A.txt",
+    "size_bytes": 522,
+    "sha256": "8844657a27d890826596e54bda18aa64c9a913927de7ca30becb36bf2742e66c",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA11A.xml",
+    "size_bytes": 7624,
+    "sha256": "0aff09d33e76a76633793049ad28a92c529ec96a63f7dc53613b7dc14f8f66a1",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA11B.txt",
+    "size_bytes": 522,
+    "sha256": "d948dca3fbbf851a530fd92b361bded8291002dbd1543ff2e9777149b1d45115",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA11B.xml",
+    "size_bytes": 7624,
+    "sha256": "0d6d28e5b87b634a1e2e560ba1cc607ba21a787748dc94d2cd866c51f357ab8c",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA12.txt",
+    "size_bytes": 552,
+    "sha256": "25632192ef52dac8502c49b222dbe991c4ef30c0aaa41a747ae0b0c324c7bd7f",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA12.xml",
+    "size_bytes": 8500,
+    "sha256": "1a6213c719b967bcfc7f126d696f29cb14dec870be3f649c5b6e2370416bd552",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA2.txt",
+    "size_bytes": 522,
+    "sha256": "6c98502200874a8f1737ffe05d8a2014ae58c9a3add833c907ee1e2532216580",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA2.xml",
+    "size_bytes": 7624,
+    "sha256": "1682159db75619da6b51b317e4916bff9d6dac2de834e1009efa0db3d134c98a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA3A.txt",
+    "size_bytes": 540,
+    "sha256": "1cf0052881b647da868856dc302fda7d5b6cc598e9e66bc9e8fdc9ce56347c79",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA3A.xml",
+    "size_bytes": 7642,
+    "sha256": "7ad380ca0488e46d387467afe212e89a3bee43f3e2ffcb363750a495efbf8783",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA3B.txt",
+    "size_bytes": 535,
+    "sha256": "d0d30ec0907a5314163941b338102b7bf73c6579a1037691e0e246eea100ef2a",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA3B.xml",
+    "size_bytes": 7637,
+    "sha256": "327d3bae92acbf0dac8c1238c25534f2855d93d929ccfe91f3afd9f4a83fb1aa",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA4A.txt",
+    "size_bytes": 481,
+    "sha256": "6880c5a37a76558ce01d68e322b83cb2fb4171f78c635be23526cf59b3762f44",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA4A.xml",
+    "size_bytes": 6952,
+    "sha256": "0d77f7f80927f27e2349f5fd3f911f2217429d48671a9a7a36b2ae341c596078",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA4B.txt",
+    "size_bytes": 481,
+    "sha256": "8a60ce119a18e7ccfc11cb1f7bc7b2a33160144ce6812a8f869627e4264a127a",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA4B.xml",
+    "size_bytes": 6952,
+    "sha256": "53d8708926cd1f041bff7d6c6a7ddb8c10bb3d3a4fc8db83b9b3be1bce4dd714",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA5.txt",
+    "size_bytes": 570,
+    "sha256": "53257104e3f23aa6f4c61448d79840732f5a7be1b214cf286433ca35dcbf9a0d",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA5.xml",
+    "size_bytes": 7672,
+    "sha256": "64ce047e044d5abdcc57894d4b179e32a0d7809841dd54592cb671b1bcb6b9f4",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA5B.txt",
+    "size_bytes": 560,
+    "sha256": "7177bd3e74759bcfe9f27e8162905180029964af7a460a0222b287781715ab53",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA5B.xml",
+    "size_bytes": 7662,
+    "sha256": "e4dd418c37af2537260999827e27bbcd935e636db13f4fe3c1bb7721d157b148",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA6.txt",
+    "size_bytes": 420,
+    "sha256": "9381015a703896baa29f6c1d7ecc0042e6580f3c78ec801e8ed25336007c041d",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA6.xml",
+    "size_bytes": 6260,
+    "sha256": "2d4ba95738b9613318a06b62833bb50e4b93b9440041e1e6474eeaa8e78bb03e",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA7A.txt",
+    "size_bytes": 525,
+    "sha256": "888e59de0558e20188c1a10b0a2e3e226b7cc9707a24bacaea94a8276f289ece",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA7A.xml",
+    "size_bytes": 7627,
+    "sha256": "0074511047b96775af87b1095b538432a5627e9d7a10c445de97d3403924bf70",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA7B.txt",
+    "size_bytes": 523,
+    "sha256": "844fe2f99ec9a22405f3b7db89fd162db18671dc58ac33e7177dc25eb6f4f749",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA7B.xml",
+    "size_bytes": 7625,
+    "sha256": "e4466ff046db80801aea8ab0dde7aa91087ebbed0643daea0ebf142d05b2b69a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA8A.txt",
+    "size_bytes": 404,
+    "sha256": "45e31bd642565ea5ccd638aec056e623a88792ef97c915d306e37eae17e109b9",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA8A.xml",
+    "size_bytes": 6244,
+    "sha256": "f4553f0f394e50e94cf975441a16e0386be346eaae933915bdb8e54837540049",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA8B.txt",
+    "size_bytes": 398,
+    "sha256": "86cddf39521aa7a73b416b04ee5a51271ebef07440b81fe51ab4e223f7ad6ef6",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA8B.xml",
+    "size_bytes": 6238,
+    "sha256": "949fbd43fa5900a68741bc4a9091551d4152b81b18be650cf99e8a513d6a1b88",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA9a.txt",
+    "size_bytes": 476,
+    "sha256": "2ae26ce0c73efa834809827b55a380c9936c82048d08b511ec9d47a67e1eeacf",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA9a.xml",
+    "size_bytes": 6947,
+    "sha256": "02b44ae936aa3f178f21217521fa5c15806cc61d836e838dcbb2cfd062a423ed",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA9b.txt",
+    "size_bytes": 471,
+    "sha256": "6b4cbc4abca8e9dd1098b79bad0a39d23ed9375b722975796aac51706bd24041",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA9b.xml",
+    "size_bytes": 6942,
+    "sha256": "853f212f794c0a7d8764dd36e14cad927e506c3feb51eb5714391ab1df65320b",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA9c.txt",
+    "size_bytes": 466,
+    "sha256": "93cf1f665569efabdcbfde66d4c9e0e6884f98b3ea39e7870d5fe60baf4db00f",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tableA9c.xml",
+    "size_bytes": 6937,
+    "sha256": "1528ab66a85108c8dbbc7a5b9de2091a451d393ac923b34bd48d5b53c65ba433",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/output/tables_replication.log",
+    "size_bytes": 364740,
+    "sha256": "d9f171ea2ce7eec48160d82b22c4f6dad7164a8801acd9a8d5016a38adda20cc",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/temp/analysis_adults.dta",
+    "size_bytes": 57459202,
+    "sha256": "af6b028e11927d0d99e4f674a6abba605b445f852b4170f33ddc2adafdd8e3af",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/temp/analysis_adults_20045.dta",
+    "size_bytes": 67034224,
+    "sha256": "b3e63f9befa6c9ef19a1c067fdc5a7b82225f2dee760fb9264ac400b9ed822c3",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/temp/analysis_adults_ed.dta",
+    "size_bytes": 44749254,
+    "sha256": "7d43234ad3c5b34eedd585c343babfabbc1b8e76ce966b648139b96514763981",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/temp/analysis_adults_inc.dta",
+    "size_bytes": 47988770,
+    "sha256": "782aa8cc7e2dc370fc553087ddfa0eb3a3fd280b29512288ccbdd231fc83726f",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/temp/analysis_adults_nofr.dta",
+    "size_bytes": 66304209,
+    "sha256": "3f28ea130ae303cc493500df9dc1628493dff238b0cc6ee928eeb0c29076b266",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/temp/analysis_children.dta",
+    "size_bytes": 46934684,
+    "sha256": "e91a68652e7b544d3fdb52bc13b84a0baf391cb5d4f8a3585f0ce35909035281",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/temp/analysis_fracking.dta",
+    "size_bytes": 68294449,
+    "sha256": "99217219c8e534c7dd6378566dc8c73a2580475d50999644116d20999e62705d",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/temp/analysis_index_lowexp.dta",
+    "size_bytes": 67034224,
+    "sha256": "d5379eba0bf624ddcd08e40e94d77aba5660485456e8c6354daaed3c20f98544",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/temp/analysis_robots.dta",
+    "size_bytes": 64010836,
+    "sha256": "2ef18f626e74d44241c81439f8a147f8cac684828213853350fd96e2ec4a8d66",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/temp/analysis_robots_lagged.dta",
+    "size_bytes": 69051506,
+    "sha256": "566e046549d2217227c0662acaf1efa88ba5f497c484b3b632a07cfb5d3d2995",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/temp/analysis_tableA8.dta",
+    "size_bytes": 66030268,
+    "sha256": "176082a466c184677b616d09cb923a57bab93ff784291e18e3b96cb4693cef50",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/temp/children_index.dta",
+    "size_bytes": 26956698,
+    "sha256": "c262153d564686a3a8b8703f429368db71c6a8e4fa52d6e7c18a3c9f8e27d8d3",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/dummy/temp/sons_index.dta",
+    "size_bytes": 26705549,
+    "sha256": "540fc93a87a46c02e30d5a96eb7880e2735c17383da901a8c9593b67854ea328",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/LICENSE.txt",
+    "size_bytes": 1622,
+    "sha256": "2f071bbe53f9a2d1f56e76fb3d701893f0c30c76d90da5f42d0d9d97cd4551fb",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/Master.do",
+    "size_bytes": 18042,
+    "sha256": "6396f6e2f8af8641317b54eabcf3606577b9ca5e23c313ea59cd416eb0effb08",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3-replication-package/output/asian/panel.csv",
+    "size_bytes": 40052610,
+    "sha256": "399d835c91876a9d655bedf672b0716471b9140a1204ffddb64aaacb5f677abc",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/output/black/panel.csv",
+    "size_bytes": 39781756,
+    "sha256": "6ae1ebed83c320ec1c0bb8e00d38cdbfff4d23fc08217c4f0a3b7091f961f712",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/output/children/panel.csv",
+    "size_bytes": 35793201,
+    "sha256": "b884979704d8eb8215798a38c3080dac5836a4a6da5cc9a339e1e5ee9555e198",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/output/figures/figure2_combined.pdf",
+    "size_bytes": 19009,
+    "sha256": "d3ae070ed6160ce4be74c427dd7eae8058e87ee3fa749ae553389efd21f46a99",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/output/figures/figure2_departments.pdf",
+    "size_bytes": 17520,
+    "sha256": "3e690a7aa2c0a9a88c8e59915cec37f11a868e8f3ee6e7e1d148a678bf6df7dc",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/output/figures/figure2_groups.pdf",
+    "size_bytes": 16747,
+    "sha256": "8acb3304d953930bf40d236e68eb27f141ff5ed0a19114a96e94394e33d01a30",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/output/overall/panel.csv",
+    "size_bytes": 39869807,
+    "sha256": "7f01ecf68aea3fcb4994eea70d8c4bb95e156e8be16a1daa24094dd171b02b65",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/output/overall/products_model_df.csv",
+    "size_bytes": 536646,
+    "sha256": "2685ba8dee89b83b58b937be3ab95fc4947b05d6df06a24f084a9b08d44adcd3",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/output/overall/products_pred.csv",
+    "size_bytes": 536646,
+    "sha256": "2685ba8dee89b83b58b937be3ab95fc4947b05d6df06a24f084a9b08d44adcd3",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/output/overall/upc_used.csv",
+    "size_bytes": 30616,
+    "sha256": "d25a4db6edbe06286effc25e36045bbf10ae504bf5dd8ad2001b26ca3576185b",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/output/prices/prices_fips_year.csv",
+    "size_bytes": 2952026,
+    "sha256": "9def3a832168241fbf8432240b653ae82a4f26b7dab6e697ede88de91e8e6cd8",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/output/prices/prices_fips_year.dta",
+    "size_bytes": 901841,
+    "sha256": "6c17fe33187bd91026578141a868cbe01a522113399197e9ed032c0195cd3abe",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/output/sons/panel.csv",
+    "size_bytes": 36095732,
+    "sha256": "cb94d1e6e32cb75f2012a7b42b6b6662feb7202a3f04a11eefbae8b25d92b575",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/output/stata_files/asian_index_recoded.csv",
+    "size_bytes": 9871829,
+    "sha256": "ba2f48861ab3f59299de8b345e36e9f805381e1072d1e9f0c68ebf76ed22da54",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/output/stata_files/asian_index_recoded.dta",
+    "size_bytes": 4535957,
+    "sha256": "9cab914ab2128106aae05d5b4eb6172b631eb32649646a3af4849a4152f4d03d",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/output/stata_files/black_index_recoded.csv",
+    "size_bytes": 9648860,
+    "sha256": "d0d61cc72edc35faf2151a6f7a158c2ecd341982b634b84fde0baee05a3982e6",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/output/stata_files/black_index_recoded.dta",
+    "size_bytes": 4535957,
+    "sha256": "d0e4c58ea3ba91e73ea275f7c6e715fef38a8c68296c310b2b0ab766dfac6f52",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/output/stata_files/white_index_recoded.csv",
+    "size_bytes": 9645472,
+    "sha256": "e1c30db6c970d6736cbbfd64bb9fdcea60b6ce6ea8bf7795f5ddf41e1835f456",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/output/stata_files/white_index_recoded.dta",
+    "size_bytes": 4535957,
+    "sha256": "87cdb96b314fb05092448143c7a80e1f9cd2ef8a156624879fba4866b32efba3",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/output/white/panel.csv",
+    "size_bytes": 40240523,
+    "sha256": "681add86f0dc78e656c03f029623e78be6919d5258f7c96d7c5eca373623e92e",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/README.md",
+    "size_bytes": 26170,
+    "sha256": "2035a4841478f3e75b4a7f5ba9ce3f8c53211ab4e50d7611d8137a7892814f85",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/README.pdf",
+    "size_bytes": 346712,
+    "sha256": "2f6e9bdcac814b4b5bd356dbf4de437986ae61d5e5b8f6d25cdd6f52a5f750ab",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/requirements.txt",
+    "size_bytes": 81,
+    "sha256": "d8695d7d5dacb631171d614f2120b90628c16e306549d2dfff0a23ade2a1da43",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "3-replication-package/stata/Analysis.do",
+    "size_bytes": 16145,
+    "sha256": "1ffb8518ac9b02d3f209b5052de8a32a6787a7f507ae641976218e941616e88b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3-replication-package/stata/Appendix/dummy_appendix_replication.do",
+    "size_bytes": 28634,
+    "sha256": "f686d4af3938fa08c3a93e8943efed439904226e66aaf7394cd2a5b8b2725336",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3-replication-package/stata/Appendix/dummy_data_appendix.do",
+    "size_bytes": 20298,
+    "sha256": "8f3fcdd65c0b0e271f25c1a0d23b2a354da3eef70ae9847e7ec1c32759b6bfb0",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "3-replication-package/stata/figure2_gender_scores.py",
+    "size_bytes": 7205,
+    "sha256": "d51e1437e68e256a9d6fe45186821d33ce58ce3dd4e991b1c958de39d86c6f1f",
+    "role": "code_python",
+    "language": "python"
+  },
+  {
+    "relative_path": "3-replication-package/stata/Figures.do",
+    "size_bytes": 18438,
+    "sha256": "0376f4b83eb0a01ad7dbeb4251fc13c03531da070b1e7345fa954a7267eec76d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "README.pdf",
+    "size_bytes": 346712,
+    "sha256": "2f6e9bdcac814b4b5bd356dbf4de437986ae61d5e5b8f6d25cdd6f52a5f750ab",
+    "role": "documentation",
+    "language": null
+  }
+]

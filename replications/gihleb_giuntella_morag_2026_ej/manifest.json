@@ -1,0 +1,81 @@
+{
+  "study_id": "gihleb_giuntella_morag_2026_ej",
+  "title": "Replication Package for \"Gender-specific labor market shocks and household bargaining power\"",
+  "authors": [
+    "Gihleb, RANIA",
+    "Giuntella, Osea",
+    "Morag, Dor"
+  ],
+  "year": null,
+  "venue": "",
+  "doi": null,
+  "archive_source": "Zenodo",
+  "archive_url": "https://zenodo.org/records/19671529",
+  "archive_doi": "10.5281/zenodo.19671529",
+  "license": "cc-by-4.0",
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [
+    "python",
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "3-replication-package/Master.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "ftools",
+      "ivreghdfe",
+      "outreg2",
+      "reghdfe"
+    ],
+    "python": [
+      "__future__",
+      "argparse",
+      "construct_prices",
+      "delimited",
+      "export_stata",
+      "generate_synthetic_data",
+      "gzip",
+      "math",
+      "matplotlib",
+      "mistune",
+      "numpy",
+      "os",
+      "pandas",
+      "pathlib",
+      "pickle",
+      "product_model_purchases",
+      "product_model_purchases_children",
+      "product_model_purchases_race",
+      "product_model_purchases_sons",
+      "products_model",
+      "products_model_children",
+      "products_model_race",
+      "products_model_sons",
+      "products_text",
+      "purchases",
+      "purchases_children",
+      "purchases_race",
+      "purchases_sons",
+      "shutil",
+      "sklearn",
+      "statsmodels",
+      "subprocess",
+      "sys"
+    ]
+  },
+  "required_datasets": [],
+  "retrieved_at": "2027-01-01T22:05:28Z",
+  "archive_filenames": [
+    "3-replication-package.zip",
+    "README.pdf"
+  ],
+  "archive_sha256": {
+    "3-replication-package.zip": "cd31e877182957f067a87f441521de741f0702da83c4a6c26af127a39d061135",
+    "README.pdf": "2f6e9bdcac814b4b5bd356dbf4de437986ae61d5e5b8f6d25cdd6f52a5f750ab"
+  },
+  "total_files": 255,
+  "total_bytes": 1164468897,
+  "notes": ""
+}
