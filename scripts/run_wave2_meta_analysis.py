@@ -132,9 +132,59 @@ def run_all_meta_models() -> dict[str, Any]:
     ]
     mr_wage = meta_regression_clustered(wage_lvl, moderators=mod_list, cluster_col="study_id")
 
+    # Stratify log_wage_gap by causal conditioning tier (avoiding bad-control / collider pooling)
+    def _assign_conditioning_tier(row: pd.Series) -> str:
+        has_job_firm = any(
+            bool(row[c])
+            for c in (
+                "controls_occupation",
+                "controls_industry",
+                "controls_union",
+                "controls_firm_fe",
+            )
+        )
+        has_exp_hours = any(
+            bool(row[c]) for c in ("controls_actual_exp", "controls_tenure", "controls_hours")
+        )
+        has_edu_pot = any(
+            bool(row[c])
+            for c in ("controls_education", "controls_potential_exp", "controls_children_marital")
+        )
+        if has_job_firm:
+            return "tier4_job_and_firm_colliders"
+        if has_exp_hours:
+            return "tier3_experience_and_hours_mediators"
+        if has_edu_pot:
+            return "tier2_schooling_and_age_cohort"
+        return "tier1_unconditional_total_gap"
+
+    wage_lvl["conditioning_tier"] = wage_lvl.apply(_assign_conditioning_tier, axis=1)
+    wage_lvl["mid_year"] = mid_yr
+
+    by_cond_tier: dict[str, Any] = {}
+    by_cond_tier_post2010: dict[str, Any] = {}
+    for tname in (
+        "tier1_unconditional_total_gap",
+        "tier2_schooling_and_age_cohort",
+        "tier3_experience_and_hours_mediators",
+        "tier4_job_and_firm_colliders",
+    ):
+        sub_t = wage_lvl[wage_lvl["conditioning_tier"] == tname]
+        if len(sub_t) >= 2:
+            by_cond_tier[tname] = asdict(
+                random_effects_dl(sub_t["effect_size"], sub_t["std_error"])
+            )
+        sub_t_mod = sub_t[sub_t["mid_year"] >= 2010.0]
+        if len(sub_t_mod) >= 2:
+            by_cond_tier_post2010[tname] = asdict(
+                random_effects_dl(sub_t_mod["effect_size"], sub_t_mod["std_error"])
+            )
+
     results["arms"]["log_wage_gap"] = {
         "k": len(wage_lvl),
         "n_studies": int(wage_lvl["study_id"].nunique()),
+        "by_conditioning_tier_all_years": by_cond_tier,
+        "by_conditioning_tier_post2010": by_cond_tier_post2010,
         "fixed_effects": asdict(fe_w),
         "random_effects_dl": asdict(re_w),
         "fat_pet_peese_all": asdict(fp_w),
