@@ -32,7 +32,7 @@ Full causal conditioning-tier tables, 45-cluster specification meta-regressions,
 - [METHODS.md](METHODS.md) sets out the causal bad-control and collider protocol, the four causal conditioning tiers, the Stata-free Python and R execution stack, the public-only data boundary, and the meta-regression models.
 - [REPORTS/WAVE3_META_ANALYSIS.md](REPORTS/WAVE3_META_ANALYSIS.md) presents the Wave 3 provenance-verified expansion and 2,363-estimate meta-analysis results (building on [REPORTS/WAVE2_META_ANALYSIS.md](REPORTS/WAVE2_META_ANALYSIS.md)) and links to all 14 shard audit reports in `REPORTS/shards/`.
 - [DATA.md](DATA.md) catalogues the underlying survey, census, and administrative microdata sources used across the literature, along with their access rules and Cloudflare R2 mirroring.
-- [MANUAL_RETRIEVAL.md](MANUAL_RETRIEVAL.md) lists gated openICPSR deposits, publisher supplements, rate-deferred Harvard Dataverse packages, and public-use microdata extracts queued for owner retrieval.
+- [PHASE_A_SHORTLIST.md](PHASE_A_SHORTLIST.md) prioritizes the 16 highest-leverage browser downloads and two optional IPUMS extracts from the full queue in [MANUAL_RETRIEVAL.md](MANUAL_RETRIEVAL.md).
 - `catalog/` contains the tracked machine-readable registries (`studies.jsonl`, `estimates.jsonl`, `replication_packages.jsonl`, `datasets.jsonl`, and `manual_retrieval.jsonl`, alongside CSV exports).
 - `replications/<study_id>/` stores each downloaded study's provenance manifest (`manifest.json`), SHA-256 file inventory (`inventory.json`), specification notes (`NOTES.md`), and project-authored replication harness (`harness/`). Upstream archives and unpacked third-party data live locally in gitignored `upstream/` folders and mirror to Cloudflare R2 (`r2://gender-pay-gap`).
 - `src/gpg/` implements the `gpg` command-line package, including Stata `.dta` reading (`pyreadstat`), Blinder-Oaxaca and RIF quantile decompositions (`gpg.stata_tools`), `.do`-file specification extraction (`gpg audit-stata`), public microdata downloaders (`gpg fetch-public-microdata`), and Cloudflare R2 synchronization (`gpg r2-push` and `gpg r2-pull`).
@@ -56,6 +56,7 @@ uv run pytest
 To ingest an archive downloaded manually from [MANUAL_RETRIEVAL.md](MANUAL_RETRIEVAL.md) or synchronize gitignored archives and raw public microdata with Cloudflare R2 (`gender-pay-gap`):
 
 ```powershell
+uv run gpg ingest-inbox
 uv run gpg ingest --study <study_id> --archive inbox/<filename>.zip
 uv run gpg build-catalog
 uv run gpg r2-status

@@ -409,10 +409,15 @@ def build_master_catalog() -> dict[str, int]:
                 tok in item.blocker_reason.lower()
                 for tok in ("150 mb", "exceed", "4.85 gb", "large", "cap")
             )
-            if item.kind == "replication_package" and not is_deferred_large:
-                if item.study_id and item.study_id in manifests:
-                    continue
-                if akey and akey in downloaded_arc_keys:
+            if item.kind in ("replication_package", "journal_supplement"):
+                man_existing = manifests.get(item.study_id) if item.study_id else None
+                already_full = not is_deferred_large or (
+                    man_existing is not None and man_existing.total_bytes > 150 * 1024 * 1024
+                )
+                if already_full and (
+                    (item.study_id and item.study_id in manifests)
+                    or (akey and akey in downloaded_arc_keys)
+                ):
                     continue
 
             if item.kind == "dataset" and item.dataset_id:

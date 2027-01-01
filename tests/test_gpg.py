@@ -9,14 +9,20 @@ import pandas as pd
 import pytest
 
 from gpg.config import R2Settings
-from gpg.ingest import build_inventory, classify_file, detect_entrypoints, scan_dependencies
+from gpg.ingest import (
+    build_inventory,
+    classify_file,
+    detect_entrypoints,
+    match_inbox_file_to_queue,
+    scan_dependencies,
+)
 from gpg.meta import (
     fat_pet_peese,
     fixed_effects_meta,
     meta_regression_clustered,
     random_effects_dl,
 )
-from gpg.schema import StudyRecord, slugify_id
+from gpg.schema import ManualRetrievalItem, StudyRecord, slugify_id
 from gpg.stata_tools import oaxaca_blinder, parse_do_file, rif_quantile
 
 
@@ -172,3 +178,58 @@ def test_meta_estimators_and_fat_pet_peese() -> None:
     coef_map = {c.term: c.coef for c in mr.coefficients}
     assert coef_map["_intercept"] == pytest.approx(-0.20, abs=0.01)
     assert coef_map["controls_occupation"] == pytest.approx(0.08, abs=0.01)
+
+
+def test_inbox_auto_matching(tmp_path: Path) -> None:
+    queue = [
+        ManualRetrievalItem(
+            item_id="goldin_2014_openicpsr",
+            kind="replication_package",
+            priority="high",
+            study_id="goldin_2014",
+            title="Replication data for: A Grand Gender Convergence [E112751]",
+            source_portal="openICPSR",
+            url="https://www.openicpsr.org/openicpsr/project/112751/version/V1/view",
+            blocker_reason="Login required",
+            target_inbox_filename="goldin_2014_aer.zip",
+        ),
+        ManualRetrievalItem(
+            item_id="kline_walters_2021_ecta",
+            kind="journal_supplement",
+            priority="medium",
+            study_id="kline_walters_2021",
+            title="Reasonable Doubt",
+            source_portal="Econometric Society",
+            url="https://www.econometricsociety.org/sites/default/files/17489_Data_and_Programs.zip",
+            blocker_reason="Cloudflare challenge",
+            target_inbox_filename="kline_walters_2021.zip",
+        ),
+        ManualRetrievalItem(
+            item_id="ipums_usa_acs",
+            kind="dataset",
+            priority="high",
+            dataset_id="ipums_usa_acs_census",
+            title="IPUMS USA ACS",
+            source_portal="IPUMS USA",
+            url="https://usa.ipums.org/usa/",
+            blocker_reason="Account login",
+            target_inbox_filename="ipums_usa_acs_2009_2023.parquet",
+        ),
+    ]
+    # Matches unrenamed openICPSR project zip 112751-V1.zip
+    f_icpsr = tmp_path / "112751-V1.zip"
+    f_icpsr.write_bytes(b"PK")
+    m1 = match_inbox_file_to_queue(f_icpsr, queue)
+    assert m1 is not None and m1.study_id == "goldin_2014"
+
+    # Matches unrenamed publisher supplement filename 17489_Data_and_Programs.zip
+    f_ecta = tmp_path / "17489_Data_and_Programs.zip"
+    f_ecta.write_bytes(b"PK")
+    m2 = match_inbox_file_to_queue(f_ecta, queue)
+    assert m2 is not None and m2.study_id == "kline_walters_2021"
+
+    # Matches IPUMS CSV.gz variant by dataset slug prefix
+    f_ipums = tmp_path / "ipums_usa_acs_census_extract.csv.gz"
+    f_ipums.write_bytes(b"GZ")
+    m3 = match_inbox_file_to_queue(f_ipums, queue)
+    assert m3 is not None and m3.dataset_id == "ipums_usa_acs_census"

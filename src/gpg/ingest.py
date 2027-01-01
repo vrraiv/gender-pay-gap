@@ -16,8 +16,14 @@ from urllib.parse import quote
 import httpx
 
 from gpg.config import get_settings
-from gpg.paths import REPLICATIONS_DIR
-from gpg.schema import FileInventoryEntry, PackageManifest, ReplicationTier, slugify_id
+from gpg.paths import DATA_DIR, INBOX_DIR, REPLICATIONS_DIR
+from gpg.schema import (
+    FileInventoryEntry,
+    ManualRetrievalItem,
+    PackageManifest,
+    ReplicationTier,
+    slugify_id,
+)
 
 CODE_EXTENSIONS: dict[str, tuple[str, str]] = {
     ".do": ("code_stata", "stata"),
@@ -755,3 +761,146 @@ def fetch_github_package(
         notes=notes,
         overwrite=overwrite,
     )
+
+
+def match_inbox_file_to_queue(
+    file_path: Path, queue: list[ManualRetrievalItem]
+) -> ManualRetrievalItem | None:
+    """Match a browser-downloaded file in inbox/ against ManualRetrievalItem entries."""
+    fname = file_path.name.lower()
+    stem = re.sub(r"\.(zip|tar\.gz|tgz|tar|parquet|csv\.gz|csv|dta|dat\.gz)$", "", fname)
+    stem_slug = slugify_id(stem) if re.search(r"[a-z0-9]", stem) else ""
+
+    # 1. Exact target_inbox_filename match
+    for item in queue:
+        if item.target_inbox_filename and item.target_inbox_filename.lower() == fname:
+            return item
+
+    # 2. openICPSR numeric project ID (e.g., 112751-V1.zip, E112751V1.zip, openicpsr-198726.zip)
+    icpsr_nums = re.findall(r"(?:e|project/|icpsr[-_]?)?(\d{6})", fname)
+    for num in icpsr_nums:
+        for item in queue:
+            hay = f"{item.url} {item.doi or ''} {item.title}".lower()
+            if f"/{num}/" in hay or f"e{num}" in hay or f"icpsr{num}" in hay:
+                return item
+
+    # 3. Direct publisher filename or Dataverse DVN code match
+    for item in queue:
+        url_tail = item.url.rstrip("/").split("/")[-1].lower()
+        if url_tail and len(url_tail) >= 6 and url_tail == fname:
+            return item
+        dvn_m = re.search(r"dvn/([a-z0-9]{6})", f"{item.url} {item.doi or ''}".lower())
+        if dvn_m and dvn_m.group(1) in fname:
+            return item
+
+    # 4. Study ID or Dataset ID slug prefix/containment match
+    if stem_slug:
+        for item in queue:
+            if item.study_id and (
+                stem_slug == item.study_id
+                or stem_slug.startswith(item.study_id)
+                or item.study_id.startswith(stem_slug)
+            ):
+                return item
+            if item.dataset_id and (
+                stem_slug == item.dataset_id or stem_slug.startswith(item.dataset_id)
+            ):
+                return item
+    return None
+
+
+def ingest_inbox_files(
+    *,
+    queue: list[ManualRetrievalItem],
+    inbox_dir: Path | None = None,
+    raw_data_dir: Path | None = None,
+    overwrite: bool = False,
+) -> dict[str, object]:
+    """Scan inbox/ for manually retrieved packages and public microdata extracts and ingest them."""
+    ibox = inbox_dir or INBOX_DIR
+    rdir = raw_data_dir or (DATA_DIR / "raw")
+    ibox.mkdir(parents=True, exist_ok=True)
+
+    skip_names = {".gitkeep", "readme.md", ".ds_store", "thumbs.db"}
+    candidates = [
+        p
+        for p in sorted(ibox.iterdir())
+        if p.is_file()
+        and p.name.lower() not in skip_names
+        and not p.name.lower().endswith((".crdownload", ".part", ".tmp"))
+    ]
+
+    ingested_packages: list[dict[str, object]] = []
+    ingested_datasets: list[dict[str, object]] = []
+    unmatched: list[str] = []
+
+    for fpath in candidates:
+        matched = match_inbox_file_to_queue(fpath, queue)
+        if matched is None:
+            unmatched.append(fpath.name)
+            continue
+
+        if matched.kind == "dataset" and matched.dataset_id:
+            ds_dir = rdir / matched.dataset_id
+            ds_dir.mkdir(parents=True, exist_ok=True)
+            dest = ds_dir / fpath.name
+            if fpath.resolve() != dest.resolve():
+                shutil.copy2(fpath, dest)
+            if dest.name.lower().endswith(".zip") and zipfile.is_zipfile(dest):
+                _safe_extract_zip(dest, ds_dir)
+            ds_files = [
+                p.name
+                for p in sorted(ds_dir.rglob("*"))
+                if p.is_file() and p.name != "manifest.json"
+            ]
+            man_payload = {
+                "dataset_id": matched.dataset_id,
+                "title": matched.title,
+                "source_portal": matched.source_portal,
+                "url": matched.url,
+                "retrieved_at": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                "files": ds_files,
+                "total_bytes": sum(
+                    p.stat().st_size
+                    for p in ds_dir.rglob("*")
+                    if p.is_file() and p.name != "manifest.json"
+                ),
+            }
+            (ds_dir / "manifest.json").write_text(
+                json.dumps(man_payload, indent=2), encoding="utf-8"
+            )
+            ingested_datasets.append(
+                {
+                    "dataset_id": matched.dataset_id,
+                    "inbox_file": fpath.name,
+                    "files_staged": len(ds_files),
+                }
+            )
+        elif matched.study_id:
+            man = ingest_files_into_study(
+                study_id=matched.study_id,
+                source_files=[fpath],
+                title=matched.title,
+                archive_source=matched.source_portal,
+                archive_url=matched.url,
+                doi=matched.doi,
+                overwrite=overwrite,
+            )
+            ingested_packages.append(
+                {
+                    "study_id": man.study_id,
+                    "inbox_file": fpath.name,
+                    "replication_tier": man.replication_tier,
+                    "total_files": man.total_files,
+                    "total_bytes": man.total_bytes,
+                }
+            )
+        else:
+            unmatched.append(fpath.name)
+
+    return {
+        "scanned": len(candidates),
+        "ingested_packages": ingested_packages,
+        "ingested_datasets": ingested_datasets,
+        "unmatched_files": unmatched,
+    }

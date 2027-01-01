@@ -25,6 +25,7 @@ from gpg.ingest import (
     fetch_url_package,
     fetch_zenodo_package,
     ingest_files_into_study,
+    ingest_inbox_files,
 )
 from gpg.paths import CATALOG_DIR, DATA_DIR, REPLICATIONS_DIR, ensure_dirs
 from gpg.public_data import (
@@ -440,6 +441,18 @@ def cmd_fetch_queued_dataverse(
     if fetched:
         build_master_catalog()
     typer.echo(f"Completed queued Dataverse pass: {fetched} newly ingested.")
+
+
+@app.command("ingest-inbox")
+def cmd_ingest_inbox(
+    overwrite: bool = typer.Option(False, "--overwrite", help="Overwrite existing study package."),
+) -> None:
+    """Auto-match and ingest all browser-downloaded zips and extracts placed in inbox/."""
+    manual = read_jsonl(CATALOG_DIR / "manual_retrieval.jsonl", ManualRetrievalItem)
+    summary = ingest_inbox_files(queue=manual, overwrite=overwrite)
+    if summary["ingested_packages"] or summary["ingested_datasets"]:
+        summary["catalog_rebuilt"] = build_master_catalog()
+    typer.echo(json.dumps(summary, indent=2))
 
 
 if __name__ == "__main__":

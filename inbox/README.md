@@ -1,11 +1,9 @@
-# Manual retrieval dropbox
+# Manual Retrieval Inbox
 
-Place archives, journal supplements, or public-use extracts listed in [MANUAL_RETRIEVAL.md](../MANUAL_RETRIEVAL.md) inside `inbox/<item_id>/` (or directly in `inbox/` named `<study_id>.zip`).
-
-Once files are placed here, run:
+Drop archives or public-use microdata extracts downloaded from [MANUAL_RETRIEVAL.md](../MANUAL_RETRIEVAL.md) or [PHASE_A_SHORTLIST.md](../PHASE_A_SHORTLIST.md) into this directory, then run:
 
 ```powershell
-uv run gpg ingest --study <study_id> --archive inbox/<filename>.zip
+uv run gpg ingest-inbox
 ```
 
-The ingestion command verifies the SHA-256 checksum, unpacks the contents into `replications/<study_id>/upstream/extracted/`, records every script and data file in `replications/<study_id>/inventory.json`, and updates `replications/<study_id>/manifest.json`. Everything inside `inbox/` except this `README.md` is ignored by Git.
+The `ingest-inbox` command matches files automatically by target filename, openICPSR project number (such as `112751-V1.zip`), Harvard Dataverse persistent identifier, publisher supplement filename, or study/dataset slug. All raw archives and data files placed here remain gitignored and mirror to Cloudflare R2 via `uv run gpg r2-push`.
