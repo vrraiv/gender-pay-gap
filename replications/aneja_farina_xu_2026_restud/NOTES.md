@@ -2,20 +2,22 @@
 
 ## Citation and source
 
-- **Paper:** Aneja, Abhay, Farina, Silvia, Xu, Guo (n.d.), "Replication package for: Closing Gender Gaps Through Workplace Diversity: The Intergenerational Effects of World War I"
-- **DOI:** not recorded
-- **Archive:** Zenodo (https://zenodo.org/records/17863029)
-- **Licence:** cc-by-4.0
-- **Replication tier:** `tier1_pushbutton`
+- **Paper:** Abhay Aneja, Silvia Farina, and Guo Xu (2026), "Closing Gender Gaps Through Workplace Diversity: The Intergenerational Effects of the First World War," *Review of Economic Studies* (published title uses WWI / First World War).
+- **Archive:** Zenodo Record `17863029` (`10.5281/zenodo.17863029`, `AFX_Replication RESTUD_04062026.zip`, CC BY 4.0)
+- **Replication tier:** `tier1_pushbutton` via Stata-free Python (`pyreadstat`, `pyfixest`, and `numpy`) in `harness/run_replication.py`
 
-## Program structure and dependencies
+## Datasets and Stata-free replication audit
 
-- **Total files inventoried:** 77 (4,937,079,964 bytes)
-- **Languages detected:** stata
-- **Probable entry-point scripts:** `main_text/F1.do`, `main_text/F2.do`, `main_text/F3.do`, `main_text/F4.do`, `main_text/F5.do`, `main_text/F6.do`, `main_text/F7.do`, `main_text/F8.do`, `main_text/T1.do`, `main_text/T2.do`, `main_text/T3.do`, `main_text/T4.do`, `main_text/T5.do`, `main_text/T6.do`, `main_text/T7.do`, `main_text/T8.do`, `master_replication.do`
-- **Detected package dependencies:** stata (center, coefplot, distinct, estout, esttab, ftools, ivreg2, ivreghdfe, mif2dta, outreg2, postfile, ranktest, reghdfe, require, shp2dta)
+The Zenodo archive supplies 11 de-identified historical microdata and aggregate files linking digitized *Official Registers of the United States* from 1907 to 1921 to full-count U.S. Decennial Censuses from 1900 to 1940. Running `harness/run_replication.py` inside `study_workspace` reproduces the federal personnel, intergenerational, spousal, and local spillovers across `main1940_LR.dta` (`49,578` parent-child rows covering `12,892` non-placebo 1915 civil servants and `13,487` matched children), `fedgovt_entrants.dta` (`442,171` newly hired civil servants across 1913–1921), `main_spouses.dta` (`46,171` spousal records), `deptcity_191519.dta` (`475` federal offices, where mean female share rose from 7.95 per cent in 1915 to 16.81 per cent in 1919 across the 233 main-sample offices), and `citylevel.dta` (`330` city-decade cells):
 
-## Audit log
+- **Table 1 and 1913–1921 federal civil-service hiring (`fedgovt_entrants.dta`):** Female share among newly hired federal entrants climbed from 12.74 per cent in 1913 and 11.94 per cent in 1915 to 31.34 per cent in 1919, remaining at 28.64 per cent in 1921. Wartime female entrants were `-1.57` years younger (`SE = 0.19`) and had `+0.83` more years of schooling (`SE = 0.10`) relative to pre-war gender differences.
+- **Tables 2, 5, 6, and A19 intergenerational effects in 1940 (`N = 13,487`):** Matching the exact `reghdfe` non-singleton sample (`13,487` children), the baseline 1940 daughter-minus-son employment gap is `-0.4770` (`SE = 0.0105`). A one-standard-deviation wartime surge in female coworkers in a parent's 1915–1919 federal office narrows the daughter-minus-son employment gap by `+0.0220` (`SE = 0.0083`) with department and city fixed effects in `Table 2` Column 1, `+0.0463` (`SE = 0.0091`) in `Table 2` Column 3, and `+0.0406` (`SE = 0.0094`) in the full `Table 2` Column 4 specification. Instrumenting wartime integration with 1915 office clerical share interacted with war-related departments yields a two-stage least squares estimate of `+0.0853` (`SE = 0.0209`, `Table A19` Column 3). Exposure also lifts daughters' relative federal employment by `+0.0190` (`SE = 0.0064`, `Table 6` Column 1), entry into historically male occupation-industries by `+0.0259` (`SE = 0.0113`, `Table 6` Column 4), and 1940 log annual wage income by `+0.1178` log points (`SE = 0.0426`, `Table 6` Column 5).
+- **Tables 7 and 8 spousal and city spillovers:** Male civil servants exposed to a one-standard-deviation wartime increase in female coworkers saw their wives' post-1920 employment rise by `+0.0047` (`SE = 0.0024`, `N = 44,261`). City-level female employment rose by `+0.0103` (`SE = 0.0028`, `N = 330`) compared with `+0.0017` (`SE = 0.0034`) for men.
 
-- **Status:** `downloaded_and_inventoried`
-- **Notes:** Upstream package retrieved and hashed into inventory.json.
+## Total department benchmarks versus job-grade conditioning ladders
+
+Contrasting total department-and-state benchmarks (`Tier 1` and `Tier 2`) against clerical job-grade and rank-conditioned (`Tier 4`) specifications clarifies how administrative job ladders mediate gender disparities across both generations:
+
+- **1915 federal civil-service salary and retention ladders (`N = 11,901` unique civil servants):** In the 1915 *Official Register*, female civil servants earned `-0.7070` log points less than male civil servants within the same federal department and workplace state (`Tier 1`, `SE = 0.0279`). Adding quadratic age, race, and literacy (`Tier 2`) leaves the penalty at `-0.6818` (`SE = 0.0268`), and adding service tenure (`Tier 3`) yields `-0.6344` (`SE = 0.0281`). Conditioning on clerical grade (`treat_clerk`) plus department-by-city office fixed effects (`Tier 4`) still leaves a `-0.6376` (`SE = 0.0257`) within-grade log salary gap. By contrast, women's `-0.0933` (`SE = 0.0223`) lower retention rate through 1921 in `Tier 1` shrinks to `-0.0077` (`SE = 0.0212`) once clerical grade, baseline salary, and office fixed effects enter (`Tier 4`), suggesting that post-war turnover was concentrated in lower-paid clerical ranks.
+- **1913–1921 female entrant hiring (`N = 414,641`):** Relative to 1913–1915, overall female hiring rose by `+0.1073` during WWI and `+0.1040` in 1921 within departments and states (`Tier 1`), versus `+0.0628` and `+0.0704` once clerical rank is absorbed (`Tier 4`). Roughly one-third of the wartime hiring surge operated through clerical-grade expansion, while two-thirds reflected within-grade substitution toward women. In war-related departments, the persistent 1921 difference-in-differences effect is `+0.0171` (`SE = 0.0037`) in `Tier 1` and `+0.0329` (`SE = 0.0036`) within clerical grade (`Tier 4`).
+- **1940 Census log earnings ladder (`N = 7,738` working adult children):** The baseline daughter-minus-son 1940 log annual earnings gap shifts from `-0.3524` (`SE = 0.0338`) in `Tier 1` to `-0.4109` (`SE = 0.0373`) in `Tier 2` after adding completed schooling and race. Adding annual weeks and weekly hours worked in `Tier 3` brings it to `-0.3653` (`SE = 0.0342`), and adding Census industry, clerical status, federal employment, and family status in `Tier 4` yields `-0.3167` (`SE = 0.0391`). Meanwhile, the wartime parent-workplace diversity gain on daughters' relative 1940 log earnings holds across both `Tier 1` (`+0.0921`, `SE = 0.0417`) and the authors' full `Table 6` specification (`+0.1178`, `SE = 0.0426`).

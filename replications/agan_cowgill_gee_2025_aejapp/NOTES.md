@@ -2,20 +2,24 @@
 
 ## Citation and source
 
-- **Paper:** Authors TBD (n.d.), "Data and Code for: Salary History and Employer Demand: Evidence from a Two-Sided Audit [E198726] (Paper DOI: 10.1257/app.20230365)"
-- **DOI:** 10.3886/e198726v1
-- **Archive:** openICPSR (https://www.openicpsr.org/openicpsr/project/198726/version/V1/view)
-- **Licence:** see upstream archive
-- **Replication tier:** `tier1_pushbutton`
+- **Paper:** Amanda Agan, Bo Cowgill, and Laura K. Gee (2025), "Salary History and Employer Demand: Evidence from a Two-Sided Audit," *American Economic Journal: Applied Economics* 17(3).
+- **DOI:** `10.1257/app.20230365` (openICPSR replication archive `10.3886/e198726v1`)
+- **Archive:** openICPSR Project E198726 (`198726-V1.zip`)
+- **Replication tier:** `tier1_pushbutton` (Stata-free Python execution via `pyreadstat`, `pyfixest`, and `numpy` in `harness/run_replication.py`)
 
-## Program structure and dependencies
+## Experimental design and Stata-free replication audit
 
-- **Total files inventoried:** 18 (14,243,353 bytes)
-- **Languages detected:** stata
-- **Probable entry-point scripts:** `AEJReplicationCode -Oct 2024/0_MasterRunFile.do`, `AEJReplicationCode -Oct 2024/ForDataEditorOnly/0_MasterRunFile_ForDataEditorOnly.do`
-- **Detected package dependencies:** stata (estout, esttab, ftools, grc1leg, reghdfe, unique)
+The archive provides `ACG_Analysis_Data.dta` (`2,456` recruiter-candidate rows, of which `FinalDataSet == 1` comprises `2,048` completed evaluations across `256` software recruiters screening packets of eight fictitious software-engineering applicants – four female and four male). Experimental arms independently randomize whether the job application includes a salary-history prompt (`HasAPrompt`), how many applicants in the packet disclose past pay (`num_disclosers` equal to `0`, `4`, or `8`), and whether disclosed salaries sit at realistic gender-specific firm percentiles (`25th` versus `75th` within Amazon, Facebook, IBM, and peer employers, where mean disclosed past pay is \$89,566 for women versus \$104,638 for men).
 
-## Audit log
+Translating `5_Analysis.do` into `harness/run_replication.py` reproduces the published linear fixed-effects specifications (absorbing `BiographyId` and `subtreatment_id`, controlling for packet jackknife spillover means, wave indicator `round1`, and six recruiter covariates, with `ScreenerId`-clustered standard errors):
 
-- **Status:** `downloaded_and_inventoried`
-- **Notes:** Upstream package retrieved and hashed into inventory.json.
+- **Table 2 and Table 3 salary pass-through and disclosure penalties:** In Table 2 Column 5 (`TFC_10k`), recruiters pass through `0.6608` (`SE = 0.0486`) of every gender-demeaned dollar of disclosed past pay into initial annual salary offers (`0.6362`, `SE = 0.0527` onto recruiter maximum willingness-to-pay `TFF_10k`). In Table 3 Column 5, disclosing an average male salary raises initial offers by `+\$9,372` (`+0.9372` in \$10k units, `SE = 0.1425`) relative to silent men, whereas the `Female x Disclosed` interaction is `-\$7,119` (`-0.7119`, `SE = 0.1398`; `-\$6,034`, `SE = 0.1502` on maximum willingness-to-pay and `-\$9,117`, `SE = 0.1566` conditional on interview recommendation in Table J4). Marginal dollar pass-through does not differ by sex (`Female x Disclosed x Amount = +0.0165`, `SE = 0.0425`), and Table 5 indifference thresholds sit at \$91,142 for men versus \$86,397 for women.
+- **Table 4 within-firm percentile disclosures and Table J7 real-world ban locations:** Even when disclosing the same relative rank within a prior employer (Table 4 Column 3), female offers trail male offers by `-\$3,563` (`-0.3563`, `SE = 0.1292`) at the 25th firm percentile and `-\$3,030` (`-0.3030`, `SE = 0.1404`) at the 75th firm percentile, reflecting realistic gender pay gaps inside prior firms. Recruiters physically located in U.S. states with active salary-history bans react similarly to disclosed salaries (`RecruiterInBan x Disclosed = +0.1169`, `SE = 0.1331`; `RecruiterInBan x Amount = +0.0808`, `SE = 0.0535` in Table J7).
+
+## Pure Tier 1 experimental contrasts versus covariate-conditioned regressions
+
+Comparing pure `Tier 1` randomized contrasts (regressing log initial salary offers `ln(TIOLIForCandidate)` and binary callbacks `interview` on `female_candidate` without resume or recruiter covariates) against candidate-, firm-, and recruiter-conditioned regressions clarifies how salary-history regimes shape gender offer gaps:
+
+- **Callback neutrality:** Across all `2,048` evaluations, the unconditional `Tier 1` gender callback difference is `+0.0029` (`SE = 0.0183` off a `0.6333` mean), confirming no baseline interview penalty against female software applicants.
+- **Gender log wage-offer gaps across policy regimes (`Tier 1` pure RCT):** In the pre-ban `Prompted All-Disclose` arm (`N = 576`), women receive `-0.1021` log points lower initial offers than men (`SE = 0.0099`). Under a partial-unraveling ban (`Unprompted Half-Disclose`, `N = 384`), the gender log offer gap narrows to `-0.0483` (`SE = 0.0118`). Under a full-compliance ban (`Unprompted Zero-Disclose`, `N = 256`), the gender log offer gap shrinks to `-0.0245` (`SE = 0.0160`, `p = 0.137`). Across all `1,216` disclosing versus `832` non-disclosing evaluations, the female-minus-male log offer gap falls from `-0.0963` (`SE = 0.0075` in `Tier 1`; `-0.1036`, `SE = 0.0072` with candidate, prior-employer, and recruiter controls) to `-0.0297` (`SE = 0.0100` in `Tier 1`; `-0.0239`, `SE = 0.0108` with controls).
+- **Ban treatment effects on the gender offer gap (`salary_history_ban_did_log_gap`):** Moving from `Prompted All-Disclose` to `Unprompted Zero-Disclose` compresses the gender log offer gap by `+0.0776` log points (`SE = 0.0187` in `Tier 1`; `+0.0776`, `SE = 0.0180` absorbing `BiographyId` and recruiter controls because candidate resumes are balanced across arms), while `Unprompted Half-Disclose` compresses the gap by `+0.0538` (`SE = 0.0153`). Across the full sample, hiding past salary raises women's relative log offers by `+0.0667` (`SE = 0.0135`) in `Tier 1` (`+0.0599`, `SE = 0.0126` with candidate and recruiter controls). When `BiographyId` fixed effects and packet spillover means are absorbed simultaneously, that interaction drops to `+0.0151` (`SE = 0.0127`) because `BiographyId` absorbs the randomized male-female past-salary endowment difference across the eight candidate profiles.

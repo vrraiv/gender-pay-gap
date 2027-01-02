@@ -1,0 +1,331 @@
+{
+  "study_id": "gihleb_giuntella_morag_2026_ej",
+  "audit_classification": "tier3_code_audit_restricted_data_with_synthetic_dummy_bundle",
+  "emitted_estimate_records": 0,
+  "zero_mock_reason": "Primary household consumption microdata (NielsenIQ HomeScan 2004-2020, Kilts Center DUA) and robot adoption stocks (IFR World Robotics 1993-2021, commercial license) are omitted and replaced by synthetic generators (code/generate_synthetic_data.py, Master.do runiform() demographics, and data/preparatory_files/build_synthetic_robot_exposure.py). README.pdf p. 1 explicitly warns that synthetic outputs will not match the paper.",
+  "do_files_count": 7,
+  "py_files_count": 21,
+  "stata_estimation_commands_parsed": 63,
+  "sample_estimations": [
+    {
+      "file": "3-replication-package/stata/Analysis.do",
+      "line": 52,
+      "command": "ivreghdfe",
+      "statement": "ivreghdfe `var' (c_robot_exposure_us = robot_exposure_IV90)",
+      "pyfixest_hint": "pyfixest.feols('y ~ controls | fe | endog ~ instr', data=df, vcov='hetero')"
+    },
+    {
+      "file": "3-replication-package/stata/Analysis.do",
+      "line": 63,
+      "command": "ivreghdfe",
+      "statement": "ivreghdfe `var' (c_robot_exposure_us = robot_exposure_IV90)",
+      "pyfixest_hint": "pyfixest.feols('y ~ controls | fe | endog ~ instr', data=df, vcov='hetero')"
+    },
+    {
+      "file": "3-replication-package/stata/Analysis.do",
+      "line": 89,
+      "command": "reghdfe",
+      "statement": "reghdfe `var' exposure_to_fracking",
+      "pyfixest_hint": "pyfixest.feols('y ~ x', data=df, vcov='hetero')"
+    },
+    {
+      "file": "3-replication-package/stata/Analysis.do",
+      "line": 98,
+      "command": "reghdfe",
+      "statement": "reghdfe `var' exposure_to_fracking avg_bottom2 avg_top2 missing_prices",
+      "pyfixest_hint": "pyfixest.feols('y ~ x', data=df, vcov='hetero')"
+    },
+    {
+      "file": "3-replication-package/stata/Analysis.do",
+      "line": 123,
+      "command": "reghdfe",
+      "statement": "reghdfe `var' exposure_to_fracking",
+      "pyfixest_hint": "pyfixest.feols('y ~ x', data=df, vcov='hetero')"
+    },
+    {
+      "file": "3-replication-package/stata/Analysis.do",
+      "line": 132,
+      "command": "reghdfe",
+      "statement": "reghdfe `var' exposure_to_fracking avg_bottom2 avg_top2 missing_prices",
+      "pyfixest_hint": "pyfixest.feols('y ~ x', data=df, vcov='hetero')"
+    },
+    {
+      "file": "3-replication-package/stata/Analysis.do",
+      "line": 152,
+      "command": "ivreghdfe",
+      "statement": "ivreghdfe children_exp  c_robot_exposure_us avg_bottom2 avg_top2 missing_prices",
+      "pyfixest_hint": "pyfixest.feols('y ~ controls | fe | endog ~ instr', data=df, vcov='hetero')"
+    },
+    {
+      "file": "3-replication-package/stata/Analysis.do",
+      "line": 164,
+      "command": "ivreghdfe",
+      "statement": "ivreghdfe `var' (c_robot_exposure_us = robot_exposure_IV90)",
+      "pyfixest_hint": "pyfixest.feols('y ~ controls | fe | endog ~ instr', data=df, vcov='hetero')"
+    },
+    {
+      "file": "3-replication-package/stata/Analysis.do",
+      "line": 175,
+      "command": "ivreghdfe",
+      "statement": "ivreghdfe `var' (c_robot_exposure_us = robot_exposure_IV90)",
+      "pyfixest_hint": "pyfixest.feols('y ~ controls | fe | endog ~ instr', data=df, vcov='hetero')"
+    },
+    {
+      "file": "3-replication-package/stata/Analysis.do",
+      "line": 197,
+      "command": "reghdfe",
+      "statement": "reghdfe children_exp exposure_to_fracking avg_bottom2 avg_top2 missing_prices",
+      "pyfixest_hint": "pyfixest.feols('y ~ x', data=df, vcov='hetero')"
+    },
+    {
+      "file": "3-replication-package/stata/Analysis.do",
+      "line": 209,
+      "command": "reghdfe",
+      "statement": "reghdfe `var' exposure_to_fracking",
+      "pyfixest_hint": "pyfixest.feols('y ~ x', data=df, vcov='hetero')"
+    },
+    {
+      "file": "3-replication-package/stata/Analysis.do",
+      "line": 218,
+      "command": "reghdfe",
+      "statement": "reghdfe `var' exposure_to_fracking avg_bottom2 avg_top2 missing_prices",
+      "pyfixest_hint": "pyfixest.feols('y ~ x', data=df, vcov='hetero')"
+    },
+    {
+      "file": "3-replication-package/stata/Analysis.do",
+      "line": 240,
+      "command": "ivreghdfe",
+      "statement": "ivreghdfe boysgirl_gap (c_robot_exposure_us = robot_exposure_IV90)",
+      "pyfixest_hint": "pyfixest.feols('y ~ controls | fe | endog ~ instr', data=df, vcov='hetero')"
+    },
+    {
+      "file": "3-replication-package/stata/Analysis.do",
+      "line": 259,
+      "command": "ivreghdfe",
+      "statement": "ivreghdfe `var' (c_robot_exposure_us = robot_exposure_IV90)",
+      "pyfixest_hint": "pyfixest.feols('y ~ controls | fe | endog ~ instr', data=df, vcov='hetero')"
+    },
+    {
+      "file": "3-replication-package/stata/Analysis.do",
+      "line": 281,
+      "command": "ivreghdfe",
+      "statement": "ivreghdfe `var' (c_robot_exposure_us = robot_exposure_IV90)",
+      "pyfixest_hint": "pyfixest.feols('y ~ controls | fe | endog ~ instr', data=df, vcov='hetero')"
+    },
+    {
+      "file": "3-replication-package/stata/Analysis.do",
+      "line": 303,
+      "command": "ivreghdfe",
+      "statement": "ivreghdfe `var' (c_robot_exposure_us = robot_exposure_IV90)",
+      "pyfixest_hint": "pyfixest.feols('y ~ controls | fe | endog ~ instr', data=df, vcov='hetero')"
+    },
+    {
+      "file": "3-replication-package/stata/Analysis.do",
+      "line": 323,
+      "command": "reghdfe",
+      "statement": "reghdfe boysgirl_gap exposure_to_fracking avg_bottom2 avg_top2 missing_prices",
+      "pyfixest_hint": "pyfixest.feols('y ~ x', data=df, vcov='hetero')"
+    },
+    {
+      "file": "3-replication-package/stata/Analysis.do",
+      "line": 346,
+      "command": "reghdfe",
+      "statement": "reghdfe `var' exposure_to_fracking `price_controls'",
+      "pyfixest_hint": "pyfixest.feols('y ~ x', data=df, vcov='hetero')"
+    },
+    {
+      "file": "3-replication-package/stata/Analysis.do",
+      "line": 367,
+      "command": "reghdfe",
+      "statement": "reghdfe `var' exposure_to_fracking `price_controls'",
+      "pyfixest_hint": "pyfixest.feols('y ~ x', data=df, vcov='hetero')"
+    },
+    {
+      "file": "3-replication-package/stata/Analysis.do",
+      "line": 388,
+      "command": "reghdfe",
+      "statement": "reghdfe `var' exposure_to_fracking `price_controls'",
+      "pyfixest_hint": "pyfixest.feols('y ~ x', data=df, vcov='hetero')"
+    },
+    {
+      "file": "3-replication-package/stata/Appendix/dummy_appendix_replication.do",
+      "line": 46,
+      "command": "ivreghdfe",
+      "statement": "ivreghdfe exp_gende c_robot_exposure_us avg_bottom2 avg_top2 missing_prices",
+      "pyfixest_hint": "pyfixest.feols('y ~ controls | fe | endog ~ instr', data=df, vcov='hetero')"
+    },
+    {
+      "file": "3-replication-package/stata/Appendix/dummy_appendix_replication.do",
+      "line": 54,
+      "command": "ivreghdfe",
+      "statement": "ivreghdfe `var' c_robot_exposure_us",
+      "pyfixest_hint": "pyfixest.feols('y ~ controls | fe | endog ~ instr', data=df, vcov='hetero')"
+    },
+    {
+      "file": "3-replication-package/stata/Appendix/dummy_appendix_replication.do",
+      "line": 63,
+      "command": "ivreghdfe",
+      "statement": "ivreghdfe `var' c_robot_exposure_us avg_bottom2 avg_top2 missing_prices",
+      "pyfixest_hint": "pyfixest.feols('y ~ controls | fe | endog ~ instr', data=df, vcov='hetero')"
+    },
+    {
+      "file": "3-replication-package/stata/Appendix/dummy_appendix_replication.do",
+      "line": 87,
+      "command": "ivreghdfe",
+      "statement": "ivreghdfe `var' (c_robot_exposure_us = robot_exposure_IV90)",
+      "pyfixest_hint": "pyfixest.feols('y ~ controls | fe | endog ~ instr', data=df, vcov='hetero')"
+    },
+    {
+      "file": "3-replication-package/stata/Appendix/dummy_appendix_replication.do",
+      "line": 97,
+      "command": "ivreghdfe",
+      "statement": "ivreghdfe `var' (c_robot_exposure_us = robot_exposure_IV90)",
+      "pyfixest_hint": "pyfixest.feols('y ~ controls | fe | endog ~ instr', data=df, vcov='hetero')"
+    }
+  ],
+  "genuine_public_auxiliary_files": {
+    "fracking_simnewvalue.dta": {
+      "rows": 31395,
+      "columns": [
+        "stcountyfp",
+        "year",
+        "fracking_simnewvalue"
+      ]
+    },
+    "cbp90us.dta": {
+      "rows": 1137,
+      "columns": [
+        "uscode",
+        "sic",
+        "empflag",
+        "emp",
+        "qp1",
+        "ap",
+        "est",
+        "f1_4",
+        "e1_4",
+        "q1_4",
+        "a1_4",
+        "n1_4",
+        "f5_9",
+        "e5_9",
+        "q5_9",
+        "a5_9",
+        "n5_9",
+        "f10_19",
+        "e10_19",
+        "q10_19",
+        "a10_19",
+        "n10_19",
+        "f20_49",
+        "e20_49",
+        "q20_49",
+        "a20_49",
+        "n20_49",
+        "f50_99",
+        "e50_99",
+        "q50_99",
+        "a50_99",
+        "n50_99",
+        "f100_249",
+        "e100_249",
+        "q100_249",
+        "a100_249",
+        "n100_249",
+        "f250_499",
+        "e250_499",
+        "q250_499",
+        "a250_499",
+        "n250_499",
+        "f500_999",
+        "e500_999",
+        "q500_999",
+        "a500_999",
+        "n500_999",
+        "f1000",
+        "e1000",
+        "q1000",
+        "a1000",
+        "n1000"
+      ]
+    },
+    "Europe_emp_by_IFRcategory1990.dta": {
+      "rows": 9,
+      "columns": [
+        "country",
+        "year",
+        "empe_agri_for_fish_eqv",
+        "empe_mine_quarry_eqv",
+        "empe_food_bev_eqv",
+        "empe_textile_eqv",
+        "empe_wood_furniture_eqv",
+        "empe_paper_eqv",
+        "empe_plastic_chem_eqv",
+        "empe_glass_ceramic_eqv",
+        "empe_metal_basic_eqv",
+        "empe_metal_product_eqv",
+        "empe_metal_machinery_eqv",
+        "empe_electronic_eqv",
+        "empe_automotive_eqv",
+        "empe_othervehicle_eqv",
+        "empe_othermfg_eqv",
+        "empe_elec_gas_water_eqv",
+        "empe_construction_eqv",
+        "empe_edu_RnD_eqv",
+        "empe_other_nonmfg_eqv"
+      ]
+    },
+    "political.dta": {
+      "rows": 3158,
+      "columns": [
+        "county_name",
+        "state_abbr",
+        "clinton_share",
+        "trump_share",
+        "fips",
+        "margin",
+        "political"
+      ]
+    },
+    "cw_puma1990_czone.dta": {
+      "rows": 2542,
+      "columns": [
+        "afactor",
+        "puma1990",
+        "czone"
+      ]
+    },
+    "cw_ctygrp1970_czone_corr.dta": {
+      "rows": 1269,
+      "columns": [
+        "cty_grp70",
+        "czone",
+        "afact"
+      ]
+    },
+    "cw_ifr_sic87.dta": {
+      "rows": 38,
+      "columns": [
+        "IFRclass",
+        "IFRcategories",
+        "sic87",
+        "sic87categories",
+        "remark"
+      ]
+    }
+  },
+  "synthetic_shipped_robot_panel": {
+    "rows": 13338,
+    "columns": [
+      "czone",
+      "year",
+      "robot_exposure_IV90",
+      "c_robot_exposure_us"
+    ],
+    "provenance_note": "Generated by build_synthetic_robot_exposure.py using _synthetic_ifr_stocks(SEED=42); real ifr_93_21_bysector.xlsx is proprietary."
+  },
+  "causal_conditioning_audit": {
+    "spec_1_clean_fe": "ivreghdfe / reghdfe absorbing household_code + year FEs (plus electronics-quartile x year trends for robot IV), weighted by projection_factor, clustered by czone.",
+    "spec_2_bad_controls": "Adds time-varying household employment (male_head_employment, female_head_employment), quarter_income, household_size, and local price deciles as absorbed controls, which are post-shock mediators/colliders downstream of local robot and fracking labour-market shocks."
+  }
+}

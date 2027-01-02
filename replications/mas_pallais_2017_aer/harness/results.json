@@ -1,0 +1,308 @@
+{
+  "experiment_table10": {
+    "flex_sched": {
+      "treatment_number": 1,
+      "label": "Flexible Schedule vs Fixed M-F 9-5",
+      "table_ref": "Table 10, Col (1)",
+      "n": 609,
+      "error_male": 0.0,
+      "error_female": 0.201,
+      "wtp_male_usd": 0.1561,
+      "wtp_female_usd": 0.5808,
+      "diff_female_minus_male_usd": 0.424697,
+      "se_diff_bootstrap_usd": 0.479885,
+      "diff_female_minus_male_pct": 0.026544,
+      "se_diff_bootstrap_pct": 0.029993
+    },
+    "flex_hours": {
+      "treatment_number": 4,
+      "label": "Flexible Number of Hours vs Fixed M-F 9-5",
+      "table_ref": "Table 10, Col (2)",
+      "n": 638,
+      "error_male": 0.1773,
+      "error_female": 0.1892,
+      "wtp_male_usd": -0.3437,
+      "wtp_female_usd": -0.1932,
+      "diff_female_minus_male_usd": 0.15044,
+      "se_diff_bootstrap_usd": 0.466927,
+      "diff_female_minus_male_pct": 0.009402,
+      "se_diff_bootstrap_pct": 0.029183
+    },
+    "wfh": {
+      "treatment_number": 3,
+      "label": "Work from Home vs Fixed M-F 9-5",
+      "table_ref": "Table 10, Col (3)",
+      "n": 576,
+      "error_male": 0.1046,
+      "error_female": 0.2983,
+      "wtp_male_usd": 0.68,
+      "wtp_female_usd": 1.5893,
+      "diff_female_minus_male_usd": 0.909227,
+      "se_diff_bootstrap_usd": 0.581435,
+      "diff_female_minus_male_pct": 0.056827,
+      "se_diff_bootstrap_pct": 0.03634
+    },
+    "combined_flex": {
+      "treatment_number": 5,
+      "label": "Combined Flexible Schedule + WFH vs Fixed M-F 9-5",
+      "table_ref": "Table 10, Col (4)",
+      "n": 654,
+      "error_male": 0.2321,
+      "error_female": 0.2489,
+      "wtp_male_usd": 0.0334,
+      "wtp_female_usd": 1.5557,
+      "diff_female_minus_male_usd": 1.522348,
+      "se_diff_bootstrap_usd": 0.658899,
+      "diff_female_minus_male_pct": 0.095147,
+      "se_diff_bootstrap_pct": 0.041181
+    },
+    "avoid_discretion": {
+      "treatment_number": 2,
+      "label": "Fixed M-F 9-5 vs Employer Schedule Discretion",
+      "table_ref": "Table 10, Col (5)",
+      "n": 621,
+      "error_male": 0.0,
+      "error_female": 0.1343,
+      "wtp_male_usd": 2.1091,
+      "wtp_female_usd": 4.2672,
+      "diff_female_minus_male_usd": 2.158098,
+      "se_diff_bootstrap_usd": 0.955377,
+      "diff_female_minus_male_pct": 0.134881,
+      "se_diff_bootstrap_pct": 0.059711
+    }
+  },
+  "uas_wtp": {
+    "irreg_female_minus_male": {
+      "wtp_group0": 0.27785443546643485,
+      "se_group0": 0.023581791936540177,
+      "wtp_group1": 0.3129942266937333,
+      "se_group1": 0.024496695884942073,
+      "diff_1_minus_0": 0.035139791227298434,
+      "se_diff": 0.03400277959528891,
+      "n": 1613,
+      "data_file": "survey_wave1.dta"
+    },
+    "irreg_mothers_u4_minus_other_women": {
+      "wtp_group0": 0.2979114325812536,
+      "se_group0": 0.025290586392822344,
+      "wtp_group1": 0.37897918266180963,
+      "se_group1": 0.07391823516439744,
+      "diff_1_minus_0": 0.08106775008055606,
+      "se_diff": 0.07812502320019829,
+      "n": 883,
+      "data_file": "survey_wave1.dta"
+    },
+    "irreg_mothers_u4_minus_all_others": {
+      "wtp_group0": 0.28557001501626006,
+      "se_group0": 0.017521295923408682,
+      "wtp_group1": 0.37897918265966446,
+      "se_group1": 0.07389927794402369,
+      "diff_1_minus_0": 0.0934091676434044,
+      "se_diff": 0.07594800255148912,
+      "n": 1613,
+      "data_file": "survey_wave1.dta"
+    },
+    "flex_female_minus_male": {
+      "wtp_group0": 0.030455716892944698,
+      "se_group0": 0.0050527525869147275,
+      "wtp_group1": 0.01737412147535357,
+      "se_group1": 0.004223998701631095,
+      "diff_1_minus_0": -0.01308159541759113,
+      "se_diff": 0.0065857781422967165,
+      "n": 1597,
+      "data_file": "survey_wave1.dta"
+    },
+    "flex_mothers_u4_minus_other_women": {
+      "wtp_group0": 0.017433292122254845,
+      "se_group0": 0.005156333561135547,
+      "wtp_group1": 0.016051259932353176,
+      "se_group1": 0.007573852374634599,
+      "diff_1_minus_0": -0.001382032189901669,
+      "se_diff": 0.009162478683132611,
+      "n": 862,
+      "data_file": "survey_wave1.dta"
+    },
+    "flex_mothers_u4_minus_all_others": {
+      "wtp_group0": 0.025804548882191955,
+      "se_group0": 0.003674405661215987,
+      "wtp_group1": 0.01605125990198513,
+      "se_group1": 0.007571828909740326,
+      "diff_1_minus_0": -0.009753288980206824,
+      "se_diff": 0.00841628481000959,
+      "n": 1597,
+      "data_file": "survey_wave1.dta"
+    },
+    "wfh_female_minus_male": {
+      "wtp_group0": 0.09911184039586923,
+      "se_group0": 0.01706579279337744,
+      "wtp_group1": 0.09708747985074305,
+      "se_group1": 0.02332488330470039,
+      "diff_1_minus_0": -0.002024360545126183,
+      "se_diff": 0.028901409393616913,
+      "n": 1371,
+      "data_file": "survey_wave2.dta"
+    },
+    "wfh_mothers_u4_minus_other_women": {
+      "wtp_group0": 0.08350936794135722,
+      "se_group0": 0.025643081911828222,
+      "wtp_group1": 0.15380652205823575,
+      "se_group1": 0.054024672476499176,
+      "diff_1_minus_0": 0.07029715411687854,
+      "se_diff": 0.05980161273724417,
+      "n": 758,
+      "data_file": "survey_wave2.dta"
+    },
+    "wfh_mothers_u4_minus_all_others": {
+      "wtp_group0": 0.09517120069711237,
+      "se_group0": 0.014166648054512666,
+      "wtp_group1": 0.15380652205806808,
+      "se_group1": 0.05400875361535908,
+      "diff_1_minus_0": 0.058635321360955714,
+      "se_diff": 0.0558358252764477,
+      "n": 1369,
+      "data_file": "survey_wave2.dta"
+    }
+  },
+  "cps_wss": {
+    "table1_compensating_differentials": {
+      "flexhrs": {
+        "no_ind_est": 0.06304951641242634,
+        "no_ind_se": 0.009822654840392422,
+        "no_ind_female_coef": -0.17291120783882974,
+        "no_ind_female_se": 0.008701672799019105,
+        "with_ind_est": 0.06399605977670775,
+        "with_ind_se": 0.009694920482894245,
+        "with_ind_female_coef": -0.13139604425328627,
+        "with_ind_female_se": 0.009278305377968725,
+        "n": 21737
+      },
+      "workhome_dum": {
+        "no_ind_est": 0.07927320197294567,
+        "no_ind_se": 0.014005976139001647,
+        "no_ind_female_coef": -0.17590539546393372,
+        "no_ind_female_se": 0.008618342500757721,
+        "with_ind_est": 0.10034866559336651,
+        "with_ind_se": 0.01341360349845203,
+        "with_ind_female_coef": -0.13338172522982147,
+        "with_ind_female_se": 0.009271024323309372,
+        "n": 21840
+      },
+      "workhome_paid": {
+        "no_ind_est": 0.09844768475215401,
+        "no_ind_se": 0.026418070784779472,
+        "no_ind_female_coef": -0.17393801723315955,
+        "no_ind_female_se": 0.008633486944847606,
+        "with_ind_est": 0.06906593969179103,
+        "with_ind_se": 0.02495741163968087,
+        "with_ind_female_coef": -0.1327697961417216,
+        "with_ind_female_se": 0.009303407280125861,
+        "n": 21805
+      },
+      "irreg": {
+        "no_ind_est": -0.07047900799761683,
+        "no_ind_se": 0.011429365120554895,
+        "no_ind_female_coef": -0.17723204040371388,
+        "no_ind_female_se": 0.008775111591477197,
+        "with_ind_est": -0.029614813348861062,
+        "with_ind_se": 0.01170024880222096,
+        "with_ind_female_coef": -0.13237133361379,
+        "with_ind_female_se": 0.009381174196214755,
+        "n": 21694
+      },
+      "irreg_const": {
+        "no_ind_est": -0.052801596120684594,
+        "no_ind_se": 0.012416159331224946,
+        "no_ind_female_coef": -0.1755539938630829,
+        "no_ind_female_se": 0.008754021531412904,
+        "with_ind_est": -0.01960900602035194,
+        "with_ind_se": 0.01243519695003525,
+        "with_ind_female_coef": -0.13149964272664533,
+        "with_ind_female_se": 0.00936959158362337,
+        "n": 21694
+      },
+      "irreg_inconst": {
+        "no_ind_est": -0.07963479535059777,
+        "no_ind_se": 0.019218181540221795,
+        "no_ind_female_coef": -0.17501141781681553,
+        "no_ind_female_se": 0.008738536114602334,
+        "with_ind_est": -0.03380971175152563,
+        "with_ind_se": 0.01871611683676747,
+        "with_ind_female_coef": -0.13130442435438575,
+        "with_ind_female_se": 0.009326926630920386,
+        "n": 21694
+      }
+    },
+    "hourly_ladder": {
+      "tier1_raw": {
+        "est": -0.19388561583001487,
+        "se": 0.009421246946638887,
+        "n": 21458
+      },
+      "tier2_human_capital": {
+        "est": -0.22552062094190795,
+        "se": 0.007764513300973045,
+        "n": 21458
+      },
+      "tier3a_hours_only": {
+        "est": -0.20001886144292907,
+        "se": 0.008188303956772926,
+        "n": 21458
+      },
+      "tier3b_hours_plus_schedules": {
+        "est": -0.20339775369678031,
+        "se": 0.008171112409583792,
+        "n": 21458
+      },
+      "tier4_occ_ind": {
+        "est": -0.14287712324104448,
+        "se": 0.009265133585170829,
+        "n": 21434
+      }
+    },
+    "weekly_ladder": {
+      "tier1_raw": {
+        "est": -0.33182760109133486,
+        "se": 0.01195787158039998,
+        "n": 21458
+      },
+      "tier2_human_capital": {
+        "est": -0.3663567836251656,
+        "se": 0.009776204936942309,
+        "n": 21458
+      },
+      "tier3a_hours_only": {
+        "est": -0.1868004497603792,
+        "se": 0.008712390053922886,
+        "n": 21458
+      },
+      "tier3b_hours_plus_schedules": {
+        "est": -0.1895415988941613,
+        "se": 0.00872847830226345,
+        "n": 21458
+      },
+      "tier4_occ_ind": {
+        "est": -0.13377033801810623,
+        "se": 0.009709625403666409,
+        "n": 21434
+      }
+    }
+  },
+  "cps_march2016": {
+    "note": "cps_march2016.dta contains no dollar wage variable (peernhry is binary 1=hourly/2=nonhourly status); replicated full-time employment conditional on working across Tiers 1, 2, and 4 (4-digit peio1ocd).",
+    "ft_cond_emp_tier1": {
+      "est": -0.12560298606239267,
+      "se": 0.0036343181585865533,
+      "n": 54851
+    },
+    "ft_cond_emp_tier2": {
+      "est": -0.12876770039736227,
+      "se": 0.0035360079510846393,
+      "n": 54851
+    },
+    "ft_cond_emp_tier4": {
+      "est": -0.07844726642871208,
+      "se": 0.004146831691262772,
+      "n": 54842
+    }
+  }
+}

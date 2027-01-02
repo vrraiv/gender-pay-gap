@@ -580,10 +580,38 @@ def build_master_estimates() -> dict[str, int]:
     pd.DataFrame(csv_rows).to_csv(CATALOG_DIR / "estimates.csv", index=False, encoding="utf-8")
 
     # Write Curated Dataset Viewer JSON array to data/processed/meta_estimates.json
+    # Resolve any R2-evicted replications/<study_id>/upstream/... paths to persistent local
+    # harness/results.json or manifest.json so every viewer row opens a live file on disk.
+    viewer_rows = []
+    for r in ordered:
+        d = r.model_dump()
+        prov = d.get("provenance")
+        if isinstance(prov, dict) and prov.get("file_path"):
+            fp = Path(str(prov["file_path"]))
+            if not fp.exists():
+                orig_fp_norm = str(prov["file_path"]).replace("\\", "/")
+                m_pkg = re.search(r"replications/([a-z0-9_]+)/", orig_fp_norm)
+                pkg_sid = m_pkg.group(1) if m_pkg else r.study_id
+                s_dir = REPLICATIONS_DIR / pkg_sid
+                fallback = (
+                    s_dir / "harness" / "results.json"
+                    if (s_dir / "harness" / "results.json").exists()
+                    else s_dir / "manifest.json"
+                )
+                if fallback.exists():
+                    prov = dict(prov)
+                    orig_fp = str(prov["file_path"])
+                    prov["file_path"] = fallback.as_posix()
+                    existing_comment = str(prov.get("comment") or "").strip()
+                    note = f"Upstream file mirrored in R2 ({orig_fp})"
+                    prov["comment"] = f"{existing_comment}; {note}".strip("; ")
+                    d["provenance"] = prov
+        viewer_rows.append(d)
+
     proc_path = DATA_DIR / "processed" / "meta_estimates.json"
     proc_path.parent.mkdir(parents=True, exist_ok=True)
     proc_path.write_text(
-        json.dumps([r.model_dump() for r in ordered], indent=2, ensure_ascii=False),
+        json.dumps(viewer_rows, indent=2, ensure_ascii=False),
         encoding="utf-8",
     )
 

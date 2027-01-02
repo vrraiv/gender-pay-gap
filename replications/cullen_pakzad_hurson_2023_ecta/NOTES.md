@@ -2,20 +2,23 @@
 
 ## Citation and source
 
-- **Paper:** Authors TBD (n.d.), "Replication Data and Programs for: Equilibrium Effects of Pay Transparency (Econometrica, 2023, DOI: 10.3982/ECTA19788)"
-- **DOI:** 10.3982/ecta19788
-- **Archive:** Wiley Online Library (Econometrica) (https://onlinelibrary.wiley.com/doi/10.3982/ECTA19788)
-- **Licence:** see upstream archive
-- **Replication tier:** `tier1_pushbutton`
+- **Paper:** Zoë B. Cullen and Bobak Pakzad-Hurson (2023), "Equilibrium Effects of Pay Transparency," *Econometrica* 91(3): 765–802.
+- **DOI:** `10.3982/ECTA19788`
+- **Archive:** Wiley Online Library Econometrica Supplement (`ecta200572-sup-0001-onlineappendix.pdf` and `ecta200572-sup-0002-dataandprograms.zip`)
+- **Replication tier:** `tier1_pushbutton` via R 4.5.1 `fixest`, `data.table`, `haven`, and `readxl` orchestrated by `harness/run_replication.py`
 
-## Program structure and dependencies
+## Data structure and Stata-free replication audit
 
-- **Total files inventoried:** 53 (846,235,591 bytes)
-- **Languages detected:** r, stata
-- **Probable entry-point scripts:** `Replication Files/main.do`
-- **Detected package dependencies:** stata (binscatter, coefplot, colrspace, esttab, maptile, palettes, reghdfe, rifhdreg, spmap); r (pacman)
+The replication archive bundles `raw_data/usa_00007.csv` with 6,175,271 American Community Survey records across 13 right-to-talk states from 2000 to 2016, alongside `raw_data/cps_00020.dta` with 15,656,627 Current Population Survey records. From the Current Population Survey file, we build occupation-by-year unionization shares across 5,712 `occ1990` cells, yielding a median union coverage rate of 7.43 per cent. The package also includes `states with transparency laws_12-8-2020.xlsx` and `Meta-analysis-numbers pulled-6.1.xlsx`. Only Figure 2 relies on proprietary Institute for Women's Policy Research survey counts omitted from the public archive.
 
-## Audit log
+Translating `build/build_union_dataset.do`, `build/build_rep_xsection_ACS.do`, `build/preclean.do`, `lib/prepare_data.ado`, `tables/body_tables.do`, `figures/figure_5.do`, `figures/figure_A5a_gender.do`, and `figures/figure_6_meta.R` into `harness/estimate_cph.R` reproduces the published multi-period difference-in-differences results on the place-of-work (`pwstate2`) full-time private-sector sample (`N = 2,306,860`, or `2,306,833` after dropping 27 high-dimensional fixed-effect singletons, clustered two ways by state and year):
 
-- **Status:** `downloaded_and_inventoried`
-- **Notes:** Upstream package retrieved and hashed into inventory.json.
+- **Table 1 overall ROWTT log wage effects (`t >= 0` mean):** Column 1 balanced specification gives `-0.0177` (`SE = 0.0044`, post-minus-pre ATT `-0.0182`, matching published `-0.018` and `0.005`), Column 2 unbalanced gives `-0.0155` (`SE = 0.0056`, matching `-0.016` and `0.006`), Column 3 adding Census division-by-year fixed effects gives `-0.0168` (`SE = 0.0082`, matching `-0.017`), and Column 4 fixing state-by-sex-by-education weights at `t = -1` gives `-0.0154` (`SE = 0.0042`, matching `-0.016` and `0.004`).
+- **Figure 5 and Figure 6 unionization gradient:** Following ROWTT enactment, wages fall by `-0.0245` (`SE = 0.0057`) in below-median unionization occupations compared with `-0.0060` (`SE = 0.0043`) in above-median occupations, for a differential of `-0.0185` (`SE = 0.0040`). Across the seven external transparency studies in `Meta-analysis-numbers pulled-6.1.xlsx`, weighted meta-regression yields an intercept of `-0.0233` (`SE = 0.0041`) at zero union coverage and a unionization slope of `+0.0177` (`SE = 0.0063`, `tau^2 = 0`).
+
+## Causal conditioning ladder and collider sensitivity
+
+Running both the authors' `Tier 4` job-conditioned regressions and collider-stripped `Tier 1` and `Tier 2` specifications on identical samples separates equilibrium policy changes from cross-sectional sorting:
+
+- **ROWTT gender-gap difference-in-differences (`transparency_did_log_gap_change`):** In the authors' `Tier 4` specification (`figure_A5a_gender.do`, Supplement Figure D.5A), post-ROWTT log wages fall by `-0.0157` (`SE = 0.0060`) for women and `-0.0191` (`SE = 0.0039`) for men. Those estimates match Supplement page 9 (`-1.6%` and `-2.0%`) and imply a small female-minus-male post-period difference of `+0.0035` (`SE = 0.0039`), reaching `+0.0059` (`SE = 0.0048`) at `t = +3`. Adding state-by-sex and year-by-sex fixed effects produces `+0.0066` (`SE = 0.0020`, post-minus-pre ATT `+0.0035`, `SE = 0.0033`) in `Tier 4`. Stripping occupation, industry, marital status, and unionization leaves a `Tier 2` triple-difference post mean of `+0.0048` (`SE = 0.0034`, ATT `-0.0000`, `SE = 0.0050`) and a `Tier 1` raw triple-difference post mean of `+0.0108` (`SE = 0.0057`, ATT `+0.0102`, `SE = 0.0062`). Right-to-talk laws appear to compress the aggregate gender gap very little because employers curb horizontal pay across both sexes where collective bargaining is absent.
+- **Cross-sectional gender log wage gap ladder (`log_wage_gap`):** Across all `2,974,190` prime-age private-sector wage earners in these 13 states, the female-minus-male annual log wage gap moves from `-0.3535` (`SE = 0.0232`) in `Tier 1` with state and year fixed effects to `-0.4044` (`SE = 0.0157`) in `Tier 2` once detailed education, quadratic age, and race are added, reflecting women's higher schooling attainment. Adding weekly hours and annual weeks worked in `Tier 3` compresses the coefficient to `-0.2099` (`SE = 0.0081`), and adding 3-digit SOC-by-year, 4-digit NAICS-by-year, CPS occupation union share, and marital status in `Tier 4` brings it to `-0.1674` (`SE = 0.0077`). Within the full-time private-sector sample (`N = 2,306,860`), the gap shifts from `-0.2182` with state and year fixed effects to `-0.2593` with education, age, and race, and `-0.1989` in `Tier 4`. Roughly three-fifths of the `Tier 2` human-capital-adjusted earnings disparity operates through work hours, weeks, and occupational-industrial sorting rather than within-cell pay differences.

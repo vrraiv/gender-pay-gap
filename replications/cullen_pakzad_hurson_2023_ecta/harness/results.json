@@ -1,0 +1,161 @@
+{
+  "meta": {
+    "n_raw_acs": 6175271,
+    "n_ft_priv_pwstate2": 2306860,
+    "cps_union_cells": 5712,
+    "cps_median_union_share": 0.07434214
+  },
+  "tab1_col1_post": {
+    "est": -0.01766101,
+    "se": 0.00444525,
+    "n": 2306833
+  },
+  "tab1_col1_att": {
+    "est": -0.0181574,
+    "se": 0.00444501,
+    "n": 2306833
+  },
+  "tab1_col2_post": {
+    "est": -0.01549671,
+    "se": 0.00561055,
+    "n": 2306833
+  },
+  "tab1_col2_att": {
+    "est": -0.01612778,
+    "se": 0.00513133,
+    "n": 2306833
+  },
+  "tab1_col3_post": {
+    "est": -0.01677047,
+    "se": 0.00823621,
+    "n": 2306833
+  },
+  "tab1_col4_post": {
+    "est": -0.01543036,
+    "se": 0.00417257,
+    "n": 2306752
+  },
+  "tab1_col5_sa_post": {
+    "est": 0,
+    "se": 0,
+    "n": 2306832
+  },
+  "fig5_high_union_post": {
+    "est": -0.00601033,
+    "se": 0.00430219,
+    "n": 2304573
+  },
+  "fig5_low_union_post": {
+    "est": -0.02447538,
+    "se": 0.00572061,
+    "n": 2304573
+  },
+  "fig5_low_minus_high_post": {
+    "est": -0.01846505,
+    "se": 0.00397131,
+    "n": 2304573
+  },
+  "did_gender_t4_orig_male_post": {
+    "est": -0.01914618,
+    "se": 0.00388957,
+    "n": 2306833
+  },
+  "did_gender_t4_orig_female_post": {
+    "est": -0.01565843,
+    "se": 0.00595647,
+    "n": 2306833
+  },
+  "did_gender_t4_orig_gap_post": {
+    "est": 0.00348775,
+    "se": 0.003889,
+    "n": 2306833
+  },
+  "did_gender_t4_orig_gap_t3": {
+    "est": 0.00592151,
+    "se": 0.00484872,
+    "n": 2306833
+  },
+  "did_gender_t4_orig_gap_att": {
+    "est": 0.00207345,
+    "se": 0.0037427,
+    "n": 2306833
+  },
+  "did_gender_t4_ddd_gap_post": {
+    "est": 0.00659248,
+    "se": 0.00201843,
+    "n": 2306833
+  },
+  "did_gender_t4_ddd_gap_att": {
+    "est": 0.003526,
+    "se": 0.00326912,
+    "n": 2306833
+  },
+  "did_gender_t2_ddd_gap_post": {
+    "est": 0.00476714,
+    "se": 0.00342866,
+    "n": 2306860
+  },
+  "did_gender_t2_ddd_gap_att": {
+    "est": -0.00003493,
+    "se": 0.00496169,
+    "n": 2306860
+  },
+  "did_gender_t1_ddd_gap_post": {
+    "est": 0.01082344,
+    "se": 0.00571966,
+    "n": 2306860
+  },
+  "did_gender_t1_ddd_gap_att": {
+    "est": 0.01016205,
+    "se": 0.00615262,
+    "n": 2306860
+  },
+  "gap_ft_tier1_no_demog": {
+    "est": -0.21815405,
+    "se": 0.01977389,
+    "n": 2306860
+  },
+  "gap_ft_tier2_demog": {
+    "est": -0.25929349,
+    "se": 0.00983174,
+    "n": 2306860
+  },
+  "gap_ft_tier4_occ_ind": {
+    "est": -0.19909665,
+    "se": 0.00856012,
+    "n": 2306852
+  },
+  "gap_ft_tier4_occ_ind_union": {
+    "est": -0.1989486,
+    "se": 0.00857035,
+    "n": 2304592
+  },
+  "gap_allpriv_tier1": {
+    "est": -0.35347317,
+    "se": 0.02316242,
+    "n": 2974190
+  },
+  "gap_allpriv_tier2": {
+    "est": -0.40441999,
+    "se": 0.01574094,
+    "n": 2974190
+  },
+  "gap_allpriv_tier3": {
+    "est": -0.20989895,
+    "se": 0.00814037,
+    "n": 2974190
+  },
+  "gap_allpriv_tier4": {
+    "est": -0.16738473,
+    "se": 0.00768904,
+    "n": 2974188
+  },
+  "fig6_metareg": {
+    "k_external_studies": 7,
+    "intercept": -0.0233171,
+    "intercept_se": 0.00407928,
+    "union_slope": 0.01765916,
+    "union_slope_se": 0.00625846,
+    "tau2": 0
+  }
+}

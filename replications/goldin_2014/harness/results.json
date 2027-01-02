@@ -1,0 +1,149 @@
+{
+  "study_id": "goldin_2014",
+  "total_estimates": 78,
+  "max_cohort_xlsx_vs_smcl_diff": 0.0,
+  "table1_acs_2009_2011": {
+    "full_ba_n": 964705,
+    "full_ba_t2_basic": -0.2851405,
+    "full_ba_t3_time_educ": -0.2333812,
+    "full_ba_t4_occfe": -0.1626489,
+    "all_ba_n": 1162638,
+    "all_ba_t2_basic": -0.3835513,
+    "all_ba_t3_time_educ": -0.2285578,
+    "all_ba_t4_occfe": -0.1630332
+  },
+  "figure1_census_acs_cohorts": [
+    {
+      "wave": "1970",
+      "cg_ft_n": 338246,
+      "cg_ft_t2": -0.3124808,
+      "cg_ft_t3_time": -0.2491528,
+      "cg_ft_t3_kids": -0.1957154,
+      "cg_all_n": 432274,
+      "cg_all_t2": -0.4667435,
+      "cg_all_t3_time": -0.1782713,
+      "cg_all_t3_kids": -0.0957731
+    },
+    {
+      "wave": "1980",
+      "cg_ft_n": 555817,
+      "cg_ft_t2": -0.277065,
+      "cg_ft_t3_time": -0.2201853,
+      "cg_ft_t3_kids": -0.1921505,
+      "cg_all_n": 729773,
+      "cg_all_t2": -0.4219302,
+      "cg_all_t3_time": -0.1693949,
+      "cg_all_t3_kids": -0.1322081
+    },
+    {
+      "wave": "1990",
+      "cg_ft_n": 808891,
+      "cg_ft_t2": -0.1840857,
+      "cg_ft_t3_time": -0.1354425,
+      "cg_ft_t3_kids": -0.115775,
+      "cg_all_n": 1051148,
+      "cg_all_t2": -0.2571743,
+      "cg_all_t3_time": -0.0964126,
+      "cg_all_t3_kids": -0.0796328
+    },
+    {
+      "wave": "2000",
+      "cg_ft_n": 1013914,
+      "cg_ft_t2": -0.1860455,
+      "cg_ft_t3_time": -0.1342597,
+      "cg_ft_t3_kids": -0.1178507,
+      "cg_all_n": 1295706,
+      "cg_all_t2": -0.2527786,
+      "cg_all_t3_time": -0.1042841,
+      "cg_all_t3_kids": -0.0934334
+    },
+    {
+      "wave": "2004_2006",
+      "cg_ft_n": 604397,
+      "cg_ft_t2": -0.161445,
+      "cg_ft_t3_time": -0.1202734,
+      "cg_ft_t3_kids": -0.1072833,
+      "cg_all_n": 788687,
+      "cg_all_t2": -0.2258737,
+      "cg_all_t3_time": -0.0799761,
+      "cg_all_t3_kids": -0.0743862
+    },
+    {
+      "wave": "2009_2011",
+      "cg_ft_n": 785397,
+      "cg_ft_t2": -0.1491047,
+      "cg_ft_t3_time": -0.1206357,
+      "cg_ft_t3_kids": -0.1160793,
+      "cg_all_n": 1006300,
+      "cg_all_t2": -0.1724745,
+      "cg_all_t3_time": -0.0904699,
+      "cg_all_t3_kids": -0.0909283
+    }
+  ],
+  "table3_um_law_longitudinal": {
+    "yr5_n": 1449,
+    "yr5_t1_raw": -0.1070298,
+    "yr5_t2_lsgpa": -0.1004399,
+    "yr5_t3_hours": -0.0455375,
+    "yr5_t3_exp_pt": -0.0225514,
+    "yr5_t4_partner_lf": -0.0047664,
+    "yr15_n": 1299,
+    "yr15_t1_raw": -0.5615735,
+    "yr15_t2_lsgpa": -0.5491809,
+    "yr15_t3_hours": -0.2333418,
+    "yr15_t3_exp_pt": -0.1534177,
+    "yr15_t4_partner_lf": -0.1060074,
+    "yr15_hrly_fee_hours": -0.0034537,
+    "yr15_hrly_fee_full": 0.0301755
+  },
+  "onet_and_hours_elasticity": {
+    "n_onet_occupations": 89,
+    "n_five_slope_ols": -0.059296,
+    "n_five_se_iid": 0.012194,
+    "n_five_se_hc1": 0.010954,
+    "n_five_r2": 0.2137,
+    "n_five_freedom_slope": -0.059303,
+    "n_five_weighted_slope": -0.046001,
+    "fig3_hours_elasticity_slope_n95": -0.06808,
+    "fig3_hours_elasticity_se_hc1_n95": 0.021978,
+    "fig3_hours_elasticity_r2_n95": 0.1372,
+    "sector_residual_gaps": {
+      "Business": {
+        "n_occupations": 27,
+        "n_college_ftfy_workers": 172808,
+        "weighted_residual_gap_GG": -0.228388,
+        "unweighted_residual_gap_GG": -0.210822,
+        "se": 0.014413,
+        "weighted_N_five": 0.2562,
+        "weighted_lnHourscoeff": 0.9268
+      },
+      "Tech_Science": {
+        "n_occupations": 31,
+        "n_college_ftfy_workers": 108468,
+        "weighted_residual_gap_GG": -0.102422,
+        "unweighted_residual_gap_GG": -0.088433,
+        "se": 0.010026,
+        "weighted_N_five": -0.6101,
+        "weighted_lnHourscoeff": 0.4445
+      },
+      "Health": {
+        "n_occupations": 16,
+        "n_college_ftfy_workers": 84401,
+        "weighted_residual_gap_GG": -0.182722,
+        "unweighted_residual_gap_GG": -0.179669,
+        "se": 0.050868,
+        "weighted_N_five": 0.6921,
+        "weighted_lnHourscoeff": 0.2204
+      },
+      "Law": {
+        "n_occupations": 1,
+        "n_college_ftfy_workers": 24713,
+        "weighted_residual_gap_GG": -0.191441,
+        "unweighted_residual_gap_GG": -0.191441,
+        "se": 0.015647,
+        "weighted_N_five": 1.0652,
+        "weighted_lnHourscoeff": 1.011
+      }
+    }
+  }
+}

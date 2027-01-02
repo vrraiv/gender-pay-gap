@@ -1,0 +1,525 @@
+{
+  "study_id": "sloane_hurst_black_2021",
+  "package_doi": "10.3886/E149061V1",
+  "sample_counts": {
+    "usa_00165_raw_rows": 12626142,
+    "main_analysis_file_n": 1714495,
+    "table2_pooled_wage_n": 1135196,
+    "tableA9_broad_wage_n": 1128315,
+    "note_on_nber_wp_26348_doubling": "NBER WP 26348 printed N=2,270,392 (wages) and N=3,428,990 (employment), which are exact 2x duplicates of the true 2014-2017 ACS counts N=1,135,196 and N=1,714,495 verified here and in JEP Online Appendix Tables A7-A10."
+  },
+  "table_a1_historical_occupational_similarity": {
+    "usa_00147_raw_rows": 7023819,
+    "kept_nonmissing_rows": 4648089,
+    "inverse_dd": {
+      "1925": {
+        "wave_1980_age_55": 0.386
+      },
+      "1930": {
+        "wave_1980_age_50": 0.393
+      },
+      "1935": {
+        "wave_1980_age_45": 0.4025,
+        "wave_1990_age_55": 0.4514
+      },
+      "1940": {
+        "wave_1980_age_40": 0.4349,
+        "wave_1990_age_50": 0.4845
+      },
+      "1945": {
+        "wave_1980_age_35": 0.4641,
+        "wave_1990_age_45": 0.5097,
+        "wave_2000_age_55": 0.5108
+      },
+      "1950": {
+        "wave_1980_age_30": 0.5015,
+        "wave_1990_age_40": 0.519,
+        "wave_2000_age_50": 0.5191
+      },
+      "1955": {
+        "wave_1990_age_35": 0.5413,
+        "wave_2000_age_45": 0.5266,
+        "wave_2010_age_55": 0.5436
+      },
+      "1960": {
+        "wave_1990_age_30": 0.6104,
+        "wave_2000_age_40": 0.5722,
+        "wave_2010_age_50": 0.5656,
+        "wave_2017_age_55": 0.5713
+      },
+      "1965": {
+        "wave_2000_age_35": 0.605,
+        "wave_2010_age_45": 0.579,
+        "wave_2017_age_50": 0.5867
+      },
+      "1970": {
+        "wave_2000_age_30": 0.6199,
+        "wave_2010_age_40": 0.5985,
+        "wave_2017_age_45": 0.5915
+      },
+      "1975": {
+        "wave_2010_age_35": 0.6135,
+        "wave_2017_age_40": 0.5997
+      },
+      "1980": {
+        "wave_2010_age_30": 0.622,
+        "wave_2017_age_35": 0.6116
+      },
+      "1985": {
+        "wave_2017_age_30": 0.6273
+      }
+    }
+  },
+  "figures_2_and_4_cohort_indices": {
+    "1950": {
+      "inv_dd_major": 0.5519,
+      "inv_dd_occ": 0.5523,
+      "pot_wage_idx_major_f_minus_m": -0.1387,
+      "pot_wage_idx_occ_f_minus_m": -0.1598
+    },
+    "1955": {
+      "inv_dd_major": 0.5959,
+      "inv_dd_occ": 0.5693,
+      "pot_wage_idx_major_f_minus_m": -0.1166,
+      "pot_wage_idx_occ_f_minus_m": -0.1614
+    },
+    "1960": {
+      "inv_dd_major": 0.6478,
+      "inv_dd_occ": 0.5887,
+      "pot_wage_idx_major_f_minus_m": -0.1027,
+      "pot_wage_idx_occ_f_minus_m": -0.1553
+    },
+    "1965": {
+      "inv_dd_major": 0.6716,
+      "inv_dd_occ": 0.6013,
+      "pot_wage_idx_major_f_minus_m": -0.0911,
+      "pot_wage_idx_occ_f_minus_m": -0.1487
+    },
+    "1970": {
+      "inv_dd_major": 0.6682,
+      "inv_dd_occ": 0.6072,
+      "pot_wage_idx_major_f_minus_m": -0.0879,
+      "pot_wage_idx_occ_f_minus_m": -0.1446
+    },
+    "1975": {
+      "inv_dd_major": 0.667,
+      "inv_dd_occ": 0.6149,
+      "pot_wage_idx_major_f_minus_m": -0.0811,
+      "pot_wage_idx_occ_f_minus_m": -0.1324
+    },
+    "1980": {
+      "inv_dd_major": 0.6594,
+      "inv_dd_occ": 0.6294,
+      "pot_wage_idx_major_f_minus_m": -0.085,
+      "pot_wage_idx_occ_f_minus_m": -0.1225
+    },
+    "1985": {
+      "inv_dd_major": 0.648,
+      "inv_dd_occ": 0.6414,
+      "pot_wage_idx_major_f_minus_m": -0.0854,
+      "pot_wage_idx_occ_f_minus_m": -0.1132
+    },
+    "1990": {
+      "inv_dd_major": 0.6347,
+      "inv_dd_occ": 0.654,
+      "pot_wage_idx_major_f_minus_m": -0.089,
+      "pot_wage_idx_occ_f_minus_m": -0.0988
+    }
+  },
+  "table2_panel_a": {
+    "shb_2021_rep_orig_tab2a_col1_demog": {
+      "n": 1135196,
+      "r2": 0.2207,
+      "female": -0.233637,
+      "se": 0.006166
+    },
+    "shb_2021_rep_orig_tab2a_col2_major_idx": {
+      "n": 1135196,
+      "r2": 0.273,
+      "female": -0.158049,
+      "se": 0.004336
+    },
+    "shb_2021_rep_orig_tab2a_col3_occ_idx": {
+      "n": 1135196,
+      "r2": 0.3584,
+      "female": -0.143302,
+      "se": 0.003848
+    },
+    "shb_2021_rep_orig_tab2a_col4_major_occ_idx": {
+      "n": 1135196,
+      "r2": 0.3702,
+      "female": -0.114697,
+      "se": 0.003368
+    },
+    "shb_2021_rep_orig_tab2a_col5_emp_demog": {
+      "n": 1714495,
+      "r2": 0.1285,
+      "female": -0.087593,
+      "se": 0.003218
+    },
+    "shb_2021_rep_orig_tab2a_col6_emp_major_idx": {
+      "n": 1714495,
+      "r2": 0.129,
+      "female": -0.083279,
+      "se": 0.003225
+    }
+  },
+  "table_a8": {
+    "shb_2021_rep_orig_taba8_col1_raw_wage": {
+      "n": 1135196,
+      "r2": 0.041,
+      "female": -0.268315,
+      "se": 0.007063
+    },
+    "shb_2021_rep_orig_taba8_col2_major_only": {
+      "n": 1135196,
+      "r2": 0.0967,
+      "female": -0.189312,
+      "se": 0.005571
+    },
+    "shb_2021_rep_orig_taba8_col3_occ_only": {
+      "n": 1135196,
+      "r2": 0.226,
+      "female": -0.160141,
+      "se": 0.004601
+    },
+    "shb_2021_rep_orig_taba8_col4_major_occ": {
+      "n": 1135196,
+      "r2": 0.235,
+      "female": -0.134914,
+      "se": 0.004165
+    }
+  },
+  "table_a9_panel_b": {
+    "shb_2021_rep_orig_taba9b_col2_broad_major_fe": {
+      "n": 1128315,
+      "female": -0.168686,
+      "se": 0.004705
+    },
+    "shb_2021_rep_orig_taba9b_col4_broad_major_occ_fe": {
+      "n": 1128315,
+      "female": -0.142849,
+      "se": 0.004338
+    }
+  },
+  "table_a10_cohorts_original": {
+    "coh4857": {
+      "demog": {
+        "n": 165839,
+        "r2": 0.121,
+        "female": -0.291805,
+        "se": 0.009061
+      },
+      "occ_idx": {
+        "n": 165839,
+        "r2": 0.3049,
+        "female": -0.163707,
+        "se": 0.006437
+      },
+      "major_occ_idx": {
+        "n": 165839,
+        "r2": 0.314,
+        "female": -0.130723,
+        "se": 0.00538
+      }
+    },
+    "coh5867": {
+      "demog": {
+        "n": 266674,
+        "r2": 0.1329,
+        "female": -0.322322,
+        "se": 0.00761
+      },
+      "occ_idx": {
+        "n": 266674,
+        "r2": 0.3168,
+        "female": -0.197828,
+        "se": 0.004791
+      },
+      "major_occ_idx": {
+        "n": 266674,
+        "r2": 0.3285,
+        "female": -0.168317,
+        "se": 0.004287
+      }
+    },
+    "coh6877": {
+      "demog": {
+        "n": 271726,
+        "r2": 0.1366,
+        "female": -0.271137,
+        "se": 0.008175
+      },
+      "occ_idx": {
+        "n": 271726,
+        "r2": 0.3144,
+        "female": -0.16969,
+        "se": 0.005061
+      },
+      "major_occ_idx": {
+        "n": 271726,
+        "r2": 0.327,
+        "female": -0.144513,
+        "se": 0.004607
+      }
+    },
+    "coh7887": {
+      "demog": {
+        "n": 307053,
+        "r2": 0.1331,
+        "female": -0.154647,
+        "se": 0.004835
+      },
+      "occ_idx": {
+        "n": 307053,
+        "r2": 0.253,
+        "female": -0.093214,
+        "se": 0.004085
+      },
+      "major_occ_idx": {
+        "n": 307053,
+        "r2": 0.2715,
+        "female": -0.064639,
+        "se": 0.003932
+      }
+    }
+  },
+  "table_a11_male_slope_decomposition": {
+    "coh4857": {
+      "cohort": "1948-1957",
+      "raw_gap_male_minus_female": 0.31252,
+      "major_explained_log_pts": 0.05418,
+      "major_share_pct": 17.34,
+      "occ_explained_log_pts": 0.13368,
+      "occ_share_pct": 42.77,
+      "components_log_pts": {
+        "race": 0.00093,
+        "super_state": 0.00041,
+        "marst": 0.0319,
+        "masters": -0.00572,
+        "doctorate": 0.00491,
+        "wt_med_wage_nat": 0.05418,
+        "wt_occ_wage_nat": 0.13368,
+        "year": -0.00051
+      }
+    },
+    "coh5867": {
+      "cohort": "1958-1967",
+      "raw_gap_male_minus_female": 0.34617,
+      "major_explained_log_pts": 0.05557,
+      "major_share_pct": 16.05,
+      "occ_explained_log_pts": 0.12363,
+      "occ_share_pct": 35.71,
+      "components_log_pts": {
+        "race": 0.00135,
+        "super_state": 0.00013,
+        "marst": 0.02004,
+        "masters": -0.00458,
+        "doctorate": 0.00196,
+        "wt_med_wage_nat": 0.05557,
+        "wt_occ_wage_nat": 0.12363,
+        "year": -0.00014
+      }
+    },
+    "coh6877": {
+      "cohort": "1968-1977",
+      "raw_gap_male_minus_female": 0.2913,
+      "major_explained_log_pts": 0.04481,
+      "major_share_pct": 15.38,
+      "occ_explained_log_pts": 0.10056,
+      "occ_share_pct": 34.52,
+      "components_log_pts": {
+        "race": 0.00051,
+        "super_state": -9e-05,
+        "marst": 0.01946,
+        "masters": -0.00935,
+        "doctorate": 0.00061,
+        "wt_med_wage_nat": 0.04481,
+        "wt_occ_wage_nat": 0.10056,
+        "year": -0.00031
+      }
+    },
+    "coh7887": {
+      "cohort": "1978-1987",
+      "raw_gap_male_minus_female": 0.15804,
+      "major_explained_log_pts": 0.04391,
+      "major_share_pct": 27.78,
+      "occ_explained_log_pts": 0.05434,
+      "occ_share_pct": 34.38,
+      "components_log_pts": {
+        "race": 8e-05,
+        "super_state": -1e-05,
+        "marst": 0.00437,
+        "masters": -0.00697,
+        "doctorate": 1e-05,
+        "wt_med_wage_nat": 0.04391,
+        "wt_occ_wage_nat": 0.05434,
+        "year": 5e-05
+      }
+    }
+  },
+  "harmonized_causal_ladders": {
+    "pooled": {
+      "t1_unconditional": {
+        "n": 1135196,
+        "female": -0.268315,
+        "se": 0.007063
+      },
+      "t2a_cohort_graddeg": {
+        "n": 1135196,
+        "female": -0.244452,
+        "se": 0.006413
+      },
+      "t2b_detailed_major_fe": {
+        "n": 1135196,
+        "female": -0.170229,
+        "se": 0.005156
+      },
+      "t3_major_plus_hours": {
+        "n": 1135196,
+        "female": -0.161524,
+        "se": 0.005755
+      },
+      "t4_major_plus_occ_nohours": {
+        "n": 1135196,
+        "female": -0.12829,
+        "se": 0.003971
+      },
+      "t4_full_major_hours_occ": {
+        "n": 1135196,
+        "female": -0.131545,
+        "se": 0.004384
+      }
+    },
+    "coh4857": {
+      "t1_unconditional": {
+        "n": 165839,
+        "female": -0.31297,
+        "se": 0.011308
+      },
+      "t2a_cohort_graddeg": {
+        "n": 165839,
+        "female": -0.313599,
+        "se": 0.00967
+      },
+      "t2b_detailed_major_fe": {
+        "n": 165839,
+        "female": -0.235698,
+        "se": 0.006711
+      },
+      "t3_major_plus_hours": {
+        "n": 165839,
+        "female": -0.220765,
+        "se": 0.006668
+      },
+      "t4_major_plus_occ_nohours": {
+        "n": 165839,
+        "female": -0.177524,
+        "se": 0.004548
+      },
+      "t4_full_major_hours_occ": {
+        "n": 165839,
+        "female": -0.176605,
+        "se": 0.004559
+      }
+    },
+    "coh5867": {
+      "t1_unconditional": {
+        "n": 266674,
+        "female": -0.346297,
+        "se": 0.00865
+      },
+      "t2a_cohort_graddeg": {
+        "n": 266674,
+        "female": -0.337531,
+        "se": 0.007716
+      },
+      "t2b_detailed_major_fe": {
+        "n": 266674,
+        "female": -0.254484,
+        "se": 0.006764
+      },
+      "t3_major_plus_hours": {
+        "n": 266674,
+        "female": -0.236658,
+        "se": 0.00699
+      },
+      "t4_major_plus_occ_nohours": {
+        "n": 266674,
+        "female": -0.185183,
+        "se": 0.00505
+      },
+      "t4_full_major_hours_occ": {
+        "n": 266674,
+        "female": -0.185021,
+        "se": 0.005254
+      }
+    },
+    "coh6877": {
+      "t1_unconditional": {
+        "n": 271726,
+        "female": -0.291558,
+        "se": 0.009238
+      },
+      "t2a_cohort_graddeg": {
+        "n": 271726,
+        "female": -0.287119,
+        "se": 0.008108
+      },
+      "t2b_detailed_major_fe": {
+        "n": 271726,
+        "female": -0.213953,
+        "se": 0.006241
+      },
+      "t3_major_plus_hours": {
+        "n": 271726,
+        "female": -0.200531,
+        "se": 0.006991
+      },
+      "t4_major_plus_occ_nohours": {
+        "n": 271726,
+        "female": -0.156354,
+        "se": 0.00467
+      },
+      "t4_full_major_hours_occ": {
+        "n": 271726,
+        "female": -0.158834,
+        "se": 0.005125
+      }
+    },
+    "coh7887": {
+      "t1_unconditional": {
+        "n": 307053,
+        "female": -0.158,
+        "se": 0.005802
+      },
+      "t2a_cohort_graddeg": {
+        "n": 307053,
+        "female": -0.158753,
+        "se": 0.005254
+      },
+      "t2b_detailed_major_fe": {
+        "n": 307053,
+        "female": -0.087587,
+        "se": 0.004559
+      },
+      "t3_major_plus_hours": {
+        "n": 307053,
+        "female": -0.089303,
+        "se": 0.005814
+      },
+      "t4_major_plus_occ_nohours": {
+        "n": 307053,
+        "female": -0.063645,
+        "se": 0.004005
+      },
+      "t4_full_major_hours_occ": {
+        "n": 307053,
+        "female": -0.072754,
+        "se": 0.00487
+      }
+    }
+  },
+  "elapsed_seconds": 258.49,
+  "emitted_estimate_records": 50
+}

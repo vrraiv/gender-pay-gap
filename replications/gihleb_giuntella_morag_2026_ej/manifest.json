@@ -14,7 +14,7 @@
   "archive_doi": "10.5281/zenodo.19671529",
   "license": "cc-by-4.0",
   "retrieval_status": "downloaded",
-  "replication_tier": "tier1_pushbutton",
+  "replication_tier": "tier3_code_audit_restricted_data",
   "languages": [
     "python",
     "stata"

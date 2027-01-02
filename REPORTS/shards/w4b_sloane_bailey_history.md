@@ -1,0 +1,52 @@
+# Phase B Shard Report: `w4b_sloane_bailey_history`
+
+How much of the gender wage differential in the United States is set before labour-market entry through formal education and college field of study? How much reflects sorting across coarse versus narrow job titles after entry, and how did federal anti-discrimination statutes reshape pay gaps in the 1960s? This shard replicates two large public-microdata packages without Stata and estimates nested causal-tier counterfactual ladders on identical worker samples:
+
+- **College majors versus post-entry occupations (`sloane_hurst_black_2021`):** Carolyn M. Sloane, Erik G. Hurst, and Dan A. Black (2021, *Journal of Economic Perspectives*), openICPSR `E149061V1`. The package covers 2014–2017 American Community Survey graduates born between 1948 and 1994 alongside 1980–2000 Decennial Censuses, yielding `50` `EstimateRecord` rows across `24` `replicated_original` and `26` `replicated_harmonized` specifications.
+- **Mid-century narrow job cells and the Equal Pay Act (`bailey_helgerman_stuart_2024_qje`):** Martha J. Bailey, Thomas Helgerman, and Bryan A. Stuart (2024, *Quarterly Journal of Economics*), Harvard Dataverse `doi:10.7910/DVN/PIVKHC`. The archive combines digitized 1958–1967 Bureau of Labor Statistics Occupational Wage Surveys, 1962–1979 March CPS ASEC microdata, and the 1940 to 1970 Decennial Censuses, yielding `57` `EstimateRecord` rows across `16` `replicated_original` and `41` `replicated_harmonized` specifications.
+
+Together, the shard contributes `107` validated `EstimateRecord` rows to `catalog/estimate_shards/w4b_sloane_bailey_history.jsonl`. These estimates span `40` published specification replications and `67` harmonized causal-tier counterfactual and policy specifications from 1939 to 2017.
+
+## Storage, chunked streaming, and provenance verification
+
+Both packages were processed one study at a time inside `gpg.storage.study_workspace` on `F:\devstorage\gender-pay-gap` without writing raw or intermediate data files into `C:\projects\gender-pay-gap`. For `sloane_hurst_black_2021`, our harness streamed the two fixed-width IPUMS extracts – `usa_00165.dat` at 2.08 GB and `usa_00147.dat` at 878 MB – in 1.5-million-row chunks using exact byte offsets from the authors' 11,987-line Stata script. After writing compact JSON summaries, the harness evicted the upstream cache cleanly. For `bailey_helgerman_stuart_2024_qje`, our harness parsed three Excel workbooks with standard-library XML readers and streamed four fixed-width Census and CPS files totaling 2.65 GB. It then streamed fifteen columns of the 6.56 GB 1940 complete-count Census (`usa_00361.dta`, `87,438,521` person records) in 2.5-million-row chunks via `pyreadstat.read_file_in_chunks`. Following execution, `extracted/` was evicted on `F:\` while retaining the 2.62 GB `replication.7z` archive under the `evict_archive_under_mb=500` threshold.
+
+Two archive diagnostics surfaced during verification and are documented in each study's `NOTES.md`:
+
+- **Working-paper observation doubling in `sloane_hurst_black_2021`:** In NBER Working Paper 26348, Table 2 printed `N = 2,270,392` for pooled wage regressions and `N = 3,428,990` for employment regressions. By contrast, the archived Stata code and JEP Online Appendix Tables A7 through A10 yield `1,135,196` and `1,714,495`. Duplicating every observation twice under normalized weights leaves weighted least squares slopes and super-state-clustered standard errors unchanged to three decimal places.
+- **Identity of `usa_00361.dta` in `bailey_helgerman_stuart_2024_qje`:** Inspecting `pyreadstat` metadata and `process_1940census_v2.do` confirmed that `usa_00361.dta` is the 1940 complete-count Census of `87.44` million rows used for the pre-war job-gap instrument. The 1950, 1960, and 1970 Decennial Censuses reside instead in the bundled fixed-width files `usa_00058.dat`, `usa_00056.dat`, and `usa_00047.dat`. Streaming all four Census files enabled counterfactual ladders across every decade from 1940 to 1970.
+
+## Pre-career college majors versus post-entry occupations (`sloane_hurst_black_2021`)
+
+Among native-born college graduates in the 2014–2017 ACS, undergraduate field of study is chosen prior to prime-age labour-market entry and therefore belongs in `Tier 2` pre-career human capital rather than `Tier 4` post-entry job conditioning. Our Python harness reproduces all published Table 2, Table A1, Table A7, Table A8, Table A9, Table A10, and Table A11 benchmarks to three decimal places. In pooled Table 2 Panel A (`N = 1,135,196`), the female slope moves from `-0.2336` with demographics to `-0.1580` adding the male-median major potential-wage index, `-0.1433` adding the occupation potential-wage index alone, and `-0.1147` including both indices.
+
+The table below reports our harmonized causal-tier counterfactual ladder on identical college-graduate wage samples after stripping marital status controls. Rather than scalar male-median indices, it enters 134 detailed undergraduate major fixed effects in `Tier 2b`, hours and weeks categories in `Tier 3`, and 251 detailed `occ1990dd` occupation fixed effects in `Tier 4`.
+
+| Cohort sample (2014–2017 ACS, hourly log wage) | `N` | `Tier 1` (Raw) | `Tier 2a` (+Grad Degree) | `Tier 2b` (+134 Major FEs) | `Tier 3` (+Hours & Weeks) | `Tier 4` (+251 Occ FEs, no hours) | `Tier 4` (+251 Occ FEs & hours) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Pooled birth cohorts (1948–1994, ages 23–67) | 1,135,196 | -0.2683 | -0.2445 | -0.1702 | -0.1615 | -0.1283 | -0.1315 |
+| 1948–1957 birth cohorts | 165,839 | -0.3130 | -0.3136 | -0.2357 | -0.2208 | -0.1775 | -0.1766 |
+| 1958–1967 birth cohorts | 266,674 | -0.3463 | -0.3375 | -0.2545 | -0.2367 | -0.1852 | -0.1850 |
+| 1968–1977 birth cohorts | 271,726 | -0.2916 | -0.2871 | -0.2140 | -0.2005 | -0.1564 | -0.1588 |
+| 1978–1987 birth cohorts | 307,053 | -0.1580 | -0.1588 | -0.0876 | -0.0893 | -0.0636 | -0.0728 |
+
+Separating `Tier 2b` from `Tier 4` highlights two distinct sorting stages among college graduates. First, graduate degree completion in `Tier 2a` barely alters the within-cohort wage differential, shifting the 1978–1987 gap only from `-0.1580` to `-0.1588`. By contrast, pre-entry undergraduate major specialization in `Tier 2b` shifts the female coefficient by `+0.0712` log points in the 1978–1987 cohort to `-0.0876`, so roughly 45 per cent of the raw disparity among young college graduates appears to emerge through pre-market field choice. Second, adding 251 post-entry occupation fixed effects in `Tier 4` moves the coefficient further from `-0.1702` to `-0.1283` without hours in the pooled sample and from `-0.0876` to `-0.0636` without hours in the 1978–1987 cohort. Even among men and women who completed the exact same undergraduate major, post-entry sorting across occupational tracks remains substantial.
+
+## Historical job cells, the Equal Pay Act, and 1940–1970 Census ladders (`bailey_helgerman_stuart_2024_qje`)
+
+Turning to the mid-twentieth-century labour market as a whole, our replication of `bailey_helgerman_stuart_2024_qje` pairs digitized establishment-based BLS Occupational Wage Surveys with four decades of Decennial Censuses and the 1962–1975 CPS. Across `82` cities and `58` narrow BLS job titles in the 1963 OWS, the pooled log wage differential of `-0.3207` across `4,337` cells shifts to `-0.1716` when city and narrow job fixed effects are absorbed. Among hourly-paid plant jobs (`N = 1,843`), the gap moves from `-0.4397` to `-0.1825`. When disaggregated Manufacturing and Nonmanufacturing subdivisions are absorbed via interacted `city#industry#occupation` cell fixed effects across `1,168` dual-sex cells, the within-cell pay gap on the eve of the Equal Pay Act remains `-0.1361`.
+
+The table below contrasts those narrow-job OWS estimates with our harmonized five-step Decennial Census counterfactual ladders across non-farm civilian wage earners aged 25 to 64 from 1940 to 1970.
+
+| Historical sample or survey wave | `N` | `Tier 1` (Raw) | `Tier 2` (+Educ, Pot Exp, Race, State) | `Tier 3` (+Hours & Weeks) | `Tier 4a` (+Broad NOS) | `Tier 4b` (+Detailed Job FEs) |
+|---|---:|---:|---:|---:|---:|---:|
+| 1940 Census (100% population, hourly log wage) | 18,174,036 | -0.4820 | -- | -- | -- | -- |
+| 1940 Census (5% household sample, hourly log wage) | 909,621 | -0.4802 | -0.4564 | -0.5355 | -0.4309 | -0.4148 |
+| 1950 Census (1% sample-line, hourly log wage) | 91,602 | -0.4096 | -0.4134 | -0.5269 | -0.4077 | -0.4017 |
+| 1960 Census (5% sample, hourly log wage) | 1,880,820 | -0.4803 | -0.4789 | -0.6122 | -0.4588 | -0.4345 |
+| 1970 Census (2% state samples, hourly log wage) | 954,648 | -0.4685 | -0.4550 | -0.5849 | -0.4668 | -0.4560 |
+| 1960 Census (5% sample, weekly log wage) | 2,004,466 | -0.6979 | -0.7010 | -0.6160 | -0.4610 | -0.4354 |
+| 1970 Census (2% state samples, weekly log wage) | 1,015,852 | -0.6971 | -0.6883 | -0.5921 | -0.4720 | -0.4603 |
+| 1963 BLS OWS (disaggregated city-ind-occ, log 40h wage) | 6,002 / 1,168 | -0.3235 | -- | -- | -0.1632 | -0.1361 |
+
+There are three historical lessons when the Census ladders, OWS job cells, and federal policy regressions are read together. First, pre-career years of schooling and potential experience in `Tier 2` leave mid-century gender pay differentials almost unchanged between 1940 and 1970, with 1960 `Tier 2` differentials standing at `-0.4789` for hourly pay and `-0.7010` for weekly pay. Second, comparing `Tier 4b` in the 1960 Census (`-0.4345` across 3-digit `occ1950` and `ind1950` codes) against `Tier 4` in the 1963 BLS OWS (`-0.1716` within city and job title, or `-0.1361` within exact city-industry-occupation cells) suggests that 3-digit Census occupation codes remain too coarse to capture fine-grained job segregation inside clerical and operative categories. Even so, a sizeable `-0.14` to `-0.18` log-point disparity persisted inside identical narrow BLS job titles prior to 1964. Third, our replication confirms substantial post-1964 wage convergence after the Equal Pay Act and Title VII took effect. By 1968, women's weekly wages appear to have risen relative to men's by `+0.0316` log points (`SE = 0.0107`, published `0.033`) in states newly covered due to the absence of prior state equal pay statutes, and by `+0.1061` log points (`SE = 0.0252`, published `0.107`) at the mean 1960 job-cell pay gap nationwide – reaching `+0.1620` (`SE = 0.0337`, published `0.162`) in states without prior state equal pay laws.

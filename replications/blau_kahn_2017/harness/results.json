@@ -1,0 +1,331 @@
+{
+  "study_id": "blau_kahn_2017",
+  "total_estimates": 131,
+  "ft_waves": [
+    {
+      "survey_year": 1981,
+      "earnings_year": 1980,
+      "n_obs_ft": 34912,
+      "tier1_raw_mean": -0.4533,
+      "tier1_mean_ratio": 0.6355,
+      "raw_quantiles": {
+        "p10": -0.375362,
+        "p50": -0.479881,
+        "p90": -0.441833
+      },
+      "raw_quantile_ratios": {
+        "p10": 0.687,
+        "p50": 0.6189,
+        "p90": 0.6429
+      },
+      "tier2_hc_ols": -0.4334,
+      "tier2_hc_oaxaca_male": -0.4312,
+      "tier3_hours_ols": -0.4573,
+      "tier4_bkfull_ols": -0.3349,
+      "tier4_bkfull_oaxaca_male": -0.3111,
+      "tier4_bkfull_hrs_ols": -0.354,
+      "tier4_detailed_fe": -0.2938,
+      "collider_shift_t2_to_t4_bk": 0.0984,
+      "collider_shift_t2_to_t4_det": 0.1396
+    },
+    {
+      "survey_year": 1990,
+      "earnings_year": 1989,
+      "n_obs_ft": 37830,
+      "tier1_raw_mean": -0.3234,
+      "tier1_mean_ratio": 0.7237,
+      "raw_quantiles": {
+        "p10": -0.246753,
+        "p50": -0.326166,
+        "p90": -0.336472
+      },
+      "raw_quantile_ratios": {
+        "p10": 0.7813,
+        "p50": 0.7217,
+        "p90": 0.7143
+      },
+      "tier2_hc_ols": -0.3202,
+      "tier2_hc_oaxaca_male": -0.3168,
+      "tier3_hours_ols": -0.3277,
+      "tier4_bkfull_ols": -0.2683,
+      "tier4_bkfull_oaxaca_male": -0.233,
+      "tier4_bkfull_hrs_ols": -0.2763,
+      "tier4_detailed_fe": -0.2431,
+      "collider_shift_t2_to_t4_bk": 0.0519,
+      "collider_shift_t2_to_t4_det": 0.077
+    },
+    {
+      "survey_year": 1999,
+      "earnings_year": 1998,
+      "n_obs_ft": 31751,
+      "tier1_raw_mean": -0.2606,
+      "tier1_mean_ratio": 0.7706,
+      "raw_quantiles": {
+        "p10": -0.207639,
+        "p50": -0.272414,
+        "p90": -0.273293
+      },
+      "raw_quantile_ratios": {
+        "p10": 0.8125,
+        "p50": 0.7615,
+        "p90": 0.7609
+      },
+      "tier2_hc_ols": -0.2728,
+      "tier2_hc_oaxaca_male": -0.2701,
+      "tier3_hours_ols": -0.2771,
+      "tier4_bkfull_ols": -0.2154,
+      "tier4_bkfull_oaxaca_male": -0.1869,
+      "tier4_bkfull_hrs_ols": -0.2234,
+      "tier4_detailed_fe": -0.196,
+      "collider_shift_t2_to_t4_bk": 0.0574,
+      "collider_shift_t2_to_t4_det": 0.0769
+    },
+    {
+      "survey_year": 2007,
+      "earnings_year": 2006,
+      "n_obs_ft": 48639,
+      "tier1_raw_mean": -0.2011,
+      "tier1_mean_ratio": 0.8178,
+      "raw_quantiles": {
+        "p10": -0.213001,
+        "p50": -0.162519,
+        "p90": -0.238892
+      },
+      "raw_quantile_ratios": {
+        "p10": 0.8082,
+        "p50": 0.85,
+        "p90": 0.7875
+      },
+      "tier2_hc_ols": -0.2324,
+      "tier2_hc_oaxaca_male": -0.2302,
+      "tier3_hours_ols": -0.2342,
+      "tier4_bkfull_ols": -0.1868,
+      "tier4_bkfull_oaxaca_male": -0.1646,
+      "tier4_bkfull_hrs_ols": -0.1936,
+      "tier4_detailed_fe": -0.1607,
+      "collider_shift_t2_to_t4_bk": 0.0456,
+      "collider_shift_t2_to_t4_det": 0.0716
+    },
+    {
+      "survey_year": 2009,
+      "earnings_year": 2008,
+      "n_obs_ft": 47565,
+      "tier1_raw_mean": -0.2193,
+      "tier1_mean_ratio": 0.8031,
+      "raw_quantiles": {
+        "p10": -0.144581,
+        "p50": -0.223144,
+        "p90": -0.27814
+      },
+      "raw_quantile_ratios": {
+        "p10": 0.8654,
+        "p50": 0.8,
+        "p90": 0.7572
+      },
+      "tier2_hc_ols": -0.2506,
+      "tier2_hc_oaxaca_male": -0.2471,
+      "tier3_hours_ols": -0.2519,
+      "tier4_bkfull_ols": -0.1915,
+      "tier4_bkfull_oaxaca_male": -0.1691,
+      "tier4_bkfull_hrs_ols": -0.197,
+      "tier4_detailed_fe": -0.1665,
+      "collider_shift_t2_to_t4_bk": 0.0591,
+      "collider_shift_t2_to_t4_det": 0.0841
+    },
+    {
+      "survey_year": 2011,
+      "earnings_year": 2010,
+      "n_obs_ft": 44947,
+      "tier1_raw_mean": -0.1952,
+      "tier1_mean_ratio": 0.8227,
+      "raw_quantiles": {
+        "p10": -0.132172,
+        "p50": -0.195745,
+        "p90": -0.266405
+      },
+      "raw_quantile_ratios": {
+        "p10": 0.8762,
+        "p50": 0.8222,
+        "p90": 0.7661
+      },
+      "tier2_hc_ols": -0.2236,
+      "tier2_hc_oaxaca_male": -0.219,
+      "tier3_hours_ols": -0.2234,
+      "tier4_bkfull_ols": -0.1687,
+      "tier4_bkfull_oaxaca_male": -0.1491,
+      "tier4_bkfull_hrs_ols": -0.1724,
+      "tier4_detailed_fe": -0.1471,
+      "collider_shift_t2_to_t4_bk": 0.055,
+      "collider_shift_t2_to_t4_det": 0.0765
+    },
+    {
+      "survey_year": 2013,
+      "earnings_year": 2012,
+      "n_obs_ft": 45295,
+      "tier1_raw_mean": -0.1901,
+      "tier1_mean_ratio": 0.8269,
+      "raw_quantiles": {
+        "p10": -0.120144,
+        "p50": -0.172752,
+        "p90": -0.239017
+      },
+      "raw_quantile_ratios": {
+        "p10": 0.8868,
+        "p50": 0.8413,
+        "p90": 0.7874
+      },
+      "tier2_hc_ols": -0.2355,
+      "tier2_hc_oaxaca_male": -0.2324,
+      "tier3_hours_ols": -0.2358,
+      "tier4_bkfull_ols": -0.1789,
+      "tier4_bkfull_oaxaca_male": -0.1625,
+      "tier4_bkfull_hrs_ols": -0.1831,
+      "tier4_detailed_fe": -0.1561,
+      "collider_shift_t2_to_t4_bk": 0.0566,
+      "collider_shift_t2_to_t4_det": 0.0794
+    }
+  ],
+  "rif_quantile_counterfactuals": [
+    {
+      "earnings_year": 1980,
+      "n_obs_ft": 34912,
+      "p10_t2": -0.3638,
+      "p10_t4": -0.3359,
+      "p10_shift_t2_to_t4": 0.0278,
+      "p50_t2": -0.5337,
+      "p50_t4": -0.4296,
+      "p50_shift_t2_to_t4": 0.1041,
+      "p90_t2": -0.3175,
+      "p90_t4": -0.2252,
+      "p90_shift_t2_to_t4": 0.0923
+    },
+    {
+      "earnings_year": 1989,
+      "n_obs_ft": 37830,
+      "p10_t2": -0.2888,
+      "p10_t4": -0.2827,
+      "p10_shift_t2_to_t4": 0.0061,
+      "p50_t2": -0.3515,
+      "p50_t4": -0.2834,
+      "p50_shift_t2_to_t4": 0.0681,
+      "p90_t2": -0.2958,
+      "p90_t4": -0.2577,
+      "p90_shift_t2_to_t4": 0.038
+    },
+    {
+      "earnings_year": 1998,
+      "n_obs_ft": 31751,
+      "p10_t2": -0.2493,
+      "p10_t4": -0.2167,
+      "p10_shift_t2_to_t4": 0.0326,
+      "p50_t2": -0.28,
+      "p50_t4": -0.2158,
+      "p50_shift_t2_to_t4": 0.0642,
+      "p90_t2": -0.2542,
+      "p90_t4": -0.2189,
+      "p90_shift_t2_to_t4": 0.0353
+    },
+    {
+      "earnings_year": 2010,
+      "n_obs_ft": 44947,
+      "p10_t2": -0.1874,
+      "p10_t4": -0.185,
+      "p10_shift_t2_to_t4": 0.0024,
+      "p50_t2": -0.211,
+      "p50_t4": -0.1483,
+      "p50_shift_t2_to_t4": 0.0627,
+      "p90_t2": -0.2735,
+      "p90_t4": -0.2061,
+      "p90_shift_t2_to_t4": 0.0674
+    },
+    {
+      "earnings_year": 2012,
+      "n_obs_ft": 45295,
+      "p10_t2": -0.196,
+      "p10_t4": -0.1727,
+      "p10_shift_t2_to_t4": 0.0233,
+      "p50_t2": -0.2398,
+      "p50_t4": -0.1805,
+      "p50_shift_t2_to_t4": 0.0594,
+      "p90_t2": -0.2715,
+      "p90_t4": -0.195,
+      "p90_shift_t2_to_t4": 0.0766
+    }
+  ],
+  "all_workers_counterfactuals": [
+    {
+      "earnings_year": 1980,
+      "n_obs_all": 41048,
+      "t1_raw": -0.4901,
+      "t2_hc": -0.4722,
+      "t3_hours_pt": -0.4538,
+      "t4_full": -0.3517
+    },
+    {
+      "earnings_year": 1989,
+      "n_obs_all": 44165,
+      "t1_raw": -0.351,
+      "t2_hc": -0.3466,
+      "t3_hours_pt": -0.3156,
+      "t4_full": -0.2645
+    },
+    {
+      "earnings_year": 1998,
+      "n_obs_all": 36507,
+      "t1_raw": -0.2823,
+      "t2_hc": -0.2912,
+      "t3_hours_pt": -0.2656,
+      "t4_full": -0.2148
+    },
+    {
+      "earnings_year": 2010,
+      "n_obs_all": 53264,
+      "t1_raw": -0.2103,
+      "t2_hc": -0.2372,
+      "t3_hours_pt": -0.2123,
+      "t4_full": -0.1674
+    },
+    {
+      "earnings_year": 2012,
+      "n_obs_all": 53239,
+      "t1_raw": -0.2033,
+      "t2_hc": -0.2429,
+      "t3_hours_pt": -0.221,
+      "t4_full": -0.1732
+    }
+  ],
+  "union_org_subsample": [
+    {
+      "earnings_year": 1989,
+      "n_obs_union_org": 9455,
+      "union_rate_male": 0.2591,
+      "union_rate_female": 0.1972,
+      "t2_hc": -0.3323,
+      "t4_full_with_union": -0.2674
+    },
+    {
+      "earnings_year": 1998,
+      "n_obs_union_org": 7527,
+      "union_rate_male": 0.2139,
+      "union_rate_female": 0.1747,
+      "t2_hc": -0.2787,
+      "t4_full_with_union": -0.2202
+    },
+    {
+      "earnings_year": 2010,
+      "n_obs_union_org": 7467,
+      "union_rate_male": 0.163,
+      "union_rate_female": 0.1522,
+      "t2_hc": -0.2285,
+      "t4_full_with_union": -0.1593
+    },
+    {
+      "earnings_year": 2012,
+      "n_obs_union_org": 7463,
+      "union_rate_male": 0.1597,
+      "union_rate_female": 0.1628,
+      "t2_hc": -0.2286,
+      "t4_full_with_union": -0.1754
+    }
+  ]
+}

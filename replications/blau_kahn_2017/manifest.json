@@ -11,7 +11,9 @@
   "license": null,
   "retrieval_status": "downloaded",
   "replication_tier": "tier1_pushbutton",
-  "languages": [],
+  "languages": [
+    "stata"
+  ],
   "entrypoint_scripts": [],
   "detected_dependencies": {},
   "required_datasets": [],

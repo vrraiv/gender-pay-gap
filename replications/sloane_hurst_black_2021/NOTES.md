@@ -1,21 +1,35 @@
 # Replication Notes: `sloane_hurst_black_2021`
 
+What share of the gender hourly pay differential among college graduates in the United States is already set through undergraduate field of study prior to labour-market entry? And how much reflects subsequent sorting across occupations and work schedules after graduation? Carolyn Sloane, Erik Hurst, and Dan Black study those questions across birth cohorts from 1948 to 1994 using the 2014 to 2017 American Community Survey alongside decennial Censuses from 1980 to 2000. This note documents our Stata-free Python microdata replication of their openICPSR archive and our harmonized causal-tier counterfactual ladder.
+
 ## Citation and source
 
-- **Paper:** Authors TBD (n.d.), "Sloane, Hurst & Black (2021 JEP) Data and Code for 'College Majors, Occupations, and the Gender Wage Gap'"
-- **DOI:** 10.3886/E149061V1
-- **Archive:** openICPSR (https://www.openicpsr.org/openicpsr/project/149061/version/V1/view)
-- **Licence:** see upstream archive
-- **Replication tier:** `tier1_pushbutton`
+- **Paper:** Carolyn M. Sloane, Erik G. Hurst, and Dan A. Black (2021), "College Majors, Occupations, and the Gender Wage Gap", *Journal of Economic Perspectives* 35(4): 223–248.
+- **DOI:** `10.1257/jep.35.4.223`; archive DOI `10.3886/E149061V1`.
+- **Archive:** openICPSR project `149061`, version `V1`, at https://www.openicpsr.org/openicpsr/project/149061/version/V1/view.
+- **Replication tier:** `tier1_pushbutton`, translated from Stata 16 into chunked vectorized Python using `numpy`, `pandas`, `pyreadstat`, and `pyfixest`.
+- **Harness entry point:** `replications/sloane_hurst_black_2021/harness/run_replication.py`, producing `results.json` and `estimates.json`.
 
-## Program structure and dependencies
+## Program structure and microdata pipeline
 
-- **Total files inventoried:** 10 (2,962,902,788 bytes)
-- **Languages detected:** stata
-- **Probable entry-point scripts:** `do replication file sloane hurst black jep.do`
-- **Detected package dependencies:** stata (egenmore)
+The upstream archive contains ten files totaling 2.96 GB, anchored by an 11,987-line Stata script, `do replication file sloane hurst black jep.do`. It also bundles David Dorn's occupation crosswalk `occ2005_occ1990dd.dta`, major sample shares `major_size.dta`, major decile bins `bin groups.csv`, two Excel workbooks, the Online Appendix PDF, and two fixed-width IPUMS USA extracts:
 
-## Audit log
+- **Primary ACS extract:** `usa_00165.dat` spans 2,083,313,430 bytes and contains 12,626,142 fixed-width 165-byte person records from the 2014–2017 American Community Survey. Our harness streams this file in 1.5-million-row chunks and computes cell-level inverse-probability non-response weights across all 12.63 million records before sample filtering. The analytic sample keeps non-institutional native-born graduates aged 23 to 67 with at least a bachelor's degree and non-imputed demographic and degree-field reports. Merging `occ2005_occ1990dd.dta` and `major_size.dta` yields `N = 1,714,495` college graduates in `main_analysis_file` and `N = 1,135,196` strongly attached civilian wage earners working at least 30 weekly hours and 27 annual weeks.
+- **Historical Census and ACS extract:** `usa_00147.dat` spans 877,977,375 bytes and holds 7,023,819 fixed-width 125-byte person records from the 1980, 1990, and 2000 Censuses plus the 2008–2012 and 2014–2017 ACS waves. Streaming this file reproduces all twenty-eight cohort-by-age inverse Duncan-Duncan occupational similarity cells in Online Appendix Table A1 to three decimal places, rising from `0.386` for the 1925 cohort at age 55 to `0.627` for the 1985 cohort at age 30.
+- **Potential-wage index construction:** Replicating Stata's `egenmore` weighted median `wpctile` over prime-age white male full-time workers aged 43 to 57 across 134 detailed majors and 251 `occ1990dd` occupations matches the authors' Excel benchmark to six decimal places, yielding `3.832057` mean occupational potential log wage for 1950-cohort male engineering majors in Figure 6 Panel A.
 
-- **Status:** `downloaded_and_inventoried`
-- **Notes:** Upstream package retrieved and hashed into inventory.json.
+We would note one sample-count discrepancy between NBER Working Paper 26348 and the August 2021 openICPSR deposit. In NBER Working Paper 26348, the notes to Table 2 printed `N = 2,270,392` for the pooled wage columns and `N = 3,428,990` for the employment columns. They also printed `533,348` and `614,106` for the 1958–1967 and 1978–1987 birth cohorts. Every one of those working-paper counts is an exact multiple of two times the true 2014–2017 ACS sample sizes – `1,135,196`, `1,714,495`, `266,674`, and `307,053` – reported in Online Appendix Tables A7 through A10 and reproduced by the archived Stata script. Because duplicating every observation twice under normalized analytical weights and twenty super-state clusters leaves weighted least squares slopes and state-clustered standard errors invariant, all point estimates and standard errors match across both versions.
+
+## Published replication and causal-tier counterfactual findings
+
+The table below compares our Stata-free replication against published Table 2, Table A8, and Table A10 estimates alongside our harmonized causal-tier counterfactual ladder on identical worker samples. Whereas the authors' baseline regressions condition on marital status and summarize field and job sorting with scalar male-median indices, our harmonized ladder strips marital status. It enters 134 detailed undergraduate major fixed effects in `Tier 2b`, weekly hours and annual weeks categories in `Tier 3`, and 251 detailed `occ1990dd` occupation fixed effects in `Tier 4`.
+
+| Sample | `N` | Published Table 2 / A10 (`Demog -> +Major -> +Major & Occ`) | Harmonized `Tier 1` (Raw) | Harmonized `Tier 2a` (Grad Degree) | Harmonized `Tier 2b` (+134 Major FEs) | Harmonized `Tier 3` (+Hours/Weeks) | Harmonized `Tier 4` (+251 Occ FEs) |
+|---|---:|---|---:|---:|---:|---:|---:|
+| Pooled cohorts (ages 23–67) | 1,135,196 | `-0.2336 -> -0.1580 -> -0.1147` | -0.2683 | -0.2445 | -0.1702 | -0.1615 | -0.1315 |
+| 1948–1957 birth cohorts | 165,839 | `-0.2918 -> (-0.1637 occ) -> -0.1307` | -0.3130 | -0.3136 | -0.2357 | -0.2208 | -0.1766 |
+| 1958–1967 birth cohorts | 266,674 | `-0.3223 -> (-0.1978 occ) -> -0.1683` | -0.3463 | -0.3375 | -0.2545 | -0.2367 | -0.1850 |
+| 1968–1977 birth cohorts | 271,726 | `-0.2711 -> (-0.1697 occ) -> -0.1445` | -0.2916 | -0.2871 | -0.2140 | -0.2005 | -0.1588 |
+| 1978–1987 birth cohorts | 307,053 | `-0.1546 -> (-0.0932 occ) -> -0.0646` | -0.1580 | -0.1588 | -0.0876 | -0.0893 | -0.0728 |
+
+There are three empirical lessons from separating pre-market undergraduate specialization from post-entry occupational sorting on identical samples. First, graduate degree attainment beyond the bachelor's level in `Tier 2a` accounts for almost none of the college gender wage gap within any 10-year birth cohort. In the 1978–1987 cohort, adjusting for age, race, super-state, master's, and doctoral attainment leaves the raw `-0.1580` gap essentially unchanged at `-0.1588`, as young college women hold master's degrees at higher rates than male peers. Second, adding 134 pre-career undergraduate major fixed effects in `Tier 2b` without post-entry occupation or hours controls shifts the female coefficient by `+0.0742` log points in the pooled sample and by `+0.0712` log points in the 1978–1987 cohort, from `-0.1588` to `-0.0876`. Among younger college graduates, roughly 45 per cent of the total wage disparity appears to be tied to pre-market field specialization before labour-market entry. Third, adding post-entry detailed occupation fixed effects in `Tier 4` shifts the remaining coefficient further to `-0.1283` without hours and `-0.1315` with hours in the pooled sample, and to `-0.0636` without hours and `-0.0728` with hours in the 1978–1987 cohort. That shift reflects substantial post-graduation occupational sorting within identical college majors that would be missed if only `Tier 4` job-adjusted residuals were examined.

@@ -2,20 +2,22 @@
 
 ## Citation and source
 
-- **Paper:** Authors TBD (n.d.), "Replication data for: Valuing Alternative Work Arrangements [E113162] (Paper DOI: 10.1257/aer.20161500)"
-- **DOI:** 10.3886/e113162
-- **Archive:** openICPSR (https://www.openicpsr.org/openicpsr/project/113162/version/V1/view)
-- **Licence:** see upstream archive
-- **Replication tier:** `tier1_pushbutton`
+- **Paper:** Alexandre Mas and Amanda Pallais (2017), "Valuing Alternative Work Arrangements," *American Economic Review* 107(12): 3722–3759.
+- **DOI:** `10.1257/aer.20161500` (openICPSR replication archive `10.3886/e113162`)
+- **Archive:** openICPSR Project E113162 (`113162-V1.zip`)
+- **Replication tier:** `tier1_pushbutton` via Stata-free Python (`pyreadstat`, `scipy.optimize`, `pyfixest`, and `numpy`) in `harness/run_replication.py`
 
-## Program structure and dependencies
+## Experimental and survey willingness-to-pay audit
 
-- **Total files inventoried:** 21 (8,103,189 bytes)
-- **Languages detected:** stata
-- **Probable entry-point scripts:** `VAWA_replication/1_main_tables.do`, `VAWA_replication/2_figures.do`, `VAWA_replication/breakpoint_program.do`, `VAWA_replication/mle_programs.do`
-- **Detected package dependencies:** none detected
+The openICPSR package supplies the call-center recruitment field experiment (`experimentdata.dta`, `7,058` discrete job-choice records) and two waves of the nationally representative Understanding America Study (`survey_wave1.dta`, `1,950` respondents; `survey_wave2.dta`, `1,713` respondents). It also includes the 2001 and 2004 Current Population Survey Work Schedules Supplements (`cps_wss.dta`, `121,203` employed workers) alongside the March 2016 Basic Monthly Current Population Survey (`cps_march2016.dta`, `100,400` records). Translating `mle_programs.do` (`me_correction` and `mylogit_mle2`) and `1_main_tables.do` into `harness/run_replication.py` reproduces the inattention-corrected maximum-likelihood logit estimates and 500-replication stratified bootstrap standard errors:
 
-## Audit log
+- **Table 10 call-center experiment gender WTP differentials (`experimentdata.dta`, \$16/hr baseline offer):** Women show modest positive differentials over men for employee-friendly scheduling: `+\$0.42/hr` or `+2.65%` of baseline pay for flexible scheduling (`N = 609`), `+\$0.15/hr` or `+0.94%` for flexible hours (`N = 638`), `+\$0.91/hr` or `+5.68%` for working from home (`N = 576`), and `+\$1.52/hr` or `+9.51%` for combined flexible scheduling and working from home (`N = 654`). The sharpest gender divergence appears in avoiding employer schedule discretion (`Treatment 2`, fixed Monday–Friday 9–5 versus employer-set irregular hours). Women are willing to give up `\$4.27/hr` compared with `\$2.11/hr` for men, yielding a female-minus-male difference of `+\$2.16/hr` or `+13.49%` of the baseline wage (`N = 621`).
+- **Table 11 Understanding America Study gender and motherhood WTP (`survey_wave1.dta` and `survey_wave2.dta`):** Nationally, women are willing to sacrifice `31.3%` of pay (`SE = 2.45%`) to avoid employer schedule discretion compared with `27.8%` for men (`SE = 2.36%`), for a difference of `+3.51%` (`SE = 3.40%`, `N = 1,613`). Among mothers of children under age four, willingness to pay to avoid irregular schedules reaches `37.9%` (`SE = 7.39%`) versus `29.8%` among other women (`N = 883`), and willingness to pay to work from home reaches `15.4%` (`SE = 5.40%`) versus `8.35%` among other women (`N = 758`).
 
-- **Status:** `downloaded_and_inventoried`
-- **Notes:** Upstream package retrieved and hashed into inventory.json.
+## Observational CPS causal-tier conditioning ladders
+
+Running nested wage regressions across all four causal conditioning tiers on the complete-case 2001 and 2004 CPS Work Schedules Supplement sample (`N = 21,458`) tests how much of the observational gender wage gap co-moves with work hours and schedule arrangements before occupation and industry colliders enter:
+
+- **Table 1 compensating wage differentials (`cps_wss.dta`):** Controlling for hours, demographics, and 3-digit industry fixed effects (`ind1990`), flexible schedules (`+0.0640`, `SE = 0.0097`) and working from home (`+0.1003`, `SE = 0.0134`) carry positive weekly earnings premia rather than compensating penalties. Irregular schedules carry a `-0.0296` penalty (`SE = 0.0117`), compared with `-0.0705` (`SE = 0.0114`) without industry fixed effects. Inside that Table 1 regression, the female weekly log earnings coefficient is `-0.1772` (`SE = 0.0088`) without industry fixed effects and `-0.1324` (`SE = 0.0094`) with industry fixed effects.
+- **Four-tier hourly and weekly wage ladders (`cps_wss.dta`, `N = 21,458`):** For hourly log wages, the female-minus-male gap moves from `-0.1939` (`SE = 0.0094`) in `Tier 1` with year fixed effects to `-0.2255` (`SE = 0.0078`) in `Tier 2` with education, quadratic age, race, nativity, region, and metropolitan status. Adding weekly hours and part-time status in `Tier 3a` brings the gap to `-0.2000` (`SE = 0.0082`), adding flexible hours, work-from-home, and irregular schedule indicators in `Tier 3b` leaves it at `-0.2034` (`SE = 0.0082`), and adding 4-digit `occ2010`, 3-digit `ind1990`, and marital status in `Tier 4` reduces it to `-0.1429` (`SE = 0.0093`). For weekly log earnings, the ladder runs `-0.3318` in `Tier 1` to `-0.3664` in `Tier 2`, `-0.1868` in `Tier 3a`, `-0.1895` in `Tier 3b`, and `-0.1338` in `Tier 4`. Weekly work hours account for roughly half of the `Tier 2` weekly earnings gap, whereas observed flexible, work-from-home, and irregular schedule indicators shift the hourly and weekly gender coefficients by less than `0.004` log points.
+- **March 2016 CPS scope note (`cps_march2016.dta`):** The bundled March 2016 Basic Monthly file omits dollar wage amounts because `peernhry` records binary hourly-paid status `1` or `2`. Among employed adults aged 18 to 64 (`N = 54,851`), women's probability of full-time status trails men's by `-0.1256` (`SE = 0.0036`) in `Tier 1`, `-0.1288` (`SE = 0.0035`) in `Tier 2`, and `-0.0784` (`SE = 0.0041`) within 4-digit occupations (`peio1ocd`, `Tier 4`).
