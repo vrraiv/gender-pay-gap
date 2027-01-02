@@ -57,7 +57,20 @@ class Settings(BaseSettings):
     dataverse_api_token: str | None = Field(default=None, alias="DATAVERSE_API_TOKEN")
     openalex_mailto: str | None = Field(default=None, alias="OPENALEX_MAILTO")
     rscript_path: str | None = Field(default=None, alias="RSCRIPT_PATH")
+    store_dir: str | None = Field(default=None, alias="GPG_STORE_DIR")
     r2: R2Settings = Field(default_factory=R2Settings)
+
+    def resolve_store_dir(self) -> Path:
+        """Resolve off-C: fallback data store and on-demand R2 scratch directory."""
+        if self.store_dir:
+            return Path(self.store_dir)
+        f_dev = Path("F:/devstorage")
+        if f_dev.exists():
+            return f_dev / "gender-pay-gap"
+        f_root = Path("F:/")
+        if f_root.exists():
+            return f_root / "gender-pay-gap-store"
+        return REPO_ROOT / ".local_store"
 
     def resolve_rscript(self) -> Path | None:
         """Locate Rscript on PATH, RSCRIPT_PATH, or standard Windows R installations."""

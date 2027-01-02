@@ -1,0 +1,198 @@
+[
+  {
+    "relative_path": "DataAppendix-2/CohortWageGaps/gender_wage_gap_full_census_0406.smcl",
+    "size_bytes": 146586,
+    "sha256": "5c18423ce950340bf50fba4fb2fcce1d0111a4a556a399a8256a710e47480b6a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "DataAppendix-2/CohortWageGaps/gender_wage_gap_full_census_0911.smcl",
+    "size_bytes": 146651,
+    "sha256": "d34898e5f85cab88d8448ff591bf4e4fa66c66f2660e626885ae8a21cff95672",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "DataAppendix-2/CohortWageGaps/gender_wage_gap_full_census_1970.smcl",
+    "size_bytes": 148182,
+    "sha256": "a9cc622edd354bede224a5ec90fc12b567c2ecf7230f7b2b1edce3a51c2b595b",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "DataAppendix-2/CohortWageGaps/gender_wage_gap_full_census_1980.smcl",
+    "size_bytes": 144488,
+    "sha256": "c8521f6c6ef0975f417e5b4ae00ef0c4077b6d157e2d168eb524f26a62d7ad35",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "DataAppendix-2/CohortWageGaps/gender_wage_gap_full_census_1990.smcl",
+    "size_bytes": 142407,
+    "sha256": "8bdc2269ec558201d92d2f019082cee5d43ce948b05ab22073f807918b1665aa",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "DataAppendix-2/CohortWageGaps/gender_wage_gap_full_census_2000.smcl",
+    "size_bytes": 142496,
+    "sha256": "7e09d2a31b240a2aa7e3cfb7351aaa0c81f64e1e526da9ec1fd657829a88ce5c",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "DataAppendix-2/CohortWageGaps/WageGapCohorts_092713.xlsx",
+    "size_bytes": 97279,
+    "sha256": "95d6576a3d5628ca3427b15ad392a9282b91a631a6cfd6e633c6fc7828942b51",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "DataAppendix-2/Law/CGlawyer.do",
+    "size_bytes": 30440,
+    "sha256": "99664a86df9cb25a6ef04d41a5adca332f0e36b4e87d0ea623fef9c77ce9701b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "DataAppendix-2/Law/CGlawyerLog.log",
+    "size_bytes": 162621,
+    "sha256": "d563e8cffcee7409ed23ceb5f224dec1c8cb424de6ee8a80608f2dce29592c2c",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "DataAppendix-2/Law/LawyerGraphs.xlsx",
+    "size_bytes": 34394,
+    "sha256": "937c3ddf3e9e176bffaa528d720a8b6bac07015c091d16676a8c48ba56ecc0c2",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "DataAppendix-2/Law/lawyervars.do",
+    "size_bytes": 96285,
+    "sha256": "023a9a3f31e20123d89943d297121908972d6903a777a4a366f98685d0fee413",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "DataAppendix-2/Law/umls_clean.do",
+    "size_bytes": 31538,
+    "sha256": "fda7994de1fb0fa584c7cf25c818b952bd9cb32eb7d9d83bb0283f83a7874b7f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "DataAppendix-2/Occupations/AllOccsWageGaps.xlsx",
+    "size_bytes": 2826252,
+    "sha256": "814d52ceee9031a856ca7a3e2d9066346c05aa158949a0f98c0fcf5670f550d3",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "DataAppendix-2/Occupations/analysis_2011_v2.log",
+    "size_bytes": 2925429,
+    "sha256": "e78be5104f24763696c79062417f4b2fc79e06d1392e14e4c829e45ec008426a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "DataAppendix-2/Occupations/ByAge.xlsx",
+    "size_bytes": 674269,
+    "sha256": "1751fdd9b67cbe23722931cae94f65d8ece2a97fe19be4aeebb54b319b2b510f",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "DataAppendix-2/Occupations/hrs_intx.do",
+    "size_bytes": 14424,
+    "sha256": "8181d364ff5a4c60e869d9aaeea632b5abf3f980465e4f75daa2a2f7f639b0d4",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "DataAppendix-2/Occupations/Regression-FullBA-EducTime-hrs.txt",
+    "size_bytes": 80420,
+    "sha256": "f5e96dfea83712356158f1b8555f4c8311a0e44b0296121e7710135d1d210bbf",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "DataAppendix-2/Occupations/WageRegswithOccs.log",
+    "size_bytes": 50023,
+    "sha256": "a1323ca8f015e24c599fed76604dcd77539f2a87cd0af92590bf1179b5b23bd4",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "DataAppendix-2/ONet/OccCharacMerge.dta",
+    "size_bytes": 213950,
+    "sha256": "b20e689c6e62850c2e60158bae419f988438c2e113d33e26f66b7e540d06dc0f",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "DataAppendix-2/ONet/OccCharacteristicsONet.xlsx",
+    "size_bytes": 224771,
+    "sha256": "d41c1f5083da45bb78aef2e2058d8eb7948ef00eabb610280a22227c58601a48",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "DataAppendix-2/ONet/ONet.do",
+    "size_bytes": 104,
+    "sha256": "f194f03227826990eacdadeee67da42624ac71e4a7d3d525570f871bd11dde62",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "DataAppendix-2/ONet/ONet_ACS_Crosswalk.csv",
+    "size_bytes": 18116,
+    "sha256": "70dd9b34cb7e1b225c16ea7e97d0167288450be06f84c4630decc196999fd8c1",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "DataAppendix-2/ONet/ONet_characteristics.csv",
+    "size_bytes": 15981,
+    "sha256": "4245f57ffd34e46b67b863087a8452556d430f3b2621e695463f19172c09e3b5",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "DataAppendix-2/ONet/ONet_characteristics.do",
+    "size_bytes": 7616,
+    "sha256": "78a5d5d86ba166a50a8332f86f0590b6a1afa5a6a7973e9d6788c66852fb0d91",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "DataAppendix-2/ONet/Readme_ONet.docx",
+    "size_bytes": 15186,
+    "sha256": "5a71300cf35177927848b1478b20d9c555aa2366b7996ef2a29d68353b0a4f96",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "DataAppendix-2/README_DataAppendix_GGC.docx",
+    "size_bytes": 20066,
+    "sha256": "b02a9b37e1ebf555136492bf4251a5bf060461e452ccb74166c0c85b842b55f6",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "DataAppendix-2/README_DataAppendix_GGC.pdf",
+    "size_bytes": 55847,
+    "sha256": "2444c212df70628a74a3340c622885d2dd5908b5c27d394097cec5cb7b18d107",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "LICENSE.txt",
+    "size_bytes": 14974,
+    "sha256": "17453442bae1bddaf70530f46883a2dddcde045c3bad866ace9ea7051e77d77a",
+    "role": "documentation",
+    "language": null
+  }
+]

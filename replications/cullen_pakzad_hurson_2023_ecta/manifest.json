@@ -1,0 +1,50 @@
+{
+  "study_id": "cullen_pakzad_hurson_2023_ecta",
+  "title": "Replication Data and Programs for: Equilibrium Effects of Pay Transparency (Econometrica, 2023, DOI: 10.3982/ECTA19788)",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "10.3982/ecta19788",
+  "archive_source": "Wiley Online Library (Econometrica)",
+  "archive_url": "https://onlinelibrary.wiley.com/doi/10.3982/ECTA19788",
+  "archive_doi": null,
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [
+    "r",
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "Replication Files/main.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "binscatter",
+      "coefplot",
+      "colrspace",
+      "esttab",
+      "maptile",
+      "palettes",
+      "reghdfe",
+      "rifhdreg",
+      "spmap"
+    ],
+    "r": [
+      "pacman"
+    ]
+  },
+  "required_datasets": [],
+  "retrieved_at": "2027-01-02T03:22:33Z",
+  "archive_filenames": [
+    "ecta200572-sup-0001-onlineappendix.pdf",
+    "ecta200572-sup-0002-dataandprograms.zip"
+  ],
+  "archive_sha256": {
+    "ecta200572-sup-0001-onlineappendix.pdf": "3fa1fc7ec5f6b93ab88526b32952256cba2809d716371e3213a5b61e80c24ca1",
+    "ecta200572-sup-0002-dataandprograms.zip": "2b31d7782a904fe1cd705a7d11bdd3d6e892348bf57591318df02f0f55b1ffb1"
+  },
+  "total_files": 53,
+  "total_bytes": 846235591,
+  "notes": ""
+}

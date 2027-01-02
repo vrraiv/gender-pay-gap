@@ -1,0 +1,42 @@
+{
+  "study_id": "agan_cowgill_gee_2025_aejapp",
+  "title": "Data and Code for: Salary History and Employer Demand: Evidence from a Two-Sided Audit [E198726] (Paper DOI: 10.1257/app.20230365)",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "10.3886/e198726v1",
+  "archive_source": "openICPSR",
+  "archive_url": "https://www.openicpsr.org/openicpsr/project/198726/version/V1/view",
+  "archive_doi": null,
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "AEJReplicationCode -Oct 2024/0_MasterRunFile.do",
+    "AEJReplicationCode -Oct 2024/ForDataEditorOnly/0_MasterRunFile_ForDataEditorOnly.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "estout",
+      "esttab",
+      "ftools",
+      "grc1leg",
+      "reghdfe",
+      "unique"
+    ]
+  },
+  "required_datasets": [],
+  "retrieved_at": "2027-01-02T03:20:00Z",
+  "archive_filenames": [
+    "198726-V1.zip"
+  ],
+  "archive_sha256": {
+    "198726-V1.zip": "75da2bf62922f9f0936d43b63cc8efcc5ee19a2da40bb37230e6ebddcc647835"
+  },
+  "total_files": 18,
+  "total_bytes": 14243353,
+  "notes": ""
+}

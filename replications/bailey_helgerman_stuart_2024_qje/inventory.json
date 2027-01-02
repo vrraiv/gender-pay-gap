@@ -1,0 +1,597 @@
+[
+  {
+    "relative_path": "README.docx",
+    "size_bytes": 19906,
+    "sha256": "00ae23413f0a06c1a28da0c988de797c1cfde1ee6d41666817ec6a6982e408a9",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "README.md",
+    "size_bytes": 599,
+    "sha256": "70871c6d54ced5362734345ddba3635bd3a54389ffc412f3098d2b2e4c878e68",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication/code/an_5060change_v4.do",
+    "size_bytes": 5346,
+    "sha256": "629dd097da65ab4331631cbbf58ff06f34a0b75e026d5c2adafd9946900216e2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/an_decomp5060_v4.do",
+    "size_bytes": 3698,
+    "sha256": "58ec00ab17589f7460d79933363b0463517224cdb28276f991a1ce82bc5b8810",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/an_decomp5060figs_v4.do",
+    "size_bytes": 4020,
+    "sha256": "3e2f439011ba35af6af70511a676ab17dec0cb1cc0cf68732bfeac54154040f8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/an_decomp60_v2.do",
+    "size_bytes": 4206,
+    "sha256": "4bd46eeae87868575dcbb2780f0c29aab3039f6fbdc64956cf6743afb8c9f691",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/an_decomp63_v3.do",
+    "size_bytes": 3055,
+    "sha256": "df04880f11198f110bf55865487f4296a9ba0a5d255d85f8507445f457ac62c7",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/an_epl_rifreg_census_v7.do",
+    "size_bytes": 2461,
+    "sha256": "4db8d09627e5cabf58105799bcbd46e5ca8e49fd5878764135ac6abd3cff0a73",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/an_gap_rifreg_census_v8.do",
+    "size_bytes": 2232,
+    "sha256": "e20adb6b351cafbc0b481a73e53d868f5aaad9389b08f42e1fbf1bcc1ed79780",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/bls_clean_589.do",
+    "size_bytes": 4042,
+    "sha256": "f6ac1b135e01d2fa71c4755ac7be0e31bad5711cd7e41e13cfcb55cb04bff6af",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/bls_clean_63.do",
+    "size_bytes": 5164,
+    "sha256": "d7ba3ecb1b2cf832a0dcab3afa8fdefc714fbc8af0cbecc88b47e0f0f38f5ed0",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/bls_clean_667.do",
+    "size_bytes": 4869,
+    "sha256": "9a8c5b322b12d7898a50f007637281aee55b36037d3e7346a7005f71a702c28a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/bls_harmonize.do",
+    "size_bytes": 10745,
+    "sha256": "2f9ee216313b1dc506510916ff24a307ea30c2bc91d3d0060a0a9ad62549e219",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/calculate_gap_1950_v1.do",
+    "size_bytes": 2050,
+    "sha256": "25c789921a2a01a9a5bb633b67b864be062d9b5037f8c1f4e25621a0fc47a7a1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/calculate_generated_regressors_v5.do",
+    "size_bytes": 7964,
+    "sha256": "120928fda2130283e0a78bbe2b769977e8ef35a4ce96a3a6fe9797f8d8515265",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/calculate_omittedcells_v2.do",
+    "size_bytes": 1992,
+    "sha256": "09662e44d336e47656e4e0b61718514f6c006a5c6e9f1005e5b749d2e5ed8337",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/collapse_regs_es_epl_v21.do",
+    "size_bytes": 19300,
+    "sha256": "853b441e1a06083b39c7f99e98f943ba88d37f3cdcfcc4c04753b9e6fb00dde3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/collapse_regs_es_epl_v21_morewcb.do",
+    "size_bytes": 9439,
+    "sha256": "f3026a8aa7cbf34ce5bd0aeeb5fb18f9813a5c83e11eeb561c38975bb8a614fc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/collapse_regs_es_gap_v21.do",
+    "size_bytes": 16971,
+    "sha256": "11e54d9e3052b2031540996ff1d09b09d7873f1c18689b27d2f9e6cafb1ba3fb",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/collapse_regs_es_gap_v21_bayesboot.do",
+    "size_bytes": 15050,
+    "sha256": "c27bb41d052ef2160d8b96f8b664ff7e22610d9ba93d69b19e00c15c418e511d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/descriptive_figures_epl_employment_v7.do",
+    "size_bytes": 6159,
+    "sha256": "64ace471cd0a47148a18aefce3d3476750975a036acf3c617717e58129ac6ff0",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/descriptive_figures_epl_v6.do",
+    "size_bytes": 3543,
+    "sha256": "185ce77f32d84dd5a3ef06d0dbb2ddde9fd25547458bd5c377e2fedc9f76d040",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/descriptive_figures_gap_v14.do",
+    "size_bytes": 63216,
+    "sha256": "ec9ef48dd4003c8119223de240c3b03d044500b65f67b8cd4823bae58552e606",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/epa_map_v3.do",
+    "size_bytes": 6703,
+    "sha256": "3b9d1066933a827fd256762c72e65a23d6879fba820bae0fb224847d23004ee2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/estimate_gap_se_v1.do",
+    "size_bytes": 1267,
+    "sha256": "5f665f869683333e15eaae8f46154979c7c6f2f1a0f8d3639a562b9ed6b138e2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/eval_at_mean_v4.do",
+    "size_bytes": 2735,
+    "sha256": "643c1b1bee4fa462fa9894b1daf72a5cf2b6c61e0d394b893a8eb254c61e2f98",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/finalize_v6.do",
+    "size_bytes": 9291,
+    "sha256": "9145da620c3d6018afe0a4102d1b1d966f7b958fef52ca02416e49e8500cfb81",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/gen_collapsed_data_v11.do",
+    "size_bytes": 19812,
+    "sha256": "39961cc3fd0c2f2b238a1e153d7bb48f519c463588250edb786a48f837b952d5",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/ggap_tseries_v17.do",
+    "size_bytes": 33846,
+    "sha256": "1906ea8aae695fce6c7f0adde6c4783b90c9e438f165e4b4a5b77ff178bdcdaa",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/master.do",
+    "size_bytes": 8478,
+    "sha256": "3e97476f0c7162a7bfbf36bc7e9e3ba7bc2f16b8892158757b527cfcd728728c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/merge_census_v6.do",
+    "size_bytes": 12652,
+    "sha256": "640d0ce5becfe7915f474be6b9b1630fed365314a8d248846768c9ff48c23dac",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/merge_cps_census_v20.do",
+    "size_bytes": 21380,
+    "sha256": "5913f2d4adf36e99106c65b26a1ca735871e7884303d2e214b43051631de477e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/merge_cps_v3.do",
+    "size_bytes": 11573,
+    "sha256": "2e495e3549fa430950f49d5c3c57e336bcabd4fe23c912e6ccc92e61eee465b0",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/micro_regs_es_epl_v21.do",
+    "size_bytes": 23583,
+    "sha256": "f45a9c3c120d477720b0a209422e1d3b8637e78d13938bd92b0fd0c7f05f61a2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/micro_regs_es_epl_v21_earlyepl.do",
+    "size_bytes": 12085,
+    "sha256": "fec0c103f5325ef5c8bb6b4a1415b1f4227b9337a5c574b5c4d3653ab4783397",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/micro_regs_es_epl_v21_educ.do",
+    "size_bytes": 10402,
+    "sha256": "7c522aa0de89d630aec7ca682df10d38f98b6bb9b1566e4f72a0845a09c3c49a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/micro_regs_es_epl_v21_lowwage.do",
+    "size_bytes": 12810,
+    "sha256": "0523b557a59c84785f88cb47edbc7bb70e732d8aa8cd6ae205871e4423b4803c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/micro_regs_es_epl_v21_lowwagewk.do",
+    "size_bytes": 11457,
+    "sha256": "b5f2da6b0bafed5856f251bd56c275116c8b5edd7a17ca0ae995d210ad7e3650",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/micro_regs_es_epl_v21_lowwagewk_testdiff.do",
+    "size_bytes": 3193,
+    "sha256": "8b54377bd3749515935d3bc2da723f1850eaedad8cfdeedd63bb38d462df45d6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/micro_regs_es_epl_v21_lowwageyr.do",
+    "size_bytes": 11312,
+    "sha256": "7d5eab7baee7969f5c3da9d6961409345c8bc310b0aefdabd1b58465ff401618",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/micro_regs_es_epl_v21_minwage.do",
+    "size_bytes": 11442,
+    "sha256": "bc0dfe3cd67882943a17c60a77e039502fa9600352130564d7eb3aa8a14a4392",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/micro_regs_es_epl_v21_morewcb.do",
+    "size_bytes": 9092,
+    "sha256": "2b9a19ba7cef0f44a536fc070b31e035c94f3dcb24eada52fd53f12b5a6ba53c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/micro_regs_es_gap_v21.do",
+    "size_bytes": 19822,
+    "sha256": "d0c693d6c5030a029e193f5e92a9e9542e4e98a1db51d48acf326ebc2ba065ab",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/micro_regs_es_gap_v21_bayesboot.do",
+    "size_bytes": 11528,
+    "sha256": "7dd9a8132adb0f7b3e8ee2c4f187259432e32ff7fe8f00bfe6363e82df87a795",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/micro_regs_es_gap_v21_cohort.do",
+    "size_bytes": 12335,
+    "sha256": "712ec86ad8434764c67df13179158fbd411c6f9cce08c8b8a580ce083a3c5299",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/micro_regs_es_gap_v21_educ.do",
+    "size_bytes": 12237,
+    "sha256": "24367dcca0e3e0b1446f017135448b2dddbf83c8c3837e035fce939de02a5025",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/micro_regs_es_gap_v21_instruments.do",
+    "size_bytes": 13359,
+    "sha256": "db7a0d4076b9b7ac35bd54077bb45f8dd00f73051c23a5376951faddfa8058a0",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/micro_regs_es_gap_v21_lowwage.do",
+    "size_bytes": 13839,
+    "sha256": "1cefe619e13d6232f8d9288d891b2cd455a1fa863ba1e9bab6aef6a7a643341c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/micro_regs_es_gap_v21_lowwagewk.do",
+    "size_bytes": 12280,
+    "sha256": "0f09b197aa2d18f323b523f06978f477d88e7515fd0df1006c32015dd5d7b843",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/micro_regs_es_gap_v21_lowwagewk_testdiff.do",
+    "size_bytes": 3138,
+    "sha256": "9d97ff37bbfe1c8be2f486856324b316e630a7cfa5186126b456f11d50665925",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/micro_regs_es_gap_v21_lowwageyr.do",
+    "size_bytes": 12254,
+    "sha256": "05d6b25620ab0c04421d840c8004dbb59a0b8f113207f11ab19f2c1a67b2762e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/micro_regs_es_gap_v21_minwage.do",
+    "size_bytes": 11129,
+    "sha256": "b41e92391c62f86f962c32747afab5519ba2a72598147caddd193360cefa8efa",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/micro_regs_es_gap_v21_wagelevelpooled.do",
+    "size_bytes": 14603,
+    "sha256": "e087a3189cf4f7e3f6597abbbc255f5bbdd085fe8123076813dad0e2c07e1e1a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/obs_count_v2.do",
+    "size_bytes": 1030,
+    "sha256": "66a73ee815b5b2ae9bad199b359e95d925acb503067b343ff4d4b0694f21fafe",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/process_1940census_v2.do",
+    "size_bytes": 11907,
+    "sha256": "0473d15fa5e598dd7bb704a3c3bba14d003b3f011d94b0df33c2f9d833879018",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/process_1950census_v4.do",
+    "size_bytes": 118680,
+    "sha256": "477c581b7a963dc29eccc2a576c3148c3eeb6217ef623463b78c4bf9843a021d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/process_1960census_v12.do",
+    "size_bytes": 119824,
+    "sha256": "107c1d313bb264c7eb449e7ee3f3ee5004122eba5ac6cf283eb6c243f4c44a54",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/process_1970census_v11.do",
+    "size_bytes": 111995,
+    "sha256": "9a40269221cb9c89c25b023a70254a59bd5574de14540c3e042d4bed158ddd0d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/process_cpi_u_v7.do",
+    "size_bytes": 884,
+    "sha256": "062f6091c6b1b0221725279359f72531e6ab0f93751017ce005454fdbc47ced2",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/process_cps6275_v12.do",
+    "size_bytes": 128758,
+    "sha256": "db8e2d49cb44d5b2ba2f53c8ea368c567fcb01801a309fb9c483fb8f0b74138d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/process_cps8020_v1.do",
+    "size_bytes": 109826,
+    "sha256": "243cdf0799ec1676f2bae45cf62b8b73078a63b0587335013944354aa9d4e301",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/rifreg_epl_pooled_v13.do",
+    "size_bytes": 11267,
+    "sha256": "a8dfc13d83f4014eb1f95c09553aec8cf6b36d880f8ce0c2ade979e8cf3b4958",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/rifreg_pooled_v13.do",
+    "size_bytes": 17051,
+    "sha256": "1859e6fd3cec70997ad8ccd4b4b0203809f34d0b970626bd5f3fdfeeaef219af",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/summary_stats_v5.do",
+    "size_bytes": 14378,
+    "sha256": "2587c5f8aad1a552292555364f6a924b3ca4d3a0d9f7dfcb78a45b20725a126d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/table_epl_v10.do",
+    "size_bytes": 15684,
+    "sha256": "4d22b587e898eceb3eda44636d413004f2be017c7474fc7e8a7195a41f0120fe",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/table_es_results_v4.do",
+    "size_bytes": 6917,
+    "sha256": "35f65609646eef8f7de512d2c71ac1e5368f6afa65614d3370a343a6b7b4c6e9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/table_gap_v11.do",
+    "size_bytes": 18230,
+    "sha256": "c3e6fc7afd31ff42ee2ad3032e02c2bf4e8598ab2ef80dc18d6772a45e6d5d42",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/table_hetero_epl_v11.do",
+    "size_bytes": 24235,
+    "sha256": "77f8959dbc0f3a9e36c1fbe264acb5a1648037024ff6671e29aebf228b4abda4",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/table_hetero_gap_v13.do",
+    "size_bytes": 16646,
+    "sha256": "18543a13dac0a9141e2d5be660a30ea6badb88c28d1d099d327e892d9b9d9a16",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/table_hetero_law_v11.do",
+    "size_bytes": 7398,
+    "sha256": "e5a39efb09bab6325a5174bb9eda669282ff570f4d9bcff2631ea557204e7e4a",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/code/table_hetero_law_v9_testDDDD.do",
+    "size_bytes": 5465,
+    "sha256": "802bc76c272bfeec6289e433c9081b23f5fa62360e56db22a909cea6426ed006",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "replication/data/Appendix Table 3 Replication Data.xlsx",
+    "size_bytes": 10641,
+    "sha256": "5bcf50b052c914f7399e17fc15c5ad9c8a469494a7b0a524ae8ba2f7e6830d01",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication/data/cps_00025.dat",
+    "size_bytes": 1365504777,
+    "sha256": "409d35b1aeee6f66e086279a54b1cf0da55f9a61ba5123b3653dfcfa2613da07",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication/data/cps_00035.dat",
+    "size_bytes": 390328853,
+    "sha256": "dab128c807982d8f092dca69ccb3e5da7147aa45a8b42d4c4ecb382459099cc4",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication/data/epa_state_year.xlsx",
+    "size_bytes": 8826,
+    "sha256": "54647c862fd6f6602f0f253397b071df4eace856a0db286de03aa0449062807e",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication/data/OWS_Data.xlsx",
+    "size_bytes": 2049193,
+    "sha256": "8074bba17bd2960ca8f0722a2c701bb88123ebf4aa70536b7e6d251883278b6e",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication/data/s_22mr22.dbf",
+    "size_bytes": 4147,
+    "sha256": "c6949284b625f16b9625853329e49a5bd799667997d60162bf8b198ea8ad8293",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication/data/s_22mr22.shp",
+    "size_bytes": 31423788,
+    "sha256": "3281f55885da0c1443df4e54d7cc222e4e9bf5ef97221e7d61c8ba70ef66ec84",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication/data/SeriesReport-20221003131452_64100f.xlsx",
+    "size_bytes": 17575,
+    "sha256": "01ab76a76f133e93224cf4a3733d6439fb432a80b48205c5132127ced70d7dad",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "replication/data/usa_00047.dat",
+    "size_bytes": 669903135,
+    "sha256": "2ab5c416e50721a1c1f2f9281ac5d0586712adbe137b8cab9a6d2a0117dcc77e",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication/data/usa_00056.dat",
+    "size_bytes": 1282081658,
+    "sha256": "69a82aa28d0473f1ce1ca93249fcd2adf8f401dc9e6c177d68e7647ab9087c34",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication/data/usa_00058.dat",
+    "size_bytes": 313318274,
+    "sha256": "86e4f2e4317c9330a277ed1315b5f6e60f00c2e7943bb1a1f146ae46f43029bb",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "replication/data/usa_00361.dta",
+    "size_bytes": 6557942510,
+    "sha256": "0dbdd13557d3280e1e55496de9c7879216417bea7375d1bd0310063418a16360",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "replication/README.docx",
+    "size_bytes": 19906,
+    "sha256": "00ae23413f0a06c1a28da0c988de797c1cfde1ee6d41666817ec6a6982e408a9",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "replication/README.pdf",
+    "size_bytes": 94184,
+    "sha256": "5639379f5e8e13336d39bf812109fa35f5feabc66aa6a9fc42f6ffdeecd8e80f",
+    "role": "documentation",
+    "language": null
+  }
+]

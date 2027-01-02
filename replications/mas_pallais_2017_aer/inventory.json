@@ -1,0 +1,149 @@
+[
+  {
+    "relative_path": "LICENSE.txt",
+    "size_bytes": 14974,
+    "sha256": "6c19b985df9a314510d9663ba83c5b70051e6c161e041a9c637ec200972677c6",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "VAWA_replication/1_main_tables.do",
+    "size_bytes": 21689,
+    "sha256": "6b105392d7a88fb8d14eeb0f9b2e6b70df966c8c35a7285003948ebff1b80f33",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "VAWA_replication/2_figures.do",
+    "size_bytes": 19667,
+    "sha256": "79f399138bf6402c77bbe218d53e516a7ef50cadc580a55b09935976dcedfe85",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "VAWA_replication/breakpoint_program.do",
+    "size_bytes": 2192,
+    "sha256": "30a7c966229fd3a61b11772bd941f2175be0ba7e950a633f9a5019c9b4314822",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "VAWA_replication/cps_march2016.dta",
+    "size_bytes": 1942500,
+    "sha256": "83d465269c87b63c8f275208c5b59c14445144141f30defb7b68cf4ba8d43d8f",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "VAWA_replication/cps_wss.dta",
+    "size_bytes": 5014231,
+    "sha256": "5f5a8f7444df698369de64e1f2aec7fb4cf8e3e0b20706eec54d4ae9824bbee5",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "VAWA_replication/experiment_age.dta",
+    "size_bytes": 40466,
+    "sha256": "14313f9c90cfffd4faef162d85de1459f393c586ce0df4da881e9d36a359ebd3",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "VAWA_replication/experiment_education.dta",
+    "size_bytes": 53902,
+    "sha256": "7636dae07fa7414266e3c9463f9c2168c886da2256232d39caa38f65f3bc3434",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "VAWA_replication/experiment_employmentstatus.dta",
+    "size_bytes": 42942,
+    "sha256": "6c008f4a54e8d0ee2ee88f0cc813df20c581f1a3e324ef42d4bf88eb1b24026f",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "VAWA_replication/experiment_race.dta",
+    "size_bytes": 50846,
+    "sha256": "1fe50f39f02ac2548e60f72a0dbdfda1dd38304d0c690b90657162f2b0eef264",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "VAWA_replication/experimentdata.dta",
+    "size_bytes": 208216,
+    "sha256": "c6f1f1c433e80370ebd55efa8e862c32d334f008128feadcabc1c8b2d74fe425",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "VAWA_replication/gph/fig1.pdf",
+    "size_bytes": 67979,
+    "sha256": "41be14d466feb681544a1f1ac0c87e6a9d8281c718caf63c50f8d6ae102ab44f",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "VAWA_replication/gph/fig2.pdf",
+    "size_bytes": 66176,
+    "sha256": "228231b901223ef4e8c5efed0921f2620238a82f8390a656b1eef8fa379872f2",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "VAWA_replication/gph/fig3.pdf",
+    "size_bytes": 65102,
+    "sha256": "22f7f08701b6915c2fe1c8d955cc108de50aff0d957bed9ff8d386280c7e3ef2",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "VAWA_replication/gph/fig4.pdf",
+    "size_bytes": 66174,
+    "sha256": "2fb8925805eff8ef94ef73d8875cb0e59b5eafc4a6c6a7b2e9c1ac84638d747e",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "VAWA_replication/gph/fig5.pdf",
+    "size_bytes": 66307,
+    "sha256": "f59f7e614483a838ad10f7f32e31cfaeb33b4cd45656898c929ee1f219ae3ac7",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "VAWA_replication/mle_programs.do",
+    "size_bytes": 3631,
+    "sha256": "87ab0177744f78970e0d5acf4d29f7cf37d8ec8ca5bf9c482a6ad7956e91350c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "VAWA_replication/readme.docx",
+    "size_bytes": 13720,
+    "sha256": "93595eea80132c9dd05a41907f345a149c95926afb2f464fcd7876f1d3450c66",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "VAWA_replication/survey_wave1.dta",
+    "size_bytes": 273034,
+    "sha256": "9c0425b94467cae0f17310d59acb2524ee3b327fdbe640921872b01abcf641fd",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "VAWA_replication/survey_wave2.dta",
+    "size_bytes": 59587,
+    "sha256": "070f7f56058a4c49511d063be1a37dc1c8c8c49ebdb3711319714c39a73c810c",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "VAWA_replication/treatment_codes.xlsx",
+    "size_bytes": 9854,
+    "sha256": "774219a725800b7eb44e4920dc0f2800e00c65b7d98c93ab1103d0720d9d29b3",
+    "role": "data_tabular",
+    "language": null
+  }
+]

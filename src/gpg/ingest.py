@@ -7,6 +7,7 @@ import json
 import os
 import re
 import shutil
+import subprocess
 import tarfile
 import zipfile
 from datetime import UTC, datetime
@@ -16,7 +17,7 @@ from urllib.parse import quote
 import httpx
 
 from gpg.config import get_settings
-from gpg.paths import DATA_DIR, INBOX_DIR, REPLICATIONS_DIR
+from gpg.paths import DATA_DIR, INBOX_DIR, REPLICATIONS_DIR, study_upstream_dir
 from gpg.schema import (
     FileInventoryEntry,
     ManualRetrievalItem,
@@ -158,6 +159,41 @@ def _safe_extract_tar(archive_path: Path, dest_dir: Path) -> None:
             if member.issym() or member.islnk():
                 continue
             tf.extract(member, dest_dir, filter="data")
+
+
+def _safe_extract_7z(archive_path: Path, dest_dir: Path) -> None:
+    """Extract a .7z archive using system libarchive tar."""
+    dest_dir.mkdir(parents=True, exist_ok=True)
+    proc = subprocess.run(
+        ["tar", "-xf", str(archive_path), "-C", str(dest_dir)],
+        check=False,
+        capture_output=True,
+        text=True,
+    )
+    if proc.returncode != 0:
+        raise RuntimeError(f"Failed to extract 7z archive {archive_path.name}: {proc.stderr}")
+    for nested_zip in list(dest_dir.rglob("*.zip")):
+        nested_target = nested_zip.with_suffix("")
+        if not nested_target.exists():
+            try:
+                nested_target.mkdir(parents=True, exist_ok=True)
+                _safe_extract_zip(nested_zip, nested_target)
+            except Exception:
+                pass
+
+
+def unpack_archive_file(dest_arc: Path, extracted_dir: Path) -> None:
+    """Unpack a single archive (.zip, .tar*, .7z) or copy a plain file into extracted_dir."""
+    lower_name = dest_arc.name.lower()
+    if lower_name.endswith(".zip") and zipfile.is_zipfile(dest_arc):
+        _safe_extract_zip(dest_arc, extracted_dir)
+    elif lower_name.endswith((".tar.gz", ".tgz", ".tar", ".tar.bz2", ".tar.xz")):
+        _safe_extract_tar(dest_arc, extracted_dir)
+    elif lower_name.endswith(".7z"):
+        _safe_extract_7z(dest_arc, extracted_dir)
+    else:
+        extracted_dir.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(dest_arc, extracted_dir / dest_arc.name)
 
 
 def build_inventory(extracted_dir: Path) -> list[FileInventoryEntry]:
@@ -318,12 +354,13 @@ def ingest_files_into_study(
     if manifest_path.exists() and not overwrite:
         return PackageManifest.model_validate_json(manifest_path.read_text(encoding="utf-8"))
 
-    archive_dir = study_dir / "upstream" / "archive"
-    extracted_dir = study_dir / "upstream" / "extracted"
+    up_dir = study_upstream_dir(sid)
+    archive_dir = up_dir / "archive"
+    extracted_dir = up_dir / "extracted"
     harness_dir = study_dir / "harness"
-    if overwrite and (study_dir / "upstream").exists():
-        shutil.rmtree(study_dir / "upstream")
-    for d in (archive_dir, extracted_dir, harness_dir):
+    if overwrite and up_dir.exists():
+        shutil.rmtree(up_dir)
+    for d in (study_dir, archive_dir, extracted_dir, harness_dir):
         d.mkdir(parents=True, exist_ok=True)
 
     archive_names: list[str] = []
@@ -335,14 +372,7 @@ def ingest_files_into_study(
             shutil.copy2(src, dest_arc)
         archive_names.append(dest_arc.name)
         archive_hashes[dest_arc.name] = sha256_file(dest_arc)
-
-        lower_name = dest_arc.name.lower()
-        if lower_name.endswith(".zip") and zipfile.is_zipfile(dest_arc):
-            _safe_extract_zip(dest_arc, extracted_dir)
-        elif lower_name.endswith((".tar.gz", ".tgz", ".tar", ".tar.bz2", ".tar.xz")):
-            _safe_extract_tar(dest_arc, extracted_dir)
-        else:
-            shutil.copy2(dest_arc, extracted_dir / dest_arc.name)
+        unpack_archive_file(dest_arc, extracted_dir)
 
     entries = build_inventory(extracted_dir)
     languages = sorted({e.language for e in entries if e.language})
@@ -475,7 +505,7 @@ def fetch_url_package(
     if manifest_path.exists() and not overwrite:
         return PackageManifest.model_validate_json(manifest_path.read_text(encoding="utf-8"))
 
-    tmp_dir = REPLICATIONS_DIR / sid / "upstream" / "archive"
+    tmp_dir = study_upstream_dir(sid) / "archive"
     tmp_dir.mkdir(parents=True, exist_ok=True)
     inferred_name = filename or Path(url.split("?")[0]).name or f"{sid}.zip"
     dest = tmp_dir / inferred_name
@@ -571,7 +601,7 @@ def fetch_dataverse_package(
         if not open_files:
             raise GatedArchiveError(f"All {len(restricted)} files in {pid} are marked restricted.")
 
-        tmp_dir = REPLICATIONS_DIR / sid / "upstream" / "archive"
+        tmp_dir = study_upstream_dir(sid) / "archive"
         tmp_dir.mkdir(parents=True, exist_ok=True)
         downloaded: list[Path] = []
         budget_bytes = max_mb * 1024 * 1024
@@ -669,7 +699,7 @@ def fetch_zenodo_package(
         if not files:
             raise GatedArchiveError(f"Zenodo record {rid} has no publicly accessible files.")
 
-        tmp_dir = REPLICATIONS_DIR / sid / "upstream" / "archive"
+        tmp_dir = study_upstream_dir(sid) / "archive"
         tmp_dir.mkdir(parents=True, exist_ok=True)
         downloaded: list[Path] = []
         budget_bytes = max_mb * 1024 * 1024
@@ -742,7 +772,7 @@ def fetch_github_package(
         gh_title = title or info.get("description") or clean_repo
         zip_url = f"https://codeload.github.com/{clean_repo}/zip/refs/heads/{default_branch}"
 
-        tmp_dir = REPLICATIONS_DIR / sid / "upstream" / "archive"
+        tmp_dir = study_upstream_dir(sid) / "archive"
         tmp_dir.mkdir(parents=True, exist_ok=True)
         dest = tmp_dir / f"{clean_repo.replace('/', '_')}_{default_branch}.zip"
         _download_stream_to_file(client, zip_url, dest, max_mb * 1024 * 1024)
@@ -766,9 +796,9 @@ def fetch_github_package(
 def match_inbox_file_to_queue(
     file_path: Path, queue: list[ManualRetrievalItem]
 ) -> ManualRetrievalItem | None:
-    """Match a browser-downloaded file in inbox/ against ManualRetrievalItem entries."""
+    """Match a browser-downloaded file or study subfolder in inbox/ against ManualRetrievalItem entries."""
     fname = file_path.name.lower()
-    stem = re.sub(r"\.(zip|tar\.gz|tgz|tar|parquet|csv\.gz|csv|dta|dat\.gz)$", "", fname)
+    stem = re.sub(r"\.(zip|7z|tar\.gz|tgz|tar|parquet|csv\.gz|csv|dta|dat\.gz)$", "", fname)
     stem_slug = slugify_id(stem) if re.search(r"[a-z0-9]", stem) else ""
 
     # 1. Exact target_inbox_filename match
@@ -806,6 +836,23 @@ def match_inbox_file_to_queue(
                 stem_slug == item.dataset_id or stem_slug.startswith(item.dataset_id)
             ):
                 return item
+
+        # 5. Author-initials + year (+ optional venue) folder/file match (e.g. BHS-2024-QJE, CPH-2023-econometrica)
+        toks = stem_slug.split("_")
+        yr_tok = next((t for t in toks if re.fullmatch(r"(19|20)\d{2}", t)), None)
+        init_tok = toks[0] if toks and toks[0].isalpha() and 2 <= len(toks[0]) <= 5 else ""
+        if init_tok and yr_tok:
+            for item in queue:
+                if not item.study_id or yr_tok not in item.study_id:
+                    continue
+                sid_words = [
+                    w
+                    for w in item.study_id.split("_")
+                    if w.isalpha() and w not in {"et", "al", "etal"}
+                ]
+                initials = "".join(w[0] for w in sid_words[: len(init_tok)])
+                if initials == init_tok:
+                    return item
     return None
 
 
@@ -815,39 +862,66 @@ def ingest_inbox_files(
     inbox_dir: Path | None = None,
     raw_data_dir: Path | None = None,
     overwrite: bool = False,
+    clean_inbox: bool = True,
 ) -> dict[str, object]:
-    """Scan inbox/ for manually retrieved packages and public microdata extracts and ingest them."""
+    """Scan inbox/ for manually retrieved packages, study folders, and microdata extracts."""
     ibox = inbox_dir or INBOX_DIR
     rdir = raw_data_dir or (DATA_DIR / "raw")
     ibox.mkdir(parents=True, exist_ok=True)
 
     skip_names = {".gitkeep", "readme.md", ".ds_store", "thumbs.db"}
-    candidates = [
+    file_candidates = [
         p
         for p in sorted(ibox.iterdir())
         if p.is_file()
         and p.name.lower() not in skip_names
         and not p.name.lower().endswith((".crdownload", ".part", ".tmp"))
     ]
+    dir_candidates = [
+        p for p in sorted(ibox.iterdir()) if p.is_dir() and not p.name.startswith(".")
+    ]
 
     ingested_packages: list[dict[str, object]] = []
     ingested_datasets: list[dict[str, object]] = []
+    empty_dirs: list[str] = []
     unmatched: list[str] = []
 
-    for fpath in candidates:
-        matched = match_inbox_file_to_queue(fpath, queue)
+    work_units: list[tuple[str, Path, list[Path]]] = [(f.name, f, [f]) for f in file_candidates]
+    for dpath in dir_candidates:
+        sub_files = [
+            f
+            for f in sorted(dpath.rglob("*"))
+            if f.is_file()
+            and f.name.lower() not in {".ds_store", "thumbs.db"}
+            and not f.name.lower().endswith((".crdownload", ".part", ".tmp"))
+        ]
+        if not sub_files:
+            empty_dirs.append(dpath.name)
+            continue
+        work_units.append((dpath.name, dpath, sub_files))
+
+    for label, match_target, src_files in work_units:
+        matched = match_inbox_file_to_queue(match_target, queue)
         if matched is None:
-            unmatched.append(fpath.name)
+            for sf in src_files:
+                matched = match_inbox_file_to_queue(sf, queue)
+                if matched is not None:
+                    break
+        if matched is None:
+            unmatched.append(label)
             continue
 
         if matched.kind == "dataset" and matched.dataset_id:
             ds_dir = rdir / matched.dataset_id
             ds_dir.mkdir(parents=True, exist_ok=True)
-            dest = ds_dir / fpath.name
-            if fpath.resolve() != dest.resolve():
-                shutil.copy2(fpath, dest)
-            if dest.name.lower().endswith(".zip") and zipfile.is_zipfile(dest):
-                _safe_extract_zip(dest, ds_dir)
+            for fpath in src_files:
+                dest = ds_dir / fpath.name
+                if fpath.resolve() != dest.resolve():
+                    shutil.copy2(fpath, dest)
+                if dest.name.lower().endswith(".zip") and zipfile.is_zipfile(dest):
+                    _safe_extract_zip(dest, ds_dir)
+                elif dest.name.lower().endswith(".7z"):
+                    _safe_extract_7z(dest, ds_dir)
             ds_files = [
                 p.name
                 for p in sorted(ds_dir.rglob("*"))
@@ -872,14 +946,19 @@ def ingest_inbox_files(
             ingested_datasets.append(
                 {
                     "dataset_id": matched.dataset_id,
-                    "inbox_file": fpath.name,
+                    "inbox_item": label,
                     "files_staged": len(ds_files),
                 }
             )
+            if clean_inbox:
+                if match_target.is_dir():
+                    shutil.rmtree(match_target, ignore_errors=True)
+                else:
+                    match_target.unlink(missing_ok=True)
         elif matched.study_id:
             man = ingest_files_into_study(
                 study_id=matched.study_id,
-                source_files=[fpath],
+                source_files=src_files,
                 title=matched.title,
                 archive_source=matched.source_portal,
                 archive_url=matched.url,
@@ -889,18 +968,25 @@ def ingest_inbox_files(
             ingested_packages.append(
                 {
                     "study_id": man.study_id,
-                    "inbox_file": fpath.name,
+                    "inbox_item": label,
                     "replication_tier": man.replication_tier,
                     "total_files": man.total_files,
                     "total_bytes": man.total_bytes,
+                    "languages": man.languages,
                 }
             )
+            if clean_inbox:
+                if match_target.is_dir():
+                    shutil.rmtree(match_target, ignore_errors=True)
+                else:
+                    match_target.unlink(missing_ok=True)
         else:
-            unmatched.append(fpath.name)
+            unmatched.append(label)
 
     return {
-        "scanned": len(candidates),
+        "scanned": len(work_units),
         "ingested_packages": ingested_packages,
         "ingested_datasets": ingested_datasets,
+        "empty_directories": empty_dirs,
         "unmatched_files": unmatched,
     }

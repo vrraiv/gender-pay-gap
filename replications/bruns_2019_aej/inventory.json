@@ -1,0 +1,198 @@
+[
+  {
+    "relative_path": "ado/grouping2.ado",
+    "size_bytes": 1405,
+    "sha256": "1b987d109902cebfee165512ca6b697be3a7fb863742e525ddc144facb657611",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/MANUFACTURING.ado",
+    "size_bytes": 10196,
+    "sha256": "0b98435d7928b5311fad9c092afdd636f6a07d5ff7bca44ad19a89158f3d3d20",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "ado/x_ols.ado",
+    "size_bytes": 9904,
+    "sha256": "1b2bd0eb6c07724ed14bed4bbabc13e82ccfd61b0e14787139daa3ce60f357ff",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "dofile/01_extract_iab_ep.do",
+    "size_bytes": 59294,
+    "sha256": "9c630befdbcdce503f96e623922262f847a6c9cb4cc7fbbafe69b0d46c926ae6",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "dofile/02_merge_and_clean_iab_ep.do",
+    "size_bytes": 20664,
+    "sha256": "a1238cfaca94bcf07bd056cf1fcadaebcbb36be490aec3dc43e92b47471235ec",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "dofile/03_prepare_ieb.do",
+    "size_bytes": 14549,
+    "sha256": "64e7c4afec81c080f98544c0b2e3b026d9956e99ad74918bef2cd756e10300c8",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "dofile/04_impute_education.do",
+    "size_bytes": 9386,
+    "sha256": "daa69db0e01107d1911db62ac29dd16293ec19b2027057e23c07992d4337ccb3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "dofile/05_addvars.do",
+    "size_bytes": 4839,
+    "sha256": "202144678a1458d3965d46a36e60a4089b3b5331df6cc2d415d0ba9224268517",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "dofile/06_impute_wages.do",
+    "size_bytes": 2690,
+    "sha256": "8ed275cefd57928bfbeb67b99528d07eb7e6868be36849736ae07a2791912c3f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "dofile/07_akm_build.do",
+    "size_bytes": 10105,
+    "sha256": "72a623cf09728b14cb099ee6e60291ce099a8a6f105f5a025af9f8b8918eb360",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "dofile/08_estimate_akms.do",
+    "size_bytes": 13067,
+    "sha256": "221b13f722d002381fd2dd43cd42bdbad4595795693e974e365cb20f1174f68c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "dofile/09_descriptives.do",
+    "size_bytes": 20340,
+    "sha256": "13d0b3e8549dea63cf744c6620450a4c36a7e5f551ce40fa00b186744981e913",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "dofile/10_stylised_facts.do",
+    "size_bytes": 18759,
+    "sha256": "103bf0be0c26fa904b96c7ae2ab07c1e2f99c010388cb64deb3da23fe6310115",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "dofile/11_eventstudy.do",
+    "size_bytes": 28574,
+    "sha256": "102ef6f512b162274b11d76a10f46ef5e3ec632b286fb573c749257707effcbe",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "dofile/12_binning_fe.do",
+    "size_bytes": 6992,
+    "sha256": "63c5d2d5198040a1ef4a5d13cff679cfce7a06652d488c8af007a9ef25c11305",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "dofile/13_gridsearch.do",
+    "size_bytes": 11586,
+    "sha256": "c5dcd74e7c519956ee2d13f913b35482ff60bda064135069bd5ec3bf217c44b9",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "dofile/14_decompositions.do",
+    "size_bytes": 13373,
+    "sha256": "5f59f1615b33d441fd17e801604b10b4a51746e479100a01ba6d651b15aa4bf1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "dofile/15_dfl_wagegaps.do",
+    "size_bytes": 6434,
+    "sha256": "eab36c85c1e8da723b4989b299a79f0d3243b2aae0a04d9c946a5b9715fc210b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "dofile/16_stayermodels.do",
+    "size_bytes": 26533,
+    "sha256": "6ccaa7709a484f52127e7e20c110a64e030aac459a71b61fbf450989b49abdb4",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "dofile/17_rentsharing_models.do",
+    "size_bytes": 4360,
+    "sha256": "170c3cc5eca535cd9b25f6f8c0f7d5344d5d57badcfd3fc8b3b93a0a31ddbd12",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "dofile/18_unions_rentsharing.do",
+    "size_bytes": 15679,
+    "sha256": "82c1aba753b68c04e39e8981601a3d78c2f19d58e9dfce314901db5cb1e55692",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "dofile/20_akms_lowhigh.do",
+    "size_bytes": 11000,
+    "sha256": "c0036928e03b4f6fff9fd831d89eee11009b0b99ec57880de2ba77c5a8519316",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "dofile/21_identify_childbirth.do",
+    "size_bytes": 8667,
+    "sha256": "99510c4c07365ded293b2bc0f7f2637bf98a7f9c48121234a18181e7c0d2f506",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "dofile/22_analyse_childbirth.do",
+    "size_bytes": 139676,
+    "sha256": "ff57ac15cd3e5839585a61966497d60650efee41b2b878b833cb278649423f5f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "dofile/23_gelbach.do",
+    "size_bytes": 2919,
+    "sha256": "f120aef0cbafad11ece81b2a3e1d18c269dfb7f422c20efb9dfdb4d3a435d68e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "dofile/master.do",
+    "size_bytes": 2568,
+    "sha256": "150f43bd233266a07837fcf8cd3c9f7cae043f43890fa4926b76f3b1bb074d87",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "LICENSE.txt",
+    "size_bytes": 14974,
+    "sha256": "4be714f87410ed8955133a32f160f064fd0d76ba25a3835fb60f35b3b02ebda5",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "ReadMe.pdf",
+    "size_bytes": 106057,
+    "sha256": "bdd868ad2fabc8a60f8e40cf36b30e1cd58e37267b2a957a6f26c28d9c7a62e8",
+    "role": "documentation",
+    "language": null
+  }
+]

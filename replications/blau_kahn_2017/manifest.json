@@ -1,0 +1,28 @@
+{
+  "study_id": "blau_kahn_2017",
+  "title": "Replication data for: The Gender Wage Gap: Extent, Trends, and Explanations [E113913] (Paper DOI: 10.1257/jel.20160995)",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "10.3886/e113913v2",
+  "archive_source": "openICPSR",
+  "archive_url": "https://www.openicpsr.org/openicpsr/project/113913/version/V2/view",
+  "archive_doi": null,
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [],
+  "entrypoint_scripts": [],
+  "detected_dependencies": {},
+  "required_datasets": [],
+  "retrieved_at": "2027-01-02T03:19:49Z",
+  "archive_filenames": [
+    "113913-V2.zip"
+  ],
+  "archive_sha256": {
+    "113913-V2.zip": "ab7a7e8daafb8b8a76c74d5340775472f9e23fb4295c55cad073dd5e3f1df4b8"
+  },
+  "total_files": 9,
+  "total_bytes": 337472065,
+  "notes": ""
+}

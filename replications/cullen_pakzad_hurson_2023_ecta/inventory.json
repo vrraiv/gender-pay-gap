@@ -1,0 +1,373 @@
+[
+  {
+    "relative_path": "ecta200572-sup-0001-onlineappendix.pdf",
+    "size_bytes": 905209,
+    "sha256": "3fa1fc7ec5f6b93ab88526b32952256cba2809d716371e3213a5b61e80c24ca1",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Replication Files/.DS_Store",
+    "size_bytes": 14340,
+    "sha256": "1e11cdaa4101cbf44ef0ddb540af86734abe4041cab37fe03e18e71cd7eea2aa",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Replication Files/build/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Replication Files/build/build_ACS_data.do",
+    "size_bytes": 480,
+    "sha256": "ddfbd3f722af8a3032e47e6ea0f1463da91918c3812b5639134da302d7e5cccc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/build/build_rep_xsection_ACS.do",
+    "size_bytes": 3609,
+    "sha256": "f3293d5e8cd03976c2db644ca5e630afdc0c186c95a1b8c50fcd7ba27a56272f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/build/build_union_dataset.do",
+    "size_bytes": 1205,
+    "sha256": "4cb2e73a380c8562c00db80a4438f954c7773182d9f3e008ff07307f959b8993",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/build/preclean.do",
+    "size_bytes": 2229,
+    "sha256": "caecd48f23c1962cd4847ba8961ba5fff770d17c0b22e34711ceeb6761c4b51b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/figures/.DS_Store",
+    "size_bytes": 8196,
+    "sha256": "4726263cc0e6657c1bb1764bcd0e61ac5c62f870088482586c1ef2fc3bfc426a",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Replication Files/figures/.Rhistory",
+    "size_bytes": 3573,
+    "sha256": "c858e1bb7fddd8c539e9b1ac3c79a1f036e483934f146f969394563124e6dc70",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Replication Files/figures/figure_1_map.do",
+    "size_bytes": 1956,
+    "sha256": "f977db5b1ed920538ea9e7767912adda846d46c00ad2972ace564e3f8381d56b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/figures/figure_2_IWPR.do",
+    "size_bytes": 5369,
+    "sha256": "7c0a3d62900e617efb7e5f7a2271a2633c916138a3f3467e09eb8643001f5b87",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/figures/figure_3a.do",
+    "size_bytes": 982,
+    "sha256": "ea0b263436a411d89e4e49c919ec32c394b2a8b962195b733339ca5be32b577b",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/figures/figure_3b.do",
+    "size_bytes": 987,
+    "sha256": "91eea102127eada4de8a98bd7406322c820b537f1b3ad0578d1e9745477a1fea",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/figures/figure_4.do",
+    "size_bytes": 2198,
+    "sha256": "9d76823ebae3c74afb2e2ca23eb609b0c1b66fa47c49843994c06a780c9bb496",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/figures/figure_5.do",
+    "size_bytes": 1975,
+    "sha256": "ee674b3884130e35c41b0d31ac50c29f7ab8ff094ca87cf54e211c50a0b3927c",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/figures/figure_6_meta.R",
+    "size_bytes": 5417,
+    "sha256": "637547f33f21515eb4e0170e8cceccaa152554d4ca7c9e87617f21cd9ade8d9b",
+    "role": "code_r",
+    "language": "r"
+  },
+  {
+    "relative_path": "Replication Files/figures/figure_A1a_public.do",
+    "size_bytes": 1074,
+    "sha256": "5f4975c13841f4451c2362632ff6e9153c94b8d9b2989f2e21a04599e23214ef",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/figures/figure_A1b_public_emp.do",
+    "size_bytes": 1027,
+    "sha256": "2db3c4083d39161fcd48ffd21437a5cad361d6da5d675a06568fd2037fe2bf9d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/figures/figure_A2_WBRI.do",
+    "size_bytes": 7482,
+    "sha256": "0bf44ab27f91d03a4d7af858273a799b2b327e87c750d08e8229d46aeb491755",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/figures/figure_A3a_educ.do",
+    "size_bytes": 2530,
+    "sha256": "7acff0d5d6b4180d82e46119ad6072c04f8195234b008d1dcc4118943719c1d0",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/figures/figure_A3b_union.do",
+    "size_bytes": 2548,
+    "sha256": "8a961608200275068dc6566dce4acb25c30497e78e7faa558da28fdb4afcc8d4",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/figures/figure_A4a_educ_emp.do",
+    "size_bytes": 1355,
+    "sha256": "cb14346a18eb9a2c66bbe1009ec73bc53d3a3dcfbf8b36507e71e3bb5ed554de",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/figures/figure_A4b_union_emp.do",
+    "size_bytes": 1244,
+    "sha256": "4c892e2c33f8c8859ade8b5638e8e19a48a2774355c90fc7c3df997d4755e2bc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/figures/figure_A5a_gender.do",
+    "size_bytes": 1121,
+    "sha256": "2050435378c0842085da6c99288521454a022452b8fb326d8c84a50fa9998e2d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/figures/figure_A5b_gender_emp.do",
+    "size_bytes": 1108,
+    "sha256": "9a374719242867bc21d5c9f6325557be45de55d6d96bf5496083a24ad8c94843",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/figures/header.do",
+    "size_bytes": 1475,
+    "sha256": "3da29f7efc0921d2cacf2b71c9d53c09c31e0beaba5b3bb6c56365305a04b88d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/figures/make_figures.do",
+    "size_bytes": 3448,
+    "sha256": "69affdd2467531612ef64c302215e7ca60dd9b1225f340c01bd72516f45afc41",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/figures/make_scheme.do",
+    "size_bytes": 1392,
+    "sha256": "d44daedd4b89e5ca2ea27eab6f2df126edbffdc65505706ac4b3792ffd019a4f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/figures/quantile_regressions/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Replication Files/figures/quantile_regressions/assemble_qtile_plots.do",
+    "size_bytes": 2642,
+    "sha256": "5c23b117582c0f8c27b29bb1d90fdca2cb93c97c678700bbd166c7ae488fd100",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/figures/quantile_regressions/execute_es_rif.do",
+    "size_bytes": 1358,
+    "sha256": "591d71c39abf48c2a25878b702670c2b4f0b9524057b961c82f4418301429ddd",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/figures/scheme-transparency.scheme",
+    "size_bytes": 875,
+    "sha256": "98a721a5154bb54971ec25a40b2f9853e2e720947b58e1fcc0c6480de2ed1981",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Replication Files/lib/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Replication Files/lib/compute_sd.ado",
+    "size_bytes": 244,
+    "sha256": "b0f7687660b0602b389e13a434e362ff9fb71f4f3de24d5e3747ad41ae24b7bc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/lib/esplot.ado",
+    "size_bytes": 30408,
+    "sha256": "40c7b9e48868ac478a1f0beb9259ea4d8588ff7b5c5fe19de05ea373f1ddb989",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/lib/prepare_data.ado",
+    "size_bytes": 1038,
+    "sha256": "6249c4f93d2de3b90a0c9e2ddbaa203582e6e2d01d3020929073f07cfa8c498e",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/lib/sun_abraham.ado",
+    "size_bytes": 10628,
+    "sha256": "7251c7ac0a2d4042048328c2f8f22af22befd3239b5338af2869a98b5bde0a4f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/lib/waitfor.ado",
+    "size_bytes": 506,
+    "sha256": "b870068640f66c515286b316f824af2488a24aaf49b79c2465948b4905d69019",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/main.do",
+    "size_bytes": 2193,
+    "sha256": "7044a967d001394b9adfe061cb0201167d978f79d35ca3ed8085b1a717634212",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/raw_data/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "2afbf6a0a9d82196fcfc5edb4dd2e045f453cd3884c65e741456465b8a3157d7",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Replication Files/raw_data/cps_00020.dta",
+    "size_bytes": 234871371,
+    "sha256": "4f6926feea7836110f2311af1879a9ff867c030eb7752dedb1c19fd2b84d1577",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "Replication Files/raw_data/Meta-analysis-numbers pulled-6.1.xlsx",
+    "size_bytes": 12892,
+    "sha256": "6737f2ba07928b1f6b397ea5cae9a30cfbb37c3a56bedb8154272b783f662cfa",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "Replication Files/raw_data/states with transparency laws_12-8-2020.xlsx",
+    "size_bytes": 10686,
+    "sha256": "1fa139cd52a7b5177d48a8a0c4dad594939d09381f80904cae7abffc4c573aa4",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "Replication Files/raw_data/usa_00007.csv",
+    "size_bytes": 610050637,
+    "sha256": "52d00b0dc282975fb7a43a51f7abc81a114dabb97ab0db835144a4221f5a7431",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "Replication Files/README.pdf",
+    "size_bytes": 182205,
+    "sha256": "d32a7c70a260d16bb4bc8f9af6a8f3f7ce2e8ff947345ae2d805adf1dd230b20",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "Replication Files/tables/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "d65165279105ca6773180500688df4bdc69a2c7b771752f0a46ef120b7fd8ec3",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Replication Files/tables/body_tables.do",
+    "size_bytes": 21468,
+    "sha256": "501095b7e37ca2ca8dcc171ad3305a63aeafaeb3ad0b4a59dd5f1dd5580617cd",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/tables/make_tables.do",
+    "size_bytes": 196,
+    "sha256": "6bd2557909ae88793afe77347bb5b1ba93e2450302a5a577568d89a221e08b88",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/tables/table_summary_stats.do",
+    "size_bytes": 4275,
+    "sha256": "c3827c4cd56453d8c1c113d852d1abff553822dd167e4c3b6c71b88d5f61cfcc",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/WBRI/.DS_Store",
+    "size_bytes": 6148,
+    "sha256": "d0848e876068f965bbe2bf4c543a88558f5b853ce4e6d89915b9b9508e99fc13",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Replication Files/WBRI/run_bootstraps.do",
+    "size_bytes": 2706,
+    "sha256": "81c11b0bcabaf424d5a39a7e3bc51ea16132fe0372c7441f8e43372957930a1d",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Replication Files/WBRI/scheme-transparency.scheme",
+    "size_bytes": 875,
+    "sha256": "98a721a5154bb54971ec25a40b2f9853e2e720947b58e1fcc0c6480de2ed1981",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "Replication Files/WBRI/wild_bootstrapRI.do",
+    "size_bytes": 7971,
+    "sha256": "56f064afb1d93d4b47e24c763620a6ddd3c488199662ec6880a4cd9806e0f550",
+    "role": "code_stata",
+    "language": "stata"
+  }
+]

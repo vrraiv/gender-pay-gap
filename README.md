@@ -13,7 +13,7 @@ The table below summarizes the holdings in `catalog/`, `replications/`, `data/`,
 | Empirical and methodological studies | 293 | `catalog/studies.jsonl`, `.csv` | DOI-verified bibliography across six substantive strands (1963–2026) |
 | Specification-level meta-analysis estimates | 2,363 | `catalog/estimates.jsonl`, `.csv` | 1,038 Python/R replicated estimates + 1,325 bounding-box-verified published estimates across 231 studies |
 | Replication packages catalogued | 172 | `catalog/replication_packages.jsonl`, `.csv` | Deposits across openICPSR, Zenodo, Harvard Dataverse, Borealis, OSF, and GitHub |
-| Open replication packages downloaded | 69 | `replications/<study_id>/` | 5,071 inventoried files (9.98 GB local + R2): 31 Tier 1, 11 Tier 2, 26 Tier 3, 1 Tier 4 |
+| Open replication packages downloaded | 77 | `replications/<study_id>/` | 5,323 inventoried files (24.77 GB unpacked, mirrored to R2): 38 Tier 1, 11 Tier 2, 27 Tier 3, 1 Tier 4 |
 | Microdata and benchmark datasets | 93 | `catalog/datasets.jsonl`, `.csv` | 28 open direct, 18 free registration, 19 scientific-use application, 28 restricted RDC |
 | Public microdata mirrored to R2 | 5 series | `r2://gender-pay-gap` (`2.59 GB`) | NBER CPS MORG (1979–2023), Canadian LFS (1976–2017), UK GPG (2017–2025), Child Penalty Atlas, World Bank |
 
@@ -32,10 +32,10 @@ Full causal conditioning-tier tables, 45-cluster specification meta-regressions,
 - [METHODS.md](METHODS.md) sets out the causal bad-control and collider protocol, the four causal conditioning tiers, the Stata-free Python and R execution stack, the public-only data boundary, and the meta-regression models.
 - [REPORTS/WAVE3_META_ANALYSIS.md](REPORTS/WAVE3_META_ANALYSIS.md) presents the Wave 3 provenance-verified expansion and 2,363-estimate meta-analysis results (building on [REPORTS/WAVE2_META_ANALYSIS.md](REPORTS/WAVE2_META_ANALYSIS.md)) and links to all 14 shard audit reports in `REPORTS/shards/`.
 - [DATA.md](DATA.md) catalogues the underlying survey, census, and administrative microdata sources used across the literature, along with their access rules and Cloudflare R2 mirroring.
-- [PHASE_A_SHORTLIST.md](PHASE_A_SHORTLIST.md) prioritizes the 16 highest-leverage browser downloads and two optional IPUMS extracts from the full queue in [MANUAL_RETRIEVAL.md](MANUAL_RETRIEVAL.md).
+- [PHASE_A_SHORTLIST.md](PHASE_A_SHORTLIST.md) prioritizes the 16 highest-return browser downloads and two optional IPUMS extracts from the full queue in [MANUAL_RETRIEVAL.md](MANUAL_RETRIEVAL.md).
 - `catalog/` contains the tracked machine-readable registries (`studies.jsonl`, `estimates.jsonl`, `replication_packages.jsonl`, `datasets.jsonl`, and `manual_retrieval.jsonl`, alongside CSV exports).
-- `replications/<study_id>/` stores each downloaded study's provenance manifest (`manifest.json`), SHA-256 file inventory (`inventory.json`), specification notes (`NOTES.md`), and project-authored replication harness (`harness/`). Upstream archives and unpacked third-party data live locally in gitignored `upstream/` folders and mirror to Cloudflare R2 (`r2://gender-pay-gap`).
-- `src/gpg/` implements the `gpg` command-line package, including Stata `.dta` reading (`pyreadstat`), Blinder-Oaxaca and RIF quantile decompositions (`gpg.stata_tools`), `.do`-file specification extraction (`gpg audit-stata`), public microdata downloaders (`gpg fetch-public-microdata`), and Cloudflare R2 synchronization (`gpg r2-push` and `gpg r2-pull`).
+- `replications/<study_id>/` stores each downloaded study's provenance manifest (`manifest.json`), SHA-256 file inventory (`inventory.json`), specification notes (`NOTES.md`), and project-authored replication harness (`harness/`). Upstream archives, raw microdata, and PDFs mirror to Cloudflare R2 (`r2://gender-pay-gap`) and materialize on demand into the `F:\devstorage\gender-pay-gap` fallback store, keeping the tracked `C:\` working tree lightweight.
+- `src/gpg/` implements the `gpg` command-line package, including Stata `.dta` reading (`pyreadstat`), Blinder-Oaxaca and RIF quantile decompositions (`gpg.stata_tools`), `.do`-file specification extraction (`gpg audit-stata`), public microdata downloaders (`gpg fetch-public-microdata`), and cloud-first R2 materialization and cache eviction (`gpg r2-push`, `gpg r2-pull`, `gpg materialize`, and `gpg evict`).
 
 ## Environment and commands
 
@@ -61,7 +61,8 @@ uv run gpg ingest --study <study_id> --archive inbox/<filename>.zip
 uv run gpg build-catalog
 uv run gpg r2-status
 uv run gpg r2-push
-uv run gpg r2-pull
+uv run gpg materialize --study goldin_2014
+uv run gpg evict --keep-over-mb 500
 ```
 
 ## Licence

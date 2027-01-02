@@ -1,0 +1,35 @@
+{
+  "study_id": "mas_pallais_2017_aer",
+  "title": "Replication data for: Valuing Alternative Work Arrangements [E113162] (Paper DOI: 10.1257/aer.20161500)",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "10.3886/e113162",
+  "archive_source": "openICPSR",
+  "archive_url": "https://www.openicpsr.org/openicpsr/project/113162/version/V1/view",
+  "archive_doi": null,
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "VAWA_replication/1_main_tables.do",
+    "VAWA_replication/2_figures.do",
+    "VAWA_replication/breakpoint_program.do",
+    "VAWA_replication/mle_programs.do"
+  ],
+  "detected_dependencies": {},
+  "required_datasets": [],
+  "retrieved_at": "2027-01-02T03:19:48Z",
+  "archive_filenames": [
+    "113162-V1.zip"
+  ],
+  "archive_sha256": {
+    "113162-V1.zip": "f817538d77d8988632c8d63e182a449364cf2ddef1986d97b049352bc498b118"
+  },
+  "total_files": 21,
+  "total_bytes": 8103189,
+  "notes": ""
+}

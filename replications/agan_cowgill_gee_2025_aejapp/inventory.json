@@ -1,0 +1,128 @@
+[
+  {
+    "relative_path": "AEJReplicationCode -Oct 2024/0_MasterRunFile.do",
+    "size_bytes": 1196,
+    "sha256": "c96c80a26f8f354d679b71046e9d626335313b4661d8011d41f978934af035fb",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AEJReplicationCode -Oct 2024/1_CleanQualtricsData_Public.do",
+    "size_bytes": 44131,
+    "sha256": "4c95f962425f21a26ecf1dfad05e3639e732fbd5635b7e0888dd48951317615f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AEJReplicationCode -Oct 2024/2_CleanPacketData-r1andr2_Public.do",
+    "size_bytes": 1274,
+    "sha256": "2f5ba9a9c65f2e8fe386fc9864f447d229ed9bbf8cb09981a778004f3ee4bd5f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AEJReplicationCode -Oct 2024/3_ImportSubjectData_Public.do",
+    "size_bytes": 5232,
+    "sha256": "d46837d2bbed291b0c2d56ef8580ce5ebfdff8758536599368168bd1d202c257",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AEJReplicationCode -Oct 2024/4_CreateAnalysisData_Public.do",
+    "size_bytes": 33540,
+    "sha256": "f22bbc0de502506836e14a0f048a4e1d9e3f9e261fb998241b6aca693862de89",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AEJReplicationCode -Oct 2024/5_Analysis.do",
+    "size_bytes": 46517,
+    "sha256": "876ff7398b29737182a1c29dc4d4042fbb00eb3d4c0060cc5549d9580cad4a7f",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AEJReplicationCode -Oct 2024/ACG_Analysis_Data.dta",
+    "size_bytes": 5815438,
+    "sha256": "1f03f926ea18d4c4ad65e9015f881acfb6547f0b5319549620551217b4e710ad",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "AEJReplicationCode -Oct 2024/ForDataEditorOnly/0_MasterRunFile_ForDataEditorOnly.do",
+    "size_bytes": 1688,
+    "sha256": "4c26ef64a2a91ac62b1522a48157f7e6ac1166d8e0ed5d03600c233e0b13efa7",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AEJReplicationCode -Oct 2024/ForDataEditorOnly/0A_DeidentifyQualtricsData_ForDataEditorOnly.do",
+    "size_bytes": 6505,
+    "sha256": "949626c4b60d83a92e0df74817d810d169ce157e925095babbf1aaab8188df42",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AEJReplicationCode -Oct 2024/ForDataEditorOnly/0B_ImportUpworkAPIData_ForDataEditorOnly.do",
+    "size_bytes": 1719,
+    "sha256": "648a0e7f1517b82f320563ffc1bc3a23f5935d216f2e4c0178b984231c9f7041",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AEJReplicationCode -Oct 2024/ForDataEditorOnly/0C_DeidentifyDataSubjectData_ForDataEditorOnly.do",
+    "size_bytes": 5463,
+    "sha256": "c689ee21fee18f0d02afad47f73024aec8d33942f0979828f834ad467031b8f1",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AEJReplicationCode -Oct 2024/ForDataEditorOnly/0D_DeidentifyReverseGeocodeData_ForDataEditorOnly.do",
+    "size_bytes": 969,
+    "sha256": "fd84ab37c1843065bcd910cd8e2356cfee544aea54d5b5bdb277d0e8657c41c3",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AEJReplicationCode -Oct 2024/ForDataEditorOnly/0E_PacketData_ForDataEditorOnly.do",
+    "size_bytes": 1091,
+    "sha256": "c07ab476d16a52192590b499c5344e6567d6e6dec9057f2644e7e090f3951270",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "AEJReplicationCode -Oct 2024/InputData/ACG_Qualtrics_Deidentified.dta",
+    "size_bytes": 6137054,
+    "sha256": "0507c858852f1361883ba4d5c3056fe5b23fcbac2f4ad2fc32639b49046b6b69",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "AEJReplicationCode -Oct 2024/InputData/combined-r1-and-r2-packet-data.dta",
+    "size_bytes": 182507,
+    "sha256": "748b1c97959f0369b8dc94a870a369c5cd380306f662c107b7d68ed6ded5e569",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "AEJReplicationCode -Oct 2024/InputData/reverse_geocode_short_Deidentified.dta",
+    "size_bytes": 6955,
+    "sha256": "f9d6572443e0161c9ca36b4b337b8731d30ffdc0a953005e60ade61fe87ff509",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "AEJReplicationCode -Oct 2024/InputData/SalaryHistorySubjects_Upwork_Deidentified.dta",
+    "size_bytes": 1750654,
+    "sha256": "3781ceb84bfbece32c35a13880ca967628753feb2b2a44520f5aeee6c0ce5248",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "AEJReplicationCode -Oct 2024/Salary History Replication File Readme.pdf",
+    "size_bytes": 201420,
+    "sha256": "7665977fdd8620ebaf3698ba09bf0ea5229419d33af5de23c4237a054405c81d",
+    "role": "documentation",
+    "language": null
+  }
+]

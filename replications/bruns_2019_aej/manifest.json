@@ -1,0 +1,37 @@
+{
+  "study_id": "bruns_2019_aej",
+  "title": "Replication data for: Changes in Workplace Heterogeneity and How They Widen the Gender Wage Gap [E113713] (Paper DOI: 10.1257/app.20160664)",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "10.3886/e113713v1",
+  "archive_source": "openICPSR",
+  "archive_url": "https://www.openicpsr.org/openicpsr/project/113713/version/V1/view",
+  "archive_doi": null,
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier3_code_audit_restricted_data",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "dofile/master.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "esttab",
+      "oaxaca"
+    ]
+  },
+  "required_datasets": [],
+  "retrieved_at": "2027-01-02T03:19:48Z",
+  "archive_filenames": [
+    "113713-V1.zip"
+  ],
+  "archive_sha256": {
+    "113713-V1.zip": "26259d47f7742547ddc0962fb11a845f96ea5a2015fddc17e903e2b073dc56bd"
+  },
+  "total_files": 28,
+  "total_bytes": 594590,
+  "notes": ""
+}

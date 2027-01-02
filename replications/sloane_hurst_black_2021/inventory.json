@@ -1,0 +1,72 @@
+[
+  {
+    "relative_path": "bin groups.csv",
+    "size_bytes": 1100,
+    "sha256": "7a0f5bb81b61610864b1eca8154ba11cc88550bc96528427a08f7f6858f1e7d5",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "do replication file sloane hurst black jep.do",
+    "size_bytes": 592171,
+    "sha256": "a74d9f72a30d24ec17fea90614267a7f5c6bbc6ef17dd2247bd473d32a4706db",
+    "role": "code_stata",
+    "language": "stata"
+  },
+  {
+    "relative_path": "Main Figures.xlsx",
+    "size_bytes": 88909,
+    "sha256": "12e61d11aa529fc99f873c241fcf56d9de970ceb304ef64baacc0c77fb7eb34b",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "major_size.dta",
+    "size_bytes": 3827,
+    "sha256": "53aabb79954656d27d05ec0a3c5ce066e5e031b32278ebc82ad777806ecee37c",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "occ2005_occ1990dd.dta",
+    "size_bytes": 3340,
+    "sha256": "f5c125d349df7daee134bde349910166f66cd9b4d185475ed9e2331b15d27392",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "Online Appendix Figures.xlsx",
+    "size_bytes": 100863,
+    "sha256": "bcab198db831806c0cf0d3ad43d9a440bccb026feee849dbda921b108eac51f4",
+    "role": "data_tabular",
+    "language": null
+  },
+  {
+    "relative_path": "Online-Appendix",
+    "size_bytes": 622490,
+    "sha256": "8e944432a2dc074ec43dd0a475a5e4f5d46d47a5a2a8330b8d24682e19d47320",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "READ ME.pdf",
+    "size_bytes": 199283,
+    "sha256": "fd4bc371568c11cc3d7709b3c9d7889a25ac00bf04267d006ed5c0c38df53fe6",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "usa_00147.dat",
+    "size_bytes": 877977375,
+    "sha256": "4cba7bc00f3a10957836bd5e63774238dcea6d063469eae1e981aba8c6db0c3c",
+    "role": "other",
+    "language": null
+  },
+  {
+    "relative_path": "usa_00165.dat",
+    "size_bytes": 2083313430,
+    "sha256": "0fa6e3eb79a0f9324d74c472d74a0f15f7da0941deb99d4f7d4008ead2fec03d",
+    "role": "other",
+    "language": null
+  }
+]

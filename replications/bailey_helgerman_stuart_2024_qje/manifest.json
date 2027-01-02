@@ -1,0 +1,48 @@
+{
+  "study_id": "bailey_helgerman_stuart_2024_qje",
+  "title": "How the 1963 Equal Pay Act and 1964 Civil Rights Act Shaped the Gender Gap in Pay (The Quarterly Journal of Economics, 2024)",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "10.7910/DVN/PIVKHC",
+  "archive_source": "Harvard Dataverse",
+  "archive_url": "https://doi.org/10.7910/DVN/PIVKHC",
+  "archive_doi": null,
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "replication/code/master.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "boottest",
+      "colrspace",
+      "ftools",
+      "ivreghdfe",
+      "oaxaca",
+      "outreg2",
+      "palettes",
+      "reghdfe",
+      "rifhdreg"
+    ]
+  },
+  "required_datasets": [],
+  "retrieved_at": "2027-01-02T03:22:29Z",
+  "archive_filenames": [
+    "README.docx",
+    "README.md",
+    "replication.7z"
+  ],
+  "archive_sha256": {
+    "README.docx": "00ae23413f0a06c1a28da0c988de797c1cfde1ee6d41666817ec6a6982e408a9",
+    "README.md": "70871c6d54ced5362734345ddba3635bd3a54389ffc412f3098d2b2e4c878e68",
+    "replication.7z": "ef1e8549e0c2c62c8203693939e8832d3d40178b61468c1cf58fe0ef93304647"
+  },
+  "total_files": 85,
+  "total_bytes": 10614033306,
+  "notes": ""
+}

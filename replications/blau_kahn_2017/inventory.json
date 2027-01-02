@@ -1,0 +1,65 @@
+[
+  {
+    "relative_path": "20160995_blau_kahn_cps_data_analysis_file_variable_list.pdf",
+    "size_bytes": 125528,
+    "sha256": "5fd079c59107c833f9c091159848dd603016994bf0e659b4a74fba936f291ccd",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "20160995_blau_kahn_jel_cps_table_1.do.txt",
+    "size_bytes": 10886,
+    "sha256": "736c386dade00eb3b20467de78dce578e348a611c9a2ad1063b0063452bfb571",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "20160995_blau_kahn_jel_psid_data_analysis.do.txt",
+    "size_bytes": 16889,
+    "sha256": "cb54598b9bd059971fd9e042b579cdbf6caec3740d40d0a71a2dc0b3ca95b802",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "20160995_Blau_Kahn_online_appendix_Feb_2017.pdf",
+    "size_bytes": 294693,
+    "sha256": "523130690d782d0c2038bb01baa48908bda90bdb1de8b3da9e8660f2f424259f",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "20160995_blau_kahn_psid_regression_file_variable_list.pdf",
+    "size_bytes": 139430,
+    "sha256": "6995e96ad7c34577791f8e0fecb30c30e5cc3eb393502e9f54f2cbf0d9ff6c47",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "20160995_CPS_reg.dta",
+    "size_bytes": 336855599,
+    "sha256": "a47f651217b41bf6ca0b1d1ef3b4787cc04c18af8385acbcc6899c16cd49fca1",
+    "role": "data_stata",
+    "language": null
+  },
+  {
+    "relative_path": "20160995_readme.doc.docx",
+    "size_bytes": 13966,
+    "sha256": "83b8bca2b64f0a4d054d7435e56ebe05703ef441c0fd42d5dcc1e246b9c19c28",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "CHANGES.txt",
+    "size_bytes": 100,
+    "sha256": "33a6a0bc65e045b82fa709b5fca3c116aadd2274e14c2ed5bd6ef82f50e47b73",
+    "role": "documentation",
+    "language": null
+  },
+  {
+    "relative_path": "LICENSE.txt",
+    "size_bytes": 14974,
+    "sha256": "6c19b985df9a314510d9663ba83c5b70051e6c161e041a9c637ec200972677c6",
+    "role": "documentation",
+    "language": null
+  }
+]

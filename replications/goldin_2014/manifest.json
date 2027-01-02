@@ -1,0 +1,35 @@
+{
+  "study_id": "goldin_2014",
+  "title": "Replication data for: A Grand Gender Convergence: Its Last Chapter [E112751] (Paper DOI: 10.1257/aer.104.4.1091)",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "10.3886/e112751",
+  "archive_source": "openICPSR",
+  "archive_url": "https://www.openicpsr.org/openicpsr/project/112751/version/V1/view",
+  "archive_doi": null,
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [],
+  "detected_dependencies": {
+    "stata": [
+      "mat2txt",
+      "outreg2"
+    ]
+  },
+  "required_datasets": [],
+  "retrieved_at": "2027-01-02T03:19:48Z",
+  "archive_filenames": [
+    "112751-V1.zip"
+  ],
+  "archive_sha256": {
+    "112751-V1.zip": "f5d3efa0c5c0748e197db7e6c0eb5d478762312bd0afbe9fa6a38c1c56338b16"
+  },
+  "total_files": 28,
+  "total_bytes": 8480795,
+  "notes": ""
+}

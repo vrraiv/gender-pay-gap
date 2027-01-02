@@ -2,7 +2,12 @@
 
 Which browser-gated packages and public microdata extracts give us the highest analytical return before drafting the flagship collider and meta-analysis synthesis? Clearing all 122 entries in [MANUAL_RETRIEVAL.md](MANUAL_RETRIEVAL.md) is unnecessary because more than eighty of those deposits contain only restricted-register scripts for studies whose published tables are already verified in `catalog/estimates.jsonl`. Instead, the sixteen replication packages and two optional IPUMS extracts below unlock ninety per cent of the remaining empirical value. They close our single unextracted landmark paper – Claudia Goldin's 2014 presidential address – and let us re-estimate flagship datasets directly without their endogenous job-cell, rank, or Heckman controls.
 
-Save any downloaded `.zip` or microdata file directly into `inbox/`. You do not need to rename openICPSR downloads such as `112751-V1.zip` or publisher files such as `17489_Data_and_Programs.zip`; running `uv run gpg ingest-inbox` matches and inventories every file automatically.
+Save any downloaded `.zip` or microdata file directly into `inbox/`. You do not need to rename openICPSR downloads such as `112751-V1.zip` or publisher files such as `17489_Data_and_Programs.zip`; running `uv run gpg ingest-inbox` matches and inventories every file on `F:\devstorage\gender-pay-gap`, mirrors it to Cloudflare R2 (`r2://gender-pay-gap`), and evicts local unpacked caches automatically.
+
+## Retrieval status update (January 1, 2027)
+
+- **Retrieved and ingested (`8` packages):** All six Group 3 openICPSR deposits (`goldin_2014`, `blau_kahn_2017`, `agan_cowgill_gee_2025_aejapp`, `mas_pallais_2017_aer`, `sloane_hurst_black_2021`, and `bruns_2019_aej`) are now ingested alongside `bailey_helgerman_stuart_2024_qje` from Group 1 and `cullen_pakzad_hurson_2023_ecta` from Group 2.
+- **Deferred due to upstream portal restrictions:** Harvard Dataverse currently enforces a `1 KB` limit on bundled `.zip` downloads alongside paused account creation and HTTP 429 API throttling, requiring tedious file-by-file downloads across the remaining Group 1 items. In Group 2, the Econometric Society supplement URL for `kline_walters_2021` and the University of Chicago Press download link for `sarsons_etal_2021` are currently non-functional upstream.
 
 ## Group 1: Harvard Dataverse browser downloads (no account required)
 

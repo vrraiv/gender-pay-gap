@@ -1,0 +1,36 @@
+{
+  "study_id": "sloane_hurst_black_2021",
+  "title": "Sloane, Hurst & Black (2021 JEP) Data and Code for 'College Majors, Occupations, and the Gender Wage Gap'",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "doi": "10.3886/E149061V1",
+  "archive_source": "openICPSR",
+  "archive_url": "https://www.openicpsr.org/openicpsr/project/149061/version/V1/view",
+  "archive_doi": null,
+  "license": null,
+  "retrieval_status": "downloaded",
+  "replication_tier": "tier1_pushbutton",
+  "languages": [
+    "stata"
+  ],
+  "entrypoint_scripts": [
+    "do replication file sloane hurst black jep.do"
+  ],
+  "detected_dependencies": {
+    "stata": [
+      "egenmore"
+    ]
+  },
+  "required_datasets": [],
+  "retrieved_at": "2027-01-02T03:20:00Z",
+  "archive_filenames": [
+    "149061-V1.zip"
+  ],
+  "archive_sha256": {
+    "149061-V1.zip": "33326670d0f3fb872555c6b7c7b0b2cd8d8dc44609fede3a0caa5522dff1c1d8"
+  },
+  "total_files": 10,
+  "total_bytes": 2962902788,
+  "notes": ""
+}

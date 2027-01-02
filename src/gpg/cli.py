@@ -27,7 +27,7 @@ from gpg.ingest import (
     ingest_files_into_study,
     ingest_inbox_files,
 )
-from gpg.paths import CATALOG_DIR, DATA_DIR, REPLICATIONS_DIR, ensure_dirs
+from gpg.paths import CATALOG_DIR, DATA_DIR, REPLICATIONS_DIR, REPO_ROOT, ensure_dirs, store_root
 from gpg.public_data import (
     fetch_nber_cps_morg,
     fetch_uk_gpg_employer_panel,
@@ -43,8 +43,11 @@ from gpg.schema import (
 from gpg.stata_tools import audit_study_stata_scripts
 from gpg.storage import (
     R2NotConfiguredError,
+    evict_local_cache,
     iter_syncable_local_files,
     list_r2_objects,
+    materialize_dataset,
+    materialize_study,
     pull_from_r2,
     push_to_r2,
 )
@@ -189,14 +192,31 @@ def cmd_fetch_public_microdata(
 
 @app.command("r2-status")
 def cmd_r2_status() -> None:
-    """Inspect local syncable archive/microdata counts and Cloudflare R2 bucket status."""
+    """Inspect C:\\ repo footprint, F:\\ fallback store footprint, and Cloudflare R2 cloud status."""
     cfg = get_settings()
     local_items = list(iter_syncable_local_files("all"))
     local_bytes = sum(p.stat().st_size for p, _ in local_items)
+    sroot = store_root()
+    c_repo_bytes = sum(p.stat().st_size for p in REPO_ROOT.iterdir() if p.is_file()) + sum(
+        f.stat().st_size
+        for d in REPO_ROOT.iterdir()
+        if d.is_dir()
+        and not d.is_symlink()
+        and d.name != ".venv"
+        and d.resolve().drive.upper() == "C:"
+        for f in d.rglob("*")
+        if f.is_file() and f.resolve().drive.upper() == "C:"
+    )
+    f_store_bytes = (
+        sum(f.stat().st_size for f in sroot.rglob("*") if f.is_file()) if sroot.exists() else 0
+    )
     info: dict[str, object] = {
         "bucket": cfg.r2.bucket,
         "account_id": cfg.r2.account_id,
         "configured": cfg.r2.configured,
+        "c_repo_non_venv_mb": round(c_repo_bytes / 1048576, 1),
+        "f_store_root": str(sroot),
+        "f_store_mb": round(f_store_bytes / 1048576, 1),
         "local_syncable_files": len(local_items),
         "local_syncable_bytes": local_bytes,
     }
@@ -204,6 +224,7 @@ def cmd_r2_status() -> None:
         remote = list_r2_objects(settings=cfg)
         info["remote_objects"] = len(remote)
         info["remote_bytes"] = sum(remote.values())
+        info["remote_gb"] = round(sum(remote.values()) / (1024**3), 2)
     typer.echo(json.dumps(info, indent=2))
 
 
@@ -446,13 +467,68 @@ def cmd_fetch_queued_dataverse(
 @app.command("ingest-inbox")
 def cmd_ingest_inbox(
     overwrite: bool = typer.Option(False, "--overwrite", help="Overwrite existing study package."),
+    push_and_evict: bool = typer.Option(
+        True,
+        "--push-and-evict/--no-push-and-evict",
+        help="Push newly ingested archives to R2, clean inbox/, and evict unpacked cache.",
+    ),
 ) -> None:
     """Auto-match and ingest all browser-downloaded zips and extracts placed in inbox/."""
     manual = read_jsonl(CATALOG_DIR / "manual_retrieval.jsonl", ManualRetrievalItem)
     summary = ingest_inbox_files(queue=manual, overwrite=overwrite)
     if summary["ingested_packages"] or summary["ingested_datasets"]:
         summary["catalog_rebuilt"] = build_master_catalog()
+        if push_and_evict and get_settings().r2.configured:
+            summary["r2_push"] = push_to_r2(scope="all")
+            summary["cache_evict"] = evict_local_cache(
+                evict_archives=True, keep_archives_over_mb=500
+            )
     typer.echo(json.dumps(summary, indent=2))
+
+
+@app.command("materialize")
+def cmd_materialize(
+    study: str | None = typer.Option(None, "--study", help="Study ID to fetch on-demand from R2."),
+    dataset: str | None = typer.Option(
+        None, "--dataset", help="Dataset ID to fetch on-demand from R2."
+    ),
+    no_unpack: bool = typer.Option(
+        False, "--no-unpack", help="Fetch archive only without unpacking."
+    ),
+) -> None:
+    """Fetch a study package or public microdata series on-demand from Cloudflare R2 to F:\\ store."""
+    if not study and not dataset:
+        raise typer.BadParameter("Provide --study <study_id> or --dataset <dataset_id>.")
+    out: dict[str, str] = {}
+    if study:
+        out["study_path"] = str(materialize_study(study, unpack=not no_unpack))
+    if dataset:
+        out["dataset_path"] = str(materialize_dataset(dataset))
+    typer.echo(json.dumps(out, indent=2))
+
+
+@app.command("evict")
+def cmd_evict(
+    keep_archives_over_mb: int = typer.Option(
+        500,
+        "--keep-over-mb",
+        help="Keep compressed fallback archives >= this size on F:\\ store; evict smaller ones to R2-only.",
+    ),
+    evict_datasets: bool = typer.Option(
+        False,
+        "--datasets/--keep-datasets",
+        help="Also evict R2-verified raw public microdata series back to cloud-only.",
+    ),
+    dry_run: bool = typer.Option(False, "--dry-run"),
+) -> None:
+    """Evict unpacked workspaces and R2-verified local archives to minimize disk footprint."""
+    res = evict_local_cache(
+        evict_archives=True,
+        keep_archives_over_mb=keep_archives_over_mb,
+        evict_raw_datasets=evict_datasets,
+        dry_run=dry_run,
+    )
+    typer.echo(json.dumps(res, indent=2))
 
 
 if __name__ == "__main__":

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import contextlib
 import re
 from dataclasses import dataclass
 from pathlib import Path
@@ -374,8 +375,14 @@ def parse_do_file(path: Path, rel_name: str | None = None) -> list[StataCommandH
 
 
 def audit_study_stata_scripts(study_dir: Path) -> dict[str, Any]:
-    """Scan all .do files in replications/<study_id>/upstream/extracted/ and summarize specifications."""
+    """Scan all .do files for a study (materializing on-demand from R2 to F:\\ if evicted)."""
+    from gpg.storage import materialize_study
+
+    sid = study_dir.name
     extracted = study_dir / "upstream" / "extracted"
+    if not (extracted.exists() and any(extracted.rglob("*.do"))):
+        with contextlib.suppress(Exception):
+            extracted = materialize_study(sid, unpack=True)
     do_files = sorted(extracted.rglob("*.do")) if extracted.exists() else []
     all_hits: list[StataCommandHit] = []
     for fpath in do_files:
