@@ -1,0 +1,17 @@
+[
+  {
+    "estimate_id": "de_la_rica_2008_h_college_t4_cond_ols",
+    "study_id": "de_la_rica_dolado_llorens_2008_jope",
+    "reason": "Published s.d. of 0.02 percentage points (Table 3a, 250 decomposition replications) implies a per-observation SD of 0.007 at N = 1,279, against a median near 1.3 in the pool. The extraction is faithful to the PDF, but the precision is not a regression sampling error and would take 11 per cent of inverse-variance weight. Excluded from precision-weighted pools; retained in the catalogue."
+  },
+  {
+    "estimate_id": "de_la_rica_2008_l_noncollege_t4_cond_ols",
+    "study_id": "de_la_rica_dolado_llorens_2008_jope",
+    "reason": "Published s.d. of 0.02 percentage points (Table 3b, 250 decomposition replications) implies a per-observation SD of 0.009 at N = 2,211. Same treatment as the H-group row."
+  },
+  {
+    "estimate_id_regex": "^de_la_rica_2008_(h_college|l_noncollege)_t4_cond_p\\d+$",
+    "study_id": "de_la_rica_dolado_llorens_2008_jope",
+    "reason": "Quantile counterfactual gaps from the same Tables 3a and 3b: the parenthesised values are standard deviations over 250 replications of the decomposition, not regression standard errors. Excluded from precision-weighted pools for the same reason as the OLS rows; retained in the catalogue."
+  }
+]

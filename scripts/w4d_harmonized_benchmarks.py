@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+﻿# SPDX-License-Identifier: MIT
 """Phase B Shard w4d: Cross-National Harmonized Methodological Benchmark Suite.
 
 Resolves three central methodological and identification questions across public microdata staged in
@@ -542,7 +542,7 @@ def run_us_cps_benchmarks() -> tuple[list[EstimateRecord], dict[str, Any]]:
                     records.append(
                         EstimateRecord(
                             estimate_id=eid,
-                            study_id="blau_kahn_2017",
+                            study_id="phase_b_benchmark_cps_morg",
                             study_citation=f"Harmonized NBER CPS MORG {year} Borjas (1980) division-bias benchmark suite",
                             publication_status="harmonized_replication",
                             estimand_family="log_wage_gap",
@@ -558,7 +558,7 @@ def run_us_cps_benchmarks() -> tuple[list[EstimateRecord], dict[str, Any]]:
                             table_ref="scripts/w4d_harmonized_benchmarks.py (Module 1A: Borjas Division Bias)",
                             notes=est_desc,
                             provenance={
-                                "paper_id": "blau_kahn_2017",
+                                "paper_id": "phase_b_benchmark_cps_morg",
                                 "file_path": manifest_posix,
                                 "source_type": "public_microdata_benchmark",
                                 "target_text": f"Computed {eid} on data/raw/cps_morg/morg{year}.dta via scripts/w4d_harmonized_benchmarks.py",
@@ -654,7 +654,7 @@ def run_us_cps_benchmarks() -> tuple[list[EstimateRecord], dict[str, Any]]:
                         records.append(
                             EstimateRecord(
                                 estimate_id=eid,
-                                study_id="blau_kahn_2017",
+                                study_id="phase_b_benchmark_cps_morg",
                                 study_citation=f"Harmonized NBER CPS MORG {year} sample-cutoff and pay-concept grid",
                                 publication_status="harmonized_replication",
                                 estimand_family="log_wage_gap",
@@ -670,7 +670,7 @@ def run_us_cps_benchmarks() -> tuple[list[EstimateRecord], dict[str, Any]]:
                                 table_ref="scripts/w4d_harmonized_benchmarks.py (Module 1B: Cutoff & Pay Grid)",
                                 notes=f"{s_label}, {p_concept}, Lemieux PCE real bounds, Causal Tier {tnum} (CPS MORG {year}).{extra_note}",
                                 provenance={
-                                    "paper_id": "blau_kahn_2017",
+                                    "paper_id": "phase_b_benchmark_cps_morg",
                                     "file_path": manifest_posix,
                                     "source_type": "public_microdata_benchmark",
                                     "target_text": f"Computed {eid} on data/raw/cps_morg/morg{year}.dta via scripts/w4d_harmonized_benchmarks.py",
@@ -717,7 +717,7 @@ def run_us_cps_benchmarks() -> tuple[list[EstimateRecord], dict[str, Any]]:
                         records.append(
                             EstimateRecord(
                                 estimate_id=eid,
-                                study_id="blau_kahn_2017",
+                                study_id="phase_b_benchmark_cps_morg",
                                 study_citation="Harmonized NBER CPS MORG 2023 outlier-cutoff sensitivity grid",
                                 publication_status="harmonized_replication",
                                 estimand_family="log_wage_gap",
@@ -733,7 +733,7 @@ def run_us_cps_benchmarks() -> tuple[list[EstimateRecord], dict[str, Any]]:
                                 table_ref="scripts/w4d_harmonized_benchmarks.py (Module 1B: Outlier Sensitivity)",
                                 notes=f"Prime-age 25-54 all hours, {o_desc}, Causal Tier {tkey[-1]} (CPS MORG 2023).",
                                 provenance={
-                                    "paper_id": "blau_kahn_2017",
+                                    "paper_id": "phase_b_benchmark_cps_morg",
                                     "file_path": manifest_posix,
                                     "source_type": "public_microdata_benchmark",
                                     "target_text": f"Computed {eid} on data/raw/cps_morg/morg2023.dta via scripts/w4d_harmonized_benchmarks.py",
@@ -841,7 +841,7 @@ def audit_canadian_historical_hours_cutoffs() -> tuple[list[EstimateRecord], lis
         recs.append(
             EstimateRecord(
                 estimate_id=eid,
-                study_id="fortin_2019_cje",
+                study_id="phase_b_benchmark_statcan_lfs",
                 study_citation=f"Harmonized Statistics Canada LFS {y} historical hours and FT-cutoff benchmark (Fortin 2019 extract)",
                 publication_status="harmonized_replication",
                 estimand_family="log_hours_gap",
@@ -861,7 +861,7 @@ def audit_canadian_historical_hours_cutoffs() -> tuple[list[EstimateRecord], lis
                     f"vs {excl30_m*100:.1f}% of men; FT>=35h drops {excl35_f*100:.1f}% of women vs {excl35_m*100:.1f}% of men."
                 ),
                 provenance={
-                    "paper_id": "fortin_2019_cje",
+                    "paper_id": "phase_b_benchmark_statcan_lfs",
                     "file_path": manifest_posix,
                     "source_type": "public_microdata_benchmark",
                     "target_text": f"Computed {eid} on data/raw/statscan_lfs_pumf/temp76_17.dta via scripts/w4d_harmonized_benchmarks.py",
@@ -1120,7 +1120,7 @@ def run_canadian_lfs_benchmarks() -> tuple[list[EstimateRecord], dict[str, Any]]
                         records.append(
                             EstimateRecord(
                                 estimate_id=eid,
-                                study_id="fortin_2019_cje",
+                                study_id="phase_b_benchmark_statcan_lfs",
                                 study_citation=f"Harmonized Statistics Canada LFS {yr} causal-tier and cutoff grid",
                                 publication_status="harmonized_replication",
                                 estimand_family="log_wage_gap",
@@ -1140,7 +1140,7 @@ def run_canadian_lfs_benchmarks() -> tuple[list[EstimateRecord], dict[str, Any]]
                                     f"Tier 3=+usual hours+job tenure, Tier 4=+NOC occupation+NAICS industry+union+public)."
                                 ),
                                 provenance={
-                                    "paper_id": "fortin_2019_cje",
+                                    "paper_id": "phase_b_benchmark_statcan_lfs",
                                     "file_path": prov_path,
                                     "source_type": "public_microdata_benchmark",
                                     "target_text": f"Computed {eid} on {src_file} via scripts/w4d_harmonized_benchmarks.py",
@@ -1462,7 +1462,7 @@ def run_uk_gpg_benchmarks() -> tuple[list[EstimateRecord], dict[str, Any]]:
             records.append(
                 EstimateRecord(
                     estimate_id=eid,
-                    study_id="galanakis_gosling_2026_jope",
+                    study_id="phase_b_benchmark_uk_gpg_panel",
                     study_citation="UK Government Gender Pay Gap Reporting Service 8-wave employer panel (2017/18-2024/25)",
                     publication_status="harmonized_replication",
                     estimand_family="firm_level_gpg_convergence_change",
@@ -1479,7 +1479,7 @@ def run_uk_gpg_benchmarks() -> tuple[list[EstimateRecord], dict[str, Any]]:
                     table_ref="scripts/w4d_harmonized_benchmarks.py (Module 3A: Within-Employer Convergence)",
                     notes=m_desc,
                     provenance={
-                        "paper_id": "galanakis_gosling_2026_jope",
+                        "paper_id": "phase_b_benchmark_uk_gpg_panel",
                         "file_path": uk_manifest_posix,
                         "source_type": "public_microdata_panel",
                         "target_text": f"Computed {eid} across uk_gpg_2017_2018.csv..uk_gpg_2024_2025.csv via scripts/w4d_harmonized_benchmarks.py",
@@ -1575,7 +1575,7 @@ def run_uk_gpg_benchmarks() -> tuple[list[EstimateRecord], dict[str, Any]]:
             records.append(
                 EstimateRecord(
                     estimate_id=eid,
-                    study_id="galanakis_gosling_2026_jope",
+                    study_id="phase_b_benchmark_uk_gpg_panel",
                     study_citation="UK Government Gender Pay Gap Reporting Service 8-wave size-tier benchmark (2017/18-2024/25)",
                     publication_status="harmonized_replication",
                     estimand_family="firm_level_gender_pay_gap",
@@ -1594,7 +1594,7 @@ def run_uk_gpg_benchmarks() -> tuple[list[EstimateRecord], dict[str, Any]]:
                         f"SE clustered by EmployerId (within-employer 2017->2024 mean gap change = {b_chg_m:+.4f})."
                     ),
                     provenance={
-                        "paper_id": "galanakis_gosling_2026_jope",
+                        "paper_id": "phase_b_benchmark_uk_gpg_panel",
                         "file_path": uk_manifest_posix,
                         "source_type": "public_microdata_panel",
                         "target_text": f"Computed {eid} across uk_gpg_2017_2018.csv..uk_gpg_2024_2025.csv via scripts/w4d_harmonized_benchmarks.py",
@@ -1732,7 +1732,7 @@ def run_uk_gpg_benchmarks() -> tuple[list[EstimateRecord], dict[str, Any]]:
             records.append(
                 EstimateRecord(
                     estimate_id=eid,
-                    study_id="galanakis_gosling_2026_jope",
+                    study_id="phase_b_benchmark_uk_gpg_panel",
                     study_citation="UK Government Gender Pay Gap Reporting Service 8-wave vertical sorting benchmark (2017/18-2024/25)",
                     publication_status="harmonized_replication",
                     estimand_family="firm_vertical_rank_sorting_slope",
@@ -1750,7 +1750,7 @@ def run_uk_gpg_benchmarks() -> tuple[list[EstimateRecord], dict[str, Any]]:
                     table_ref="scripts/w4d_harmonized_benchmarks.py (Module 3C: Vertical Rank Sorting)",
                     notes=desc,
                     provenance={
-                        "paper_id": "galanakis_gosling_2026_jope",
+                        "paper_id": "phase_b_benchmark_uk_gpg_panel",
                         "file_path": uk_manifest_posix,
                         "source_type": "public_microdata_panel",
                         "target_text": f"Computed {eid} across uk_gpg_2017_2018.csv..uk_gpg_2024_2025.csv via scripts/w4d_harmonized_benchmarks.py",

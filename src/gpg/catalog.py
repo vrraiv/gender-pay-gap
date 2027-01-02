@@ -561,6 +561,17 @@ def build_master_estimates() -> dict[str, int]:
         for rec in read_jsonl(spath, EstimateRecord):
             by_id[rec.estimate_id] = rec
 
+    from gpg.reclass import apply_reclassifications, check_rule_counts
+
+    reclassified, reclass_log = apply_reclassifications(list(by_id.values()))
+    if shard_files:
+        check_rule_counts(reclass_log)
+    by_id = {r.estimate_id: r for r in reclassified}
+    (CATALOG_DIR / "estimate_reclassification_rules.json").write_text(
+        json.dumps(sorted(reclass_log, key=lambda x: (x["rule"], x["estimate_id"])), indent=2),
+        encoding="utf-8",
+    )
+
     ordered = sorted(
         by_id.values(),
         key=lambda e: (e.estimand_family, e.study_id, e.estimate_id),
@@ -618,5 +629,8 @@ def build_master_estimates() -> dict[str, int]:
     return {
         "estimates_total": len(ordered),
         "unique_studies_with_estimates": len({r.study_id for r in ordered}),
+        "unique_literature_studies_with_estimates": len(
+            {r.study_id for r in ordered if not r.study_id.startswith("phase_b_benchmark_")}
+        ),
         "shards_merged": len(shard_files),
     }
